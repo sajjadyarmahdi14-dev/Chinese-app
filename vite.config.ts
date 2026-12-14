@@ -7,7 +7,12 @@ declare const process: {
   env: Record<string, string | undefined>;
 };
 
-const base = process.env.GITHUB_ACTIONS ? '/Chinese-app/' : '/';
+const isCapacitor = Boolean(process.env.CAPACITOR_BUILD);
+const base = isCapacitor
+  ? './'
+  : process.env.GITHUB_ACTIONS
+    ? '/Chinese-app/'
+    : '/';
 
 export default defineConfig({
   base,
@@ -15,6 +20,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     VitePWA({
+      disable: isCapacitor,
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'pwa-192x192.png', 'pwa-512x512.png', 'hanzi-data/*.json'],
       manifest: {

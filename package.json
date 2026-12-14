@@ -12,6 +12,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/core": "^6.2.4",
     "dexie": "^4.4.7",
     "hanzi-writer": "^3.7.3",
     "hanzi-writer-data": "^2.0.1",
@@ -20,6 +22,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@capacitor/cli": "^6.2.4",
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
