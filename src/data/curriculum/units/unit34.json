@@ -1,0 +1,468 @@
+{
+  "id": "unit-34",
+  "unitNumber": 34,
+  "hskLevel": 7,
+  "title": "Sociology, Urbanization & Demographics",
+  "subtitle": "Analyze social strata, aging populations, urbanization, migration, identity, and change",
+  "icon": "🏙️",
+  "accentColor": "amber",
+  "lessons": [
+    {
+      "id": "u34-l1",
+      "unitId": "unit-34",
+      "order": 1,
+      "title": "Social Strata, Aging & Urbanization",
+      "description": "Discuss social mobility (阶层, 流动), population aging (人口老龄化), urbanization (城镇化), migration (迁移), and welfare (福利).",
+      "xpReward": 75,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Demographic Shifts: 人口老龄化, 城镇化 & 阶层流动",
+        "summary": "Sociological Chinese pairs -化 ('-ization') with macro trends: 人口老龄化 ('population aging') and 城镇化 ('urbanization'). Describe upward movement with 阶层流动 ('social mobility'), geographic movement with 人口迁移 ('migration'), and safety nets with 完善社会福利 ('improve social welfare')!",
+        "grammarPoints": [
+          {
+            "pattern": "应对人口老龄化  |  推进城镇化  |  完善社会福利",
+            "pinyin": "yìngduì rénkǒu lǎolínghuà / tuījìn chéngzhènhuà / wánshàn shèhuì fúlì",
+            "explanation": "Note how 完善 (wánshàn, 'perfect/improve' systems/laws/welfare) is the preferred formal verb for policies and institutions (`完善福利制度`).",
+            "example": {
+              "hanzi": "随着城镇化进程加快，社会必须积极应对人口老龄化并完善福利制度。",
+              "pinyin": "Suízhe chéngzhènhuà jìnchéng jiākuài, shèhuì bìxū jījí yìngduì rénkǒu lǎolínghuà bìng wánshàn fúlì zhìdù.",
+              "english": "As urbanization accelerates, society must actively address population aging and improve welfare systems."
+            }
+          },
+          {
+            "pattern": "人口迁移 (Migration) & 阶层流动 (Social Mobility)",
+            "pinyin": "rénkǒu qiānyí / shèhuì jiēcéng liúdòng",
+            "explanation": "迁移 specifically describes relocating across regions (`大规模人口迁移`), while 流动 covers both geographic mobility (`流动人口`) and socioeconomic mobility (`阶层流动`).",
+            "example": {
+              "hanzi": "公平的教育机会促进了社会阶层的向上流动。",
+              "pinyin": "Gōngpíng de jiàoyù jīhuì cùjìn le shèhuì jiēcéng de xiàngshàng liúdòng.",
+              "english": "Equal educational opportunities promote upward social mobility."
+            }
+          }
+        ],
+        "culturalNote": "In demographic analysis, 银发经济 (yínfà jīngjì, 'silver-hair economy') refers to industries serving aging populations!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-jieceng",
+          "hanzi": "阶层",
+          "pinyin": "jiēcéng",
+          "english": "social stratum / class",
+          "literalBreakdown": "阶 (step/rank along steps 阝) + 层 (layer/tier)",
+          "radicalHint": "阝in 阶; 尸 in 层",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-laolinghua",
+          "hanzi": "人口老龄化",
+          "pinyin": "rénkǒu lǎolínghuà",
+          "english": "population aging",
+          "literalBreakdown": "人口 (population) + 老龄 (old age, with teeth 齿) + 化 (-ization)",
+          "radicalHint": "齿 (teeth/age rings) in 龄",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-chengzhenhua",
+          "hanzi": "城镇化",
+          "pinyin": "chéngzhènhuà",
+          "english": "urbanization",
+          "literalBreakdown": "城 (city) + 镇 (town, with metal 钅) + 化 (-ization)",
+          "radicalHint": "土 in 城; 钅in 镇",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-qianyi",
+          "hanzi": "迁移",
+          "pinyin": "qiānyí",
+          "english": "to migrate / relocate",
+          "literalBreakdown": "迁 (move/relocate 辶) + 移 (shift grain 禾)",
+          "radicalHint": "辶 in 迁; 禾 in 移",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-fuli",
+          "hanzi": "福利",
+          "pinyin": "fúlì",
+          "english": "welfare / benefits",
+          "literalBreakdown": "福 (blessing/prosperity 礻) + 利 (benefit)",
+          "radicalHint": "礻(altar) in 福; 刂in 利",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jiegou",
+          "hanzi": "结构",
+          "pinyin": "jiégòu",
+          "english": "structure / composition",
+          "literalBreakdown": "结 (bind threads 纟) + 构 (construct timber 木)",
+          "radicalHint": "纟in 结; 木 in 构",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-liudong",
+          "hanzi": "流动",
+          "pinyin": "liúdòng",
+          "english": "mobility / to flow / move",
+          "literalBreakdown": "流 (flow) + 动 (move)",
+          "radicalHint": "氵in 流; 力 in 动",
+          "partOfSpeech": "verb / adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "阶",
+          "pinyin": "jiē",
+          "meaning": "steps / rank / stratum",
+          "radical": "阝",
+          "radicalMeaning": "mound / steps",
+          "mnemonic": "Ascending steps carved into a hillside (阝+ 介) — social strata (阶层)."
+        },
+        {
+          "char": "层",
+          "pinyin": "céng",
+          "meaning": "layer / tier / story",
+          "radical": "尸",
+          "radicalMeaning": "body / shelter",
+          "mnemonic": "Stacked levels piled upward (尸 + 云) — social tiers and building floors (阶层)."
+        },
+        {
+          "char": "龄",
+          "pinyin": "líng",
+          "meaning": "age / years",
+          "radical": "齿",
+          "radicalMeaning": "teeth",
+          "mnemonic": "Counting teeth (齿) like rings to tell age (令) — aging demographics (老龄化)."
+        },
+        {
+          "char": "镇",
+          "pinyin": "zhèn",
+          "meaning": "town / garrison / calm",
+          "radical": "钅",
+          "radicalMeaning": "metal",
+          "mnemonic": "A fortified market town (钅+ 真) — urbanization (城镇化)."
+        },
+        {
+          "char": "迁",
+          "pinyin": "qiān",
+          "meaning": "move / migrate / shift",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Moving belongings down the road (辶 + 千) to resettle — migration (迁移)."
+        },
+        {
+          "char": "移",
+          "pinyin": "yí",
+          "meaning": "shift / move / migrate",
+          "radical": "禾",
+          "radicalMeaning": "grain",
+          "mnemonic": "Transplanting grain shoots (禾) across fields (多) — population migration (迁移, 潜移默化)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u34-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the demographic challenge described.",
+          "audioText": "面对人口老龄化和城镇化，需要完善社会福利结构",
+          "audioPinyin": "Miànduì rénkǒu lǎolínghuà hé chéngzhènhuà, xūyào wánshàn shèhuì fúlì jiégòu",
+          "options": [
+            { "id": "a", "hanzi": "面对人口老龄化和城镇化，需要完善社会福利结构", "pinyin": "Miànduì rénkǒu lǎolínghuà hé chéngzhènhuà, xūyào wánshàn shèhuì fúlì jiégòu", "label": "Facing aging and urbanization requires improving social welfare structures" },
+            { "id": "b", "hanzi": "教育促进了社会阶层流动", "pinyin": "Jiàoyù cùjìn le shèhuì jiēcéng liúdòng", "label": "Education promoted social class mobility" },
+            { "id": "c", "hanzi": "大批人口向沿海城市迁移", "pinyin": "Dàpī rénkǒu xiàng yánhǎi chéngshì qiānyí", "label": "Large populations migrated toward coastal cities" },
+            { "id": "d", "hanzi": "农村地区也在积极发展", "pinyin": "Nóngcūn dìqū yě zài jījí fāzhǎn", "label": "Rural areas are also actively developing" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "人口老龄化 = population aging; 城镇化 = urbanization; 完善社会福利结构 = improve welfare structure."
+        },
+        {
+          "id": "u34-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 迁移 (migrate).",
+          "audioText": "迁",
+          "baseSyllable": "qian",
+          "options": [
+            { "id": "t1", "hanzi": "迁", "pinyin": "qiān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "前", "pinyin": "qián", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "浅", "pinyin": "qiǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "欠", "pinyin": "qiàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "迁 (qiān) uses a high steady 1st tone."
+        },
+        {
+          "id": "u34-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Urbanization accelerated population migration.'",
+          "englishPrompt": "Urbanization accelerated population migration.",
+          "tiles": [
+            { "id": "s1", "hanzi": "加速了", "pinyin": "jiāsù le" },
+            { "id": "s2", "hanzi": "城镇化", "pinyin": "chéngzhènhuà" },
+            { "id": "s3", "hanzi": "人口迁移", "pinyin": "rénkǒu qiānyí" },
+            { "id": "s4", "hanzi": "福利", "pinyin": "fúlì" }
+          ],
+          "correctSequence": ["城镇化", "加速了", "人口迁移"],
+          "fullHanzi": "城镇化加速了人口迁移。",
+          "fullPinyin": "Chéngzhènhuà jiāsù le rénkǒu qiānyí.",
+          "explanation": "Subject (城镇化) + 加速了 + Object (人口迁移)."
+        },
+        {
+          "id": "u34-l1-d4",
+          "type": "matching",
+          "prompt": "Match each demographic term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "阶层", "pinyin": "jiēcéng", "english": "social stratum / class" },
+            { "id": "p2", "hanzi": "城镇化", "pinyin": "chéngzhènhuà", "english": "urbanization" },
+            { "id": "p3", "hanzi": "迁移", "pinyin": "qiānyí", "english": "to migrate / relocate" },
+            { "id": "p4", "hanzi": "福利", "pinyin": "fúlì", "english": "welfare / benefits" }
+          ],
+          "explanation": "Notice 齿 ('teeth') in 龄 tracks age in 人口老龄化!"
+        },
+        {
+          "id": "u34-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Fair policies promote upward social mobility.'",
+          "sentenceBefore": "公平的教育有助于促进社会",
+          "sentenceAfter": "流动。",
+          "sentencePinyinBefore": "Gōngpíng de jiàoyù yǒuzhùyú cùjìn shèhuì ",
+          "sentencePinyinAfter": " liúdòng.",
+          "englishTranslation": "Fair education helps promote social class mobility.",
+          "options": [
+            { "id": "f1", "hanzi": "阶层", "pinyin": "jiēcéng" },
+            { "id": "f2", "hanzi": "杠杆", "pinyin": "gànggǎn" },
+            { "id": "f3", "hanzi": "制裁", "pinyin": "zhìcái" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "社会阶层流动 = social class mobility."
+        }
+      ]
+    },
+    {
+      "id": "u34-l2",
+      "unitId": "unit-34",
+      "order": 2,
+      "title": "Identity, Generation Gaps & Social Change",
+      "description": "Discuss social groups (群体), identity (认同), generation gaps (代沟), social transitions (变迁), and inclusion (边缘).",
+      "xpReward": 75,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Social Dynamics: 身份认同, 时代变迁 & 防止边缘化",
+        "summary": "Explore belonging and change: 群体 ('social group/community'), 身份认同 / 文化认同 ('identity/cultural identification'), 弥合代沟 ('bridge the generation gap'), 时代变迁 ('era transitions'), and 避免被边缘化 ('avoid being marginalized')!",
+        "grammarPoints": [
+          {
+            "pattern": "身份认同  |  增强归属感  |  避免边缘化",
+            "pinyin": "shēnfèn rèntóng / zēngqiáng guīshǔgǎn / bìmiǎn biānyuánhuà",
+            "explanation": "认同 works as a noun ('identity': 身份认同) AND a verb ('identify with / agree with': 我很认同他的观点). Adding 化 to 边缘 turns 'margin/edge' into 'marginalize'!",
+            "example": {
+              "hanzi": "帮助迁移群体融入社区，能增强归属感并避免被边缘化。",
+              "pinyin": "Bāngzhù qiānyí qúntǐ róngrù shèqū, néng zēngqiáng guīshǔgǎn bìng bìmiǎn bèi biānyuánhuà.",
+              "english": "Helping migrant groups integrate into communities strengthens belonging and avoids marginalization."
+            }
+          },
+          {
+            "pattern": "弥合代沟 (Bridge Generation Gap) & 时代变迁 (Transitions)",
+            "pinyin": "míhé dàigōu / jīnglì shídài biànqiān",
+            "explanation": "代沟 literally means 'generational ditch/trench'—pair it with 存在 ('exist') or 消除 / 弥合 ('bridge/heal').",
+            "example": {
+              "hanzi": "时代变迁很快，两代人之间容易产生代沟。",
+              "pinyin": "Shídài biànqiān hěn kuài, liǎng dài rén zhījiān róngyì chǎnshēng dàigōu.",
+              "english": "Era changes are rapid, making generation gaps prone to arise between two generations."
+            }
+          }
+        ],
+        "culturalNote": "Notice 归属感 ('sense of belonging') pairs 归 (return home) + 属 (belong) + 感 (feeling)—capturing deep human rootedness!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-qunti",
+          "hanzi": "群体",
+          "pinyin": "qúntǐ",
+          "english": "group / community / cohort",
+          "literalBreakdown": "群 (flock of sheep 羊 + ruler 君 = crowd/group) + 体 (body)",
+          "radicalHint": "羊 (sheep) in 群; 亻in 体",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-rentong",
+          "hanzi": "认同",
+          "pinyin": "rèntóng",
+          "english": "identity / identify with / approve",
+          "literalBreakdown": "认 (recognize) + 同 (same/shared)",
+          "radicalHint": "讠in 认; 口 in 同",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-daigou",
+          "hanzi": "代沟",
+          "pinyin": "dàigōu",
+          "english": "generation gap",
+          "literalBreakdown": "代 (generation) + 沟 (ditch/trench/gap)",
+          "radicalHint": "亻in 代; 氵in 沟",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-bianqian",
+          "hanzi": "变迁",
+          "pinyin": "biànqiān",
+          "english": "historical/social changes / vicissitudes",
+          "literalBreakdown": "变 (change) + 迁 (shift/move over time)",
+          "radicalHint": "又 in 变; 辶 in 迁",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-bianyuan",
+          "hanzi": "边缘",
+          "pinyin": "biānyuán",
+          "english": "edge / margin / marginal",
+          "literalBreakdown": "边 (side/border) + 缘 (hem/edge of silk 纟)",
+          "radicalHint": "辶 in 边; 纟(silk) in 缘",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "id": "v-rongru",
+          "hanzi": "融入",
+          "pinyin": "róngrù",
+          "english": "to integrate into / blend into",
+          "literalBreakdown": "融 (melt/blend together) + 入 (enter)",
+          "radicalHint": "虫 in 融; 入 (enter)",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-guishugan",
+          "hanzi": "归属感",
+          "pinyin": "guīshǔgǎn",
+          "english": "sense of belonging",
+          "literalBreakdown": "归 (return) + 属 (belong) + 感 (feeling in heart 心)",
+          "radicalHint": "尸 in 属; 心 in 感",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "群",
+          "pinyin": "qún",
+          "meaning": "group / crowd / flock",
+          "radical": "羊",
+          "radicalMeaning": "sheep",
+          "mnemonic": "Flocks of sheep (羊) gathered behind a leader (君) — a social group or community (群体)."
+        },
+        {
+          "char": "边",
+          "pinyin": "biān",
+          "meaning": "edge / side / margin",
+          "radical": "辶",
+          "radicalMeaning": "walk / border",
+          "mnemonic": "Walking out to the boundary/border (辶 + 力) — edges and margins (边缘, 多边)."
+        },
+        {
+          "char": "缘",
+          "pinyin": "yuán",
+          "meaning": "edge / hem / fate / reason",
+          "radical": "纟",
+          "radicalMeaning": "silk",
+          "mnemonic": "Silk trim (纟) along the edge of a garment — margin (边缘) and destiny (缘分)."
+        },
+        {
+          "char": "感",
+          "pinyin": "gǎn",
+          "meaning": "feel / sense / emotion",
+          "radical": "心",
+          "radicalMeaning": "heart",
+          "mnemonic": "All feelings (咸) resonating inside the heart (心) — sense of belonging (归属感)."
+        },
+        {
+          "char": "构",
+          "pinyin": "gòu",
+          "meaning": "construct / structure",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "mnemonic": "Interlocking timber beams (木 + 勾) — social structure (结构) and institutions (机构)."
+        },
+        {
+          "char": "利",
+          "pinyin": "lì",
+          "meaning": "benefit / welfare / sharp",
+          "radical": "刂",
+          "radicalMeaning": "knife",
+          "mnemonic": "Reaping ripe grain (禾) cleanly with a sickle (刂) — benefits and welfare (福利, 权利)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u34-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what helps migrant groups feel at home.",
+          "audioText": "融入新环境能增强群体的身份认同与归属感",
+          "audioPinyin": "Róngrù xīn huánjìng néng zēngqiáng qúntǐ de shēnfèn rèntóng yǔ guīshǔgǎn",
+          "options": [
+            { "id": "a", "hanzi": "融入新环境能增强群体的身份认同与归属感", "pinyin": "Róngrù xīn huánjìng néng zēngqiáng qúntǐ de shēnfèn rèntóng yǔ guīshǔgǎn", "label": "Integrating into a new environment boosts a group's identity and belonging" },
+            { "id": "b", "hanzi": "多沟通有助于消除代沟", "pinyin": "Duō gōutōng yǒuzhùyú xiāochú dàigōu", "label": "More communication helps eliminate generation gaps" },
+            { "id": "c", "hanzi": "老照片记录了城市的时代变迁", "pinyin": "Lǎo zhàopiàn jìlù le chéngshì de shídài biànqiān", "label": "Old photos recorded the city's historical changes" },
+            { "id": "d", "hanzi": "弱势群体不应被边缘化", "pinyin": "Ruòshì qúntǐ bù yīng bèi biānyuánhuà", "label": "Vulnerable groups should not be marginalized" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "融入新环境 = integrate into a new environment; 身份认同与归属感 = identity and sense of belonging."
+        },
+        {
+          "id": "u34-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the second syllable of 边缘 (edge/margin).",
+          "audioText": "缘",
+          "baseSyllable": "yuan",
+          "options": [
+            { "id": "t1", "hanzi": "冤", "pinyin": "yuān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "缘", "pinyin": "yuán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "远", "pinyin": "yuǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "院", "pinyin": "yuàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "缘 (yuán) rises smoothly in the 2nd tone."
+        },
+        {
+          "id": "u34-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Open dialogue helps bridge the generation gap.'",
+          "englishPrompt": "Communication helps reduce the generation gap.",
+          "tiles": [
+            { "id": "s1", "hanzi": "减少", "pinyin": "jiǎnshǎo" },
+            { "id": "s2", "hanzi": "多沟通", "pinyin": "duō gōutōng" },
+            { "id": "s3", "hanzi": "有助于", "pinyin": "yǒuzhùyú" },
+            { "id": "s4", "hanzi": "代沟", "pinyin": "dàigōu" },
+            { "id": "s5", "hanzi": "变迁", "pinyin": "biànqiān" }
+          ],
+          "correctSequence": ["多沟通", "有助于", "减少", "代沟"],
+          "fullHanzi": "多沟通有助于减少代沟。",
+          "fullPinyin": "Duō gōutōng yǒuzhùyú jiǎnshǎo dàigōu.",
+          "explanation": "Subject phrase (多沟通) + 有助于 + 减少代沟."
+        },
+        {
+          "id": "u34-l2-d4",
+          "type": "matching",
+          "prompt": "Match each sociology term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "群体", "pinyin": "qúntǐ", "english": "social group / cohort" },
+            { "id": "p2", "hanzi": "认同", "pinyin": "rèntóng", "english": "identity / identify with" },
+            { "id": "p3", "hanzi": "代沟", "pinyin": "dàigōu", "english": "generation gap" },
+            { "id": "p4", "hanzi": "变迁", "pinyin": "biànqiān", "english": "historical transitions" }
+          ],
+          "explanation": "Note 边缘 (margin) → 边缘化 (marginalize)!"
+        },
+        {
+          "id": "u34-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Inclusive policies prevent minority groups from being marginalized.'",
+          "sentenceBefore": "社会应当避免让任何群体被",
+          "sentenceAfter": "化。",
+          "sentencePinyinBefore": "Shèhuì yīngdāng bìmiǎn ràng rènhé qúntǐ bèi ",
+          "sentencePinyinAfter": "huà.",
+          "englishTranslation": "Society ought to avoid letting any group become marginalized.",
+          "options": [
+            { "id": "f1", "hanzi": "边缘", "pinyin": "biānyuán" },
+            { "id": "f2", "hanzi": "生态", "pinyin": "shēngtài" },
+            { "id": "f3", "hanzi": "仲裁", "pinyin": "zhòngcái" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "被边缘化 (bèi biānyuánhuà) = be marginalized."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "id": "unit-23",
+  "unitNumber": 23,
+  "hskLevel": 5,
+  "title": "Law, Ethics & Civic Life",
+  "subtitle": "Discuss laws, rules, rights, duties, fairness, institutions, trust, and principles",
+  "icon": "⚖️",
+  "accentColor": "emerald",
+  "lessons": [
+    {
+      "id": "u23-l1",
+      "unitId": "unit-23",
+      "order": 1,
+      "title": "Law, Rules, Rights & Fairness",
+      "description": "Talk about obeying rules (遵守规则), rights (权利), duties (义务), and fairness (公平).",
+      "xpReward": 60,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Civic Pairs: 权利 vs. 义务 & 遵守规则",
+        "summary": "Civic Mandarin contrasts 权利 (quánlì, legal/moral rights) with 义务 (yìwù, duty/obligation). Pair 遵守 (zūnshǒu, 'abide by / obey') directly with 法律 (law) or 规则 (rules). Notice 公平 (fairness) treats everyone equally (平等)!",
+        "grammarPoints": [
+          {
+            "pattern": "遵守 + 法律 / 规则  |  享受权利 vs. 履行义务",
+            "pinyin": "zūnshǒu fǎlǜ guīzé / xiǎngshòu quánlì / lǚxíng yìwù",
+            "explanation": "Remember: 权利 (quánlì, right/entitlement, with 利 benefit) is distinct from 权力 (quánlì, political power/authority, with 力) — same sound, different character!",
+            "example": {
+              "hanzi": "每个人都应当遵守法律，在享受权利的同时履行义务。",
+              "pinyin": "Měi gè rén dōu yīngdāng zūnshǒu fǎlǜ, zài xiǎngshòu quánlì de tóngshí lǚxíng yìwù.",
+              "english": "Everyone ought to obey the law and fulfill duties while enjoying rights."
+            }
+          },
+          {
+            "pattern": "公平 (Fair) & 平等 (Equal)",
+            "pinyin": "duì měi gè rén dōu hěn gōngpíng",
+            "explanation": "Use 对 + Person + 公平 ('fair to someone'): 这个规则对大家都很公平.",
+            "example": {
+              "hanzi": "比赛规则必须对所有选手都公平。",
+              "pinyin": "Bǐsài guīzé bìxū duì suǒyǒu xuǎnshǒu dōu gōngpíng.",
+              "english": "Competition rules must be fair to all contestants."
+            }
+          }
+        ],
+        "culturalNote": "Notice how 法 (law) uses the water radical 氵— historically symbolizing level, impartial water that treats high and low evenly!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-falv",
+          "hanzi": "法律",
+          "pinyin": "fǎlǜ",
+          "english": "law / legislation",
+          "literalBreakdown": "法 (law/standard, level as water 氵) + 律 (statute/regulation)",
+          "radicalHint": "氵(water) in 法; 彳(step) in 律",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-guize",
+          "hanzi": "规则",
+          "pinyin": "guīzé",
+          "english": "rule / regulation",
+          "literalBreakdown": "规 (compass/standard) + 则 (rule/criterion)",
+          "radicalHint": "见 in 规; 刂in 则",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "大家都必须遵守交通规则。",
+            "pinyin": "Dàjiā dōu bìxū zūnshǒu jiāotōng guīzé.",
+            "english": "Everyone must obey traffic rules."
+          }
+        },
+        {
+          "id": "v-quanli",
+          "hanzi": "权利",
+          "pinyin": "quánlì",
+          "english": "right / entitlement",
+          "literalBreakdown": "权 (authority/right) + 利 (benefit/interest)",
+          "radicalHint": "木 in 权; 刂in 利",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-yiwu",
+          "hanzi": "义务",
+          "pinyin": "yìwù",
+          "english": "duty / obligation",
+          "literalBreakdown": "义 (justice/righteousness) + 务 (task/duty)",
+          "radicalHint": "力 in 务",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "id": "v-gongping",
+          "hanzi": "公平",
+          "pinyin": "gōngpíng",
+          "english": "fair / impartial / just",
+          "literalBreakdown": "公 (public/shared equally) + 平 (flat/level)",
+          "radicalHint": "八 in 公",
+          "partOfSpeech": "adjective / noun"
+        },
+        {
+          "id": "v-zunshou",
+          "hanzi": "遵守",
+          "pinyin": "zūnshǒu",
+          "english": "to obey / abide by / observe",
+          "literalBreakdown": "遵 (follow along 辶 respectfully) + 守 (guard/keep)",
+          "radicalHint": "辶 in 遵; 宀 in 守",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-pingdeng",
+          "hanzi": "平等",
+          "pinyin": "pingděng",
+          "english": "equal / equality",
+          "literalBreakdown": "平 (level/even) + 等 (rank/class)",
+          "radicalHint": "竹 in 等",
+          "partOfSpeech": "adjective / noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "法",
+          "pinyin": "fǎ",
+          "meaning": "law / method / rule",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Water (氵) always settles flat and level — fair laws (法律) and methods (办法)."
+        },
+        {
+          "char": "律",
+          "pinyin": "lǜ",
+          "meaning": "law / statute / discipline",
+          "radical": "彳",
+          "radicalMeaning": "step",
+          "mnemonic": "Walking straight (彳) along written rules (聿) — law and discipline (法律)."
+        },
+        {
+          "char": "规",
+          "pinyin": "guī",
+          "meaning": "compass / rule / plan",
+          "radical": "见",
+          "radicalMeaning": "see",
+          "mnemonic": "Keeping clear sight (见) of standards (夫) — rules and regulations (规则)."
+        },
+        {
+          "char": "权",
+          "pinyin": "quán",
+          "meaning": "right / power / authority",
+          "radical": "木",
+          "radicalMeaning": "tree / wood",
+          "mnemonic": "A wooden balance beam weighed fairly by hand (又) — rights (权利)."
+        },
+        {
+          "char": "义",
+          "pinyin": "yì",
+          "meaning": "justice / meaning / duty",
+          "radical": "丶",
+          "radicalMeaning": "dot",
+          "mnemonic": "Crossed blades standing upright for honor — righteousness and civic duty (义务)."
+        },
+        {
+          "char": "公",
+          "pinyin": "gōng",
+          "meaning": "public / fair / equal",
+          "radical": "八",
+          "radicalMeaning": "divide evenly",
+          "mnemonic": "Dividing evenly (八) for everyone rather than keeping privately (厶) — public & fair (公平)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u23-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the civic principle stated.",
+          "audioText": "每个公民都要遵守法律，规则对大家才公平",
+          "audioPinyin": "Měi gè gōngmín dōu yào zūnshǒu fǎlǜ, guīzé duì dàjiā cái gōngpíng",
+          "options": [
+            { "id": "a", "hanzi": "每个公民都要遵守法律，规则对大家才公平", "pinyin": "Měi gè gōngmín dōu yào zūnshǒu fǎlǜ, guīzé duì dàjiā cái gōngpíng", "label": "Every citizen must obey the law so rules are fair for all" },
+            { "id": "b", "hanzi": "人人享有平等的权利", "pinyin": "Rénrén xiǎngyǒu píngděng de quánlì", "label": "Everyone enjoys equal rights" },
+            { "id": "c", "hanzi": "保护环境是我们的义务", "pinyin": "Bǎohù huánjìng shì wǒmen de yìwù", "label": "Protecting the environment is our duty" },
+            { "id": "d", "hanzi": "请遵守图书馆规则", "pinyin": "Qǐng zūnshǒu túshūguǎn guīzé", "label": "Please obey library rules" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "遵守法律 = obey the law; 规则对大家公平 = rules are fair to everyone."
+        },
+        {
+          "id": "u23-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 权利 (rights).",
+          "audioText": "权",
+          "baseSyllable": "quan",
+          "options": [
+            { "id": "t1", "hanzi": "圈", "pinyin": "quān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "权", "pinyin": "quán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "犬", "pinyin": "quǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "劝", "pinyin": "quàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "权 (quán) rises smoothly in the 2nd tone."
+        },
+        {
+          "id": "u23-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Everyone must obey the rules.'",
+          "englishPrompt": "Everyone must abide by the rules.",
+          "tiles": [
+            { "id": "s1", "hanzi": "遵守", "pinyin": "zūnshǒu" },
+            { "id": "s2", "hanzi": "必须", "pinyin": "bìxū" },
+            { "id": "s3", "hanzi": "大家都", "pinyin": "dàjiā dōu" },
+            { "id": "s4", "hanzi": "规则", "pinyin": "guīzé" },
+            { "id": "s5", "hanzi": "权利", "pinyin": "quánlì" }
+          ],
+          "correctSequence": ["大家都", "必须", "遵守", "规则"],
+          "fullHanzi": "大家都必须遵守规则。",
+          "fullPinyin": "Dàjiā dōu bìxū zūnshǒu guīzé.",
+          "explanation": "Subject (大家都) + 必须 + 遵守 + Object (规则)."
+        },
+        {
+          "id": "u23-l1-d4",
+          "type": "matching",
+          "prompt": "Match each law & ethics term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "法律", "pinyin": "fǎlǜ", "english": "law" },
+            { "id": "p2", "hanzi": "规则", "pinyin": "guīzé", "english": "rule / regulation" },
+            { "id": "p3", "hanzi": "权利", "pinyin": "quánlì", "english": "right / entitlement" },
+            { "id": "p4", "hanzi": "公平", "pinyin": "gōngpíng", "english": "fair / impartial" }
+          ],
+          "explanation": "权利 (rights) and 义务 (duties) go hand in hand!"
+        },
+        {
+          "id": "u23-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the verb that pairs with 规则 ('rules') and 法律 ('laws').",
+          "sentenceBefore": "过马路时应该",
+          "sentenceAfter": "交通规则。",
+          "sentencePinyinBefore": "Guò mǎlù shí yīnggāi ",
+          "sentencePinyinAfter": " jiāotōng guīzé.",
+          "englishTranslation": "When crossing the street, you should obey traffic rules.",
+          "options": [
+            { "id": "f1", "hanzi": "遵守", "pinyin": "zūnshǒu" },
+            { "id": "f2", "hanzi": "创作", "pinyin": "chuàngzuò" },
+            { "id": "f3", "hanzi": "依赖", "pinyin": "yīlài" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "遵守规则 (zūnshǒu guīzé) = obey/follow the rules."
+        }
+      ]
+    },
+    {
+      "id": "u23-l2",
+      "unitId": "unit-23",
+      "order": 2,
+      "title": "Social Phenomena, Institutions, Trust & Principles",
+      "description": "Discuss social trends (现象), institutions (制度), trust (信任), principles (原则), and bearing responsibility (承担).",
+      "xpReward": 60,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Civic Discourse: 承担责任, 坚持原则 & 建立信任",
+        "summary": "At HSK 5, pair abstract nouns with crisp formal verbs: 建立信任 / 制度 ('build trust / establish a system'), 坚持原则 ('stick to one's principles'), and 承担责任 ('shoulder responsibility'). Describe widespread social trends as 普遍现象 ('common phenomenon').",
+        "grammarPoints": [
+          {
+            "pattern": "建立 + 信任 / 制度  |  坚持 + 原则  |  承担 + 责任",
+            "pinyin": "jiànlì xìnrèn / jiānchí yuánzé / chéngdān zérèn",
+            "explanation": "Use 承担 (chéngdān, 'shoulder/undertake') for responsibilities, risks, or costs (承担费用); use 信任 ('trust deeply') for people and institutions.",
+            "example": {
+              "hanzi": "只有坚持原则，才能赢得别人的信任。",
+              "pinyin": "Zhǐyǒu jiānchí yuánzé, cái néng yíngdé biérén de xìnrèn.",
+              "english": "Only by sticking to principles can one earn others' trust."
+            }
+          },
+          {
+            "pattern": "普遍现象 (Common Phenomenon) & 制度 (System)",
+            "pinyin": "yì zhǒng pǔbiàn de shèhuì xiànxiàng",
+            "explanation": "现象 refers to observable trends or social phenomena (not necessarily supernatural!); 制度 covers organizational or legal systems.",
+            "example": {
+              "hanzi": "现在手机支付已经成为一种普遍现象。",
+              "pinyin": "Xiànzài shǒujī zhīfù yǐjīng chéngwéi yì zhǒng pǔbiàn xiànxiàng.",
+              "english": "Mobile payment has now become a widespread phenomenon."
+            }
+          }
+        ],
+        "culturalNote": "诚信 (chéngxìn, 'honesty & trustworthiness') is considered a cornerstone virtue in both personal friendships and Chinese business partnerships!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-xianxiang",
+          "hanzi": "现象",
+          "pinyin": "xiànxiàng",
+          "english": "phenomenon / appearance",
+          "literalBreakdown": "现 (appear) + 象 (image/form)",
+          "radicalHint": "王 (jade) in 现",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-zhidu",
+          "hanzi": "制度",
+          "pinyin": "zhìdù",
+          "english": "system / institution / policy",
+          "literalBreakdown": "制 (regulate/make with knife 刂) + 度 (measure/rule)",
+          "radicalHint": "刂in 制; 广 in 度",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-xinren",
+          "hanzi": "信任",
+          "pinyin": "xìnrèn",
+          "english": "trust / to trust",
+          "literalBreakdown": "信 (person 亻+ word 言 = keep one's word) + 任 (entrust)",
+          "radicalHint": "亻(person) in both 信 and 任",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-yuanze",
+          "hanzi": "原则",
+          "pinyin": "yuánzé",
+          "english": "principle",
+          "literalBreakdown": "原 (origin/fundamental) + 则 (rule)",
+          "radicalHint": "厂 in 原; 刂in 则",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "做人要有自己的原则。",
+            "pinyin": "Zuòrén yào yǒu zìjǐ de yuánzé.",
+            "english": "One should have one's own principles."
+          }
+        },
+        {
+          "id": "v-chengdan",
+          "hanzi": "承担",
+          "pinyin": "chéngdān",
+          "english": "to bear / shoulder / undertake",
+          "literalBreakdown": "承 (receive/support) + 担 (carry on shoulder)",
+          "radicalHint": "手 in 承; 扌in 担",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-jianli",
+          "hanzi": "建立",
+          "pinyin": "jiànlì",
+          "english": "to establish / build / found",
+          "literalBreakdown": "建 (build) + 立 (stand firmly)",
+          "radicalHint": "廴 in 建; 立 (stand)",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-pubian",
+          "hanzi": "普遍",
+          "pinyin": "pǔbiàn",
+          "english": "universal / widespread / common",
+          "literalBreakdown": "普 (general/everywhere under sun 日) + 遍 (all over 辶)",
+          "radicalHint": "日 in 普; 辶 in 遍",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "现",
+          "pinyin": "xiàn",
+          "meaning": "appear / present / current",
+          "radical": "王",
+          "radicalMeaning": "jade",
+          "mnemonic": "A gleam of jade (王) appearing to view (见) — present and visible (现在, 现象)."
+        },
+        {
+          "char": "制",
+          "pinyin": "zhì",
+          "meaning": "regulate / system / manufacture",
+          "radical": "刂",
+          "radicalMeaning": "knife",
+          "mnemonic": "Trimming branches cleanly with a knife (刂) — creating standards and systems (制度)."
+        },
+        {
+          "char": "度",
+          "pinyin": "dù",
+          "meaning": "degree / system / measure",
+          "radical": "广",
+          "radicalMeaning": "shelter / roof",
+          "mnemonic": "Measuring lengths accurately under a roof (广) by hand (又) — system and degree (制度, 态度)."
+        },
+        {
+          "char": "信",
+          "pinyin": "xìn",
+          "meaning": "trust / believe / letter",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) standing behind their spoken word (言) — trustworthiness (信任)!"
+        },
+        {
+          "char": "承",
+          "pinyin": "chéng",
+          "meaning": "bear / inherit / undertake",
+          "radical": "手",
+          "radicalMeaning": "hand",
+          "mnemonic": "Hands lifting up from below — taking on and bearing duties (承担)."
+        },
+        {
+          "char": "普",
+          "pinyin": "pǔ",
+          "meaning": "universal / general / widespread",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "Sun (日) shining evenly over everyone side by side (并) — universal and common (普遍)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u23-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what builds strong teamwork.",
+          "audioText": "良好的制度能帮助大家建立信任，共同承担责任",
+          "audioPinyin": "Liánghǎo de zhìdù néng bāngzhù dàjiā jiànlì xìnrèn, gòngtóng chéngdān zérèn",
+          "options": [
+            { "id": "a", "hanzi": "良好的制度能帮助大家建立信任，共同承担责任", "pinyin": "Liánghǎo de zhìdù néng bāngzhù dàjiā jiànlì xìnrèn, gòngtóng chéngdān zérèn", "label": "A good system helps everyone build trust and share responsibility" },
+            { "id": "b", "hanzi": "这是一种很普遍的社会现象", "pinyin": "Zhè shì yì zhǒng hěn pǔbiàn de shèhuì xiànxiàng", "label": "This is a very common social phenomenon" },
+            { "id": "c", "hanzi": "他在原则问题上从不让步", "pinyin": "Tā zài yuánzé wèntí shàng cóng bù ràngbù", "label": "He never compromises on issues of principle" },
+            { "id": "d", "hanzi": "谢谢你对我的信任", "pinyin": "Xièxie nǐ duì wǒ de xìnrèn", "label": "Thank you for trusting me" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "良好的制度 = sound system; 建立信任 = build trust; 承担责任 = bear responsibility."
+        },
+        {
+          "id": "u23-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 制度 (system).",
+          "audioText": "制",
+          "baseSyllable": "zhi",
+          "options": [
+            { "id": "t1", "hanzi": "知", "pinyin": "zhī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "职", "pinyin": "zhí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "纸", "pinyin": "zhǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "制", "pinyin": "zhì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "制 (zhì) drops firmly in the 4th tone."
+        },
+        {
+          "id": "u23-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'We must have the courage to shoulder responsibility.' (We must shoulder responsibility.)",
+          "englishPrompt": "We should shoulder this responsibility.",
+          "tiles": [
+            { "id": "s1", "hanzi": "承担", "pinyin": "chéngdān" },
+            { "id": "s2", "hanzi": "我们", "pinyin": "wǒmen" },
+            { "id": "s3", "hanzi": "应该", "pinyin": "yīnggāi" },
+            { "id": "s4", "hanzi": "这个责任", "pinyin": "zhège zérèn" },
+            { "id": "s5", "hanzi": "信任", "pinyin": "xìnrèn" }
+          ],
+          "correctSequence": ["我们", "应该", "承担", "这个责任"],
+          "fullHanzi": "我们应该承担这个责任。",
+          "fullPinyin": "Wǒmen yīnggāi chéngdān zhège zérèn.",
+          "explanation": "承担 (shoulder) + 责任 (responsibility)."
+        },
+        {
+          "id": "u23-l2-d4",
+          "type": "matching",
+          "prompt": "Match each civic institution word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "现象", "pinyin": "xiànxiàng", "english": "phenomenon" },
+            { "id": "p2", "hanzi": "制度", "pinyin": "zhìdù", "english": "system / policy" },
+            { "id": "p3", "hanzi": "信任", "pinyin": "xìnrèn", "english": "trust" },
+            { "id": "p4", "hanzi": "原则", "pinyin": "yuánzé", "english": "principle" }
+          ],
+          "explanation": "信任 (person + word) literally reflects standing by your spoken word!"
+        },
+        {
+          "id": "u23-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the verb that pairs with 信任 ('trust') and 制度 ('system').",
+          "sentenceBefore": "朋友之间需要",
+          "sentenceAfter": "信任。",
+          "sentencePinyinBefore": "Péngyou zhījiān xūyào ",
+          "sentencePinyinAfter": " xìnrèn.",
+          "englishTranslation": "Friends need to build trust between one another.",
+          "options": [
+            { "id": "f1", "hanzi": "建立", "pinyin": "jiànlì" },
+            { "id": "f2", "hanzi": "遵守", "pinyin": "zūnshǒu" },
+            { "id": "f3", "hanzi": "破坏", "pinyin": "pòhuài" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "建立信任 (jiànlì xìnrèn) = establish/build trust."
+        }
+      ]
+    }
+  ]
+}

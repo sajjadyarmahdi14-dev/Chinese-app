@@ -1,0 +1,470 @@
+{
+  "id": "unit-5",
+  "unitNumber": 5,
+  "hskLevel": 1,
+  "title": "Daily Routines, Locations & Essential Grammar",
+  "subtitle": "Master 在, 去, 吗, 呢, 了, and core measure words like 个 and 杯",
+  "icon": "🧭",
+  "accentColor": "violet",
+  "lessons": [
+    {
+      "id": "u5-l1",
+      "unitId": "unit-5",
+      "order": 1,
+      "title": "Locations & Motion: 在, 去, 来",
+      "description": "Say where you are, where you work/study, and where you are going.",
+      "xpReward": 40,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Location Goes BEFORE the Action!",
+        "summary": "In English we say 'I study at school' (action first, location last). In Mandarin, location with 在 (zài, at/in) almost always goes BEFORE the verb: 我在学校学习 (I at school study)!",
+        "grammarPoints": [
+          {
+            "pattern": "Subject + 在 + Place (+ Verb)",
+            "pinyin": "Wǒ zài Zhōngguó gōngzuò.",
+            "explanation": "在 alone works as a verb ('to be located at'): 我在家 (I am at home). Before another verb, it tells where the action happens!",
+            "example": {
+              "hanzi": "我在学校学习汉语。",
+              "pinyin": "Wǒ zài xuéxiào xuéxí Hànyǔ.",
+              "english": "I study Mandarin at school."
+            }
+          },
+          {
+            "pattern": "去 (go to) vs. 来 (come to)",
+            "pinyin": "qù + Place / lái + Place",
+            "explanation": "去 moves away from the speaker ('go'); 来 moves toward the speaker ('come'). Ask 'where' with 哪里 (nǎlǐ) or 哪儿 (nǎr).",
+            "example": {
+              "hanzi": "你去哪里？— 我去北京。",
+              "pinyin": "Nǐ qù nǎlǐ? — Wǒ qù Běijīng.",
+              "english": "Where are you going? — I'm going to Beijing."
+            }
+          }
+        ],
+        "culturalNote": "Northern speakers (like in Beijing) commonly add an 'r' sound called érhuà, saying 哪儿 (nǎr) instead of 哪里 (nǎlǐ) — both mean 'where' and are 100% understood everywhere."
+      },
+      "vocabulary": [
+        {
+          "id": "v-zai",
+          "hanzi": "在",
+          "pinyin": "zài",
+          "english": "at / in / on / to be at",
+          "literalBreakdown": "Earth (土) rooted in place",
+          "radicalHint": "土 (earth)",
+          "partOfSpeech": "verb / preposition"
+        },
+        {
+          "id": "v-qu",
+          "hanzi": "去",
+          "pinyin": "qù",
+          "english": "to go",
+          "literalBreakdown": "Person walking away from a place",
+          "radicalHint": "厶 / 土",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-lai",
+          "hanzi": "来",
+          "pinyin": "lái",
+          "english": "to come",
+          "literalBreakdown": "Originally a wheat plant arriving with harvest",
+          "radicalHint": "木-like cross",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-nali",
+          "hanzi": "哪里",
+          "pinyin": "nǎlǐ",
+          "english": "where",
+          "literalBreakdown": "哪 (which) + 里 (inside/place)",
+          "radicalHint": "口 (mouth) in 哪",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "id": "v-xuexiao",
+          "hanzi": "学校",
+          "pinyin": "xuéxiào",
+          "english": "school",
+          "literalBreakdown": "学 (study) + 校 (campus/school)",
+          "radicalHint": "木 (wood) in 校",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-gongzuo",
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "english": "to work / job",
+          "literalBreakdown": "工 (labor/craft) + 作 (make/do)",
+          "radicalHint": "亻(person) in 作",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-xuexi",
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "english": "to study / learn",
+          "literalBreakdown": "学 (learn) + 习 (practice repeatedly like a young bird flapping wings)",
+          "radicalHint": "子 in 学",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-zhongguo",
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "english": "China",
+          "literalBreakdown": "中 (center/middle) + 国 (country/kingdom)",
+          "radicalHint": "囗 (border) around 玉 (jade) in 国",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "在",
+          "pinyin": "zài",
+          "meaning": "at / in / exist",
+          "radical": "土",
+          "radicalMeaning": "earth",
+          "mnemonic": "Grounded firmly on the earth (土) — 'to be at' a location."
+        },
+        {
+          "char": "去",
+          "pinyin": "qù",
+          "meaning": "to go",
+          "radical": "厶",
+          "radicalMeaning": "private / motion",
+          "mnemonic": "Leaving the ground (土) and heading off (厶) — 'to go'."
+        },
+        {
+          "char": "来",
+          "pinyin": "lái",
+          "meaning": "to come",
+          "radical": "米",
+          "radicalMeaning": "grain / wood",
+          "mnemonic": "A symmetric wheat stalk — bringing harvest toward you ('come')."
+        },
+        {
+          "char": "中",
+          "pinyin": "zhōng",
+          "meaning": "middle / center",
+          "radical": "丨",
+          "radicalMeaning": "vertical line",
+          "mnemonic": "A vertical arrow piercing the dead center of a box!"
+        },
+        {
+          "char": "国",
+          "pinyin": "guó",
+          "meaning": "country / nation",
+          "radical": "囗",
+          "radicalMeaning": "enclosure / border",
+          "mnemonic": "A treasure of jade (玉) protected inside national borders (囗)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u5-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and pick the matching translation.",
+          "audioText": "我在家学习",
+          "audioPinyin": "Wǒ zài jiā xuéxí",
+          "options": [
+            { "id": "a", "hanzi": "我去学校", "pinyin": "Wǒ qù xuéxiào", "label": "I am going to school" },
+            { "id": "b", "hanzi": "我在家学习", "pinyin": "Wǒ zài jiā xuéxí", "label": "I study at home" },
+            { "id": "c", "hanzi": "我在中国工作", "pinyin": "Wǒ zài Zhōngguó gōngzuò", "label": "I work in China" },
+            { "id": "d", "hanzi": "你去哪里", "pinyin": "Nǐ qù nǎlǐ", "label": "Where are you going?" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "我在家学习 = I + at home + study."
+        },
+        {
+          "id": "u5-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully and pick the tone for 去 (to go).",
+          "audioText": "去",
+          "baseSyllable": "qu",
+          "options": [
+            { "id": "t1", "hanzi": "区", "pinyin": "qū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "渠", "pinyin": "qú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "取", "pinyin": "qǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "去", "pinyin": "qù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "去 (qù) drops sharply in the 4th tone."
+        },
+        {
+          "id": "u5-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'I work in China.' (Remember: location BEFORE verb!)",
+          "englishPrompt": "I work in China.",
+          "tiles": [
+            { "id": "s1", "hanzi": "工作", "pinyin": "gōngzuò" },
+            { "id": "s2", "hanzi": "在", "pinyin": "zài" },
+            { "id": "s3", "hanzi": "我", "pinyin": "wǒ" },
+            { "id": "s4", "hanzi": "中国", "pinyin": "Zhōngguó" },
+            { "id": "s5", "hanzi": "去", "pinyin": "qù" }
+          ],
+          "correctSequence": ["我", "在", "中国", "工作"],
+          "fullHanzi": "我在中国工作。",
+          "fullPinyin": "Wǒ zài Zhōngguó gōngzuò.",
+          "explanation": "Put 在 + Place right before the verb: 我 + 在中国 + 工作."
+        },
+        {
+          "id": "u5-l1-d4",
+          "type": "matching",
+          "prompt": "Match each location or verb with its meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "在", "pinyin": "zài", "english": "at / in" },
+            { "id": "p2", "hanzi": "去", "pinyin": "qù", "english": "to go" },
+            { "id": "p3", "hanzi": "学校", "pinyin": "xuéxiào", "english": "school" },
+            { "id": "p4", "hanzi": "中国", "pinyin": "Zhōngguó", "english": "China" }
+          ],
+          "explanation": "Core motion and place vocabulary unlocked!"
+        },
+        {
+          "id": "u5-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Ask someone where they are going.",
+          "sentenceBefore": "你",
+          "sentenceAfter": "哪里？",
+          "sentencePinyinBefore": "Nǐ ",
+          "sentencePinyinAfter": " nǎlǐ?",
+          "englishTranslation": "Where are you going?",
+          "options": [
+            { "id": "f1", "hanzi": "去", "pinyin": "qù" },
+            { "id": "f2", "hanzi": "的", "pinyin": "de" },
+            { "id": "f3", "hanzi": "喝", "pinyin": "hē" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "去哪里？ literally means 'go where?'"
+        }
+      ]
+    },
+    {
+      "id": "u5-l2",
+      "unitId": "unit-5",
+      "order": 2,
+      "title": "Particles 吗, 呢, 了 & Measure Words 个 / 本 / 杯",
+      "description": "Turn statements into questions, show completed actions, and count nouns naturally.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "The Big 3 Particles (吗, 呢, 了) & Measure Words",
+        "summary": "Mandarin particles sit effortlessly at the end of sentences: 吗 turns any statement into a Yes/No question; 呢 bounces a question back ('How about you?'); 了 marks a completed action or change of state!",
+        "grammarPoints": [
+          {
+            "pattern": "Statement + 吗？ | Topic + 呢？",
+            "pinyin": "Nǐ hē chá ma? / Wǒ hěn hǎo, nǐ ne?",
+            "explanation": "Never rearrange words for a Yes/No question—just tack 吗 onto the end! Use 呢 after a person or topic to ask 'What about ...?'",
+            "example": {
+              "hanzi": "我是学生，你呢？",
+              "pinyin": "Wǒ shì xuésheng, nǐ ne?",
+              "english": "I am a student—how about you?"
+            }
+          },
+          {
+            "pattern": "Verb + 了 (Completed action) & Measure Words (个, 本, 杯)",
+            "pinyin": "Wǒ mǎi le yì běn shū / Wǒ hē le yì bēi shuǐ.",
+            "explanation": "Place 了 after a verb (or at sentence end) to indicate completion. Always match numbers to nouns with measure words: 个 (people/general), 本 (books), 杯 (cups).",
+            "example": {
+              "hanzi": "他看了一本书，去睡觉了。",
+              "pinyin": "Tā kàn le yì běn shū, qù shuìjiào le.",
+              "english": "He read a book and went to sleep."
+            }
+          }
+        ],
+        "culturalNote": "When unsure which measure word a noun takes in everyday speech, 个 (gè) is the universal fallback—native speakers use it casually too, though pairing 本 with books (一本书) sounds crisp and natural."
+      },
+      "vocabulary": [
+        {
+          "id": "v-ma-q",
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "english": "yes/no question particle",
+          "literalBreakdown": "口 (mouth) + 马 (horse phonetic)",
+          "radicalHint": "口 (mouth)",
+          "partOfSpeech": "particle"
+        },
+        {
+          "id": "v-ne",
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "english": "'and how about...?' / 'what about...?'",
+          "literalBreakdown": "口 (mouth) + 尼",
+          "radicalHint": "口 (mouth)",
+          "partOfSpeech": "particle"
+        },
+        {
+          "id": "v-le",
+          "hanzi": "了",
+          "pinyin": "le",
+          "english": "completed action / change of state particle",
+          "literalBreakdown": "Simple 2-stroke aspect particle",
+          "radicalHint": "亅 (hook)",
+          "partOfSpeech": "particle"
+        },
+        {
+          "id": "v-ge",
+          "hanzi": "个",
+          "pinyin": "gè",
+          "english": "general measure word (people, things)",
+          "literalBreakdown": "Top of bamboo/roof + vertical stalk",
+          "radicalHint": "人 (person roof)",
+          "partOfSpeech": "measure word"
+        },
+        {
+          "id": "v-ben",
+          "hanzi": "本",
+          "pinyin": "běn",
+          "english": "measure word for books / notebooks",
+          "literalBreakdown": "木 (tree) with a mark at the root — bound volume / origin",
+          "radicalHint": "木 (wood)",
+          "partOfSpeech": "measure word"
+        },
+        {
+          "id": "v-kan-shu",
+          "hanzi": "看书",
+          "pinyin": "kàn shū",
+          "english": "to read a book",
+          "literalBreakdown": "看 (hand shading eyes to look/read) + 书 (book)",
+          "radicalHint": "目 (eye) in 看",
+          "partOfSpeech": "verb + object"
+        },
+        {
+          "id": "v-shuijiao",
+          "hanzi": "睡觉",
+          "pinyin": "shuìjiào",
+          "english": "to sleep",
+          "literalBreakdown": "睡 (drooping eyes) + 觉 (sleep)",
+          "radicalHint": "目 (eye) in 睡",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "吗",
+          "pinyin": "ma",
+          "meaning": "question particle (?)",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "A mouth (口) asking a question + horse (马) for the 'ma' sound."
+        },
+        {
+          "char": "呢",
+          "pinyin": "ne",
+          "meaning": "and you? / particle",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Mouth (口) bouncing a question softly back."
+        },
+        {
+          "char": "了",
+          "pinyin": "le",
+          "meaning": "completion particle",
+          "radical": "亅",
+          "radicalMeaning": "vertical hook",
+          "mnemonic": "Just two crisp strokes — marks an action as done!"
+        },
+        {
+          "char": "个",
+          "pinyin": "gè",
+          "meaning": "general measure word",
+          "radical": "人",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (人) standing over one vertical stick — counting 1 item."
+        },
+        {
+          "char": "本",
+          "pinyin": "běn",
+          "meaning": "measure word for books",
+          "radical": "木",
+          "radicalMeaning": "tree / wood",
+          "mnemonic": "Tree (木) with a line marking its root — paper comes from trees (books!)."
+        },
+        {
+          "char": "书",
+          "pinyin": "shū",
+          "meaning": "book",
+          "radical": "乙",
+          "radicalMeaning": "second / turn",
+          "mnemonic": "Stacked pages held by a bookmark stroke on the right."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u5-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and pick what the speaker did.",
+          "audioText": "我喝了一杯茶",
+          "audioPinyin": "Wǒ hē le yì bēi chá",
+          "options": [
+            { "id": "a", "hanzi": "我喝了一杯茶", "pinyin": "Wǒ hē le yì bēi chá", "label": "I drank a cup of tea" },
+            { "id": "b", "hanzi": "我看了一本书", "pinyin": "Wǒ kàn le yì běn shū", "label": "I read a book" },
+            { "id": "c", "hanzi": "你喝茶吗", "pinyin": "Nǐ hē chá ma", "label": "Do you drink tea?" },
+            { "id": "d", "hanzi": "我去睡觉了", "pinyin": "Wǒ qù shuìjiào le", "label": "I went to sleep" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "喝了 (hē le) shows the drinking action is completed."
+        },
+        {
+          "id": "u5-l2-d2",
+          "type": "tone",
+          "prompt": "Listen to the measure word 本 (for books) and pick its tone.",
+          "audioText": "本",
+          "baseSyllable": "ben",
+          "options": [
+            { "id": "t1", "hanzi": "奔", "pinyin": "bēn", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "贲", "pinyin": "bén", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "本", "pinyin": "běn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "笨", "pinyin": "bèn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "本 (běn) dips in the 3rd tone."
+        },
+        {
+          "id": "u5-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build the question: 'Do you study Mandarin?'",
+          "englishPrompt": "Do you study Chinese?",
+          "tiles": [
+            { "id": "s1", "hanzi": "吗", "pinyin": "ma" },
+            { "id": "s2", "hanzi": "学习", "pinyin": "xuéxí" },
+            { "id": "s3", "hanzi": "你", "pinyin": "nǐ" },
+            { "id": "s4", "hanzi": "汉语", "pinyin": "Hànyǔ" },
+            { "id": "s5", "hanzi": "了", "pinyin": "le" }
+          ],
+          "correctSequence": ["你", "学习", "汉语", "吗"],
+          "fullHanzi": "你学习汉语吗？",
+          "fullPinyin": "Nǐ xuéxí Hànyǔ ma?",
+          "explanation": "Statement (你学习汉语) + 吗 at the end turns it into a Yes/No question."
+        },
+        {
+          "id": "u5-l2-d4",
+          "type": "matching",
+          "prompt": "Match each particle or measure word with its role.",
+          "pairs": [
+            { "id": "p1", "hanzi": "吗", "pinyin": "ma", "english": "Yes/No question (?)" },
+            { "id": "p2", "hanzi": "呢", "pinyin": "ne", "english": "How about...?" },
+            { "id": "p3", "hanzi": "了", "pinyin": "le", "english": "Completed action" },
+            { "id": "p4", "hanzi": "本", "pinyin": "běn", "english": "Measure word for books" }
+          ],
+          "explanation": "Mastering particles and measure words unlocks authentic Mandarin flow!"
+        },
+        {
+          "id": "u5-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the right measure word for books.",
+          "sentenceBefore": "我有三",
+          "sentenceAfter": "书。",
+          "sentencePinyinBefore": "Wǒ yǒu sān ",
+          "sentencePinyinAfter": " shū.",
+          "englishTranslation": "I have three books.",
+          "options": [
+            { "id": "f1", "hanzi": "本", "pinyin": "běn" },
+            { "id": "f2", "hanzi": "杯", "pinyin": "bēi" },
+            { "id": "f3", "hanzi": "块", "pinyin": "kuài" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Always pair 书 (book) with 本 (běn): 三本书."
+        }
+      ]
+    }
+  ]
+}

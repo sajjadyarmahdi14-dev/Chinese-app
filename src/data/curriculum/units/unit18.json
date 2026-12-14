@@ -1,0 +1,489 @@
+{
+  "id": "unit-18",
+  "unitNumber": 18,
+  "hskLevel": 4,
+  "title": "Society, Nature & Environment",
+  "subtitle": "Discuss protecting nature, reducing pollution, recycling, and civic duty",
+  "icon": "🌿",
+  "accentColor": "emerald",
+  "lessons": [
+    {
+      "id": "u18-l1",
+      "unitId": "unit-18",
+      "order": 1,
+      "title": "Society, Pollution & Conservation",
+      "description": "Talk about society (社会), protecting resources (保护, 节约), and cutting pollution (污染).",
+      "xpReward": 55,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Action Pairs: 保护环境, 减少污染 & 节约资源",
+        "summary": "Environmental Mandarin loves clean Verb + Object pairs: 保护环境 (protect the environment), 减少污染 (reduce pollution), and 节约用水 / 节约资源 (conserve water / resources). Use 对社会有好处 ('good for society') to argue why something matters!",
+        "grammarPoints": [
+          {
+            "pattern": "保护 + 环境  |  减少 + 污染  |  节约 + 资源",
+            "pinyin": "bǎohù huánjìng / jiǎnshǎo wūrǎn / jiéyuē zīyuán",
+            "explanation": "Notice 保护 (protect) and 节约 (conserve) pair directly with nouns, and 节约 can also take a verb: 节约用水 ('save water').",
+            "example": {
+              "hanzi": "我们应该节约用水，减少环境污染。",
+              "pinyin": "Wǒmen yīnggāi jiéyuē yòngshuǐ, jiǎnshǎo huánjìng wūrǎn.",
+              "english": "We should conserve water and reduce environmental pollution."
+            }
+          },
+          {
+            "pattern": "对社会 + 有好处 / 很重要",
+            "pinyin": "duì shèhuì hěn zhòngyào",
+            "explanation": "Use 对社会 ('for society') before adjectives or 有好处 ('beneficial') / 有害 ('harmful').",
+            "example": {
+              "hanzi": "保护环境对整个社会都有好处。",
+              "pinyin": "Bǎohù huánjìng duì zhěnggè shèhuì dōu yǒu hǎochu.",
+              "english": "Protecting the environment benefits the entire society."
+            }
+          }
+        ],
+        "culturalNote": "In daily Chinese conversation, 环保 (huánbǎo, short for 环境保护) is used everywhere as an adjective for 'eco-friendly', like 环保袋 (reusable bag)!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-shehui",
+          "hanzi": "社会",
+          "pinyin": "shèhuì",
+          "english": "society / community",
+          "literalBreakdown": "社 (community shrine 礻+ 土) + 会 (gathering)",
+          "radicalHint": "礻(spirit/altar) + 土 (earth) in 社",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "科技改变了现代社会。",
+            "pinyin": "Kējì gǎibiàn le xiàndài shèhuì.",
+            "english": "Technology has transformed modern society."
+          }
+        },
+        {
+          "id": "v-baohu",
+          "hanzi": "保护",
+          "pinyin": "bǎohù",
+          "english": "to protect / safeguard",
+          "literalBreakdown": "保 (guard/keep safe) + 护 (shield with hand 扌)",
+          "radicalHint": "亻in 保; 扌(hand) in 护",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-wuran",
+          "hanzi": "污染",
+          "pinyin": "wūrǎn",
+          "english": "pollution / to pollute",
+          "literalBreakdown": "污 (dirty water 氵) + 染 (dye/stain with water 氵+ wood 木)",
+          "radicalHint": "氵(water) in both 污 and 染",
+          "partOfSpeech": "noun / verb",
+          "exampleSentence": {
+            "hanzi": "空气污染越来越受到重视。",
+            "pinyin": "Kōngqì wūrǎn yuè lái yuè shòudào zhòngshì.",
+            "english": "Air pollution is receiving more and more attention."
+          }
+        },
+        {
+          "id": "v-laji",
+          "hanzi": "垃圾",
+          "pinyin": "lājī",
+          "english": "trash / garbage",
+          "literalBreakdown": "Both characters carry the 土 (earth/pile) radical",
+          "radicalHint": "土 (earth) on both",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jieyue",
+          "hanzi": "节约",
+          "pinyin": "jiéyuē",
+          "english": "to save / conserve / be frugal",
+          "literalBreakdown": "节 (restrain/segment) + 约 (bind/economize)",
+          "radicalHint": "艹 in 节; 纟in 约",
+          "partOfSpeech": "verb / adjective"
+        },
+        {
+          "id": "v-ziyuan",
+          "hanzi": "资源",
+          "pinyin": "zīyuán",
+          "english": "resources (natural/human)",
+          "literalBreakdown": "资 (wealth/assets) + 源 (water source/origin)",
+          "radicalHint": "贝 in 资; 氵in 源",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jianshao",
+          "hanzi": "减少",
+          "pinyin": "jiǎnshǎo",
+          "english": "to reduce / decrease",
+          "literalBreakdown": "减 (subtract/reduce with 冫) + 少 (few)",
+          "radicalHint": "冫in 减",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "社",
+          "pinyin": "shè",
+          "meaning": "society / community",
+          "radical": "礻",
+          "radicalMeaning": "ritual / shrine",
+          "mnemonic": "People gathering around a local earth altar (礻+ 土) — community and society (社会)."
+        },
+        {
+          "char": "保",
+          "pinyin": "bǎo",
+          "meaning": "protect / guard / keep",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "An adult (亻) holding a child/infant (呆) in safe arms — protecting (保护)."
+        },
+        {
+          "char": "护",
+          "pinyin": "hù",
+          "meaning": "guard / shield / nurse",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "A hand (扌) guarding a household door (户) — shielding and caring (保护, 护士)."
+        },
+        {
+          "char": "污",
+          "pinyin": "wū",
+          "meaning": "dirty / polluted",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Stagnant tainted water (氵) — pollution (污染)."
+        },
+        {
+          "char": "染",
+          "pinyin": "rǎn",
+          "meaning": "dye / contaminate / catch (illness)",
+          "radical": "木",
+          "radicalMeaning": "wood / tree",
+          "mnemonic": "Plant dye (木) soaked nine times in water (氵+ 九) — dyeing or contaminating (污染)."
+        },
+        {
+          "char": "节",
+          "pinyin": "jié",
+          "meaning": "segment / festival / economize",
+          "radical": "艹",
+          "radicalMeaning": "grass / bamboo",
+          "mnemonic": "Bamboo joints dividing stalks neatly — festivals (节日) and thrift (节约)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u18-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the environmental recommendation.",
+          "audioText": "为了保护环境，大家要节约用水，减少污染",
+          "audioPinyin": "Wèile bǎohù huánjìng, dàjiā yào jiéyuē yòngshuǐ, jiǎnshǎo wūrǎn",
+          "options": [
+            { "id": "a", "hanzi": "为了保护环境，大家要节约用水，减少污染", "pinyin": "Wèile bǎohù huánjìng, dàjiā yào jiéyuē yòngshuǐ, jiǎnshǎo wūrǎn", "label": "To protect the environment, everyone should save water and reduce pollution" },
+            { "id": "b", "hanzi": "请把垃圾扔进垃圾桶", "pinyin": "Qǐng bǎ lājī rēng jìn lājītǒng", "label": "Please throw trash into the trash bin" },
+            { "id": "c", "hanzi": "地球的自然资源有限", "pinyin": "Dìqiú de zìrán zīyuán yǒuxiàn", "label": "Earth's natural resources are limited" },
+            { "id": "d", "hanzi": "他对社会贡献很大", "pinyin": "Tā duì shèhuì gòngxiàn hěn dà", "label": "He contributed greatly to society" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "保护环境 = protect environment; 节约用水 = save water; 减少污染 = reduce pollution."
+        },
+        {
+          "id": "u18-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 保护 (protect).",
+          "audioText": "保",
+          "baseSyllable": "bao",
+          "options": [
+            { "id": "t1", "hanzi": "包", "pinyin": "bāo", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "薄", "pinyin": "báo", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "保", "pinyin": "bǎo", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "报", "pinyin": "bào", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "保 (bǎo) uses the dipping 3rd tone."
+        },
+        {
+          "id": "u18-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'We should protect natural resources.'",
+          "englishPrompt": "We should protect natural resources.",
+          "tiles": [
+            { "id": "s1", "hanzi": "保护", "pinyin": "bǎohù" },
+            { "id": "s2", "hanzi": "我们", "pinyin": "wǒmen" },
+            { "id": "s3", "hanzi": "应该", "pinyin": "yīnggāi" },
+            { "id": "s4", "hanzi": "自然资源", "pinyin": "zìrán zīyuán" },
+            { "id": "s5", "hanzi": "污染", "pinyin": "wūrǎn" }
+          ],
+          "correctSequence": ["我们", "应该", "保护", "自然资源"],
+          "fullHanzi": "我们应该保护自然资源。",
+          "fullPinyin": "Wǒmen yīnggāi bǎohù zìrán zīyuán.",
+          "explanation": "Subject (我们) + Modal (应该) + 保护 + Object (自然资源)."
+        },
+        {
+          "id": "u18-l1-d4",
+          "type": "matching",
+          "prompt": "Match each society & conservation word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "社会", "pinyin": "shèhuì", "english": "society" },
+            { "id": "p2", "hanzi": "保护", "pinyin": "bǎohù", "english": "to protect" },
+            { "id": "p3", "hanzi": "污染", "pinyin": "wūrǎn", "english": "pollution" },
+            { "id": "p4", "hanzi": "节约", "pinyin": "jiéyuē", "english": "to conserve / save" }
+          ],
+          "explanation": "Notice 氵(water) in both characters of 污染!"
+        },
+        {
+          "id": "u18-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Riding bikes can reduce air pollution.'",
+          "sentenceBefore": "骑自行车可以",
+          "sentenceAfter": "空气污染。",
+          "sentencePinyinBefore": "Qí zìxíngchē kěyǐ ",
+          "sentencePinyinAfter": " kōngqì wūrǎn.",
+          "englishTranslation": "Riding bicycles can reduce air pollution.",
+          "options": [
+            { "id": "f1", "hanzi": "减少", "pinyin": "jiǎnshǎo" },
+            { "id": "f2", "hanzi": "存", "pinyin": "cún" },
+            { "id": "f3", "hanzi": "面试", "pinyin": "miànshì" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "减少污染 (jiǎnshǎo wūrǎn) means 'reduce pollution'."
+        }
+      ]
+    },
+    {
+      "id": "u18-l2",
+      "unitId": "unit-18",
+      "order": 2,
+      "title": "Nature, Forests, Climate & Civic Duty",
+      "description": "Talk about nature, forests, climate change, sorting trash (垃圾分类), and responsibility (责任).",
+      "xpReward": 55,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Tree Radicals (木/林/森) & Civic Responsibility (责任)",
+        "summary": "Mandarin builds visual words from 木 (tree): two trees side-by-side make 林 (woods), and three trees stacked make 森 (deep forest) → 森林! Express duty with 承担责任 ('shoulder responsibility') or 这是每个人的责任.",
+        "grammarPoints": [
+          {
+            "pattern": "垃圾分类 (lājī fēnlèi) & 承担责任 (chéngdān zérèn)",
+            "pinyin": "jìnxíng lājī fēnlèi / shì wǒmen de zérèn",
+            "explanation": "分类 literally means 'divide into categories' (sort/classify). 责任 is a noun ('duty/responsibility')—say 有责任 or 是…的责任.",
+            "example": {
+              "hanzi": "垃圾分类是我们每个人的责任。",
+              "pinyin": "Lājī fēnlèi shì wǒmen měi gè rén de zérèn.",
+              "english": "Waste sorting is everyone's responsibility."
+            }
+          },
+          {
+            "pattern": "自然 (Nature / Natural) & 气候 (Climate)",
+            "pinyin": "dàzìrán / qìhòu biànhuà",
+            "explanation": "自然 means both 'nature' (大自然) and 'natural/relaxed' (很自然); 气候 refers to long-term climate (whereas 天气 is daily weather!).",
+            "example": {
+              "hanzi": "破坏森林会影响全球气候。",
+              "pinyin": "Pòhuài sēnlín huì yǐngxiǎng quánqiú qìhòu.",
+              "english": "Destroying forests affects global climate."
+            }
+          }
+        ],
+        "culturalNote": "Major Chinese cities like Shanghai and Beijing enforce 4-category 垃圾分类 (waste sorting): recyclable, kitchen/wet, hazardous, and residual dry waste."
+      },
+      "vocabulary": [
+        {
+          "id": "v-ziran",
+          "hanzi": "自然",
+          "pinyin": "zìrán",
+          "english": "nature / natural",
+          "literalBreakdown": "自 (self/spontaneous) + 然 (so/thus) — existing by itself",
+          "radicalHint": "自 (nose/self); 灬 in 然",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "id": "v-senlin",
+          "hanzi": "森林",
+          "pinyin": "sēnlín",
+          "english": "forest",
+          "literalBreakdown": "森 (3 trees 木) + 林 (2 trees 木) — dense woods",
+          "radicalHint": "木 (tree) repeated 5 times!",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "森林里有很多动物和植物。",
+            "pinyin": "Sēnlín lǐ yǒu hěn duō dòngwù hé zhíwù.",
+            "english": "There are many animals and plants in the forest."
+          }
+        },
+        {
+          "id": "v-qihou",
+          "hanzi": "气候",
+          "pinyin": "qìhòu",
+          "english": "climate",
+          "literalBreakdown": "气 (air/atmosphere) + 候 (season/period)",
+          "radicalHint": "气 (air); 亻in 候",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "南方的气候比较湿润。",
+            "pinyin": "Nánfāng de qìhòu bǐjiào shīrùn.",
+            "english": "The climate in the south is relatively humid."
+          }
+        },
+        {
+          "id": "v-lajifenlei",
+          "hanzi": "垃圾分类",
+          "pinyin": "lājī fēnlèi",
+          "english": "garbage sorting / waste recycling",
+          "literalBreakdown": "垃圾 (trash) + 分 (divide) + 类 (category/type)",
+          "radicalHint": "土 in 垃圾; 刀 in 分; 米 in 类",
+          "partOfSpeech": "noun / verb phrase"
+        },
+        {
+          "id": "v-zeren",
+          "hanzi": "责任",
+          "pinyin": "zérèn",
+          "english": "responsibility / duty",
+          "literalBreakdown": "责 (obligation) + 任 (office/entrust)",
+          "radicalHint": "贝 in 责; 亻in 任",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-zhiwu",
+          "hanzi": "植物",
+          "pinyin": "zhíwù",
+          "english": "plant / flora",
+          "literalBreakdown": "植 (plant a tree 木) + 物 (living thing)",
+          "radicalHint": "木 (tree) in 植; 牛 (cow/thing) in 物",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-pohuai",
+          "hanzi": "破坏",
+          "pinyin": "pòhuài",
+          "english": "to destroy / damage",
+          "literalBreakdown": "破 (break stone 石) + 坏 (spoil/ruin)",
+          "radicalHint": "石 (stone) in 破; 土 in 坏",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "自",
+          "pinyin": "zì",
+          "meaning": "self / from / naturally",
+          "radical": "自",
+          "radicalMeaning": "nose / self",
+          "mnemonic": "A pictograph of a nose—people point to their own nose to mean 'self' (自然, 自己)."
+        },
+        {
+          "char": "森",
+          "pinyin": "sēn",
+          "meaning": "dense forest",
+          "radical": "木",
+          "radicalMeaning": "tree",
+          "mnemonic": "Three trees (木木木) towering together — a deep forest (森林)!"
+        },
+        {
+          "char": "林",
+          "pinyin": "lín",
+          "meaning": "woods / grove",
+          "radical": "木",
+          "radicalMeaning": "tree",
+          "mnemonic": "Two trees (木木) standing side by side — woods or grove (森林)."
+        },
+        {
+          "char": "候",
+          "pinyin": "hòu",
+          "meaning": "season / wait / climate",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A lookout person (亻) watching seasonal skies — time and climate (时候, 气候)."
+        },
+        {
+          "char": "类",
+          "pinyin": "lèi",
+          "meaning": "category / kind / sort",
+          "radical": "米",
+          "radicalMeaning": "rice / grain",
+          "mnemonic": "Sorting rice grains (米) by size — categories and classification (分类)."
+        },
+        {
+          "char": "任",
+          "pinyin": "rèn",
+          "meaning": "duty / appoint / trust",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) carrying a shoulder pole (壬) — assuming responsibility (责任)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u18-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and pick the statement about environmental duty.",
+          "audioText": "保护森林和自然是每个人的责任",
+          "audioPinyin": "Bǎohù sēnlín hé zìrán shì měi gè rén de zérèn",
+          "options": [
+            { "id": "a", "hanzi": "保护森林和自然是每个人的责任", "pinyin": "Bǎohù sēnlín hé zìrán shì měi gè rén de zérèn", "label": "Protecting forests and nature is everyone's responsibility" },
+            { "id": "b", "hanzi": "这里气候非常温暖", "pinyin": "Zhèlǐ qìhòu fēicháng wēnnuǎn", "label": "The climate here is very warm" },
+            { "id": "c", "hanzi": "不要破坏公园里的植物", "pinyin": "Bú yào pòhuài gōngyuán lǐ de zhíwù", "label": "Do not damage plants in the park" },
+            { "id": "d", "hanzi": "垃圾分类已经开始了", "pinyin": "Lājī fēnlèi yǐjīng kāishǐ le", "label": "Waste sorting has already started" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "保护森林和自然 = protect forests and nature; 是每个人的责任 = is everyone's responsibility."
+        },
+        {
+          "id": "u18-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 分 in 垃圾分类 (sort/divide).",
+          "audioText": "分",
+          "baseSyllable": "fen",
+          "options": [
+            { "id": "t1", "hanzi": "分", "pinyin": "fēn", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "坟", "pinyin": "fén", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "粉", "pinyin": "fěn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "份", "pinyin": "fèn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "分 (fēn, divide/sort) uses a high steady 1st tone."
+        },
+        {
+          "id": "u18-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Waste sorting is our responsibility.'",
+          "englishPrompt": "Waste sorting is our responsibility.",
+          "tiles": [
+            { "id": "s1", "hanzi": "是", "pinyin": "shì" },
+            { "id": "s2", "hanzi": "责任", "pinyin": "zérèn" },
+            { "id": "s3", "hanzi": "垃圾分类", "pinyin": "lājī fēnlèi" },
+            { "id": "s4", "hanzi": "我们的", "pinyin": "wǒmen de" },
+            { "id": "s5", "hanzi": "破坏", "pinyin": "pòhuài" }
+          ],
+          "correctSequence": ["垃圾分类", "是", "我们的", "责任"],
+          "fullHanzi": "垃圾分类是我们的责任。",
+          "fullPinyin": "Lājī fēnlèi shì wǒmen de zérèn.",
+          "explanation": "Subject (垃圾分类) + 是 + 我们的责任."
+        },
+        {
+          "id": "u18-l2-d4",
+          "type": "matching",
+          "prompt": "Match each nature & civic word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "自然", "pinyin": "zìrán", "english": "nature / natural" },
+            { "id": "p2", "hanzi": "森林", "pinyin": "sēnlín", "english": "forest" },
+            { "id": "p3", "hanzi": "气候", "pinyin": "qìhòu", "english": "climate" },
+            { "id": "p4", "hanzi": "责任", "pinyin": "zérèn", "english": "responsibility" }
+          ],
+          "explanation": "森 (3 trees) + 林 (2 trees) = 森林!"
+        },
+        {
+          "id": "u18-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Cutting down trees damages the natural environment.'",
+          "sentenceBefore": "不能随意",
+          "sentenceAfter": "森林环境。",
+          "sentencePinyinBefore": "Bù néng suíyì ",
+          "sentencePinyinAfter": " sēnlín huánjìng.",
+          "englishTranslation": "We cannot carelessly destroy the forest environment.",
+          "options": [
+            { "id": "f1", "hanzi": "破坏", "pinyin": "pòhuài" },
+            { "id": "f2", "hanzi": "节约", "pinyin": "jiéyuē" },
+            { "id": "f3", "hanzi": "分类", "pinyin": "fēnlèi" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "破坏 (pòhuài) means 'destroy / damage'."
+        }
+      ]
+    }
+  ]
+}

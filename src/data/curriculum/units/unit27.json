@@ -1,0 +1,479 @@
+{
+  "id": "unit-27",
+  "unitNumber": 27,
+  "hskLevel": 6,
+  "title": "Philosophy, History & Civilizations",
+  "subtitle": "Explore philosophical thought, cultural evolution, heritage, perspectives, and vision",
+  "icon": "🏺",
+  "accentColor": "amber",
+  "lessons": [
+    {
+      "id": "u27-l1",
+      "unitId": "unit-27",
+      "order": 1,
+      "title": "Philosophy, Civilization & Evolution",
+      "description": "Discuss philosophy (哲学), civilization (文明), evolution (演变), heritage (遗产), and deep thought (思想).",
+      "xpReward": 65,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Humanities Discourse: 文明的演变 & 文化遗产",
+        "summary": "Explore big historical arcs using 经历了漫长的演变 ('underwent a long evolution'), 文化遗产 ('cultural heritage'), and 古代哲学思想 ('ancient philosophical thought'). Notice 文明 covers both 'civilization' (古老文明) and 'civilized manners' (文明礼貌)!",
+        "grammarPoints": [
+          {
+            "pattern": "经历 + 演变  |  留存下来的文化遗产",
+            "pinyin": "jīnglì le màncháng de yǎnbiàn / wénhuà yíchǎn",
+            "explanation": "演变 (yǎnbiàn) emphasizes gradual historical or linguistic transformation (汉字经历了数千年的演变), rather than a sudden change.",
+            "example": {
+              "hanzi": "这些古老的建筑是人类宝贵的文化遗产。",
+              "pinyin": "Zhèxiē gǔlǎo de jiànzhù shì rénlèi bǎoguì de wénhuà yíchǎn.",
+              "english": "These ancient buildings are humanity's precious cultural heritage."
+            }
+          },
+          {
+            "pattern": "古代哲学思想 (Ancient Philosophical Thought)",
+            "pinyin": "gǔdài zhéxué sīxiǎng",
+            "explanation": "思想 refers to systematic thought, ideology, or philosophical schools (`儒家思想` Confucian thought); 想法 is an everyday casual idea.",
+            "example": {
+              "hanzi": "中国古代哲学思想至今仍影响着人们。",
+              "pinyin": "Zhōngguó gǔdài zhéxué sīxiǎng zhìjīn réng yǐngxiǎng zhe rénmen.",
+              "english": "Ancient Chinese philosophical thought still influences people to this day."
+            }
+          }
+        ],
+        "culturalNote": "China is home to dozens of UNESCO World Heritage Sites (世界遗产), divided into 文化遗产 (cultural) and 自然遗产 (natural)!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-zhexue",
+          "hanzi": "哲学",
+          "pinyin": "zhéxué",
+          "english": "philosophy",
+          "literalBreakdown": "哲 (wise/sage, hand 扌+ axe 斤 + mouth 口) + 学 (study)",
+          "radicalHint": "口 in 哲; 子 in 学",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-wenming",
+          "hanzi": "文明",
+          "pinyin": "wénmíng",
+          "english": "civilization / civilized",
+          "literalBreakdown": "文 (writing/culture) + 明 (enlightened/bright)",
+          "radicalHint": "文 (script); 日+月 in 明",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "id": "v-yanbian",
+          "hanzi": "演变",
+          "pinyin": "yǎnbiàn",
+          "english": "to evolve / gradual evolution",
+          "literalBreakdown": "演 (flow/unfold like water 氵) + 变 (change)",
+          "radicalHint": "氵in 演; 又 in 变",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-yichan",
+          "hanzi": "遗产",
+          "pinyin": "yíchǎn",
+          "english": "heritage / legacy / inheritance",
+          "literalBreakdown": "遗 (leave behind along road 辶) + 产 (produce/property)",
+          "radicalHint": "辶 in 遗; 产 (produce)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-sixiang",
+          "hanzi": "思想",
+          "pinyin": "sīxiǎng",
+          "english": "thought / thinking / philosophy",
+          "literalBreakdown": "思 (field 田 over heart 心 = deep thought) + 想 (wish/think)",
+          "radicalHint": "心 (heart) in both 思 and 想",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-qiyuan",
+          "hanzi": "起源",
+          "pinyin": "qǐyuán",
+          "english": "origin / to originate from",
+          "literalBreakdown": "起 (arise) + 源 (water spring/source)",
+          "radicalHint": "走 in 起; 氵in 源",
+          "partOfSpeech": "noun / verb",
+          "exampleSentence": {
+            "hanzi": "文字起源于几千年前。",
+            "pinyin": "Wénzì qǐyuán yú jǐ qiān nián qián.",
+            "english": "Writing originated several thousand years ago."
+          }
+        },
+        {
+          "id": "v-baogui",
+          "hanzi": "宝贵",
+          "pinyin": "bǎoguì",
+          "english": "precious / valuable",
+          "literalBreakdown": "宝 (jade 玉 under roof 宀 = treasure) + 贵 (precious)",
+          "radicalHint": "宀 in 宝; 贝 in 贵",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "哲",
+          "pinyin": "zhé",
+          "meaning": "wise / philosophy / sage",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Cutting straight to truth (折) spoken wisely by mouth (口) — philosophy (哲学)."
+        },
+        {
+          "char": "演",
+          "pinyin": "yǎn",
+          "meaning": "evolve / perform / unfold",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Water (氵) flowing continuously across wide plains (寅) — gradual evolution (演变)."
+        },
+        {
+          "char": "变",
+          "pinyin": "biàn",
+          "meaning": "change / transform",
+          "radical": "又",
+          "radicalMeaning": "hand",
+          "mnemonic": "Hands turning threads into new shapes — transformation and evolution (改变, 演变)."
+        },
+        {
+          "char": "遗",
+          "pinyin": "yí",
+          "meaning": "leave behind / heritage / lose",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Precious things (贵) left along history's road (辶) — cultural heritage (遗产)."
+        },
+        {
+          "char": "产",
+          "pinyin": "chǎn",
+          "meaning": "produce / property / heritage",
+          "radical": "立",
+          "radicalMeaning": "stand",
+          "mnemonic": "Standing sprouts yielding wealth — production and legacy (遗产)."
+        },
+        {
+          "char": "思",
+          "pinyin": "sī",
+          "meaning": "think / ponder",
+          "radical": "心",
+          "radicalMeaning": "heart",
+          "mnemonic": "Fields of thoughts (田) rooted deep in the heart/mind (心) — deep thinking (思想)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u27-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the lecture explains.",
+          "audioText": "汉字在漫长的历史中经历了持续的演变",
+          "audioPinyin": "Hànzì zài màncháng de lìshǐ zhōng jīnglì le chíxù de yǎnbiàn",
+          "options": [
+            { "id": "a", "hanzi": "汉字在漫长的历史中经历了持续的演变", "pinyin": "Hànzì zài màncháng de lìshǐ zhōng jīnglì le chíxù de yǎnbiàn", "label": "Chinese characters underwent continuous evolution over long history" },
+            { "id": "b", "hanzi": "这些古老建筑是珍贵的文化遗产", "pinyin": "Zhèxiē gǔlǎo jiànzhù shì zhēnguì de wénhuà yíchǎn", "label": "These ancient buildings are precious cultural heritage" },
+            { "id": "c", "hanzi": "他对东方哲学很感兴趣", "pinyin": "Tā duì dōngfāng zhéxué hěn gǎn xìngqù", "label": "He is interested in Eastern philosophy" },
+            { "id": "d", "hanzi": "人类文明起源于大河流域", "pinyin": "Rénlèi wénmíng qǐyuán yú dàhé liúyù", "label": "Human civilization originated in river valleys" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "经历了持续的演变 = underwent continuous evolution."
+        },
+        {
+          "id": "u27-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 演变 (evolution).",
+          "audioText": "演",
+          "baseSyllable": "yan",
+          "options": [
+            { "id": "t1", "hanzi": "烟", "pinyin": "yān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "研", "pinyin": "yán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "演", "pinyin": "yǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "验", "pinyin": "yàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "演 (yǎn) dips in the 3rd tone."
+        },
+        {
+          "id": "u27-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'We must protect precious cultural heritage.'",
+          "englishPrompt": "We should protect precious cultural heritage.",
+          "tiles": [
+            { "id": "s1", "hanzi": "宝贵的", "pinyin": "bǎoguì de" },
+            { "id": "s2", "hanzi": "保护", "pinyin": "bǎohù" },
+            { "id": "s3", "hanzi": "我们应该", "pinyin": "wǒmen yīnggāi" },
+            { "id": "s4", "hanzi": "文化遗产", "pinyin": "wénhuà yíchǎn" },
+            { "id": "s5", "hanzi": "演变", "pinyin": "yǎnbiàn" }
+          ],
+          "correctSequence": ["我们应该", "保护", "宝贵的", "文化遗产"],
+          "fullHanzi": "我们应该保护宝贵的文化遗产。",
+          "fullPinyin": "Wǒmen yīnggāi bǎohù bǎoguì de wénhuà yíchǎn.",
+          "explanation": "保护 + 宝贵的 + 文化遗产."
+        },
+        {
+          "id": "u27-l1-d4",
+          "type": "matching",
+          "prompt": "Match each philosophy & civilization term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "哲学", "pinyin": "zhéxué", "english": "philosophy" },
+            { "id": "p2", "hanzi": "文明", "pinyin": "wénmíng", "english": "civilization" },
+            { "id": "p3", "hanzi": "演变", "pinyin": "yǎnbiàn", "english": "evolution / evolve" },
+            { "id": "p4", "hanzi": "遗产", "pinyin": "yíchǎn", "english": "heritage / legacy" }
+          ],
+          "explanation": "Pair 思想 for philosophical thought and 起源 for historical origin!"
+        },
+        {
+          "id": "u27-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Ancient philosophical thought still inspires modern readers.'",
+          "sentenceBefore": "古代哲学",
+          "sentenceAfter": "至今仍然很有价值。",
+          "sentencePinyinBefore": "Gǔdài zhéxué ",
+          "sentencePinyinAfter": " zhìjīn réngrán hěn yǒu jiàzhí.",
+          "englishTranslation": "Ancient philosophical thought still holds great value today.",
+          "options": [
+            { "id": "f1", "hanzi": "思想", "pinyin": "sīxiǎng" },
+            { "id": "f2", "hanzi": "遗产", "pinyin": "yíchǎn" },
+            { "id": "f3", "hanzi": "贸易", "pinyin": "màoyì" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "哲学思想 = philosophical thought / ideology."
+        }
+      ]
+    },
+    {
+      "id": "u27-l2",
+      "unitId": "unit-27",
+      "order": 2,
+      "title": "Perspective, Dialectics & Grand Vision",
+      "description": "Analyze history with 视角, 启示, 辩证, 传承, and 格局.",
+      "xpReward": 65,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Critical Reflection: 从…视角 & 辩证地看待",
+        "summary": "HSK 6 analytical essays frame viewpoints using 从 + Noun + 的视角来看 ('from the perspective of...') and urge balanced nuance with 辩证地看待问题 ('view an issue dialectically—seeing both sides'). Pair 传承 ('pass down') with 文化 or 精神, and 拓展格局 ('broaden one's horizon/framework')!",
+        "grammarPoints": [
+          {
+            "pattern": "从 + 不同的视角 + 来看  |  辩证地看待问题",
+            "pinyin": "cóng bùtóng de shìjiǎo lái kàn / biànzhèng de kàndài wèntí",
+            "explanation": "视角 (literally 'angle of sight') means 'perspective/lens'. 辩证地 means 'dialectically / weighing pros and cons together'.",
+            "example": {
+              "hanzi": "从历史的视角来看，这件事情带来了深刻的启示。",
+              "pinyin": "Cóng lìshǐ de shìjiǎo lái kàn, zhè jiàn shìqing dàilái le shēnkè de qǐshì.",
+              "english": "Viewed from a historical perspective, this event brought profound insight."
+            }
+          },
+          {
+            "pattern": "传承 (Pass down) & 格局 (Grand vision / layout)",
+            "pinyin": "chuánchéng wénhuà / tuòzhǎn géjú",
+            "explanation": "传承 pairs 传 ('transmit') + 承 ('inherit/carry forward') — preserving living traditions across generations! 格局 describes a person's breadth of vision or strategic layout.",
+            "example": {
+              "hanzi": "阅读经典能够开阔眼界，提升一个人的格局。",
+              "pinyin": "Yuèdú jīngdiǎn nénggòu kāikuò yǎnjiè, tíshēng yí gè rén de géjú.",
+              "english": "Reading classics broadens horizons and elevates a person's vision."
+            }
+          }
+        ],
+        "culturalNote": "Notice 启示 (qǐshì, 'revelation/enlightening takeaway') vs. 启发 (qǐfā, 'inspire a thought')—both open doors (户) with spoken wisdom (口)!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-shijiao",
+          "hanzi": "视角",
+          "pinyin": "shìjiǎo",
+          "english": "perspective / angle / point of view",
+          "literalBreakdown": "视 (look/vision) + 角 (angle/corner)",
+          "radicalHint": "见 (see) in 视; 角 (horn/angle)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-qishi",
+          "hanzi": "启示",
+          "pinyin": "qǐshì",
+          "english": "enlightenment / insight / takeaway",
+          "literalBreakdown": "启 (open door 户 to speak 口 = enlighten) + 示 (show/reveal)",
+          "radicalHint": "口 in 启; 示 (show)",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-bianzheng",
+          "hanzi": "辩证",
+          "pinyin": "biànzhèng",
+          "english": "dialectical / weighing both sides",
+          "literalBreakdown": "辩 (debate/distinguish words 讠) + 证 (prove/evidence)",
+          "radicalHint": "讠in both 辩 and 证",
+          "partOfSpeech": "adjective / verb"
+        },
+        {
+          "id": "v-chuancheng",
+          "hanzi": "传承",
+          "pinyin": "chuánchéng",
+          "english": "to pass down & carry on (heritage)",
+          "literalBreakdown": "传 (pass on) + 承 (receive/uphold)",
+          "radicalHint": "亻in 传; 手 in 承",
+          "partOfSpeech": "verb / noun",
+          "exampleSentence": {
+            "hanzi": "年轻一代有责任传承传统文化。",
+            "pinyin": "Niánqīng yídài yǒu zérèn chuánchéng chuántǒng wénhuà.",
+            "english": "The younger generation has a duty to carry on traditional culture."
+          }
+        },
+        {
+          "id": "v-geju",
+          "hanzi": "格局",
+          "pinyin": "géjú",
+          "english": "grand vision / mindset / structural pattern",
+          "literalBreakdown": "格 (frame/grid) + 局 (situation/board layout)",
+          "radicalHint": "木 in 格; 尸 in 局",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-dongcha",
+          "hanzi": "洞察",
+          "pinyin": "dòngchá",
+          "english": "to perceive keenly / insight",
+          "literalBreakdown": "洞 (deep/penetrating like water 氵) + 察 (observe closely)",
+          "radicalHint": "氵in 洞; 宀 in 察",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-diyun",
+          "hanzi": "底蕴",
+          "pinyin": "dǐyùn",
+          "english": "deep cultural foundation / inner richness",
+          "literalBreakdown": "底 (deep bottom) + 蕴 (stored wealth/grass 艹)",
+          "radicalHint": "广 in 底; 艹 in 蕴",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "视",
+          "pinyin": "shì",
+          "meaning": "look / view / regard",
+          "radical": "见",
+          "radicalMeaning": "see",
+          "mnemonic": "Showing (示) something clearly to your sight (见) — perspective and vision (视角, 重视)."
+        },
+        {
+          "char": "角",
+          "pinyin": "jiǎo",
+          "meaning": "angle / corner / role",
+          "radical": "角",
+          "radicalMeaning": "horn",
+          "mnemonic": "A curved horn tapering to a sharp angle — point of view (视角)."
+        },
+        {
+          "char": "启",
+          "pinyin": "qǐ",
+          "meaning": "open / enlighten / inspire",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Opening a door (户) with wise words (口) — illuminating insight (启示)."
+        },
+        {
+          "char": "辩",
+          "pinyin": "biàn",
+          "meaning": "debate / distinguish / argue",
+          "radical": "辛",
+          "radicalMeaning": "bitter / sharp",
+          "mnemonic": "Sharp speech (讠) flanked by two speakers — debating and dialectics (辩证, 辩论)."
+        },
+        {
+          "char": "传",
+          "pinyin": "chuán",
+          "meaning": "pass on / transmit / tradition",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) passing knowledge focusedly (专) down the line (传承, 传统)."
+        },
+        {
+          "char": "局",
+          "pinyin": "jú",
+          "meaning": "situation / layout / bureau",
+          "radical": "尸",
+          "radicalMeaning": "body / frame",
+          "mnemonic": "A chessboard layout holding pieces in balance — mindset and strategic vision (格局)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u27-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the takeaway about history.",
+          "audioText": "从历史视角辩证地分析问题，能给我们带来重要启示",
+          "audioPinyin": "Cóng lìshǐ shìjiǎo biànzhèng de fēnxī wèntí, néng gěi wǒmen dàilái zhòngyào qǐshì",
+          "options": [
+            { "id": "a", "hanzi": "从历史视角辩证地分析问题，能给我们带来重要启示", "pinyin": "Cóng lìshǐ shìjiǎo biànzhèng de fēnxī wèntí, néng gěi wǒmen dàilái zhòngyào qǐshì", "label": "Analyzing issues dialectically from a historical lens brings key insights" },
+            { "id": "b", "hanzi": "我们需要传承非物质文化遗产", "pinyin": "Wǒmen xūyào chuánchéng fēi wùzhì wénhuà yíchǎn", "label": "We must pass down intangible cultural heritage" },
+            { "id": "c", "hanzi": "旅行能让人拥有更大的格局", "pinyin": "Lǚxíng néng ràng rén yōngyǒu gèng dà de géjú", "label": "Travel gives one a broader perspective" },
+            { "id": "d", "hanzi": "这座古城有深厚的文化底蕴", "pinyin": "Zhè zuò gǔchéng yǒu shēnhòu de wénhuà dǐyùn", "label": "This ancient city has deep cultural heritage" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "从历史视角 = from a historical perspective; 辩证地分析 = analyze dialectically; 带来重要启示 = bring important insights."
+        },
+        {
+          "id": "u27-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the second syllable of 格局 (vision/layout).",
+          "audioText": "局",
+          "baseSyllable": "ju",
+          "options": [
+            { "id": "t1", "hanzi": "居", "pinyin": "jū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "局", "pinyin": "jú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "举", "pinyin": "jǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "句", "pinyin": "jù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "局 (jú) rises in the 2nd tone."
+        },
+        {
+          "id": "u27-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'We must look at problems dialectically.'",
+          "englishPrompt": "We should view problems dialectically.",
+          "tiles": [
+            { "id": "s1", "hanzi": "看待", "pinyin": "kàndài" },
+            { "id": "s2", "hanzi": "辩证地", "pinyin": "biànzhèng de" },
+            { "id": "s3", "hanzi": "我们应该", "pinyin": "wǒmen yīnggāi" },
+            { "id": "s4", "hanzi": "问题", "pinyin": "wèntí" },
+            { "id": "s5", "hanzi": "视角", "pinyin": "shìjiǎo" }
+          ],
+          "correctSequence": ["我们应该", "辩证地", "看待", "问题"],
+          "fullHanzi": "我们应该辩证地看待问题。",
+          "fullPinyin": "Wǒmen yīnggāi biànzhèng de kàndài wèntí.",
+          "explanation": "Adverbial modifier 辩证地 goes before 看待 (view/treat) + 问题."
+        },
+        {
+          "id": "u27-l2-d4",
+          "type": "matching",
+          "prompt": "Match each humanities & insight word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "视角", "pinyin": "shìjiǎo", "english": "perspective / angle" },
+            { "id": "p2", "hanzi": "启示", "pinyin": "qǐshì", "english": "enlightenment / insight" },
+            { "id": "p3", "hanzi": "传承", "pinyin": "chuánchéng", "english": "pass down / inherit" },
+            { "id": "p4", "hanzi": "格局", "pinyin": "géjú", "english": "broad vision / structure" }
+          ],
+          "explanation": "传承 pairs 传 (transmit) and 承 (carry on) seamlessly!"
+        },
+        {
+          "id": "u27-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Viewed from a different perspective, the answer becomes clear.'",
+          "sentenceBefore": "换一个",
+          "sentenceAfter": "来看，这件事完全不同。",
+          "sentencePinyinBefore": "Huàn yí gè ",
+          "sentencePinyinAfter": " lái kàn, zhè jiàn shì wánquán bùtóng.",
+          "englishTranslation": "Looking from a different perspective, this matter looks completely different.",
+          "options": [
+            { "id": "f1", "hanzi": "视角", "pinyin": "shìjiǎo" },
+            { "id": "f2", "hanzi": "政策", "pinyin": "zhèngcè" },
+            { "id": "f3", "hanzi": "贸易", "pinyin": "màoyì" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "换一个视角来看 = switch to another perspective to look at it."
+        }
+      ]
+    }
+  ]
+}

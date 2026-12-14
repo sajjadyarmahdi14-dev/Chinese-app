@@ -1,0 +1,501 @@
+{
+  "id": "unit-43",
+  "unitNumber": 43,
+  "hskLevel": 9,
+  "title": "High-Register Idioms (成语) & Proverbial Wisdom",
+  "subtitle": "Wield strategic and scholarly Chengyu: 高瞻远瞩, 运筹帷幄, 防微杜渐, 集思广益, 相辅相成, 兼容并包, 推陈出新, 深入浅出, 豁然开朗, and 厚积薄发",
+  "icon": "🏮",
+  "accentColor": "amber",
+  "lessons": [
+    {
+      "id": "u43-l1",
+      "unitId": "unit-43",
+      "order": 1,
+      "title": "Strategic Foresight & Counsel (高瞻远瞩, 运筹帷幄, 防微杜渐, 集思广益)",
+      "description": "Articulate long-range strategy, command planning, preventive vigilance, and collective wisdom with 成语.",
+      "xpReward": 90,
+      "estimatedMinutes": 7,
+      "introCard": {
+        "title": "Leadership Chengyu: 高瞻远瞩, 运筹帷幄, 防微杜渐 & 集思广益",
+        "summary": "At HSK 9, four classic Chengyu define strategic wisdom: 高瞻远瞩 ('standing high to gaze far' = far-sighted vision), 运筹帷幄 ('moving tallies inside the command tent' = masterminding strategy behind the scenes), 防微杜渐 ('nipping tiny cracks before they flood' = proactive risk prevention), and 集思广益 ('pooling diverse minds to broaden gains'). Add 未雨绸缪 (preparing before storms) and 居安思危 (staying alert in peace) for full strategic fluency.",
+        "grammarPoints": [
+          {
+            "pattern": "高瞻远瞩的视野  |  运筹帷幄之中，决胜千里之外",
+            "pinyin": "gāozhānyuǎnzhǔ de shìyě / yùnchóuwéiwò zhī zhōng, juéshèng qiānlǐ zhī wài",
+            "explanation": "瞻 and 瞩 both use the eye radical (`目`), emphasizing sweeping long-distance sight (`高瞻远瞩`). 运筹帷幄 originates from Han Emperor Liu Bang praising strategist Zhang Liang (`运筹帷幄之中，决胜千里之外`)—now used for corporate, diplomatic, or architectural master planning.",
+            "example": {
+              "hanzi": "唯有具备高瞻远瞩的眼光并善于运筹帷幄，团队方能在变局中把握主动。",
+              "pinyin": "Wéiyǒu jùbèi gāozhānyuǎnzhǔ de yǎnguāng bìng shànyú yùnchóuwéiwò, tuánduì fāng néng zài biànjú zhōng bǎwò zhǔdòng.",
+              "english": "Only with far-sighted vision and mastery of strategic planning can a team seize initiative amid shifting conditions."
+            }
+          },
+          {
+            "pattern": "防微杜渐  |  集思广益",
+            "pinyin": "fángwēidùjiàn / jísīguǎngyì",
+            "explanation": "防微杜渐 literally warns: guard (`防`) against subtle hairline leaks (`微`) and seal (`杜`) gradual worsening (`渐`)! Pair it with 集思广益 ('gather ideas to widen benefit') to contrast solitary strategy against consultative governance.",
+            "example": {
+              "hanzi": "制度审计必须坚持集思广益、防微杜渐，切忌等危机爆发再补救。",
+              "pinyin": "Zhìdù shěnjì bìxū jiānchí jísīguǎngyì, fángwēidùjiàn, qièjì děng wēijī bàofā zài bǔjiù.",
+              "english": "Institutional audits must insist on pooling collective wisdom and nipping minor flaws early, rather than waiting for crisis eruption to repair damage."
+            }
+          }
+        ],
+        "culturalNote": "Both 运筹帷幄 (Records of the Grand Historian) and 防微杜渐 (Book of the Later Han) enter living speech straight from China's dynastic histories."
+      },
+      "vocabulary": [
+        {
+          "id": "v-u43-gaozhanyuanzhu",
+          "hanzi": "高瞻远瞩",
+          "pinyin": "gāozhānyuǎnzhǔ",
+          "english": "far-sighted / possessing broad strategic vision",
+          "literalBreakdown": "高瞻 (look up from high vantage) + 远瞩 (gaze intently afar)",
+          "radicalHint": "目 (eye) on both 瞻 and 瞩",
+          "partOfSpeech": "idiom (chengyu)",
+          "exampleSentence": {
+            "hanzi": "这项百年基建蓝图体现了设计者高瞻远瞩的全局意识。",
+            "pinyin": "Zhè xiàng bǎinián jījiàn lántú tǐxiàn le shèjìzhě gāozhānyuǎnzhǔ de quánjú yìshí.",
+            "english": "This century-scale infrastructure blueprint reflects the planners' far-sighted systemic awareness."
+          }
+        },
+        {
+          "id": "v-u43-yunchouweiwo",
+          "hanzi": "运筹帷幄",
+          "pinyin": "yùnchóuwéiwò",
+          "english": "to devise master strategies behind the scenes",
+          "literalBreakdown": "运筹 (move counting tallies) + 帷幄 (military command curtains)",
+          "radicalHint": "竹 (bamboo tally) in 筹; 巾 (cloth tent) in 帷 and 幄",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u43-fangweidujian",
+          "hanzi": "防微杜渐",
+          "pinyin": "fángwēidùjiàn",
+          "english": "to nip an evil in the bud / prevent gradual escalation",
+          "literalBreakdown": "防微 (guard against tiny faults) + 杜渐 (seal off slow spread)",
+          "radicalHint": "木 (blockade/pear wood) in 杜; 氵 in 渐",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u43-jisiguangyi",
+          "hanzi": "集思广益",
+          "pinyin": "jísīguǎngyì",
+          "english": "to pool collective wisdom and draw on diverse views",
+          "literalBreakdown": "集思 (gather thoughts) + 广益 (broaden shared benefit)",
+          "radicalHint": "隹 in 集; 广 in 广",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u43-weiyuchoumou",
+          "hanzi": "未雨绸缪",
+          "pinyin": "wèiyǔchóumóu",
+          "english": "to prepare ahead of time (repair windows before rain)",
+          "literalBreakdown": "未雨 (before rain falls) + 绸缪 (bind thatch tightly)",
+          "radicalHint": "纟 (twine) in 绸 and 缪",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u43-juansiwei",
+          "hanzi": "居安思危",
+          "pinyin": "jū'ānsīwēi",
+          "english": "stay vigilant against peril while living in peace",
+          "literalBreakdown": "居安 (dwell in security) + 思危 (think of hidden danger)",
+          "radicalHint": "尸 in 居; 心 in 思",
+          "partOfSpeech": "idiom (chengyu)"
+        }
+      ],
+      "characters": [
+        {
+          "char": "瞻",
+          "pinyin": "zhān",
+          "meaning": "look up at / view reverently / look ahead",
+          "radical": "目",
+          "radicalMeaning": "eye",
+          "mnemonic": "Eyes (目) surveying distant cliffs and eaves (詹) — sweeping far-sightedness (高瞻远瞩, 瞻仰)."
+        },
+        {
+          "char": "瞩",
+          "pinyin": "zhǔ",
+          "meaning": "gaze intently at / focus eyes upon",
+          "radical": "目",
+          "radicalMeaning": "eye",
+          "mnemonic": "Focusing eyes (目) cleanly on what belongs ahead (属) — intent visionary gaze (高瞻远瞩, 瞩目)."
+        },
+        {
+          "char": "筹",
+          "pinyin": "chóu",
+          "meaning": "bamboo tally / plan / raise funds",
+          "radical": "竹",
+          "radicalMeaning": "bamboo",
+          "mnemonic": "Bamboo counting rods (竹) stacked carefully over a long measure (寿) — calculating strategy (运筹帷幄, 统筹)."
+        },
+        {
+          "char": "帷",
+          "pinyin": "wéi",
+          "meaning": "curtain / tent screen",
+          "radical": "巾",
+          "radicalMeaning": "cloth",
+          "mnemonic": "Woven hanging cloth (巾) enclosing counsel inside (隹) — commander's tent screen (运筹帷幄)."
+        },
+        {
+          "char": "幄",
+          "pinyin": "wò",
+          "meaning": "general's tent / marquee",
+          "radical": "巾",
+          "radicalMeaning": "cloth",
+          "mnemonic": "Canvas cloth (巾) pitched firmly over camp quarters (屋) — command headquarters tent (运筹帷幄)."
+        },
+        {
+          "char": "杜",
+          "pinyin": "dù",
+          "meaning": "seal off / block / prevent",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "mnemonic": "Sturdy timber and earth (木 + 土) damming tiny leaks — sealing off escalating harm early (防微杜渐, 杜绝)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u43-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching leadership principle.",
+          "audioText": "领导团队不仅要善于集思广益、运筹帷幄，更要在风险管理上做到高瞻远瞩与防微杜渐",
+          "audioPinyin": "Lǐngdǎo tuánduì bùjǐn yào shànyú jísīguǎngyì, yùnchóuwéiwò, gèng yào zài fēngxiǎn guǎnlǐ shàng zuòdào gāozhānyuǎnzhǔ yǔ fángwēidùjiàn",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "领导团队不仅要善于集思广益、运筹帷幄，更要在风险管理上做到高瞻远瞩与防微杜渐",
+              "pinyin": "Lǐngdǎo tuánduì bùjǐn yào shànyú jísīguǎngyì, yùnchóuwéiwò, gèng yào zài fēngxiǎn guǎnlǐ shàng zuòdào gāozhānyuǎnzhǔ yǔ fángwēidùjiàn",
+              "label": "Leadership must pool collective wisdom and strategize masterfully, while staying far-sighted and nipping risks early"
+            },
+            {
+              "id": "b",
+              "hanzi": "这所大学历来秉持兼容并包的校风，鼓励不同学派自由争鸣",
+              "pinyin": "Zhè suǒ dàxué lìlái bǐngchí jiānróngbìngbāo de xiàofēng, gǔlì bùtóng xuépài zìyóu zhēngmíng",
+              "label": "This university upholds an inclusive ethos encouraging open contention across schools"
+            },
+            {
+              "id": "c",
+              "hanzi": "非遗工匠在保留传统技艺精髓的同时勇于推陈出新",
+              "pinyin": "Fēiyí gōngjiàng zài bǎoliú chuántǒng jìyì jīngsuǐ de tóngshí yǒngyú tuīchénchūxīn",
+              "label": "Heritage artisans innovate boldly while preserving traditional craft essence"
+            },
+            {
+              "id": "d",
+              "hanzi": "多年潜心积累让他终于在国际大赛上一鸣惊人、厚积薄发",
+              "pinyin": "Duōnián qiánxīn jīlěi ràng tā zhōngyú zài guójì dàsài shàng yìmíngjīngrén, hòujībófā",
+              "label": "Years of quiet accumulation finally let him break through at the international contest"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "集思广益 = pool collective wisdom; 运筹帷幄 = strategize; 高瞻远瞩 = far-sighted; 防微杜渐 = nip minor issues early."
+        },
+        {
+          "id": "u43-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 筹 (tally / plan) in 运筹帷幄.",
+          "audioText": "筹",
+          "baseSyllable": "chou",
+          "options": [
+            { "id": "t1", "hanzi": "抽", "pinyin": "chōu", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "筹", "pinyin": "chóu", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "丑", "pinyin": "chǒu", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "臭", "pinyin": "chòu", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "筹 (chóu) takes a clean rising 2nd tone."
+        },
+        {
+          "id": "u43-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'An outstanding team excels at pooling wisdom, seeing far ahead, and preventing tiny risks early.'",
+          "englishPrompt": "An outstanding team excels at pooling wisdom, seeing far ahead, and preventing tiny risks early.",
+          "tiles": [
+            { "id": "s1", "hanzi": "善于集思广益", "pinyin": "shànyú jísīguǎngyì" },
+            { "id": "s2", "hanzi": "卓越团队", "pinyin": "zhuóyuè tuánduì" },
+            { "id": "s3", "hanzi": "又能防微杜渐", "pinyin": "yòu néng fángwēidùjiàn" },
+            { "id": "s4", "hanzi": "既能高瞻远瞩", "pinyin": "jì néng gāozhānyuǎnzhǔ" },
+            { "id": "s5", "hanzi": "运筹帷幄", "pinyin": "yùnchóuwéiwò" }
+          ],
+          "correctSequence": ["卓越团队", "善于集思广益", "既能高瞻远瞩", "又能防微杜渐"],
+          "fullHanzi": "卓越团队善于集思广益既能高瞻远瞩又能防微杜渐。",
+          "fullPinyin": "Zhuóyuè tuánduì shànyú jísīguǎngyì jì néng gāozhānyuǎnzhǔ yòu néng fángwēidùjiàn.",
+          "explanation": "Subject (卓越团队) + predicate (善于集思广益) + paired 既能…又能… structure."
+        },
+        {
+          "id": "u43-l1-d4",
+          "type": "matching",
+          "prompt": "Match each strategic Chengyu with its core meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "高瞻远瞩", "pinyin": "gāozhānyuǎnzhǔ", "english": "broad, far-sighted vision" },
+            { "id": "p2", "hanzi": "运筹帷幄", "pinyin": "yùnchóuwéiwò", "english": "mastermind strategy" },
+            { "id": "p3", "hanzi": "防微杜渐", "pinyin": "fángwēidùjiàn", "english": "nip small flaws in the bud" },
+            { "id": "p4", "hanzi": "集思广益", "pinyin": "jísīguǎngyì", "english": "pool collective wisdom" }
+          ],
+          "explanation": "These four historical Chengyu appear frequently in editorials, business strategy, and civil service discourse."
+        },
+        {
+          "id": "u43-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the Chengyu meaning 'nip tiny warning signs before they turn into major crises'.",
+          "sentenceBefore": "网络安全管理必须",
+          "sentenceAfter": "，决不能放任看似不起眼的小漏洞不断扩大。",
+          "sentencePinyinBefore": "Wǎngluò ānquán guǎnlǐ bìxū ",
+          "sentencePinyinAfter": ", jué bùnéng fàngrèn kànsì bùqǐyǎn de xiǎo lòudòng búduàn kuòdà.",
+          "englishTranslation": "Cybersecurity management must nip minor flaws in the bud and never allow seemingly small vulnerabilities to keep widening.",
+          "options": [
+            { "id": "f1", "hanzi": "防微杜渐", "pinyin": "fángwēidùjiàn" },
+            { "id": "f2", "hanzi": "高瞻远瞩", "pinyin": "gāozhānyuǎnzhǔ" },
+            { "id": "f3", "hanzi": "集思广益", "pinyin": "jísīguǎngyì" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "防微杜渐 directly captures catching small flaws early before expansion."
+        }
+      ]
+    },
+    {
+      "id": "u43-l2",
+      "unitId": "unit-43",
+      "order": 2,
+      "title": "Synthesis, Renewal & Lucid Mastery (相辅相成, 兼容并包, 推陈出新, 深入浅出, 豁然开朗, 厚积薄发)",
+      "description": "Articulate mutual reinforcement, open pluralism, innovation, clear exposition, epiphany, and earned breakthroughs.",
+      "xpReward": 90,
+      "estimatedMinutes": 7,
+      "introCard": {
+        "title": "Intellectual Mastery Chengyu: 兼容并包, 推陈出新 & 厚积薄发 (hòujībófā)",
+        "summary": "Celebrate intellectual vitality with six beloved idioms: 相辅相成 ('mutually complementing and reinforcing'), 兼容并包 ('inclusively embracing diverse currents'), 推陈出新 ('pushing out the stale to bring forth the new'), 深入浅出 ('mastering deep theory yet explaining it simply'), 豁然开朗 ('sudden crystal-clear epiphany'), and 厚积薄发 ('deep steady accumulation leading to decisive measured impact').",
+        "grammarPoints": [
+          {
+            "pattern": "相辅相成  |  兼容并包  |  推陈出新",
+            "pinyin": "xiāngfǔxiāngchéng / jiānróngbìngbāo / tuīchénchūxīn",
+            "explanation": "辅 means the side braces flanking a cartwheel (`车` + `甫`); two elements 相辅相成 help complete each other. 兼容并包 (Cai Yuanpei's motto at Peking University) welcomes varied perspectives so culture can 推陈出新 ('renew tradition from within').",
+            "example": {
+              "hanzi": "学术自由与严谨治学相辅相成，唯有兼容并包才能不断推陈出新。",
+              "pinyin": "Xuéshù zìyóu yǔ yánjǐn zhìxué xiāngfǔxiāngchéng, wéiyǒu jiānróngbìngbāo cáinéng búduàn tuīchénchūxīn.",
+              "english": "Academic freedom and rigorous scholarship reinforce each other; only broad inclusiveness enables continuous creative renewal."
+            }
+          },
+          {
+            "pattern": "深入浅出 -> 豁然开朗  |  厚积薄发 (bó)",
+            "pinyin": "shēnrùqiǎnchū / huòránkāilǎng / hòujībófā",
+            "explanation": "Critical HSK 9 pronunciation note: in 厚积薄发, 薄 is read bó (2nd tone = sparingly/decisively), NOT báo ('thin pancake')! When a scholar practices 厚积薄发 for years, their teaching becomes 深入浅出—giving students a sudden 豁然开朗 breakthrough (from Tao Yuanming's Peach Blossom Spring!).",
+            "example": {
+              "hanzi": "教授深入浅出地剖析难题，令苦思已久的同学听后豁然开朗。",
+              "pinyin": "Jiàoshòu shēnrùqiǎnchū de pōuxī nántí, lìng kǔsī yǐjiǔ de tóngxué tīnghòu huòránkāilǎng.",
+              "english": "The professor analyzed the tough question with lucid simplicity, sparking a sudden epiphany in students who had pondered it for ages."
+            }
+          }
+        ],
+        "culturalNote": "厚积薄发 draws from Su Shi (`博观而约取，厚积而薄发`): read broadly, distill sharply, accumulate deeply, release only what truly counts."
+      },
+      "vocabulary": [
+        {
+          "id": "v-u43-xiangfuxiangcheng",
+          "hanzi": "相辅相成",
+          "pinyin": "xiāngfǔxiāngchéng",
+          "english": "to complement and reinforce each other",
+          "literalBreakdown": "相辅 (assist reciprocally) + 相成 (bring each other to fruition)",
+          "radicalHint": "车 (wheel brace) in 辅",
+          "partOfSpeech": "idiom (chengyu)",
+          "exampleSentence": {
+            "hanzi": "理论研究与临床实践向来相辅相成，缺一不可。",
+            "pinyin": "Lǐlùn yánjiū yǔ línchuáng shíjiàn xiànglái xiāngfǔxiāngchéng, quēyībùkě.",
+            "english": "Theoretical research and clinical practice always complement each other; neither can do without the other."
+          }
+        },
+        {
+          "id": "v-u43-jianrongbingbao",
+          "hanzi": "兼容并包",
+          "pinyin": "jiānróngbìngbāo",
+          "english": "all-embracing / broadly inclusive of diverse views",
+          "literalBreakdown": "兼容 (hold and tolerate together) + 并包 (embrace side by side)",
+          "radicalHint": "八/并 in 兼; 勹 in 包",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u43-tuichenchuxin",
+          "hanzi": "推陈出新",
+          "pinyin": "tuīchénchūxīn",
+          "english": "to innovate upon heritage / weed out old, bring forth new",
+          "literalBreakdown": "推陈 (push aside the stale) + 出新 (bring forth fresh vitality)",
+          "radicalHint": "扌 in 推; 阝 + 东 in 陈",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u43-shenruqianchu",
+          "hanzi": "深入浅出",
+          "pinyin": "shēnrùqiǎnchū",
+          "english": "explain profound ideas in clear, accessible language",
+          "literalBreakdown": "深入 (enter deep profundity) + 浅出 (come out simply)",
+          "radicalHint": "氵 (water) in both 深 and 浅",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u43-huorankailang",
+          "hanzi": "豁然开朗",
+          "pinyin": "huòránkāilǎng",
+          "english": "suddenly enlightened / broad sunlit clearing opens up",
+          "literalBreakdown": "豁然 (suddenly opening wide) + 开朗 (bright and spacious)",
+          "radicalHint": "谷 in 豁; 月 in 朗",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u43-houjibofa",
+          "hanzi": "厚积薄发",
+          "pinyin": "hòujībófā",
+          "english": "accumulate richly over years, release with focused brilliance (bó)",
+          "literalBreakdown": "厚积 (amass deeply) + 薄发 (release selectively, read bó)",
+          "radicalHint": "厂 (cliff base) in 厚; 禾 in 积",
+          "partOfSpeech": "idiom (chengyu)"
+        }
+      ],
+      "characters": [
+        {
+          "char": "辅",
+          "pinyin": "fǔ",
+          "meaning": "assist / support / brace / complement",
+          "radical": "车",
+          "radicalMeaning": "cart / wheel",
+          "mnemonic": "Side struts bolstering a heavy cart wheel (车 + 甫) — mutual support completing one whole (相辅相成, 辅助)."
+        },
+        {
+          "char": "兼",
+          "pinyin": "jiān",
+          "meaning": "simultaneously / combine / hold multiple roles",
+          "radical": "八",
+          "radicalMeaning": "divide / hold two",
+          "mnemonic": "One steady hand clasping two stalks of grain at once — inclusive dual mastery (兼容并包, 兼顾)."
+        },
+        {
+          "char": "包",
+          "pinyin": "bāo",
+          "meaning": "encompass / wrap / embrace / bundle",
+          "radical": "勹",
+          "radicalMeaning": "wrap / enclose",
+          "mnemonic": "Arms curving gently to hold new life (`勹 + 巳`) — warmly embracing varied ideas (兼容并包, 包容)."
+        },
+        {
+          "char": "陈",
+          "pinyin": "chén",
+          "meaning": "stale / old / arrange / state",
+          "radical": "阝",
+          "radicalMeaning": "mound / wall",
+          "mnemonic": "An eastern storeroom along the rampart (`阝 + 东`) holding older grain — outmoded heritage to renew (推陈出新, 陈述)."
+        },
+        {
+          "char": "朗",
+          "pinyin": "lǎng",
+          "meaning": "bright / clear / open / resonant",
+          "radical": "月",
+          "radicalMeaning": "moon",
+          "mnemonic": "Fine moonlight (良 + 月) shining onto a spacious clearing — sudden radiant comprehension (豁然开朗, 明朗)."
+        },
+        {
+          "char": "厚",
+          "pinyin": "hòu",
+          "meaning": "thick / deep / generous / profound",
+          "radical": "厂",
+          "radicalMeaning": "cliff / shelter",
+          "mnemonic": "Built deep beneath a solid stone cliff (`厂 + 曰 + 子`) — unshakeable foundation of long study (厚积薄发, 深厚)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u43-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching scholarly observation.",
+          "audioText": "只有长期厚积薄发、广泛兼容并包，学者才能写出深入浅出且令人豁然开朗的论著",
+          "audioPinyin": "Zhǐyǒu chángqī hòujībófā, guǎngfàn jiānróngbìngbāo, xuézhě cáinéng xiěchū shēnrùqiǎnchū qiě lìngrén huòránkāilǎng de lùnzhù",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "只有长期厚积薄发、广泛兼容并包，学者才能写出深入浅出且令人豁然开朗的论著",
+              "pinyin": "Zhǐyǒu chángqī hòujībófā, guǎngfàn jiānróngbìngbāo, xuézhě cáinéng xiěchū shēnrùqiǎnchū qiě lìngrén huòránkāilǎng de lùnzhù",
+              "label": "Only through long-term deep accumulation and inclusive breadth can scholars write lucid, illuminating treatises"
+            },
+            {
+              "id": "b",
+              "hanzi": "传统与现代并非水火不容，而往往在碰撞中相辅相成、推陈出新",
+              "pinyin": "Chuántǒng yǔ xiàndài bìngfēi shuǐhuǒbùróng, ér wǎngwǎng zài pèngzhuàng zhōng xiāngfǔxiāngchéng, tuīchénchūxīn",
+              "label": "Tradition and modernity are not incompatible; through dialogue they reinforce each other and innovate"
+            },
+            {
+              "id": "c",
+              "hanzi": "面对突发危机，最忌讳缺乏预案而手忙脚乱",
+              "pinyin": "Miànduì tūfā wēijī, zuì jìhuì quēfá yù'àn ér shǒumángjiǎoluàn",
+              "label": "Facing sudden crises, what hurts most is scrambling without a contingency plan"
+            },
+            {
+              "id": "d",
+              "hanzi": "决策层若能及早防微杜渐，就能节省大量后续善后成本",
+              "pinyin": "Juécècéng ruò néng jízǎo fángwēidùjiàn, jiù néng jiéshěng dàliàng hòuxù shànhòu chéngběn",
+              "label": "If decision-makers catch minor issues early, huge remediation costs can be saved"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "厚积薄发 = accumulate deeply for decisive output; 兼容并包 = broadly inclusive; 深入浅出 = deep made accessible; 豁然开朗 = sudden epiphany."
+        },
+        {
+          "id": "u43-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 包 (embrace / wrap) in 兼容并包.",
+          "audioText": "包",
+          "baseSyllable": "bao",
+          "options": [
+            { "id": "t1", "hanzi": "包", "pinyin": "bāo", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "雹", "pinyin": "báo", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "饱", "pinyin": "bǎo", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "抱", "pinyin": "bào", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "包 (bāo) holds a high level 1st tone."
+        },
+        {
+          "id": "u43-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'The master's explanations are always deep yet accessible, bringing listeners a sudden epiphany.'",
+          "englishPrompt": "The master's explanations are always deep yet accessible, bringing listeners a sudden epiphany.",
+          "tiles": [
+            { "id": "s1", "hanzi": "向来深入浅出", "pinyin": "xiànglái shēnrùqiǎnchū" },
+            { "id": "s2", "hanzi": "名师讲解", "pinyin": "míngshī jiǎngjiě" },
+            { "id": "s3", "hanzi": "豁然开朗", "pinyin": "huòránkāilǎng" },
+            { "id": "s4", "hanzi": "令听众听后", "pinyin": "lìng tīngzhòng tīnghòu" },
+            { "id": "s5", "hanzi": "兼容并包", "pinyin": "jiānróngbìngbāo" }
+          ],
+          "correctSequence": ["名师讲解", "向来深入浅出", "令听众听后", "豁然开朗"],
+          "fullHanzi": "名师讲解向来深入浅出令听众听后豁然开朗。",
+          "fullPinyin": "Míngshī jiǎngjiě xiànglái shēnrùqiǎnchū lìng tīngzhòng tīnghòu huòránkāilǎng.",
+          "explanation": "Subject (名师讲解) + characteristic (向来深入浅出) + causative result (令听众听后豁然开朗)."
+        },
+        {
+          "id": "u43-l2-d4",
+          "type": "matching",
+          "prompt": "Match each scholarly Chengyu with its English meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "相辅相成", "pinyin": "xiāngfǔxiāngchéng", "english": "mutually reinforce each other" },
+            { "id": "p2", "hanzi": "兼容并包", "pinyin": "jiānróngbìngbāo", "english": "all-embracing / inclusive" },
+            { "id": "p3", "hanzi": "推陈出新", "pinyin": "tuīchénchūxīn", "english": "innovate beyond the old" },
+            { "id": "p4", "hanzi": "厚积薄发", "pinyin": "hòujībófā", "english": "deep study, measured release (bó)" }
+          ],
+          "explanation": "Pay special attention to reading 薄 as bó in 厚积薄发."
+        },
+        {
+          "id": "u43-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the Chengyu meaning 'mutually complementing and supporting one another'.",
+          "sentenceBefore": "自由探索与规范秩序看似对立，实则",
+          "sentenceAfter": "，共同维系科研生态。",
+          "sentencePinyinBefore": "Zìyóu tànsuǒ yǔ guīfàn zhìxù kànsì duìlì, shízé ",
+          "sentencePinyinAfter": ", gòngtóng wéixì kēyán shēngtài.",
+          "englishTranslation": "Free exploration and ordered standards appear opposed, yet in truth complement each other to sustain the research ecosystem.",
+          "options": [
+            { "id": "f1", "hanzi": "相辅相成", "pinyin": "xiāngfǔxiāngchéng" },
+            { "id": "f2", "hanzi": "推陈出新", "pinyin": "tuīchénchūxīn" },
+            { "id": "f3", "hanzi": "豁然开朗", "pinyin": "huòránkāilǎng" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "看似对立，实则相辅相成 = seemingly opposed, yet in truth mutually reinforcing."
+        }
+      ]
+    }
+  ]
+}

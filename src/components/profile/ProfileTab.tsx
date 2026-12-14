@@ -1,0 +1,431 @@
+import React, { useEffect, useRef, useState } from 'react';
+import {
+  AlertTriangle,
+  Award,
+  CheckCircle2,
+  Download,
+  Flame,
+  RefreshCw,
+  Settings,
+  Sparkles,
+  Trash2,
+  Upload,
+  Volume2,
+} from 'lucide-react';
+import { useApp } from '../../context/AppContext';
+import { diagnoseTTS, speakChinese } from '../../services/ttsService';
+import {
+  exportAllProgress,
+  getLocalDateString,
+  importAllProgress,
+  loadStats,
+  resetAllProgress,
+  saveStats,
+} from '../../db/storage';
+import { getAllLessons, getAvailableHSKLevels } from '../../data/curriculum';
+
+export const ProfileTab: React.FC<{
+  aiSettingsSection?: React.ReactNode;
+}> = ({ aiSettingsSection }) => {
+  const {
+    stats,
+    settings,
+    lessonProgress,
+    unlockedCharacters,
+    totalSrsCount,
+    dueSrsCount,
+    updateSettings,
+    refreshData,
+    showToast,
+  } = useApp();
+
+  const [ttsDiag, setTtsDiag] = useState(() => diagnoseTTS());
+  const [confirmReset, setConfirmReset] = useState(false);
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
+
+  const refreshVoices = () => {
+    setTtsDiag(diagnoseTTS());
+  };
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    const handler = () => setTtsDiag(diagnoseTTS());
+    window.speechSynthesis.addEventListener('voiceschanged', handler);
+    return () => window.speechSynthesis.removeEventListener('voiceschanged', handler);
+  }, []);
+
+  const totalLessons = getAllLessons().length;
+  const availableLevels = getAvailableHSKLevels();
+  const trackLabel =
+    availableLevels.length > 1
+      ? `HSK ${availableLevels[0]}–${availableLevels[availableLevels.length - 1]} Track`
+      : `HSK ${availableLevels[0] ?? 1} Track`;
+  const completedLessons = Object.values(lessonProgress).filter((l) => l.completed).length;
+  const masteredChars = unlockedCharacters.filter((c) => c.mastered).length;
+
+  const handleDailyGoalChange = (goal: number) => {
+    const current = loadStats();
+    saveStats({ ...current, dailyGoalXp: goal });
+    void refreshData();
+    showToast(`Daily goal updated to ${goal} XP`);
+  };
+
+  const handleExport = async () => {
+    const payload = await exportAllProgress();
+    const blob = new Blob([JSON.stringify(payload, null, 2)], {
+      type: 'application/json',
+    });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `hanzipath-backup-${getLocalDateString()}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    showToast('Progress backup downloaded!');
+  };
+
+  const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const result = await importAllProgress(text);
+      await refreshData();
+      showToast(
+        `Restored ${result.lessons} lessons, ${result.srsCards} SRS cards, ${result.characters} Hanzi!`
+      );
+    } catch (err) {
+      showToast(err instanceof Error ? err.message : 'Failed to import JSON backup');
+    } finally {
+      e.target.value = '';
+    }
+  };
+
+  const handleReset = async () => {
+    await resetAllProgress();
+    setConfirmReset(false);
+    await refreshData();
+    showToast('All local progress cleared.');
+  };
+
+  return (
+    <div className="space-y-4">
+      {/* Stats Overview */}
+      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-4">
+        <div className="flex items-center justify-between">
+          <div>
+            <h1 className="text-lg font-extrabold text-slate-900 dark:text-white">
+              Learner Profile
+            </h1>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              100% private & stored locally on your device.
+            </p>
+          </div>
+          <span className="rounded-full bg-emerald-100 dark:bg-emerald-950/60 px-3 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300">
+            {trackLabel}
+          </span>
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div className="rounded-xl bg-rose-50 dark:bg-rose-950/40 p-3">
+            <div className="flex items-center gap-1 text-rose-600 dark:text-rose-400 text-xs font-bold">
+              <Flame className="h-3.5 w-3.5" />
+              <span>Streak</span>
+            </div>
+            <div className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
+              {stats.streakDays}d
+            </div>
+          </div>
+
+          <div className="rounded-xl bg-amber-50 dark:bg-amber-950/40 p-3">
+            <div className="flex items-center gap-1 text-amber-600 dark:text-amber-400 text-xs font-bold">
+              <Sparkles className="h-3.5 w-3.5" />
+              <span>Total XP</span>
+            </div>
+            <div className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
+              {stats.xp}
+            </div>
+          </div>
+
+          <div className="rounded-xl bg-emerald-50 dark:bg-emerald-950/40 p-3">
+            <div className="flex items-center gap-1 text-emerald-600 dark:text-emerald-400 text-xs font-bold">
+              <CheckCircle2 className="h-3.5 w-3.5" />
+              <span>Lessons</span>
+            </div>
+            <div className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
+              {completedLessons}/{totalLessons}
+            </div>
+          </div>
+
+          <div className="rounded-xl bg-sky-50 dark:bg-sky-950/40 p-3">
+            <div className="flex items-center gap-1 text-sky-600 dark:text-sky-400 text-xs font-bold">
+              <Award className="h-3.5 w-3.5" />
+              <span>Hanzi / SRS</span>
+            </div>
+            <div className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
+              {unlockedCharacters.length}{' '}
+              <span className="text-xs font-semibold text-slate-500">
+                ({masteredChars}★ • {dueSrsCount}/{totalSrsCount} SRS)
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Display & Learning Preferences */}
+      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-4">
+        <div className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
+          <Settings className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
+          <span>Learning & Display Preferences</span>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {/* Theme */}
+          <div>
+            <label className="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+              Theme Appearance
+            </label>
+            <div className="grid grid-cols-3 gap-1 rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+              {(['system', 'light', 'dark'] as const).map((t) => (
+                <button
+                  key={t}
+                  type="button"
+                  onClick={() => updateSettings({ theme: t })}
+                  className={`rounded-lg py-1.5 text-xs font-bold capitalize transition ${
+                    settings.theme === t
+                      ? 'bg-white dark:bg-slate-700 text-emerald-600 dark:text-emerald-300 shadow-xs'
+                      : 'text-slate-500 dark:text-slate-400'
+                  }`}
+                >
+                  {t}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {/* Pinyin Visibility */}
+          <div>
+            <label className="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+              Pinyin Display
+            </label>
+            <div className="grid grid-cols-2 gap-1 rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+              <button
+                type="button"
+                onClick={() => updateSettings({ pinyinMode: 'both' })}
+                className={`rounded-lg py-1.5 text-xs font-bold transition ${
+                  settings.pinyinMode === 'both'
+                    ? 'bg-white dark:bg-slate-700 text-emerald-600 dark:text-emerald-300 shadow-xs'
+                    : 'text-slate-500 dark:text-slate-400'
+                }`}
+              >
+                Pinyin + Hanzi
+              </button>
+              <button
+                type="button"
+                onClick={() => updateSettings({ pinyinMode: 'hanzi-only' })}
+                className={`rounded-lg py-1.5 text-xs font-bold transition ${
+                  settings.pinyinMode === 'hanzi-only'
+                    ? 'bg-white dark:bg-slate-700 text-emerald-600 dark:text-emerald-300 shadow-xs'
+                    : 'text-slate-500 dark:text-slate-400'
+                }`}
+              >
+                Hanzi Only
+              </button>
+            </div>
+          </div>
+
+          {/* Default Audio Speed */}
+          <div>
+            <label className="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+              Default Drill Audio Speed
+            </label>
+            <div className="grid grid-cols-2 gap-1 rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+              <button
+                type="button"
+                onClick={() => updateSettings({ ttsSpeed: 'normal' })}
+                className={`rounded-lg py-1.5 text-xs font-bold transition ${
+                  settings.ttsSpeed === 'normal'
+                    ? 'bg-white dark:bg-slate-700 text-emerald-600 dark:text-emerald-300 shadow-xs'
+                    : 'text-slate-500 dark:text-slate-400'
+                }`}
+              >
+                Normal (1.0x)
+              </button>
+              <button
+                type="button"
+                onClick={() => updateSettings({ ttsSpeed: 'slow' })}
+                className={`rounded-lg py-1.5 text-xs font-bold transition ${
+                  settings.ttsSpeed === 'slow'
+                    ? 'bg-white dark:bg-slate-700 text-amber-600 dark:text-amber-300 shadow-xs'
+                    : 'text-slate-500 dark:text-slate-400'
+                }`}
+              >
+                🐢 Slow (0.6x)
+              </button>
+            </div>
+          </div>
+
+          {/* Daily Goal XP */}
+          <div>
+            <label className="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+              Daily Goal (XP)
+            </label>
+            <div className="grid grid-cols-3 gap-1 rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+              {[30, 50, 100].map((goal) => (
+                <button
+                  key={goal}
+                  type="button"
+                  onClick={() => handleDailyGoalChange(goal)}
+                  className={`rounded-lg py-1.5 text-xs font-bold transition ${
+                    stats.dailyGoalXp === goal
+                      ? 'bg-white dark:bg-slate-700 text-emerald-600 dark:text-emerald-300 shadow-xs'
+                      : 'text-slate-500 dark:text-slate-400'
+                  }`}
+                >
+                  {goal} XP
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* TTS Voice Picker & Diagnostic Check */}
+      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-3.5">
+        <div className="flex items-center justify-between">
+          <div className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
+            <Volume2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
+            <span>Mandarin Audio (TTS) & Voice Diagnostics</span>
+          </div>
+          <button
+            type="button"
+            onClick={refreshVoices}
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+          >
+            <RefreshCw className="h-3 w-3" />
+            <span>Refresh</span>
+          </button>
+        </div>
+
+        {/* Diagnostic Status Banner */}
+        <div
+          className={`flex items-start gap-2.5 rounded-xl border p-3 text-xs ${
+            ttsDiag.hasChineseVoice
+              ? 'border-emerald-200 dark:border-emerald-800/60 bg-emerald-50/70 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-200'
+              : 'border-amber-200 dark:border-amber-800/60 bg-amber-50/80 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200'
+          }`}
+        >
+          {ttsDiag.hasChineseVoice ? (
+            <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0 mt-0.5" />
+          ) : (
+            <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
+          )}
+          <div>
+            <div className="font-bold">{ttsDiag.statusMessage}</div>
+            <p className="mt-0.5 opacity-90">{ttsDiag.recommendation}</p>
+          </div>
+        </div>
+
+        {/* Voice Selector */}
+        <div className="flex flex-col sm:flex-row gap-2">
+          <select
+            value={settings.ttsVoiceURI}
+            onChange={(e) => updateSettings({ ttsVoiceURI: e.target.value })}
+            className="flex-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs font-medium text-slate-900 dark:text-white focus:border-emerald-500 focus:outline-none"
+          >
+            <option value="">Auto-select best zh-CN voice</option>
+            {ttsDiag.chineseVoices.map((v) => (
+              <option key={v.voiceURI} value={v.voiceURI}>
+                {v.name} ({v.lang})
+              </option>
+            ))}
+          </select>
+
+          <button
+            type="button"
+            onClick={() =>
+              speakChinese('你好，欢迎来到汉字之路！', {
+                speed: settings.ttsSpeed,
+                voiceURI: settings.ttsVoiceURI,
+                onError: (msg) => showToast(msg),
+              })
+            }
+            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700 transition"
+          >
+            <Volume2 className="h-3.5 w-3.5" />
+            <span>Test Mandarin Voice</span>
+          </button>
+        </div>
+      </div>
+
+      {/* Optional AI Provider Configuration (Phase 6) */}
+      {aiSettingsSection}
+
+      {/* Backup & Data Portability */}
+      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-3">
+        <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
+          Offline Backup & Data Management
+        </h2>
+        <p className="text-xs text-slate-500 dark:text-slate-400">
+          Export your XP, streaks, completed lessons, unlocked Hanzi, and SM-2 flashcard history as JSON, or restore on any device.
+        </p>
+
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={() => void handleExport()}
+            className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 dark:bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:opacity-90 transition"
+          >
+            <Download className="h-3.5 w-3.5" />
+            <span>Export JSON Backup</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => fileInputRef.current?.click()}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition"
+          >
+            <Upload className="h-3.5 w-3.5" />
+            <span>Import Backup</span>
+          </button>
+
+          <input
+            ref={fileInputRef}
+            type="file"
+            accept="application/json,.json"
+            onChange={(e) => void handleImportFile(e)}
+            className="hidden"
+          />
+
+          {!confirmReset ? (
+            <button
+              type="button"
+              onClick={() => setConfirmReset(true)}
+              className="ml-auto inline-flex items-center gap-1 rounded-xl border border-rose-200 dark:border-rose-900/60 px-3 py-2 text-xs font-bold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40"
+            >
+              <Trash2 className="h-3.5 w-3.5" />
+              <span>Reset Progress</span>
+            </button>
+          ) : (
+            <div className="ml-auto flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => void handleReset()}
+                className="rounded-xl bg-rose-600 px-3 py-2 text-xs font-bold text-white"
+              >
+                Confirm Erase
+              </button>
+              <button
+                type="button"
+                onClick={() => setConfirmReset(false)}
+                className="rounded-xl border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs font-bold text-slate-600 dark:text-slate-300"
+              >
+                Cancel
+              </button>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+};

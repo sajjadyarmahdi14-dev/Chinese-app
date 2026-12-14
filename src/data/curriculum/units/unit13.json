@@ -1,0 +1,500 @@
+{
+  "id": "unit-13",
+  "unitNumber": 13,
+  "hskLevel": 3,
+  "title": "Emotions, Relationships & Social Etiquette",
+  "subtitle": "Express worry, anger, satisfaction, care, gratitude, and mutual understanding",
+  "icon": "💛",
+  "accentColor": "rose",
+  "lessons": [
+    {
+      "id": "u13-l1",
+      "unitId": "unit-13",
+      "order": 1,
+      "title": "Feelings, Worry & Satisfaction",
+      "description": "Talk about 担心, 着急, 生气, 满意, and using 对…满意 or 别…了.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Separable Emotion Verbs (生气) & Preposition 对",
+        "summary": "Words like 生气 (get angry) and 担心 (worry) behave uniquely: to say 'be angry at someone', put the person INSIDE the verb (`别生我的气`, don't be angry at me)! For 'satisfied with X', put 对 + X BEFORE 满意.",
+        "grammarPoints": [
+          {
+            "pattern": "Subject + 对 + Target + 很满意",
+            "pinyin": "Lǎoshī duì wǒ de chéngjì hěn mǎnyì.",
+            "explanation": "对 (duì, 'toward/regarding') introduces what you feel satisfied (满意) or dissatisfied about.",
+            "example": {
+              "hanzi": "经理对这次会议的结果很满意。",
+              "pinyin": "Jīnglǐ duì zhè cì huìyì de jiéguǒ hěn mǎnyì.",
+              "english": "The manager is very satisfied with the result of this meeting."
+            }
+          },
+          {
+            "pattern": "别 + 担心 / 别着急 (Don't worry / Don't panic!)",
+            "pinyin": "Bié dānxīn, bié zháojí!",
+            "explanation": "别 (bié) is the casual, warm equivalent of 'don't': 别担心 ('don't worry'), 别着急 ('don't rush/anxiously fret').",
+            "example": {
+              "hanzi": "别担心，一切都会好的。",
+              "pinyin": "Bié dānxīn, yíqiè dōu huì hǎo de.",
+              "english": "Don't worry, everything will be fine."
+            }
+          }
+        ],
+        "culturalNote": "Notice the heart radical 心 (or standing 忄) in emotion words like 担心 (worry), 急 (anxious), and 怕 (afraid) — Chinese encodes feelings right inside the character!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-danxin",
+          "hanzi": "担心",
+          "pinyin": "dānxīn",
+          "english": "to worry / be anxious",
+          "literalBreakdown": "担 (carry a burden on shoulder) + 心 (heart)",
+          "radicalHint": "扌in 担; 心 (heart)",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "妈妈很担心你的身体。",
+            "pinyin": "Māma hěn dānxīn nǐ de shēntǐ.",
+            "english": "Mom is very worried about your health."
+          }
+        },
+        {
+          "id": "v-zhaoji",
+          "hanzi": "着急",
+          "pinyin": "zháojí",
+          "english": "to feel anxious / in a rush",
+          "literalBreakdown": "着 (catch/feel) + 急 (urgent/fast heart)",
+          "radicalHint": "心 (heart) at bottom of 急",
+          "partOfSpeech": "verb / adjective",
+          "exampleSentence": {
+            "hanzi": "时间还早，别着急！",
+            "pinyin": "Shíjiān hái zǎo, bié zháojí!",
+            "english": "It's still early—don't rush!"
+          }
+        },
+        {
+          "id": "v-shengqi",
+          "hanzi": "生气",
+          "pinyin": "shēngqì",
+          "english": "to get angry",
+          "literalBreakdown": "生 (generate) + 气 (air/temper) — separable verb!",
+          "radicalHint": "气 (air/breath)",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "对不起，请别生我的气。",
+            "pinyin": "Duìbuqǐ, qǐng bié shēng wǒ de qì.",
+            "english": "I'm sorry, please don't be mad at me."
+          }
+        },
+        {
+          "id": "v-manyi",
+          "hanzi": "满意",
+          "pinyin": "mǎnyì",
+          "english": "satisfied / pleased",
+          "literalBreakdown": "满 (full) + 意 (mind/heart's wish) — heart feels full",
+          "radicalHint": "氵in 满; 心 (heart) in 意",
+          "partOfSpeech": "adjective / verb",
+          "exampleSentence": {
+            "hanzi": "我对新房子非常满意。",
+            "pinyin": "Wǒ duì xīn fángzi fēicháng mǎnyì.",
+            "english": "I am very satisfied with the new house."
+          }
+        },
+        {
+          "id": "v-kaixin",
+          "hanzi": "开心",
+          "pinyin": "kāixīn",
+          "english": "happy / joyful",
+          "literalBreakdown": "开 (open) + 心 (heart)",
+          "radicalHint": "心 (heart)",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-haipa",
+          "hanzi": "害怕",
+          "pinyin": "hàipà",
+          "english": "to be afraid / scared",
+          "literalBreakdown": "害 (harm) + 怕 (fear: heart 忄+ white 白)",
+          "radicalHint": "忄(heart) in 怕",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "担",
+          "pinyin": "dān",
+          "meaning": "carry / shoulder / worry",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Carrying a heavy burden by hand (扌) from dawn (旦) — shouldering worry (担心)."
+        },
+        {
+          "char": "心",
+          "pinyin": "xīn",
+          "meaning": "heart / mind / feeling",
+          "radical": "心",
+          "radicalMeaning": "heart",
+          "mnemonic": "Three flowing chambers and an upward beat — the human heart and mind."
+        },
+        {
+          "char": "急",
+          "pinyin": "jí",
+          "meaning": "urgent / anxious",
+          "radical": "心",
+          "radicalMeaning": "heart",
+          "mnemonic": "A hurried heart (心) beating fast under pressure (刍) — anxious (着急)."
+        },
+        {
+          "char": "满",
+          "pinyin": "mǎn",
+          "meaning": "full / satisfied",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Water (氵) filling a container right up to the brim — full and satisfied (满意)."
+        },
+        {
+          "char": "意",
+          "pinyin": "yì",
+          "meaning": "idea / wish / meaning",
+          "radical": "心",
+          "radicalMeaning": "heart",
+          "mnemonic": "Sound (音) rising from the heart (心) — an intention, wish, or meaning."
+        },
+        {
+          "char": "怕",
+          "pinyin": "pà",
+          "meaning": "fear / be afraid",
+          "radical": "忄",
+          "radicalMeaning": "heart",
+          "mnemonic": "A heart (忄) turning pale white (白) with fright — 'afraid'."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u13-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose how the speaker feels.",
+          "audioText": "我对这次的成绩很满意",
+          "audioPinyin": "Wǒ duì zhè cì de chéngjì hěn mǎnyì",
+          "options": [
+            { "id": "a", "hanzi": "我对这次的成绩很满意", "pinyin": "Wǒ duì zhè cì de chéngjì hěn mǎnyì", "label": "I am very satisfied with this grade" },
+            { "id": "b", "hanzi": "别担心，别着急", "pinyin": "Bié dānxīn, bié zháojí", "label": "Don't worry, don't rush" },
+            { "id": "c", "hanzi": "他生气了", "pinyin": "Tā shēngqì le", "label": "He got angry" },
+            { "id": "d", "hanzi": "我有点儿害怕", "pinyin": "Wǒ yǒudiǎnr hàipà", "label": "I am a little scared" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "对…很满意 = very satisfied with..."
+        },
+        {
+          "id": "u13-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 意 (wish/meaning).",
+          "audioText": "意",
+          "baseSyllable": "yi",
+          "options": [
+            { "id": "t1", "hanzi": "衣", "pinyin": "yī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "姨", "pinyin": "yí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "椅", "pinyin": "yǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "意", "pinyin": "yì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "意 (yì) drops in the 4th tone."
+        },
+        {
+          "id": "u13-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Don't worry, I am very happy.'",
+          "englishPrompt": "Don't worry; I am very happy.",
+          "tiles": [
+            { "id": "s1", "hanzi": "我", "pinyin": "wǒ" },
+            { "id": "s2", "hanzi": "别担心", "pinyin": "bié dānxīn" },
+            { "id": "s3", "hanzi": "开心", "pinyin": "kāixīn" },
+            { "id": "s4", "hanzi": "很", "pinyin": "hěn" },
+            { "id": "s5", "hanzi": "生气", "pinyin": "shēngqì" }
+          ],
+          "correctSequence": ["别担心", "我", "很", "开心"],
+          "fullHanzi": "别担心，我很开心。",
+          "fullPinyin": "Bié dānxīn, wǒ hěn kāixīn.",
+          "explanation": "别担心 (don't worry) + 我很开心 (I am very happy)."
+        },
+        {
+          "id": "u13-l1-d4",
+          "type": "matching",
+          "prompt": "Match each emotion word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "担心", "pinyin": "dānxīn", "english": "to worry" },
+            { "id": "p2", "hanzi": "着急", "pinyin": "zháojí", "english": "anxious / hurried" },
+            { "id": "p3", "hanzi": "生气", "pinyin": "shēngqì", "english": "get angry" },
+            { "id": "p4", "hanzi": "满意", "pinyin": "mǎnyì", "english": "satisfied" }
+          ],
+          "explanation": "Spot 心/忄 in 担心, 着急, and 满意!"
+        },
+        {
+          "id": "u13-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the right preposition for 'satisfied with'.",
+          "sentenceBefore": "老师",
+          "sentenceAfter": "我的回答很满意。",
+          "sentencePinyinBefore": "Lǎoshī ",
+          "sentencePinyinAfter": " wǒ de huídá hěn mǎnyì.",
+          "englishTranslation": "The teacher is very satisfied with my answer.",
+          "options": [
+            { "id": "f1", "hanzi": "对", "pinyin": "duì" },
+            { "id": "f2", "hanzi": "离", "pinyin": "lí" },
+            { "id": "f3", "hanzi": "比", "pinyin": "bǐ" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "对 + Noun + 满意 means 'satisfied with [Noun]'."
+        }
+      ]
+    },
+    {
+      "id": "u13-l2",
+      "unitId": "unit-13",
+      "order": 2,
+      "title": "Care, Etiquette & Reaching Agreement",
+      "description": "Use 关心, 照顾, 礼貌, 同意, 明白, and 帮助 in everyday relationships.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Caring & Reciprocity: 照顾好 & 互相帮助",
+        "summary": "Attach 好 (hǎo) as a result complement after verbs like 照顾 (take care of) to mean 'take good care of': 照顾好自己! Place 互相 (hùxiāng, mutually/each other) before verbs like 帮助 or 关心.",
+        "grammarPoints": [
+          {
+            "pattern": "互相 + Verb (互相帮助 / 互相学习)",
+            "pinyin": "hùxiāng bāngzhù",
+            "explanation": "互相 means 'mutually / one another' and goes directly before the verb.",
+            "example": {
+              "hanzi": "好朋友应该互相帮助、互相关心。",
+              "pinyin": "Hǎo péngyou yīnggāi hùxiāng bāngzhù, hùxiāng guānxīn.",
+              "english": "Good friends should help and care for each other."
+            }
+          },
+          {
+            "pattern": "有礼貌 (Polite) & 同意 / 明白",
+            "pinyin": "hěn yǒu lǐmào / wǒ tóngyì / wǒ míngbai le",
+            "explanation": "Use 有礼貌 ('have manners' = polite) as an adjective phrase; say 我明白了 ('I understand now') or 我同意 ('I agree').",
+            "example": {
+              "hanzi": "这个孩子说话很有礼貌。",
+              "pinyin": "Zhège háizi shuōhuà hěn yǒu lǐmào.",
+              "english": "This child speaks very politely."
+            }
+          }
+        ],
+        "culturalNote": "Chinese hospitality emphasizes caring for guests (照顾客人) and offering modest replies when praised (哪里哪里, 'not at all!')."
+      },
+      "vocabulary": [
+        {
+          "id": "v-guanxin",
+          "hanzi": "关心",
+          "pinyin": "guānxīn",
+          "english": "to care about / be concerned for",
+          "literalBreakdown": "关 (close/involve) + 心 (heart)",
+          "radicalHint": "心 (heart)",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "谢谢你这么关心我。",
+            "pinyin": "Xièxie nǐ zhème guānxīn wǒ.",
+            "english": "Thank you for caring so much about me."
+          }
+        },
+        {
+          "id": "v-zhaogu",
+          "hanzi": "照顾",
+          "pinyin": "zhàogu",
+          "english": "to look after / take care of",
+          "literalBreakdown": "照 (shine light on) + 顾 (look back at / attend to)",
+          "radicalHint": "灬 in 照; 页 in 顾",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "请照顾好自己！",
+            "pinyin": "Qǐng zhàogu hǎo zìjǐ!",
+            "english": "Please take good care of yourself!"
+          }
+        },
+        {
+          "id": "v-limao",
+          "hanzi": "礼貌",
+          "pinyin": "lǐmào",
+          "english": "politeness / manners",
+          "literalBreakdown": "礼 (courtesy/ritual) + 貌 (appearance/manner)",
+          "radicalHint": "礻(spirit/ritual) in 礼",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-tongyi",
+          "hanzi": "同意",
+          "pinyin": "tóngyì",
+          "english": "to agree",
+          "literalBreakdown": "同 (same) + 意 (opinion/mind)",
+          "radicalHint": "口 in 同; 心 in 意",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "大家都同意你的决定。",
+            "pinyin": "Dàjiā dōu tóngyì nǐ de juédìng.",
+            "english": "Everyone agrees with your decision."
+          }
+        },
+        {
+          "id": "v-mingbai",
+          "hanzi": "明白",
+          "pinyin": "míngbai",
+          "english": "to understand / clear",
+          "literalBreakdown": "明 (bright sun+moon) + 白 (white/plain)",
+          "radicalHint": "日 + 月 in 明",
+          "partOfSpeech": "verb / adjective",
+          "exampleSentence": {
+            "hanzi": "我听明白了！",
+            "pinyin": "Wǒ tīng míngbai le!",
+            "english": "I listened and understood!"
+          }
+        },
+        {
+          "id": "v-bangzhu",
+          "hanzi": "帮助",
+          "pinyin": "bāngzhù",
+          "english": "to help / assistance",
+          "literalBreakdown": "帮 (help) + 助 (assist with strength 力)",
+          "radicalHint": "巾 in 帮; 力 in 助",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-huxiang",
+          "hanzi": "互相",
+          "pinyin": "hùxiāng",
+          "english": "mutually / each other",
+          "literalBreakdown": "互 (interlocking) + 相 (mutual)",
+          "radicalHint": "目 in 相",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "关",
+          "pinyin": "guān",
+          "meaning": "close / concern / care",
+          "radical": "丷",
+          "radicalMeaning": "horns / top",
+          "mnemonic": "Two latches closing a door — also means 'related to / care about' (关心)."
+        },
+        {
+          "char": "照",
+          "pinyin": "zhào",
+          "meaning": "shine / look after / photo",
+          "radical": "灬",
+          "radicalMeaning": "fire",
+          "mnemonic": "Bright (昭) warm light (灬) watching over someone — caring (照顾)."
+        },
+        {
+          "char": "顾",
+          "pinyin": "gù",
+          "meaning": "attend to / look after",
+          "radical": "页",
+          "radicalMeaning": "head",
+          "mnemonic": "Turning your head (页) kindly back toward someone to look after them."
+        },
+        {
+          "char": "礼",
+          "pinyin": "lǐ",
+          "meaning": "courtesy / gift / etiquette",
+          "radical": "礻",
+          "radicalMeaning": "ritual / altar",
+          "mnemonic": "Ritual respect (礻) bent modestly (乚) — politeness and gifts (礼貌, 礼物)."
+        },
+        {
+          "char": "明",
+          "pinyin": "míng",
+          "meaning": "bright / clear / understand",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "Sun (日) and moon (月) shining together — crystal clear understanding (明白)."
+        },
+        {
+          "char": "帮",
+          "pinyin": "bāng",
+          "meaning": "help / assist",
+          "radical": "巾",
+          "radicalMeaning": "cloth",
+          "mnemonic": "Lending a helping cloth/hand to a neighbor — 'to help' (帮助)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u13-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the message.",
+          "audioText": "同事之间应该互相帮助",
+          "audioPinyin": "Tóngshì zhījiān yīnggāi hùxiāng bāngzhù",
+          "options": [
+            { "id": "a", "hanzi": "同事之间应该互相帮助", "pinyin": "Tóngshì zhījiān yīnggāi hùxiāng bāngzhù", "label": "Colleagues should help each other" },
+            { "id": "b", "hanzi": "谢谢你照顾我的小狗", "pinyin": "Xièxie nǐ zhàogu wǒ de xiǎogǒu", "label": "Thanks for taking care of my dog" },
+            { "id": "c", "hanzi": "我完全同意你的看法", "pinyin": "Wǒ wánquán tóngyì nǐ de kànfǎ", "label": "I completely agree with your view" },
+            { "id": "d", "hanzi": "他说话很有礼貌", "pinyin": "Tā shuōhuà hěn yǒu lǐmào", "label": "He speaks very politely" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "互相帮助 (hùxiāng bāngzhù) means 'help one another'."
+        },
+        {
+          "id": "u13-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 照顾 (take care of).",
+          "audioText": "照",
+          "baseSyllable": "zhao",
+          "options": [
+            { "id": "t1", "hanzi": "招", "pinyin": "zhāo", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "着", "pinyin": "zháo", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "找", "pinyin": "zhǎo", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "照", "pinyin": "zhào", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "照 (zhào) uses a sharp falling 4th tone."
+        },
+        {
+          "id": "u13-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Please take good care of yourself.'",
+          "englishPrompt": "Please take good care of yourself.",
+          "tiles": [
+            { "id": "s1", "hanzi": "好", "pinyin": "hǎo" },
+            { "id": "s2", "hanzi": "自己", "pinyin": "zìjǐ" },
+            { "id": "s3", "hanzi": "请", "pinyin": "qǐng" },
+            { "id": "s4", "hanzi": "照顾", "pinyin": "zhàogu" },
+            { "id": "s5", "hanzi": "同意", "pinyin": "tóngyì" }
+          ],
+          "correctSequence": ["请", "照顾", "好", "自己"],
+          "fullHanzi": "请照顾好自己。",
+          "fullPinyin": "Qǐng zhàogu hǎo zìjǐ.",
+          "explanation": "照顾好 (take good care of) + 自己 (yourself)."
+        },
+        {
+          "id": "u13-l2-d4",
+          "type": "matching",
+          "prompt": "Match each relationship & etiquette word.",
+          "pairs": [
+            { "id": "p1", "hanzi": "关心", "pinyin": "guānxīn", "english": "to care about" },
+            { "id": "p2", "hanzi": "礼貌", "pinyin": "lǐmào", "english": "politeness" },
+            { "id": "p3", "hanzi": "同意", "pinyin": "tóngyì", "english": "to agree" },
+            { "id": "p4", "hanzi": "明白", "pinyin": "míngbai", "english": "to understand" }
+          ],
+          "explanation": "同意 literally means 'same mind/opinion'!"
+        },
+        {
+          "id": "u13-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Say that someone is polite using 有.",
+          "sentenceBefore": "那个学生非常",
+          "sentenceAfter": "礼貌。",
+          "sentencePinyinBefore": "Nàge xuésheng fēicháng ",
+          "sentencePinyinAfter": " lǐmào.",
+          "englishTranslation": "That student is very polite.",
+          "options": [
+            { "id": "f1", "hanzi": "有", "pinyin": "yǒu" },
+            { "id": "f2", "hanzi": "在", "pinyin": "zài" },
+            { "id": "f3", "hanzi": "是", "pinyin": "shì" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "In Chinese, 'polite' is 有礼貌 (literally 'have manners')."
+        }
+      ]
+    }
+  ]
+}

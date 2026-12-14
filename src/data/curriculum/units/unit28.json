@@ -1,0 +1,468 @@
+{
+  "id": "unit-28",
+  "unitNumber": 28,
+  "hskLevel": 6,
+  "title": "Academic Discourse, Research & Media Literacy",
+  "subtitle": "Evaluate evidence, hypotheses, objectivity, bias, public opinion, rigor, and logic",
+  "icon": "📰",
+  "accentColor": "sky",
+  "lessons": [
+    {
+      "id": "u28-l1",
+      "unitId": "unit-28",
+      "order": 1,
+      "title": "Hypotheses, Evidence, Objectivity & Bias",
+      "description": "Talk about argumentation (论证), hypotheses (假设), objectivity (客观), bias (偏见), and authority (权威).",
+      "xpReward": 65,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Academic Critical Thinking: 提出假设, 保持客观 & 消除偏见",
+        "summary": "Academic Chinese sharply contrasts 客观 (kèguān, objective — stepping back like a guest observer 客) with 主观 (zhǔguān, subjective) and 偏见 (piānjiàn, biased/one-sided view). Frame research steps with 提出假设 ('propose a hypothesis') and 充分论证 ('argue/prove thoroughly')!",
+        "grammarPoints": [
+          {
+            "pattern": "提出假设  |  进行论证  |  验证结论",
+            "pinyin": "tíchū jiǎshè / jìnxíng lùnzhèng / yànzhèng jiélùn",
+            "explanation": "假设 works both as a scientific noun ('hypothesis': 提出假设) and a conjunction ('supposing that': 假设明天不下雨).",
+            "example": {
+              "hanzi": "论文必须用可靠的证据来论证自己的假设。",
+              "pinyin": "Lùnwén bìxū yòng kěkào de zhèngjù lái lùnzhèng zìjǐ de jiǎshè.",
+              "english": "An academic paper must use reliable evidence to substantiate its hypothesis."
+            }
+          },
+          {
+            "pattern": "客观对待  |  避免主观偏见  |  盲目相信权威",
+            "pinyin": "kèguān duìdài / bìmiǎn piānjiàn / mángmù xiāngxìn quánwēi",
+            "explanation": "Use 偏见 with 对 (`对某事有偏见` = hold bias toward something) or 消除偏见 ('eliminate bias').",
+            "example": {
+              "hanzi": "我们既要尊重权威，又要保持客观，不带任何偏见。",
+              "pinyin": "Wǒmen jì yào zūnzhòng quánwēi, yòu yào bǎochí kèguān, bú dài rènhé piānjiàn.",
+              "english": "We should respect authority while staying objective and free of any bias."
+            }
+          }
+        ],
+        "culturalNote": "Notice 观 (watch/view) anchors pairs of thinking styles: 客观 (objective), 主观 (subjective), 乐观 (optimistic), and 悲观 (pessimistic)!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-lunzheng",
+          "hanzi": "论证",
+          "pinyin": "lùnzhèng",
+          "english": "to demonstrate / argue / proof",
+          "literalBreakdown": "论 (reason/argue) + 证 (prove with evidence)",
+          "radicalHint": "讠(speech) in both 论 and 证",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-jiashe",
+          "hanzi": "假设",
+          "pinyin": "jiǎshè",
+          "english": "hypothesis / suppose / assume",
+          "literalBreakdown": "假 (suppose/borrowed) + 设 (set up with speech 讠)",
+          "radicalHint": "亻in 假; 讠in 设",
+          "partOfSpeech": "noun / verb / conjunction"
+        },
+        {
+          "id": "v-keguan",
+          "hanzi": "客观",
+          "pinyin": "kèguān",
+          "english": "objective / impartial",
+          "literalBreakdown": "客 (guest / outside observer) + 观 (view/observe)",
+          "radicalHint": "宀 in 客; 见 in 观",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-pianjian",
+          "hanzi": "偏见",
+          "pinyin": "piānjiàn",
+          "english": "prejudice / bias",
+          "literalBreakdown": "偏 (leaning to one side) + 见 (view/opinion)",
+          "radicalHint": "亻in 偏; 见 (see)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-quanwei",
+          "hanzi": "权威",
+          "pinyin": "quánwēi",
+          "english": "authority / authoritative",
+          "literalBreakdown": "权 (power/authority) + 威 (might/prestige)",
+          "radicalHint": "木 in 权; 女 in 威",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "id": "v-yanzheng",
+          "hanzi": "验证",
+          "pinyin": "yànzhèng",
+          "english": "to verify / validate",
+          "literalBreakdown": "验 (test/inspect) + 证 (prove)",
+          "radicalHint": "马 in 验; 讠in 证",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-shizheng",
+          "hanzi": "实证",
+          "pinyin": "shízhèng",
+          "english": "empirical / empirical evidence",
+          "literalBreakdown": "实 (actual/real) + 证 (evidence)",
+          "radicalHint": "宀 in 实; 讠in 证",
+          "partOfSpeech": "noun / adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "假",
+          "pinyin": "jiǎ",
+          "meaning": "suppose / fake / holiday (jià)",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) borrowing a temporary premise — a hypothesis or supposition (假设)."
+        },
+        {
+          "char": "设",
+          "pinyin": "shè",
+          "meaning": "set up / design / suppose",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Proposing (讠) and putting plans in place (殳) — design or hypothesis (设计, 假设)."
+        },
+        {
+          "char": "客",
+          "pinyin": "kè",
+          "meaning": "guest / outside / objective",
+          "radical": "宀",
+          "radicalMeaning": "roof",
+          "mnemonic": "A visitor arriving under a roof (宀 + 各) — viewing things neutrally from outside (客观)."
+        },
+        {
+          "char": "观",
+          "pinyin": "guān",
+          "meaning": "observe / view / outlook",
+          "radical": "见",
+          "radicalMeaning": "see",
+          "mnemonic": "Looking closely (又 + 见) — forming an objective view (客观, 观点)."
+        },
+        {
+          "char": "偏",
+          "pinyin": "piān",
+          "meaning": "lean to one side / biased",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) leaning off-center (扁) — one-sided bias (偏见)."
+        },
+        {
+          "char": "威",
+          "pinyin": "wēi",
+          "meaning": "might / prestige / authority",
+          "radical": "女",
+          "radicalMeaning": "woman",
+          "mnemonic": "Commanding respect and dignity — authoritative weight (权威)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u28-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the rule of sound academic research.",
+          "audioText": "学术研究必须保持客观，用实证数据来论证假设",
+          "audioPinyin": "Xuéshù yánjiū bìxū bǎochí kèguān, yòng shízhèng shùjù lái lùnzhèng jiǎshè",
+          "options": [
+            { "id": "a", "hanzi": "学术研究必须保持客观，用实证数据来论证假设", "pinyin": "Xuéshù yánjiū bìxū bǎochí kèguān, yòng shízhèng shùjù lái lùnzhèng jiǎshè", "label": "Academic research must stay objective and use empirical data to support hypotheses" },
+            { "id": "b", "hanzi": "我们要努力消除偏见", "pinyin": "Wǒmen yào nǔlì xiāochú piānjiàn", "label": "We must strive to eliminate bias" },
+            { "id": "c", "hanzi": "这位教授是该领域的权威", "pinyin": "Zhè wèi jiàoshòu shì gāi lǐngyù de quánwēi", "label": "This professor is an authority in the field" },
+            { "id": "d", "hanzi": "实验结果验证了之前的想法", "pinyin": "Shíyàn jiéguǒ yànzhèng le zhīqián de xiǎngfǎ", "label": "Experimental results verified the earlier idea" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "保持客观 = remain objective; 论证假设 = substantiate a hypothesis."
+        },
+        {
+          "id": "u28-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 客观 (objective).",
+          "audioText": "客",
+          "baseSyllable": "ke",
+          "options": [
+            { "id": "t1", "hanzi": "科", "pinyin": "kē", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "壳", "pinyin": "ké", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "渴", "pinyin": "kě", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "客", "pinyin": "kè", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "客 (kè) drops crisply in the 4th tone."
+        },
+        {
+          "id": "u28-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'We should objectively evaluate this hypothesis.'",
+          "englishPrompt": "We should objectively analyze this hypothesis.",
+          "tiles": [
+            { "id": "s1", "hanzi": "分析", "pinyin": "fēnxī" },
+            { "id": "s2", "hanzi": "客观地", "pinyin": "kèguān de" },
+            { "id": "s3", "hanzi": "我们应该", "pinyin": "wǒmen yīnggāi" },
+            { "id": "s4", "hanzi": "这个假设", "pinyin": "zhège jiǎshè" },
+            { "id": "s5", "hanzi": "偏见", "pinyin": "piānjiàn" }
+          ],
+          "correctSequence": ["我们应该", "客观地", "分析", "这个假设"],
+          "fullHanzi": "我们应该客观地分析这个假设。",
+          "fullPinyin": "Wǒmen yīnggāi kèguān de fēnxī zhège jiǎshè.",
+          "explanation": "客观地 (objectively) modifies 分析 (analyze) + 这个假设."
+        },
+        {
+          "id": "u28-l1-d4",
+          "type": "matching",
+          "prompt": "Match each research & critical-thinking term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "论证", "pinyin": "lùnzhèng", "english": "argue / demonstrate" },
+            { "id": "p2", "hanzi": "假设", "pinyin": "jiǎshè", "english": "hypothesis / suppose" },
+            { "id": "p3", "hanzi": "客观", "pinyin": "kèguān", "english": "objective" },
+            { "id": "p4", "hanzi": "偏见", "pinyin": "piānjiàn", "english": "bias / prejudice" }
+          ],
+          "explanation": "偏见 literally means 'one-sided view'!"
+        },
+        {
+          "id": "u28-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Do not view others with bias.'",
+          "sentenceBefore": "我们不应该带着",
+          "sentenceAfter": "去看待别人。",
+          "sentencePinyinBefore": "Wǒmen bù yīnggāi dài zhe ",
+          "sentencePinyinAfter": " qù kàndài biérén.",
+          "englishTranslation": "We shouldn't look at others carrying bias.",
+          "options": [
+            { "id": "f1", "hanzi": "偏见", "pinyin": "piānjiàn" },
+            { "id": "f2", "hanzi": "权威", "pinyin": "quánwēi" },
+            { "id": "f3", "hanzi": "遗产", "pinyin": "yíchǎn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "带着偏见 = carrying prejudice/bias."
+        }
+      ]
+    },
+    {
+      "id": "u28-l2",
+      "unitId": "unit-28",
+      "order": 2,
+      "title": "Public Opinion, Analysis, Rigor & Logic",
+      "description": "Discuss public opinion (舆论), deep dissection (剖析), rigor (严谨), logic (逻辑), and media focus (焦点).",
+      "xpReward": 65,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Media Literacy: 舆论焦点, 深入剖析 & 逻辑严谨",
+        "summary": "Critique articles and news reports with 成为舆论焦点 ('become the spotlight of public opinion'), 深入剖析 ('dissect deeply'), 逻辑严谨 ('logically rigorous'), and 理性质疑 ('question rationally')!",
+        "grammarPoints": [
+          {
+            "pattern": "成为舆论焦点  |  深入剖析原因",
+            "pinyin": "chéngwéi yúlùn jiāodiǎn / shēnrù pōuxī yuányīn",
+            "explanation": "剖析 (pōuxī, literally 'split open and dissect') is stronger and more academic than 分析 ('analyze')—use it for deep root-cause examination!",
+            "example": {
+              "hanzi": "这起事件迅速成为社会舆论的焦点，媒体对此进行了深入剖析。",
+              "pinyin": "Zhè qǐ shìjiàn xùnsù chéngwéi shèhuì yúlùn de jiāodiǎn, méitǐ duì cǐ jìnxíng le shēnrù pōuxī.",
+              "english": "This incident quickly became the focus of public opinion, and media analyzed it in depth."
+            }
+          },
+          {
+            "pattern": "逻辑严谨 (Logically Rigorous) & 提出质疑 (Raise Skepticism)",
+            "pinyin": "luójí yánjǐn / duì…tíchū zhìyí",
+            "explanation": "Notice 逻辑 is a phonetic loanword from 'logic'. Pair it with 严谨 (strict/rigorous) or 清晰 (clear)!",
+            "example": {
+              "hanzi": "尽管文章逻辑严谨，仍有学者对其数据提出质疑。",
+              "pinyin": "Jǐnguǎn wénzhāng luójí yánjǐn, réng yǒu xuézhě duì qí shùjù tíchū zhìyí.",
+              "english": "Although the article's logic is rigorous, some scholars still questioned its data."
+            }
+          }
+        ],
+        "culturalNote": "Notice 严谨 combines 严 (strict) and 谨 (cautious/careful with speech 讠)—capturing both scholarly rigor and personal integrity!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-yulun",
+          "hanzi": "舆论",
+          "pinyin": "yúlùn",
+          "english": "public opinion",
+          "literalBreakdown": "舆 (carriage/public crowd) + 论 (discourse/discussion)",
+          "radicalHint": "车 in 舆; 讠in 论",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-pouxi",
+          "hanzi": "剖析",
+          "pinyin": "pōuxī",
+          "english": "to dissect / analyze thoroughly",
+          "literalBreakdown": "剖 (cut open with knife 刂) + 析 (split wood 木 with axe 斤)",
+          "radicalHint": "刂in 剖; 木 + 斤 in 析",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-yanjin",
+          "hanzi": "严谨",
+          "pinyin": "yánjǐn",
+          "english": "rigorous / strict / meticulous",
+          "literalBreakdown": "严 (strict/stern) + 谨 (careful with words 讠)",
+          "radicalHint": "讠(speech) in 谨",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-luoji",
+          "hanzi": "逻辑",
+          "pinyin": "luójí",
+          "english": "logic / logical",
+          "literalBreakdown": "Phonetic loanword from 'logic' (逻 + 辑)",
+          "radicalHint": "辶 in 逻; 车 in 辑",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jiaodian",
+          "hanzi": "焦点",
+          "pinyin": "jiāodiǎn",
+          "english": "focal point / spotlight",
+          "literalBreakdown": "焦 (burn/focus point over fire 灬) + 点 (dot/point)",
+          "radicalHint": "灬 (fire) in both 焦 and 点",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-zhiyi",
+          "hanzi": "质疑",
+          "pinyin": "zhìyí",
+          "english": "to question / challenge / doubt",
+          "literalBreakdown": "质 (question/examine) + 疑 (doubt)",
+          "radicalHint": "贝 in 质",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-meiti",
+          "hanzi": "媒体",
+          "pinyin": "méitǐ",
+          "english": "media / news media",
+          "literalBreakdown": "媒 (intermediary/medium) + 体 (body/channel)",
+          "radicalHint": "女 in 媒; 亻in 体",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "舆",
+          "pinyin": "yú",
+          "meaning": "public / carriage / opinion",
+          "radical": "车",
+          "radicalMeaning": "carriage / vehicle",
+          "mnemonic": "Many hands lifting a public carriage (车) — the voice of the public (舆论)."
+        },
+        {
+          "char": "剖",
+          "pinyin": "pōu",
+          "meaning": "cut open / dissect / analyze",
+          "radical": "刂",
+          "radicalMeaning": "knife",
+          "mnemonic": "Cutting cleanly with a sharp knife (刂) to inspect inside — deep analysis (剖析)."
+        },
+        {
+          "char": "析",
+          "pinyin": "xī",
+          "meaning": "split / analyze / dissect",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "mnemonic": "Splitting timber (木) cleanly with an axe (斤) — breaking a problem apart (分析, 剖析)."
+        },
+        {
+          "char": "严",
+          "pinyin": "yán",
+          "meaning": "strict / rigorous / severe",
+          "radical": "一",
+          "radicalMeaning": "one",
+          "mnemonic": "Unbending vertical standards — strictness and academic rigor (严谨, 严格)."
+        },
+        {
+          "char": "谨",
+          "pinyin": "jǐn",
+          "meaning": "cautious / meticulous",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Choosing spoken words (讠) with great care — rigorous and cautious (严谨)."
+        },
+        {
+          "char": "焦",
+          "pinyin": "jiāo",
+          "meaning": "focus / scorched / anxious",
+          "radical": "灬",
+          "radicalMeaning": "fire",
+          "mnemonic": "Concentrated heat of four fire dots (灬) under a bird (隹) — focal point (焦点)!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "u28-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what stood out about the report.",
+          "audioText": "这份报告逻辑严谨，对舆论焦点进行了深入剖析",
+          "audioPinyin": "Zhè fèn bàogào luójí yánjǐn, duì yúlùn jiāodiǎn jìnxíng le shēnrù pōuxī",
+          "options": [
+            { "id": "a", "hanzi": "这份报告逻辑严谨，对舆论焦点进行了深入剖析", "pinyin": "Zhè fèn bàogào luójí yánjǐn, duì yúlùn jiāodiǎn jìnxíng le shēnrù pōuxī", "label": "This report has rigorous logic and deeply analyzed the public spotlight" },
+            { "id": "b", "hanzi": "不要盲目相信某些媒体的话", "pinyin": "Bú yào mángmù xiāngxìn mǒuxiē méitǐ de huà", "label": "Don't blindly trust everything some media say" },
+            { "id": "c", "hanzi": "专家对这个结论提出质疑", "pinyin": "Zhuānjiā duì zhège jiélùn tíchū zhìyí", "label": "Experts raised doubts about this conclusion" },
+            { "id": "d", "hanzi": "那个问题成了讨论焦点", "pinyin": "Nàge wèntí chéng le tǎolùn jiāodiǎn", "label": "That issue became the focus of discussion" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "逻辑严谨 = logically rigorous; 对舆论焦点进行深入剖析 = deeply dissected the public spotlight."
+        },
+        {
+          "id": "u28-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the second character of 剖析 (dissect/analyze).",
+          "audioText": "析",
+          "baseSyllable": "xi",
+          "options": [
+            { "id": "t1", "hanzi": "析", "pinyin": "xī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "习", "pinyin": "xí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "洗", "pinyin": "xǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "细", "pinyin": "xì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "析 (xī) uses a high steady 1st tone."
+        },
+        {
+          "id": "u28-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'This issue became the focus of public opinion.'",
+          "englishPrompt": "This issue became the spotlight of public opinion.",
+          "tiles": [
+            { "id": "s1", "hanzi": "成为了", "pinyin": "chéngwéi le" },
+            { "id": "s2", "hanzi": "这个问题", "pinyin": "zhège wèntí" },
+            { "id": "s3", "hanzi": "舆论的焦点", "pinyin": "yúlùn de jiāodiǎn" },
+            { "id": "s4", "hanzi": "严谨", "pinyin": "yánjǐn" }
+          ],
+          "correctSequence": ["这个问题", "成为了", "舆论的焦点"],
+          "fullHanzi": "这个问题成为了舆论的焦点。",
+          "fullPinyin": "Zhège wèntí chéngwéi le yúlùn de jiāodiǎn.",
+          "explanation": "Subject (这个问题) + 成为了 + 舆论的焦点."
+        },
+        {
+          "id": "u28-l2-d4",
+          "type": "matching",
+          "prompt": "Match each media literacy term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "舆论", "pinyin": "yúlùn", "english": "public opinion" },
+            { "id": "p2", "hanzi": "剖析", "pinyin": "pōuxī", "english": "dissect / analyze deeply" },
+            { "id": "p3", "hanzi": "严谨", "pinyin": "yánjǐn", "english": "rigorous / meticulous" },
+            { "id": "p4", "hanzi": "逻辑", "pinyin": "luójí", "english": "logic" }
+          ],
+          "explanation": "逻辑严谨 is the highest praise for a formal argument!"
+        },
+        {
+          "id": "u28-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Facing news online, we should learn to question critically.'",
+          "sentenceBefore": "面对网络信息，我们要学会理性",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Miànduì wǎngluò xìnxī, wǒmen yào xuéhuì lǐxìng ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "Facing online information, we should learn to question rationally.",
+          "options": [
+            { "id": "f1", "hanzi": "质疑", "pinyin": "zhìyí" },
+            { "id": "f2", "hanzi": "焦点", "pinyin": "jiāodiǎn" },
+            { "id": "f3", "hanzi": "媒体", "pinyin": "méitǐ" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "理性质疑 (lǐxìng zhìyí) = question critically / rationally."
+        }
+      ]
+    }
+  ]
+}

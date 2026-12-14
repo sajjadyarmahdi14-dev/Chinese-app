@@ -1,0 +1,479 @@
+{
+  "id": "unit-29",
+  "unitNumber": 29,
+  "hskLevel": 6,
+  "title": "Nuanced Expression, Rhetoric & Formal Writing",
+  "subtitle": "Refine wording, metaphor, tactful tone, elaborating, summarizing, and advocating",
+  "icon": "✒️",
+  "accentColor": "rose",
+  "lessons": [
+    {
+      "id": "u29-l1",
+      "unitId": "unit-29",
+      "order": 1,
+      "title": "Wording, Metaphor, Tone & Tact",
+      "description": "Use 措辞, 隐喻, 语气, 委婉, 修辞, and 含蓄 to craft polished expression.",
+      "xpReward": 65,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Artful Expression: 措辞委婉, 语气诚恳 & 运用隐喻",
+        "summary": "At HSK 6, how you say something matters as much as what you say! Describe careful phrasing as 措辞谨慎 ('cautious wording') or 措辞委婉 ('tactful/euphemistic wording'), watch your 语气 ('tone of voice'), and elevate imagery with 运用隐喻 ('employ metaphor')!",
+        "grammarPoints": [
+          {
+            "pattern": "措辞委婉  |  语气诚恳  |  把握分寸",
+            "pinyin": "cuòcí wěiwǎn / yǔqì chéngkěn / bǎwò fēncùn",
+            "explanation": "委婉 (tactful/indirect) is prized in Chinese diplomacy and polite refusals (`委婉地拒绝`). 含蓄 means subtle/understated rather than blunt.",
+            "example": {
+              "hanzi": "他在信中措辞委婉，语气十分诚恳。",
+              "pinyin": "Tā zài xìn zhōng cuòcí wěiwǎn, yǔqì shífēn chéngkěn.",
+              "english": "In his letter, his wording was tactful and his tone very sincere."
+            }
+          },
+          {
+            "pattern": "运用隐喻 / 修辞手法 (Employ Metaphor & Rhetoric)",
+            "pinyin": "yùnyòng yǐnyù / xiūcí shǒufǎ",
+            "explanation": "运用 ('apply/wield skillfully') pairs with abstract methods like 隐喻 (metaphor) or 修辞 (rhetoric) to praise literary craft.",
+            "example": {
+              "hanzi": "作者巧妙地运用隐喻，让文章更加含蓄深刻。",
+              "pinyin": "Zuòzhě qiǎomiào de yùnyòng yǐnyù, ràng wénzhāng gèngjiā hánxù shēnkè.",
+              "english": "The author skillfully employed metaphor, making the essay subtler and deeper."
+            }
+          }
+        ],
+        "culturalNote": "Chinese prose favors 含蓄 (hánxù, 'implicit depth')—conveying deep emotion through gentle imagery instead of spelling everything out bluntly."
+      },
+      "vocabulary": [
+        {
+          "id": "v-cuoci",
+          "hanzi": "措辞",
+          "pinyin": "cuòcí",
+          "english": "wording / phrasing / diction",
+          "literalBreakdown": "措 (arrange by hand 扌) + 辞 (words/diction)",
+          "radicalHint": "扌in 措; 辛 in 辞",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-yinyu",
+          "hanzi": "隐喻",
+          "pinyin": "yǐnyù",
+          "english": "metaphor",
+          "literalBreakdown": "隐 (hidden/implicit) + 喻 (analogy/parable with mouth 口)",
+          "radicalHint": "阝in 隐; 口 in 喻",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-yuqi",
+          "hanzi": "语气",
+          "pinyin": "yǔqì",
+          "english": "tone of voice / mood",
+          "literalBreakdown": "语 (speech/words) + 气 (breath/spirit)",
+          "radicalHint": "讠in 语; 气 (air)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-weiwan",
+          "hanzi": "委婉",
+          "pinyin": "wěiwǎn",
+          "english": "tactful / euphemistic / diplomatic",
+          "literalBreakdown": "委 (gentle/curving) + 婉 (graceful/yielding with 女)",
+          "radicalHint": "女 (woman/gentle) in both 委 and 婉",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-xiuci",
+          "hanzi": "修辞",
+          "pinyin": "xiūcí",
+          "english": "rhetoric / figures of speech",
+          "literalBreakdown": "修 (refine/polish) + 辞 (words/phrases)",
+          "radicalHint": "亻in 修; 辛 in 辞",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-hanxu",
+          "hanzi": "含蓄",
+          "pinyin": "hánxù",
+          "english": "subtle / reserved / implicit",
+          "literalBreakdown": "含 (hold inside mouth 口) + 蓄 (store up)",
+          "radicalHint": "口 in 含; 艹 in 蓄",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-fencun",
+          "hanzi": "分寸",
+          "pinyin": "fēncùn",
+          "english": "sense of propriety / measured tact",
+          "literalBreakdown": "分 (tenth of an inch) + 寸 (inch) — knowing exact measure",
+          "radicalHint": "刀 in 分; 寸 (inch)",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "说话要注意分寸。",
+            "pinyin": "Shuōhuà yào zhùyì fēncùn.",
+            "english": "Pay attention to tact and proportion when speaking."
+          }
+        }
+      ],
+      "characters": [
+        {
+          "char": "措",
+          "pinyin": "cuò",
+          "meaning": "arrange / handle / wording",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Arranging words or steps carefully by hand (扌+ 昔) — phrasing (措辞) and measures (措施)."
+        },
+        {
+          "char": "辞",
+          "pinyin": "cí",
+          "meaning": "diction / words / resign",
+          "radical": "辛",
+          "radicalMeaning": "sharp / bitter",
+          "mnemonic": "Polishing sharp words cleanly with tongue (舌) — refined diction (措辞, 修辞)."
+        },
+        {
+          "char": "隐",
+          "pinyin": "yǐn",
+          "meaning": "hidden / implicit / latent",
+          "radical": "阝",
+          "radicalMeaning": "mound / wall",
+          "mnemonic": "Tucked quietly behind a hill (阝) near the heart (心) — hidden metaphor (隐喻)."
+        },
+        {
+          "char": "喻",
+          "pinyin": "yù",
+          "meaning": "metaphor / analogy / understand",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Spoken (口) vivid comparison making an idea clear — metaphor (隐喻, 比喻)."
+        },
+        {
+          "char": "语",
+          "pinyin": "yǔ",
+          "meaning": "language / speech / tone",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "My (吾) spoken words (讠) — language and tone of voice (语言, 语气)."
+        },
+        {
+          "char": "婉",
+          "pinyin": "wǎn",
+          "meaning": "tactful / graceful / gentle",
+          "radical": "女",
+          "radicalMeaning": "woman",
+          "mnemonic": "Graceful, curving gentleness (女 + 宛) — diplomatic tact (委婉)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u29-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose how the speaker delivered the refusal.",
+          "audioText": "她用委婉的语气拒绝了对方的请求，措辞很有分寸",
+          "audioPinyin": "Tā yòng wěiwǎn de yǔqì jùjué le duìfāng de qǐngqiú, cuòcí hěn yǒu fēncùn",
+          "options": [
+            { "id": "a", "hanzi": "她用委婉的语气拒绝了对方的请求，措辞很有分寸", "pinyin": "Tā yòng wěiwǎn de yǔqì jùjué le duìfāng de qǐngqiú, cuòcí hěn yǒu fēncùn", "label": "She declined tactfully with measured, appropriate wording" },
+            { "id": "b", "hanzi": "这首诗运用了丰富的隐喻", "pinyin": "Zhè shǒu shī yùnyòng le fēngfù de yǐnyù", "label": "This poem uses rich metaphors" },
+            { "id": "c", "hanzi": "中国文学喜欢含蓄的表达", "pinyin": "Zhōngguó wénxué xǐhuan hánxù de biǎodá", "label": "Chinese literature likes subtle expression" },
+            { "id": "d", "hanzi": "正式写作要注意修辞", "pinyin": "Zhèngshì xiězuò yào zhùyì xiūcí", "label": "Formal writing requires attention to rhetoric" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "委婉的语气 = tactful tone; 措辞很有分寸 = measured wording."
+        },
+        {
+          "id": "u29-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 语气 (tone of voice).",
+          "audioText": "语",
+          "baseSyllable": "yu",
+          "options": [
+            { "id": "t1", "hanzi": "迂", "pinyin": "yū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "鱼", "pinyin": "yú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "语", "pinyin": "yǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "玉", "pinyin": "yù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "语 (yǔ) dips in the 3rd tone."
+        },
+        {
+          "id": "u29-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Formal writing requires careful wording.'",
+          "englishPrompt": "Formal writing needs careful wording.",
+          "tiles": [
+            { "id": "s1", "hanzi": "措辞", "pinyin": "cuòcí" },
+            { "id": "s2", "hanzi": "需要", "pinyin": "xūyào" },
+            { "id": "s3", "hanzi": "正式写作", "pinyin": "zhèngshì xiězuò" },
+            { "id": "s4", "hanzi": "谨慎", "pinyin": "jǐnshèn" },
+            { "id": "s5", "hanzi": "隐喻", "pinyin": "yǐnyù" }
+          ],
+          "correctSequence": ["正式写作", "需要", "措辞", "谨慎"],
+          "fullHanzi": "正式写作需要措辞谨慎。",
+          "fullPinyin": "Zhèngshì xiězuò xūyào cuòcí jǐnshèn.",
+          "explanation": "正式写作 + 需要 + 措辞谨慎 (careful wording)."
+        },
+        {
+          "id": "u29-l1-d4",
+          "type": "matching",
+          "prompt": "Match each rhetoric & expression term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "措辞", "pinyin": "cuòcí", "english": "wording / phrasing" },
+            { "id": "p2", "hanzi": "隐喻", "pinyin": "yǐnyù", "english": "metaphor" },
+            { "id": "p3", "hanzi": "语气", "pinyin": "yǔqì", "english": "tone of voice" },
+            { "id": "p4", "hanzi": "委婉", "pinyin": "wěiwǎn", "english": "tactful / diplomatic" }
+          ],
+          "explanation": "隐 (hidden) + 喻 (analogy) = metaphor!"
+        },
+        {
+          "id": "u29-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'When refusing an invitation, keep a tactful tone.'",
+          "sentenceBefore": "拒绝别人时，说话最好",
+          "sentenceAfter": "一点儿。",
+          "sentencePinyinBefore": "Jùjué biérén shí, shuōhuà zuìhǎo ",
+          "sentencePinyinAfter": " yìdiǎnr.",
+          "englishTranslation": "When refusing someone, it's best to speak a little more tactfully.",
+          "options": [
+            { "id": "f1", "hanzi": "委婉", "pinyin": "wěiwǎn" },
+            { "id": "f2", "hanzi": "客观", "pinyin": "kèguān" },
+            { "id": "f3", "hanzi": "偏见", "pinyin": "piānjiàn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "委婉一点儿 = a bit more tactful / gentle."
+        }
+      ]
+    },
+    {
+      "id": "u29-l2",
+      "unitId": "unit-29",
+      "order": 2,
+      "title": "Elaborating, Summarizing & Advocating",
+      "description": "Use 阐述, 概括, 强调, 呼吁, 倡导, and 阐明 in formal presentations and writing.",
+      "xpReward": 65,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Formal Speech Verbs: 阐述, 概括, 强调, 呼吁 & 倡导",
+        "summary": "Structure persuasive speeches like a pro: open by stating your purpose (阐明观点, 'clarify your thesis'), expand arguments (详细阐述, 'elaborate in detail'), highlight priorities (一再强调, 'repeatedly emphasize'), condense points (简要概括, 'summarize concisely'), and close with action (呼吁 / 倡导, 'call upon / advocate')!",
+        "grammarPoints": [
+          {
+            "pattern": "阐述 (Elaborate) vs. 阐明 (Clarify) vs. 概括 (Summarize)",
+            "pinyin": "xiángxì chǎnshù / chǎnmíng lìchǎng / jiǎnyào gàikuò",
+            "explanation": "Notice both 阐述 and 阐明 share 阐 (explain/expound): 阐述 stresses systematic unfolding, while 阐明 stresses making a stance crystal-clear! 概括 compresses key takeaways (`概括起来说`).",
+            "example": {
+              "hanzi": "她在演讲中先阐明了立场，接着详细阐述了自己的观点。",
+              "pinyin": "Tā zài yǎnjiǎng zhōng xiān chǎnmíng le lìchǎng, jiēzhe xiángxì chǎnshù le zìjǐ de guāndiǎn.",
+              "english": "In her speech she first clarified her stance, then elaborated her views in detail."
+            }
+          },
+          {
+            "pattern": "呼吁 + Someone + Verb  |  倡导 + Concept",
+            "pinyin": "hūyù dàjiā jiéyuē zīyuán / chàngdǎo lǜsè shēnghuó",
+            "explanation": "呼吁 (appeal/call upon) often takes a person/group + action; 倡导 (advocate/champion) usually takes a noun/lifestyle directly (`倡导低碳生活`).",
+            "example": {
+              "hanzi": "专家们呼吁社会各界共同倡导绿色生活方式。",
+              "pinyin": "Zhuānjiāmen hūyù shèhuì gèjiè gòngtóng chàngdǎo lǜsè shēnghuó fāngshì.",
+              "english": "Experts called on all sectors of society to jointly advocate green lifestyles."
+            }
+          }
+        ],
+        "culturalNote": "Notice 呼 (exhale/call out with mouth 口) + 吁 (sigh/appeal with mouth 口) = 呼吁—literally calling out urgently to rally action!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-chanshu",
+          "hanzi": "阐述",
+          "pinyin": "chǎnshù",
+          "english": "to elaborate / expound / set forth",
+          "literalBreakdown": "阐 (open wide door 门 to clarify) + 述 (narrate/explain)",
+          "radicalHint": "门 in 阐; 辶 in 述",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-gaikuo",
+          "hanzi": "概括",
+          "pinyin": "gàikuò",
+          "english": "to summarize / generalize / concise summary",
+          "literalBreakdown": "概 (overview/measure) + 括 (enclose/gather by hand 扌)",
+          "radicalHint": "木 in 概; 扌in 括",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-qiangdiao",
+          "hanzi": "强调",
+          "pinyin": "qiángdiào",
+          "english": "to emphasize / stress",
+          "literalBreakdown": "强 (strong bow 弓) + 调 (tone/accentuate)",
+          "radicalHint": "弓 in 强; 讠in 调",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "报告反复强调了安全的重要性。",
+            "pinyin": "Bàogào fǎnfù qiángdiào le ānquán de zhòngyàoxìng.",
+            "english": "The report repeatedly stressed the importance of safety."
+          }
+        },
+        {
+          "id": "v-huyu",
+          "hanzi": "呼吁",
+          "pinyin": "hūyù",
+          "english": "to appeal / call on",
+          "literalBreakdown": "呼 (call out with mouth 口) + 吁 (plead with mouth 口)",
+          "radicalHint": "口 (mouth) in both 呼 and 吁",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-changdao",
+          "hanzi": "倡导",
+          "pinyin": "chàngdǎo",
+          "english": "to advocate / initiate / champion",
+          "literalBreakdown": "倡 (initiate/lead as person 亻) + 导 (guide)",
+          "radicalHint": "亻in 倡; 寸 in 导",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-chanming",
+          "hanzi": "阐明",
+          "pinyin": "chǎnmíng",
+          "english": "to clarify / make clear",
+          "literalBreakdown": "阐 (explain/expound) + 明 (bright/clear)",
+          "radicalHint": "门 in 阐; 日+月 in 明",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-zongzhi",
+          "hanzi": "宗旨",
+          "pinyin": "zōngzhǐ",
+          "english": "core purpose / aim / mission",
+          "literalBreakdown": "宗 (ancestral root/main) + 旨 (key meaning/decree)",
+          "radicalHint": "宀 in 宗; 日 in 旨",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "阐",
+          "pinyin": "chǎn",
+          "meaning": "explain / clarify / expound",
+          "radical": "门",
+          "radicalMeaning": "door",
+          "mnemonic": "Opening wide the door (门) to reveal simple truth (单) — elaborating clearly (阐述, 阐明)."
+        },
+        {
+          "char": "概",
+          "pinyin": "gài",
+          "meaning": "general / summarize / roughly",
+          "radical": "木",
+          "radicalMeaning": "wood / tree",
+          "mnemonic": "A wooden leveling bar smoothing grain evenly — broad overview and summary (概括, 大概)."
+        },
+        {
+          "char": "括",
+          "pinyin": "kuò",
+          "meaning": "include / gather / summarize",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Gathering main points together by hand (扌+ 舌) — summarizing (概括) or including (包括)."
+        },
+        {
+          "char": "强",
+          "pinyin": "qiáng",
+          "meaning": "strong / emphasize / powerful",
+          "radical": "弓",
+          "radicalMeaning": "bow",
+          "mnemonic": "A tightly drawn strong bow (弓) — stressing a powerful point (强调)."
+        },
+        {
+          "char": "呼",
+          "pinyin": "hū",
+          "meaning": "call out / exhale / appeal",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Calling loudly from the mouth (口) — appealing to the public (呼吁)."
+        },
+        {
+          "char": "倡",
+          "pinyin": "chàng",
+          "meaning": "advocate / initiate / propose",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A pioneering person (亻) raising bright ideas (昌) — advocating a cause (倡导)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u29-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the speaker did in the speech.",
+          "audioText": "她简要概括了核心内容，并呼吁大家倡导低碳生活",
+          "audioPinyin": "Tā jiǎnyào gàikuò le héxīn nèiróng, bìng hūyù dàjiā chàngdǎo dītàn shēnghuó",
+          "options": [
+            { "id": "a", "hanzi": "她简要概括了核心内容，并呼吁大家倡导低碳生活", "pinyin": "Tā jiǎnyào gàikuò le héxīn nèiróng, bìng hūyù dàjiā chàngdǎo dītàn shēnghuó", "label": "She briefly summarized core points and called on all to advocate low-carbon living" },
+            { "id": "b", "hanzi": "文章详细阐述了这项改革的意义", "pinyin": "Wénzhāng xiángxì chǎnshù le zhè xiàng gǎigé de yìyì", "label": "The article elaborated the significance of this reform in detail" },
+            { "id": "c", "hanzi": "老师强调了逻辑的重要", "pinyin": "Lǎoshī qiángdiào le luójí de zhòngyào", "label": "The teacher emphasized the importance of logic" },
+            { "id": "d", "hanzi": "发言人阐明了最终立场", "pinyin": "Fāyánrén chǎnmíng le zuìzhōng lìchǎng", "label": "The spokesperson clarified the final stance" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "简要概括 = concisely summarize; 呼吁…倡导 = appeal to advocate."
+        },
+        {
+          "id": "u29-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 倡导 (advocate).",
+          "audioText": "倡",
+          "baseSyllable": "chang",
+          "options": [
+            { "id": "t1", "hanzi": "昌", "pinyin": "chāng", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "常", "pinyin": "cháng", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "场", "pinyin": "chǎng", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "倡", "pinyin": "chàng", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "倡 (chàng) drops firmly in the 4th tone."
+        },
+        {
+          "id": "u29-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'In one sentence, summarize the main idea.' (Please summarize the main content.)",
+          "englishPrompt": "Please summarize the main content.",
+          "tiles": [
+            { "id": "s1", "hanzi": "概括", "pinyin": "gàikuò" },
+            { "id": "s2", "hanzi": "请", "pinyin": "qǐng" },
+            { "id": "s3", "hanzi": "一下", "pinyin": "yíxià" },
+            { "id": "s4", "hanzi": "主要内容", "pinyin": "zhǔyào nèiróng" },
+            { "id": "s5", "hanzi": "呼吁", "pinyin": "hūyù" }
+          ],
+          "correctSequence": ["请", "概括", "一下", "主要内容"],
+          "fullHanzi": "请概括一下主要内容。",
+          "fullPinyin": "Qǐng gàikuò yíxià zhǔyào nèiróng.",
+          "explanation": "请 + 概括一下 + Object (主要内容)."
+        },
+        {
+          "id": "u29-l2-d4",
+          "type": "matching",
+          "prompt": "Match each formal rhetoric verb with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "阐述", "pinyin": "chǎnshù", "english": "elaborate / expound" },
+            { "id": "p2", "hanzi": "概括", "pinyin": "gàikuò", "english": "summarize" },
+            { "id": "p3", "hanzi": "强调", "pinyin": "qiángdiào", "english": "emphasize / stress" },
+            { "id": "p4", "hanzi": "呼吁", "pinyin": "hūyù", "english": "appeal / call upon" }
+          ],
+          "explanation": "阐述 expands ideas, while 概括 condenses them!"
+        },
+        {
+          "id": "u29-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'The conference called on nations to cooperate on climate change.'",
+          "sentenceBefore": "大会",
+          "sentenceAfter": "各国加强环保合作。",
+          "sentencePinyinBefore": "Dàhuì ",
+          "sentencePinyinAfter": " gè guó jiāqiáng huánbǎo hézuò.",
+          "englishTranslation": "The conference called upon all nations to strengthen environmental cooperation.",
+          "options": [
+            { "id": "f1", "hanzi": "呼吁", "pinyin": "hūyù" },
+            { "id": "f2", "hanzi": "概括", "pinyin": "gàikuò" },
+            { "id": "f3", "hanzi": "委婉", "pinyin": "wěiwǎn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "呼吁 + Group + Action = call upon a group to act."
+        }
+      ]
+    }
+  ]
+}

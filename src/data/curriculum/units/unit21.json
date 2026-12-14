@@ -1,0 +1,483 @@
+{
+  "id": "unit-21",
+  "unitNumber": 21,
+  "hskLevel": 5,
+  "title": "Science, Innovation & Digital Era",
+  "subtitle": "Discuss AI, scientific experiments, data, efficiency, trends, and breakthroughs",
+  "icon": "🔬",
+  "accentColor": "sky",
+  "lessons": [
+    {
+      "id": "u21-l1",
+      "unitId": "unit-21",
+      "order": 1,
+      "title": "Science, Tech, AI & Data",
+      "description": "Talk about inventions, artificial intelligence, data analysis, and lab research.",
+      "xpReward": 60,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Formal Tech Verbs: 进行实验, 分析数据 & 利用科技",
+        "summary": "In formal HSK 5 writing and presentations, pair 进行 (jìnxíng, 'conduct/carry out') with two-syllable process nouns like 实验 (experiment) or 研究 (research). Use 利用 (lìyòng, 'make use of') before tools like 人工智能 (AI) or 数据 (data)!",
+        "grammarPoints": [
+          {
+            "pattern": "利用 + Tool/Resource + Verb  |  进行 + Process Noun",
+            "pinyin": "lìyòng réngōng zhìnéng fēnxī shùjù / jìnxíng shíyàn",
+            "explanation": "进行 turns process nouns into formal actions: 进行实验 ('conduct an experiment'), 进行研究 ('do research').",
+            "example": {
+              "hanzi": "科学家利用人工智能分析大量实验数据。",
+              "pinyin": "Kēxuéjiā lìyòng réngōng zhìnéng fēnxī dàliàng shíyàn shùjù.",
+              "english": "Scientists use artificial intelligence to analyze massive experimental data."
+            }
+          },
+          {
+            "pattern": "发明 (Invent) vs. 发现 (Discover)",
+            "pinyin": "fāmíng vs. fāxiàn",
+            "explanation": "发明 creates something brand new that didn't exist before (发明电脑); 发现 uncovers something already in nature (发现新规律).",
+            "example": {
+              "hanzi": "这项新发明大大改变了人们的生活。",
+              "pinyin": "Zhè xiàng xīn fāmíng dàdà gǎibiàn le rénmen de shēnghuó.",
+              "english": "This new invention greatly changed people's lives."
+            }
+          }
+        ],
+        "culturalNote": "Notice 科 (grain/branch of knowledge) + 技 (skill/craft) = 科技 (science & technology), while 人工智能 literally translates 'human-made intelligence'!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-keji",
+          "hanzi": "科技",
+          "pinyin": "kējì",
+          "english": "science and technology",
+          "literalBreakdown": "科 (science/branch) + 技 (skill/technology)",
+          "radicalHint": "禾 (grain) in 科; 扌(hand) in 技",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "现代科技发展得非常迅速。",
+            "pinyin": "Xiàndài kējì fāzhǎn de fēicháng xùnsù.",
+            "english": "Modern science and technology develop very rapidly."
+          }
+        },
+        {
+          "id": "v-faming",
+          "hanzi": "发明",
+          "pinyin": "fāmíng",
+          "english": "to invent / invention",
+          "literalBreakdown": "发 (bring forth) + 明 (bright/clear)",
+          "radicalHint": "又 in 发; 日+月 in 明",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-rengongzhineng",
+          "hanzi": "人工智能",
+          "pinyin": "réngōng zhìnéng",
+          "english": "artificial intelligence (AI)",
+          "literalBreakdown": "人工 (man-made) + 智能 (wisdom/intelligence + capability)",
+          "radicalHint": "日 in 智; 月 in 能",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-shuju",
+          "hanzi": "数据",
+          "pinyin": "shùjù",
+          "english": "data",
+          "literalBreakdown": "数 (number/count) + 据 (evidence/basis)",
+          "radicalHint": "攵 in 数; 扌in 据",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "这些数据非常准确。",
+            "pinyin": "Zhèxiē shùjù fēicháng zhǔnquè.",
+            "english": "This data is very accurate."
+          }
+        },
+        {
+          "id": "v-shiyan",
+          "hanzi": "实验",
+          "pinyin": "shíyàn",
+          "english": "experiment / to test experimentally",
+          "literalBreakdown": "实 (real/actual) + 验 (verify/test)",
+          "radicalHint": "宀 in 实; 马 in 验",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-yanjiu",
+          "hanzi": "研究",
+          "pinyin": "yánjiū",
+          "english": "to research / study deeply",
+          "literalBreakdown": "研 (grind stone 石 fine) + 究 (probe thoroughly in cave 穴)",
+          "radicalHint": "石 (stone) in 研; 穴 in 究",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-jishu",
+          "hanzi": "技术",
+          "pinyin": "jìshù",
+          "english": "technology / technique / skill",
+          "literalBreakdown": "技 (craft/skill) + 术 (art/method)",
+          "radicalHint": "扌(hand) in 技; 木 in 术",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "科",
+          "pinyin": "kē",
+          "meaning": "science / branch / subject",
+          "radical": "禾",
+          "radicalMeaning": "grain",
+          "mnemonic": "Measuring grain (禾) with a ladle (斗) — classifying fields of science (科技)."
+        },
+        {
+          "char": "技",
+          "pinyin": "jì",
+          "meaning": "skill / technology",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "A skilled hand (扌) holding a tool/branch (支) — technical skill (技术, 科技)."
+        },
+        {
+          "char": "智",
+          "pinyin": "zhì",
+          "meaning": "wisdom / intelligence",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "Knowledge (知) shining brightly like the sun (日) — intelligence (人工智能)."
+        },
+        {
+          "char": "数",
+          "pinyin": "shù",
+          "meaning": "number / data / count (shǔ)",
+          "radical": "攵",
+          "radicalMeaning": "action / tap",
+          "mnemonic": "Counting bundles of rice (米) systematically (攵) — numbers and data (数据)."
+        },
+        {
+          "char": "据",
+          "pinyin": "jù",
+          "meaning": "evidence / basis / occupy",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Gripping solid proof in hand (扌+ 居) — data and evidence (数据, 根据)."
+        },
+        {
+          "char": "实",
+          "pinyin": "shí",
+          "meaning": "real / solid / experiment",
+          "radical": "宀",
+          "radicalMeaning": "roof",
+          "mnemonic": "Treasures stored solidly inside a house (宀+ 头) — reality and experiments (实验)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u21-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the team is doing.",
+          "audioText": "他们正在利用人工智能分析实验数据",
+          "audioPinyin": "Tāmen zhèngzài lìyòng réngōng zhìnéng fēnxī shíyàn shùjù",
+          "options": [
+            { "id": "a", "hanzi": "他们正在利用人工智能分析实验数据", "pinyin": "Tāmen zhèngzài lìyòng réngōng zhìnéng fēnxī shíyàn shùjù", "label": "They are using AI to analyze experimental data" },
+            { "id": "b", "hanzi": "这项发明改变了历史", "pinyin": "Zhè xiàng fāmíng gǎibiàn le lìshǐ", "label": "This invention changed history" },
+            { "id": "c", "hanzi": "现代科技进步得很快", "pinyin": "Xiàndài kējì jìnbù de hěn kuài", "label": "Modern tech advances very fast" },
+            { "id": "d", "hanzi": "他正在学习计算机技术", "pinyin": "Tā zhèngzài xuéxí jìsuànjī jìshù", "label": "He is studying computer technology" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "利用人工智能 = utilize AI; 分析实验数据 = analyze experimental data."
+        },
+        {
+          "id": "u21-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 数据 (data).",
+          "audioText": "数",
+          "baseSyllable": "shu",
+          "options": [
+            { "id": "t1", "hanzi": "书", "pinyin": "shū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "熟", "pinyin": "shú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "鼠", "pinyin": "shǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "数", "pinyin": "shù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "In 数据 (shùjù), 数 is a noun pronounced with a falling 4th tone."
+        },
+        {
+          "id": "u21-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Scientists are conducting a new experiment.'",
+          "englishPrompt": "Scientists are conducting a new experiment.",
+          "tiles": [
+            { "id": "s1", "hanzi": "正在", "pinyin": "zhèngzài" },
+            { "id": "s2", "hanzi": "科学家", "pinyin": "kēxuéjiā" },
+            { "id": "s3", "hanzi": "进行", "pinyin": "jìnxíng" },
+            { "id": "s4", "hanzi": "新实验", "pinyin": "xīn shíyàn" },
+            { "id": "s5", "hanzi": "依赖", "pinyin": "yīlài" }
+          ],
+          "correctSequence": ["科学家", "正在", "进行", "新实验"],
+          "fullHanzi": "科学家正在进行新实验。",
+          "fullPinyin": "Kēxuéjiā zhèngzài jìnxíng xīn shíyàn.",
+          "explanation": "Use 进行 (conduct) before formal action nouns like 新实验."
+        },
+        {
+          "id": "u21-l1-d4",
+          "type": "matching",
+          "prompt": "Match each science & tech term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "科技", "pinyin": "kējì", "english": "science & technology" },
+            { "id": "p2", "hanzi": "发明", "pinyin": "fāmíng", "english": "invent / invention" },
+            { "id": "p3", "hanzi": "数据", "pinyin": "shùjù", "english": "data" },
+            { "id": "p4", "hanzi": "实验", "pinyin": "shíyàn", "english": "experiment" }
+          ],
+          "explanation": "Pair 科技, 数据, and 实验 in any STEM conversation!"
+        },
+        {
+          "id": "u21-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the right verb for creating a brand-new technology.",
+          "sentenceBefore": "爱迪生",
+          "sentenceAfter": "了电灯。",
+          "sentencePinyinBefore": "Àidíshēng ",
+          "sentencePinyinAfter": " le diàndēng.",
+          "englishTranslation": "Edison invented the electric light bulb.",
+          "options": [
+            { "id": "f1", "hanzi": "发明", "pinyin": "fāmíng" },
+            { "id": "f2", "hanzi": "依赖", "pinyin": "yīlài" },
+            { "id": "f3", "hanzi": "保护", "pinyin": "bǎohù" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 发明 (fāmíng) for inventing new devices that did not exist before."
+        }
+      ]
+    },
+    {
+      "id": "u21-l2",
+      "unitId": "unit-21",
+      "order": 2,
+      "title": "Efficiency, Trends, Breakthroughs & Reliance",
+      "description": "Discuss raising efficiency (效率), emerging trends (趋势), exploring (探索), breakthroughs (突破), and over-reliance (依赖).",
+      "xpReward": 60,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Formal Collocations: 提高效率, 实现突破 & 过于依赖",
+        "summary": "HSK 5 writing favors accurate verb-noun collocations: 提高效率 ('boost efficiency'), 成为趋势 ('become a trend'), 探索未知 ('explore the unknown'), 实现突破 ('achieve a breakthrough'), and 过于依赖 + Tech ('over-rely on...').",
+        "grammarPoints": [
+          {
+            "pattern": "提高效率  |  实现突破  |  探索 + Object",
+            "pinyin": "tígāo xiàolǜ / shíxiàn tūpò / tànsuǒ wèizhī",
+            "explanation": "Never say 增加效率 ('add efficiency')—always say 提高效率 ('raise efficiency')! Similarly, pair 突破 (breakthrough) with 实现 or 取得.",
+            "example": {
+              "hanzi": "新技术不仅提高了工作效率，还在医疗领域实现了突破。",
+              "pinyin": "Xīn jìshù bùjǐn tígāo le gōngzuò xiàolǜ, hái zài yīliáo lǐngyù shíxiàn le tūpò.",
+              "english": "New technology not only boosted work efficiency, it also achieved breakthroughs in medicine."
+            }
+          },
+          {
+            "pattern": "对 + Tech + 产生依赖  /  过于依赖",
+            "pinyin": "guòyú yīlài shǒujī",
+            "explanation": "依赖 works directly as a verb (`不要太依赖电脑`) or noun (`产生依赖`). Put 过于 ('excessively') before it to critique over-reliance!",
+            "example": {
+              "hanzi": "很多年轻人过于依赖手机，忽视了面对面的交流。",
+              "pinyin": "Hěn duō niánqīngrén guòyú yīlài shǒujī, hūshì le miànduìmiàn de jiāoliú.",
+              "english": "Many young people rely excessively on phones and neglect face-to-face communication."
+            }
+          }
+        ],
+        "culturalNote": "Notice 率 has two pronunciations in Mandarin: lǜ ('rate/ratio', as in 效率 xiàolǜ) and shuài ('lead/command')!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-xiaolv",
+          "hanzi": "效率",
+          "pinyin": "xiàolǜ",
+          "english": "efficiency",
+          "literalBreakdown": "效 (effect/result) + 率 (rate/ratio)",
+          "radicalHint": "攵 in 效; 玄 in 率",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-qushi",
+          "hanzi": "趋势",
+          "pinyin": "qūshì",
+          "english": "trend / tendency",
+          "literalBreakdown": "趋 (hasten toward, with 走) + 势 (momentum/power)",
+          "radicalHint": "走 in 趋; 力 in 势",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "绿色能源是未来的发展趋势。",
+            "pinyin": "Lǜsè néngyuán shì wèilái de fāzhǎn qūshì.",
+            "english": "Green energy is a future development trend."
+          }
+        },
+        {
+          "id": "v-tansuo",
+          "hanzi": "探索",
+          "pinyin": "tànsuǒ",
+          "english": "to explore / probe",
+          "literalBreakdown": "探 (reach in with hand 扌 to search) + 索 (search/rope)",
+          "radicalHint": "扌(hand) in 探; 糸 in 索",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-tupo",
+          "hanzi": "突破",
+          "pinyin": "tūpò",
+          "english": "breakthrough / to break through",
+          "literalBreakdown": "突 (dash out suddenly) + 破 (break through)",
+          "radicalHint": "穴 in 突; 石 in 破",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-yilai",
+          "hanzi": "依赖",
+          "pinyin": "yīlài",
+          "english": "to rely on / depend on",
+          "literalBreakdown": "依 (lean on person 亻) + 赖 (depend on)",
+          "radicalHint": "亻in 依; 贝 in 赖",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-tigao",
+          "hanzi": "提高",
+          "pinyin": "tígāo",
+          "english": "to raise / improve / increase",
+          "literalBreakdown": "提 (lift by hand 扌) + 高 (high)",
+          "radicalHint": "扌(hand) in 提",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-gaibian",
+          "hanzi": "改变",
+          "pinyin": "gǎibiàn",
+          "english": "to change / transform",
+          "literalBreakdown": "改 (alter/correct) + 变 (change)",
+          "radicalHint": "攵 in 改; 又 in 变",
+          "partOfSpeech": "verb / noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "效",
+          "pinyin": "xiào",
+          "meaning": "effect / result / efficiency",
+          "radical": "攵",
+          "radicalMeaning": "action / tap",
+          "mnemonic": "Exchanging (交) focused effort (攵) produces real results and efficiency (效率)."
+        },
+        {
+          "char": "率",
+          "pinyin": "lǜ",
+          "meaning": "rate / ratio / lead (shuài)",
+          "radical": "玄",
+          "radicalMeaning": "thread / dark",
+          "mnemonic": "Measuring strands symmetrically across a loom — ratio and efficiency rate (效率)."
+        },
+        {
+          "char": "趋",
+          "pinyin": "qū",
+          "meaning": "tend toward / hasten",
+          "radical": "走",
+          "radicalMeaning": "walk / run",
+          "mnemonic": "Running swiftly (走) forward toward where the crowd moves — a trend (趋势)."
+        },
+        {
+          "char": "势",
+          "pinyin": "shì",
+          "meaning": "momentum / power / situation",
+          "radical": "力",
+          "radicalMeaning": "power / strength",
+          "mnemonic": "Force (力) building behind an action (执) — unstoppable trend momentum (趋势)."
+        },
+        {
+          "char": "探",
+          "pinyin": "tàn",
+          "meaning": "explore / probe / visit",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Reaching carefully with your hand (扌) into deep woods — exploring the unknown (探索)."
+        },
+        {
+          "char": "破",
+          "pinyin": "pò",
+          "meaning": "break / shatter / breakthrough",
+          "radical": "石",
+          "radicalMeaning": "stone",
+          "mnemonic": "Splitting solid stone (石) open like peeling skin (皮) — a breakthrough (突破)!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "u21-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the main idea about digital tools.",
+          "audioText": "数字化工具提高了效率，但我们不能过于依赖它",
+          "audioPinyin": "Shùzìhuà gōngjù tígāo le xiàolǜ, dàn wǒmen bù néng guòyú yīlài tā",
+          "options": [
+            { "id": "a", "hanzi": "数字化工具提高了效率，但我们不能过于依赖它", "pinyin": "Shùzìhuà gōngjù tígāo le xiàolǜ, dàn wǒmen bù néng guòyú yīlài tā", "label": "Digital tools raised efficiency, but we shouldn't over-rely on them" },
+            { "id": "b", "hanzi": "科研团队实现了重大突破", "pinyin": "Kēyán tuánduì shíxiàn le zhòngdà tūpò", "label": "The research team achieved a major breakthrough" },
+            { "id": "c", "hanzi": "远程办公成为新趋势", "pinyin": "Yuǎnchéng bàngōng chéngwéi xīn qūshì", "label": "Remote work has become a new trend" },
+            { "id": "d", "hanzi": "人类继续探索太空", "pinyin": "Rénlèi jìxù tànsuǒ tàikōng", "label": "Humanity continues exploring space" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "提高了效率 = raised efficiency; 不能过于依赖它 = cannot over-rely on it."
+        },
+        {
+          "id": "u21-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 探索 (explore).",
+          "audioText": "探",
+          "baseSyllable": "tan",
+          "options": [
+            { "id": "t1", "hanzi": "滩", "pinyin": "tān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "谈", "pinyin": "tán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "坦", "pinyin": "tǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "探", "pinyin": "tàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "探 (tàn, explore) drops crisply in the 4th tone."
+        },
+        {
+          "id": "u21-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'New technology raised work efficiency.'",
+          "englishPrompt": "New technology boosted work efficiency.",
+          "tiles": [
+            { "id": "s1", "hanzi": "提高了", "pinyin": "tígāo le" },
+            { "id": "s2", "hanzi": "新技术", "pinyin": "xīn jìshù" },
+            { "id": "s3", "hanzi": "工作效率", "pinyin": "gōngzuò xiàolǜ" },
+            { "id": "s4", "hanzi": "趋势", "pinyin": "qūshì" }
+          ],
+          "correctSequence": ["新技术", "提高了", "工作效率"],
+          "fullHanzi": "新技术提高了工作效率。",
+          "fullPinyin": "Xīn jìshù tígāo le gōngzuò xiàolǜ.",
+          "explanation": "提高 (raise) pairs cleanly with 效率 (efficiency)."
+        },
+        {
+          "id": "u21-l2-d4",
+          "type": "matching",
+          "prompt": "Match each innovation concept with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "效率", "pinyin": "xiàolǜ", "english": "efficiency" },
+            { "id": "p2", "hanzi": "趋势", "pinyin": "qūshì", "english": "trend" },
+            { "id": "p3", "hanzi": "探索", "pinyin": "tànsuǒ", "english": "to explore" },
+            { "id": "p4", "hanzi": "依赖", "pinyin": "yīlài", "english": "rely on / depend on" }
+          ],
+          "explanation": "Use 突破 for breakthroughs and 依赖 for reliance!"
+        },
+        {
+          "id": "u21-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Remote learning has become a global trend.'",
+          "sentenceBefore": "线上学习已经成为一种新的",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Xiànshàng xuéxí yǐjīng chéngwéi yì zhǒng xīn de ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "Online learning has already become a new trend.",
+          "options": [
+            { "id": "f1", "hanzi": "趋势", "pinyin": "qūshì" },
+            { "id": "f2", "hanzi": "数据", "pinyin": "shùjù" },
+            { "id": "f3", "hanzi": "实验", "pinyin": "shíyàn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "成为…趋势 (chéngwéi ... qūshì) means 'become a trend'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "id": "unit-33",
+  "unitNumber": 33,
+  "hskLevel": 7,
+  "title": "Governance, Diplomacy & International Law",
+  "subtitle": "Navigate sovereignty, treaties, sanctions, arbitration, governance, game theory, and order",
+  "icon": "🕊️",
+  "accentColor": "violet",
+  "lessons": [
+    {
+      "id": "u33-l1",
+      "unitId": "unit-33",
+      "order": 1,
+      "title": "Sovereignty, Treaties, Sanctions & Arbitration",
+      "description": "Discuss national sovereignty (主权), bilateral agreements (协议), sanctions (制裁), and arbitration (仲裁).",
+      "xpReward": 75,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "International Law Verbs: 签署协议, 实施制裁 & 国际仲裁",
+        "summary": "Diplomatic & legal Mandarin pairs precise action verbs with treaties and disputes: 尊重 / 捍卫主权 ('respect / defend sovereignty'), 签署协议 ('sign an agreement'), 实施制裁 ('impose sanctions'), and 通过国际仲裁解决争端 ('resolve disputes via international arbitration').",
+        "grammarPoints": [
+          {
+            "pattern": "捍卫主权  |  签署协议  |  履行条约",
+            "pinyin": "hànwèi zhǔquán / qiānshǔ xiéyì / lǚxíng tiáoyuē",
+            "explanation": "Notice 签 (sign with bamboo slip 竹) + 署 (sign office name) = 签署 (formal verb for signing official agreements and treaties!).",
+            "example": {
+              "hanzi": "两国正式签署了经贸合作协议，并承诺互相尊重主权。",
+              "pinyin": "Liǎng guó zhèngshì qiānshǔ le jīngmào hézuò xiéyì, bìng chéngnuò hùxiāng zūnzhòng zhǔquán.",
+              "english": "The two countries formally signed an economic and trade cooperation agreement and pledged mutual respect for sovereignty."
+            }
+          },
+          {
+            "pattern": "实施单边制裁  |  诉诸国际仲裁",
+            "pinyin": "shíshī zhìcái / sùzhū guójì zhòngcái",
+            "explanation": "Both 制裁 (sanction/check) and 仲裁 (arbitrate) share 裁 ('cut/judge fairly')! 诉诸 ('resort to') is a sleek formal verb before 仲裁 or 法律.",
+            "example": {
+              "hanzi": "针对贸易争端，双方同意提交国际仲裁机构处理。",
+              "pinyin": "Zhēnduì màoyì zhēngduān, shuāngfāng tóngyì tíjiāo guójì zhòngcái jīgòu chǔlǐ.",
+              "english": "Regarding the trade dispute, both parties agreed to submit it to an international arbitration body."
+            }
+          }
+        ],
+        "culturalNote": "Notice 仲 (zhòng) means 'middle/second' (like 伯仲)—in 仲裁 (zhòngcái), a neutral middle party judges fairly between two sides!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-zhuquan",
+          "hanzi": "主权",
+          "pinyin": "zhǔquán",
+          "english": "sovereignty",
+          "literalBreakdown": "主 (sovereign/master) + 权 (authority/right)",
+          "radicalHint": "丶in 主; 木 in 权",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-xieyi",
+          "hanzi": "协议",
+          "pinyin": "xiéyì",
+          "english": "agreement / accord / protocol",
+          "literalBreakdown": "协 (jointly harmonize) + 议 (deliberate with speech 讠)",
+          "radicalHint": "十 in 协; 讠in 议",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-zhicai",
+          "hanzi": "制裁",
+          "pinyin": "zhìcái",
+          "english": "sanction / to sanction",
+          "literalBreakdown": "制 (restrain/regulate) + 裁 (judge/cut cloth 衣)",
+          "radicalHint": "刂in 制; 衣 in 裁",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-zhongcai",
+          "hanzi": "仲裁",
+          "pinyin": "zhòngcái",
+          "english": "arbitration / to arbitrate",
+          "literalBreakdown": "仲 (neutral middle person 亻) + 裁 (judge/decide)",
+          "radicalHint": "亻in 仲; 衣 in 裁",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-qianshu",
+          "hanzi": "签署",
+          "pinyin": "qiānshǔ",
+          "english": "to sign (treaty/agreement)",
+          "literalBreakdown": "签 (sign bamboo tally 竹) + 署 (official signature)",
+          "radicalHint": "竹 in 签; 罒 in 署",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-hanwei",
+          "hanzi": "捍卫",
+          "pinyin": "hànwèi",
+          "english": "to defend / safeguard",
+          "literalBreakdown": "捍 (ward off by hand 扌) + 卫 (guard)",
+          "radicalHint": "扌in 捍; 卩 in 卫",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-zhengduan",
+          "hanzi": "争端",
+          "pinyin": "zhēngduān",
+          "english": "dispute / controversy",
+          "literalBreakdown": "争 (contend) + 端 (end/origin/issue)",
+          "radicalHint": "立 in 端",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "协",
+          "pinyin": "xié",
+          "meaning": "cooperate / accord / assist",
+          "radical": "十",
+          "radicalMeaning": "ten / cross",
+          "mnemonic": "Combining tenfold strength (十 + 办) together — joint accords and cooperation (协议, 协调)."
+        },
+        {
+          "char": "裁",
+          "pinyin": "cái",
+          "meaning": "cut / judge / sanction",
+          "radical": "衣",
+          "radicalMeaning": "clothes",
+          "mnemonic": "Tailoring garments (衣) cleanly with a blade (戈) — cutting judgment in sanctions (制裁) and arbitration (仲裁)."
+        },
+        {
+          "char": "仲",
+          "pinyin": "zhòng",
+          "meaning": "middle / mediator / arbitrate",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A neutral person (亻) standing squarely in the middle (中) — arbitrator (仲裁)."
+        },
+        {
+          "char": "签",
+          "pinyin": "qiān",
+          "meaning": "sign / bamboo slip / label",
+          "radical": "竹",
+          "radicalMeaning": "bamboo",
+          "mnemonic": "Signing formal accords upon bamboo tallies (竹 + 佥) — signing treaties (签署)."
+        },
+        {
+          "char": "署",
+          "pinyin": "shǔ",
+          "meaning": "office / sign / deploy",
+          "radical": "网",
+          "radicalMeaning": "net",
+          "mnemonic": "Placing an official seal over public registers — formally signing agreements (签署)."
+        },
+        {
+          "char": "捍",
+          "pinyin": "hàn",
+          "meaning": "defend / ward off",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Raising a shielding hand (扌) against scorching sun (旱) — defending sovereignty (捍卫)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u33-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose how the two countries resolved the issue.",
+          "audioText": "双方签署了协议，并同意通过仲裁解决贸易争端",
+          "audioPinyin": "Shuāngfāng qiānshǔ le xiéyì, bìng tóngyì tōngguò zhòngcái jiějué màoyì zhēngduān",
+          "options": [
+            { "id": "a", "hanzi": "双方签署了协议，并同意通过仲裁解决贸易争端", "pinyin": "Shuāngfāng qiānshǔ le xiéyì, bìng tóngyì tōngguò zhòngcái jiějué màoyì zhēngduān", "label": "Both sides signed an agreement and agreed to resolve trade disputes via arbitration" },
+            { "id": "b", "hanzi": "各方应当互相尊重国家主权", "pinyin": "Gè fāng yīngdāng hùxiāng zūnzhòng guójiā zhǔquán", "label": "All sides ought to mutually respect national sovereignty" },
+            { "id": "c", "hanzi": "单边制裁往往引发危机", "pinyin": "Dānbiān zhìcái wǎngwǎng yǐnfā wēijī", "label": "Unilateral sanctions often trigger crises" },
+            { "id": "d", "hanzi": "外交人员致力于捍卫和平", "pinyin": "Wàijiāo rényuán zhìlìyú hànwèi hépíng", "label": "Diplomats work to defend peace" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "签署协议 = sign an agreement; 通过仲裁解决争端 = resolve disputes through arbitration."
+        },
+        {
+          "id": "u33-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 协议 (agreement).",
+          "audioText": "协",
+          "baseSyllable": "xie",
+          "options": [
+            { "id": "t1", "hanzi": "歇", "pinyin": "xiē", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "协", "pinyin": "xié", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "写", "pinyin": "xiě", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "谢", "pinyin": "xiè", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "协 (xié) rises in the 2nd tone."
+        },
+        {
+          "id": "u33-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Every country should respect national sovereignty.'",
+          "englishPrompt": "All nations should respect national sovereignty.",
+          "tiles": [
+            { "id": "s1", "hanzi": "尊重", "pinyin": "zūnzhòng" },
+            { "id": "s2", "hanzi": "各国都应该", "pinyin": "gè guó dōu yīnggāi" },
+            { "id": "s3", "hanzi": "国家主权", "pinyin": "guójiā zhǔquán" },
+            { "id": "s4", "hanzi": "制裁", "pinyin": "zhìcái" }
+          ],
+          "correctSequence": ["各国都应该", "尊重", "国家主权"],
+          "fullHanzi": "各国都应该尊重国家主权。",
+          "fullPinyin": "Gè guó dōu yīnggāi zūnzhòng guójiā zhǔquán.",
+          "explanation": "Subject (各国都应该) + 尊重 + Object (国家主权)."
+        },
+        {
+          "id": "u33-l1-d4",
+          "type": "matching",
+          "prompt": "Match each international law term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "主权", "pinyin": "zhǔquán", "english": "sovereignty" },
+            { "id": "p2", "hanzi": "协议", "pinyin": "xiéyì", "english": "agreement / accord" },
+            { "id": "p3", "hanzi": "制裁", "pinyin": "zhìcái", "english": "sanction" },
+            { "id": "p4", "hanzi": "仲裁", "pinyin": "zhòngcái", "english": "arbitration" }
+          ],
+          "explanation": "裁 ('cut/judge') unites 制裁 (sanction) and 仲裁 (arbitration)!"
+        },
+        {
+          "id": "u33-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the formal verb for signing an international treaty or agreement.",
+          "sentenceBefore": "双方代表正式",
+          "sentenceAfter": "了合作协议。",
+          "sentencePinyinBefore": "Shuāngfāng dàibiǎo zhèngshì ",
+          "sentencePinyinAfter": " le hézuò xiéyì.",
+          "englishTranslation": "Representatives of both sides formally signed the cooperation agreement.",
+          "options": [
+            { "id": "f1", "hanzi": "签署", "pinyin": "qiānshǔ" },
+            { "id": "f2", "hanzi": "迭代", "pinyin": "diédài" },
+            { "id": "f3", "hanzi": "剖析", "pinyin": "pōuxī" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "签署协议 (qiānshǔ xiéyì) = formally sign an agreement."
+        }
+      ]
+    },
+    {
+      "id": "u33-l2",
+      "unitId": "unit-33",
+      "order": 2,
+      "title": "Governance, Mechanisms, Game Theory & Consensus",
+      "description": "Analyze governance (治理), mechanisms (机制), strategic interaction (博弈), consensus (共识), and order (秩序).",
+      "xpReward": 75,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Policy Architecture: 治理机制, 利益博弈 & 达成共识",
+        "summary": "Describe institutional design and negotiation clearly: 建立长效机制 ('build a long-term mechanism'), 全球治理 ('global governance'), 多方博弈 ('multi-party strategic game/negotiation'), 达成共识 ('reach consensus'), and 维护国际秩序 ('uphold international order')!",
+        "grammarPoints": [
+          {
+            "pattern": "健全治理机制  |  多方博弈后达成共识",
+            "pinyin": "jiànquán zhìlǐ jīzhì / jīngguò bóyì dáchéng gòngshí",
+            "explanation": "博弈 originally referred to ancient Chinese board games (Go & chess—notice 弈 uses board-game hands 廾!). Today it means 'strategic negotiation / game theory'.",
+            "example": {
+              "hanzi": "经过多轮博弈，各方终于就气候治理机制达成了共识。",
+              "pinyin": "Jīngguò duō lún bóyì, gè fāng zhōngyú jiù qìhòu zhìlǐ jīzhì dáchéng le gòngshí.",
+              "english": "After multiple rounds of strategic negotiation, all parties finally reached consensus on a climate governance mechanism."
+            }
+          },
+          {
+            "pattern": "维护多边秩序  |  推进合作倡议",
+            "pinyin": "wéihù duōbiān zhìxù / tuījìn hézuò chàngyì",
+            "explanation": "Notice 倡议 (chàngyì) works as a noun ('policy initiative') and verb ('initiate/propose'). Always pair 秩序 ('order') with 维护 ('uphold/maintain') or 扰乱 ('disrupt').",
+            "example": {
+              "hanzi": "维护公平的多边秩序符合各国的共同利益。",
+              "pinyin": "Wéihù gōngpíng de duōbiān zhìxù fúhé gè guó de gòngtóng lìyì.",
+              "english": "Upholding a fair multilateral order aligns with all nations' shared interests."
+            }
+          }
+        ],
+        "culturalNote": "求同存异 (qiútóng cúnyì, 'seek common ground while reserving differences') captures the diplomatic ideal behind 达成共识!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-jizhi",
+          "hanzi": "机制",
+          "pinyin": "jīzhì",
+          "english": "mechanism / institutional arrangement",
+          "literalBreakdown": "机 (machine/inner working) + 制 (system/regulation)",
+          "radicalHint": "木 in 机; 刂in 制",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-zhili",
+          "hanzi": "治理",
+          "pinyin": "zhìlǐ",
+          "english": "governance / to govern / manage",
+          "literalBreakdown": "治 (tame rivers 氵/ govern) + 理 (order/manage)",
+          "radicalHint": "氵(water) in 治; 王 in 理",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-boyi",
+          "hanzi": "博弈",
+          "pinyin": "bóyì",
+          "english": "game / strategic interaction / game theory",
+          "literalBreakdown": "博 (broad/board game) + 弈 (chess/Go played with two hands 廾)",
+          "radicalHint": "十 in 博; 廾 (two hands) in 弈",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-gongshi",
+          "hanzi": "共识",
+          "pinyin": "gòngshí",
+          "english": "consensus / shared understanding",
+          "literalBreakdown": "共 (shared/common) + 识 (knowledge/recognition)",
+          "radicalHint": "八 in 共; 讠in 识",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-zhixu",
+          "hanzi": "秩序",
+          "pinyin": "zhìxù",
+          "english": "order / orderly state",
+          "literalBreakdown": "秩 (neat order of grain 禾) + 序 (sequence)",
+          "radicalHint": "禾 in 秩; 广 in 序",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-changyi",
+          "hanzi": "倡议",
+          "pinyin": "chàngyì",
+          "english": "initiative / proposal / to propose",
+          "literalBreakdown": "倡 (initiate/lead) + 议 (discuss/propose)",
+          "radicalHint": "亻in 倡; 讠in 议",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-duobian",
+          "hanzi": "多边",
+          "pinyin": "duōbiān",
+          "english": "multilateral",
+          "literalBreakdown": "多 (many) + 边 (sides/borders)",
+          "radicalHint": "夕 in 多; 辶 in 边",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "治",
+          "pinyin": "zhì",
+          "meaning": "govern / manage / cure",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Taming floodwaters (氵) calmly from a terrace (台) — ancient symbol of wise governance (治理)."
+        },
+        {
+          "char": "博",
+          "pinyin": "bó",
+          "meaning": "broad / rich / gamble / game",
+          "radical": "十",
+          "radicalMeaning": "ten",
+          "mnemonic": "Vast breadth of knowledge across ten directions — PhD (博士) and strategic games (博弈)."
+        },
+        {
+          "char": "弈",
+          "pinyin": "yì",
+          "meaning": "chess / Go / strategic game",
+          "radical": "廾",
+          "radicalMeaning": "two hands",
+          "mnemonic": "Two hands (廾) placing Go stones carefully — strategic game theory (博弈)."
+        },
+        {
+          "char": "识",
+          "pinyin": "shí",
+          "meaning": "know / recognize / consensus",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Words (讠) expressing shared recognition (只) — consensus (共识) and knowledge (知识)."
+        },
+        {
+          "char": "秩",
+          "pinyin": "zhì",
+          "meaning": "order / rank / sequence",
+          "radical": "禾",
+          "radicalMeaning": "grain",
+          "mnemonic": "Orderly rows of grain stalks (禾 + 失) — social and international order (秩序)."
+        },
+        {
+          "char": "序",
+          "pinyin": "xù",
+          "meaning": "sequence / order / preface",
+          "radical": "广",
+          "radicalMeaning": "shelter / roof",
+          "mnemonic": "Arranging items in neat sequence inside a hall (广 + 予) — order (秩序, 顺序)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u33-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the outcome of the multilateral talks.",
+          "audioText": "经过长期博弈，各方就完善治理机制达成了共识",
+          "audioPinyin": "Jīngguò chángqī bóyì, gè fāng jiù wánshàn zhìlǐ jīzhì dáchéng le gòngshí",
+          "options": [
+            { "id": "a", "hanzi": "经过长期博弈，各方就完善治理机制达成了共识", "pinyin": "Jīngguò chángqī bóyì, gè fāng jiù wánshàn zhìlǐ jīzhì dáchéng le gòngshí", "label": "After lengthy negotiation, parties reached consensus on improving governance mechanisms" },
+            { "id": "b", "hanzi": "多边秩序需要大家共同维护", "pinyin": "Duōbiān zhìxù xūyào dàjiā gòngtóng wéihù", "label": "Multilateral order requires everyone to uphold it" },
+            { "id": "c", "hanzi": "这项合作倡议获得了广泛响应", "pinyin": "Zhè xiàng hézuò chàngyì huòdé le guǎngfàn xiǎngyìng", "label": "This cooperation initiative received broad response" },
+            { "id": "d", "hanzi": "合理的制度能减少社会冲突", "pinyin": "Hélǐ de zhìdù néng jiǎnshǎo shèhuì chōngtū", "label": "Reasonable institutions reduce social conflict" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "经过长期博弈 = after long strategic negotiation; 达成共识 = reach consensus."
+        },
+        {
+          "id": "u33-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 治理 (governance).",
+          "audioText": "治",
+          "baseSyllable": "zhi",
+          "options": [
+            { "id": "t1", "hanzi": "知", "pinyin": "zhī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "职", "pinyin": "zhí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "纸", "pinyin": "zhǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "治", "pinyin": "zhì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "治 (zhì, govern) drops firmly in the 4th tone."
+        },
+        {
+          "id": "u33-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Upholding international order requires reaching consensus.'",
+          "englishPrompt": "Upholding international order requires reaching consensus.",
+          "tiles": [
+            { "id": "s1", "hanzi": "需要", "pinyin": "xūyào" },
+            { "id": "s2", "hanzi": "维护国际秩序", "pinyin": "wéihù guójì zhìxù" },
+            { "id": "s3", "hanzi": "达成共识", "pinyin": "dáchéng gòngshí" },
+            { "id": "s4", "hanzi": "博弈", "pinyin": "bóyì" }
+          ],
+          "correctSequence": ["维护国际秩序", "需要", "达成共识"],
+          "fullHanzi": "维护国际秩序需要达成共识。",
+          "fullPinyin": "Wéihù guójì zhìxù xūyào dáchéng gòngshí.",
+          "explanation": "Subject phrase (维护国际秩序) + 需要 + 达成共识."
+        },
+        {
+          "id": "u33-l2-d4",
+          "type": "matching",
+          "prompt": "Match each governance & diplomacy term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "机制", "pinyin": "jīzhì", "english": "mechanism" },
+            { "id": "p2", "hanzi": "治理", "pinyin": "zhìlǐ", "english": "governance" },
+            { "id": "p3", "hanzi": "博弈", "pinyin": "bóyì", "english": "strategic game" },
+            { "id": "p4", "hanzi": "共识", "pinyin": "gòngshí", "english": "consensus" }
+          ],
+          "explanation": "Pair 达成 with 共识 and 维护 with 秩序!"
+        },
+        {
+          "id": "u33-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the verb that pairs with 共识 ('consensus').",
+          "sentenceBefore": "经过深入沟通，大家终于",
+          "sentenceAfter": "了共识。",
+          "sentencePinyinBefore": "Jīngguò shēnrù gōutōng, dàjiā zhōngyú ",
+          "sentencePinyinAfter": " le gòngshí.",
+          "englishTranslation": "After deep communication, everyone finally reached consensus.",
+          "options": [
+            { "id": "f1", "hanzi": "达成", "pinyin": "dáchéng" },
+            { "id": "f2", "hanzi": "签署", "pinyin": "qiānshǔ" },
+            { "id": "f3", "hanzi": "迭代", "pinyin": "diédài" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "达成共识 (dáchéng gòngshí) = reach consensus."
+        }
+      ]
+    }
+  ]
+}

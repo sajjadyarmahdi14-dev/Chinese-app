@@ -1,0 +1,357 @@
+import type { AIModelInfo, AIProviderConfig, AITutorMessage } from '../types/app';
+
+export function normalizeBaseUrl(url: string): string {
+  return url.trim().replace(/\/+$/, '');
+}
+
+export function isAIConfigured(config: AIProviderConfig): boolean {
+  return Boolean(
+    normalizeBaseUrl(config.baseUrl) &&
+      config.apiKey.trim() &&
+      config.selectedModel.trim()
+  );
+}
+
+function isZeroPrice(val: string | number | undefined): boolean {
+  if (val === undefined || val === null) return false;
+  if (typeof val === 'number') return val === 0;
+  const trimmed = String(val).trim();
+  if (!trimmed) return false;
+  const num = Number(trimmed);
+  return !Number.isNaN(num) && num === 0;
+}
+
+export function detectIsFreeModel(raw: {
+  id?: string;
+  pricing?: { prompt?: string | number; completion?: string | number };
+}): boolean {
+  const id = (raw.id || '').toLowerCase();
+  if (id.endsWith(':free') || id.includes('free')) {
+    return true;
+  }
+  if (
+    raw.pricing &&
+    isZeroPrice(raw.pricing.prompt) &&
+    isZeroPrice(raw.pricing.completion)
+  ) {
+    return true;
+  }
+  return false;
+}
+
+function formatHttpError(status: number, bodyText: string): string {
+  if (status === 401 || status === 403) {
+    return `Authentication failed (HTTP ${status}). Check your API key.`;
+  }
+  if (status === 404) {
+    return 'Endpoint not found (HTTP 404). Verify your Base URL ends with /v1 (e.g. https://openrouter.ai/api/v1).';
+  }
+  if (status === 429) {
+    return 'Rate limit hit (HTTP 429). Wait a moment or try another free model.';
+  }
+  const snippet = bodyText.slice(0, 160).trim();
+  return `Provider returned HTTP ${status}${snippet ? `: ${snippet}` : ''}`;
+}
+
+function formatFetchException(err: unknown): string {
+  if (err instanceof TypeError) {
+    return 'Network or CORS error: the endpoint blocked browser requests or you are offline.';
+  }
+  if (err instanceof Error) return err.message;
+  return 'Unknown network error contacting AI provider.';
+}
+
+export async function fetchAvailableModels(
+  baseUrl: string,
+  apiKey: string
+): Promise<AIModelInfo[]> {
+  const cleanUrl = normalizeBaseUrl(baseUrl);
+  if (!cleanUrl) {
+    throw new Error('Please enter a Base URL first.');
+  }
+
+  const headers: Record<string, string> = {
+    Accept: 'application/json',
+  };
+  if (apiKey.trim()) {
+    headers.Authorization = `Bearer ${apiKey.trim()}`;
+  }
+
+  let res: Response;
+  try {
+    res = await fetch(`${cleanUrl}/models`, {
+      method: 'GET',
+      headers,
+    });
+  } catch (err) {
+    throw new Error(formatFetchException(err));
+  }
+
+  if (!res.ok) {
+    const body = await res.text().catch(() => '');
+    throw new Error(formatHttpError(res.status, body));
+  }
+
+  const json = (await res.json()) as {
+    data?: Array<{
+      id: string;
+      name?: string;
+      pricing?: { prompt?: string | number; completion?: string | number };
+      context_length?: number;
+    }>;
+  } | Array<{
+    id: string;
+    name?: string;
+    pricing?: { prompt?: string | number; completion?: string | number };
+    context_length?: number;
+  }>;
+
+  const list = Array.isArray(json) ? json : Array.isArray(json.data) ? json.data : [];
+
+  return list
+    .filter((m) => m && typeof m.id === 'string')
+    .map((m) => ({
+      id: m.id,
+      name: m.name || m.id,
+      pricing: m.pricing,
+      context_length: m.context_length,
+      isFree: detectIsFreeModel(m),
+    }))
+    .sort((a, b) => {
+      if (a.isFree !== b.isFree) return a.isFree ? -1 : 1;
+      return a.id.localeCompare(b.id);
+    });
+}
+
+async function callChatCompletion(
+  config: AIProviderConfig,
+  messages: { role: 'system' | 'user' | 'assistant'; content: string }[],
+  maxTokens = 400
+): Promise<string> {
+  const cleanUrl = normalizeBaseUrl(config.baseUrl);
+  if (!cleanUrl) throw new Error('Base URL is not configured.');
+  if (!config.selectedModel.trim()) throw new Error('No AI model selected.');
+
+  const headers: Record<string, string> = {
+    'Content-Type': 'application/json',
+  };
+  if (config.apiKey.trim()) {
+    headers.Authorization = `Bearer ${config.apiKey.trim()}`;
+  }
+
+  let res: Response;
+  try {
+    res = await fetch(`${cleanUrl}/chat/completions`, {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({
+        model: config.selectedModel.trim(),
+        messages,
+        max_tokens: maxTokens,
+        temperature: 0.6,
+      }),
+    });
+  } catch (err) {
+    throw new Error(formatFetchException(err));
+  }
+
+  if (!res.ok) {
+    const body = await res.text().catch(() => '');
+    throw new Error(formatHttpError(res.status, body));
+  }
+
+  const data = (await res.json()) as {
+    choices?: Array<{ message?: { content?: string } }>;
+  };
+  const content = data.choices?.[0]?.message?.content?.trim();
+  if (!content) {
+    throw new Error('Model returned an empty response.');
+  }
+  return content;
+}
+
+export async function testAIConnection(config: AIProviderConfig): Promise<string> {
+  return callChatCompletion(
+    config,
+    [
+      {
+        role: 'user',
+        content: 'Reply with: OK',
+      },
+    ],
+    5
+  );
+}
+
+export async function explainMandarinGrammar(
+  config: AIProviderConfig,
+  sentence: string,
+  contextNote?: string
+): Promise<string> {
+  return callChatCompletion(
+    config,
+    [
+      {
+        role: 'system',
+        content:
+          'You are a concise, friendly Mandarin Chinese tutor for English speakers. Explain grammar particles, word order, and tone nuances in 3-5 clear bullet points with Pinyin.',
+      },
+      {
+        role: 'user',
+        content: `Explain why this Mandarin phrase/sentence works the way it does:\n"${sentence}"${
+          contextNote ? `\nLesson note: ${contextNote}` : ''
+        }`,
+      },
+    ],
+    350
+  );
+}
+
+export interface TutorStructuredReply {
+  hanzi: string;
+  pinyin: string;
+  english: string;
+  grammarTip?: string;
+}
+
+function parseTutorJSON(raw: string): TutorStructuredReply {
+  const cleaned = raw
+    .replace(/^```json\s*/i, '')
+    .replace(/^```\s*/i, '')
+    .replace(/```$/i, '')
+    .trim();
+
+  try {
+    const obj = JSON.parse(cleaned) as Partial<TutorStructuredReply>;
+    if (obj.hanzi) {
+      return {
+        hanzi: obj.hanzi,
+        pinyin: obj.pinyin || '',
+        english: obj.english || '',
+        grammarTip: obj.grammarTip,
+      };
+    }
+  } catch {
+    const jsonMatch = cleaned.match(/\{[\s\S]*\}/);
+    if (jsonMatch) {
+      try {
+        const obj = JSON.parse(jsonMatch[0]) as Partial<TutorStructuredReply>;
+        if (obj.hanzi) {
+          return {
+            hanzi: obj.hanzi,
+            pinyin: obj.pinyin || '',
+            english: obj.english || '',
+            grammarTip: obj.grammarTip,
+          };
+        }
+      } catch {
+        // fall through to heuristic line parser
+      }
+    }
+  }
+
+  return {
+    hanzi: raw,
+    pinyin: '',
+    english: '',
+  };
+}
+
+export async function sendRoleplayTurn(
+  config: AIProviderConfig,
+  scenarioPrompt: string,
+  history: AITutorMessage[],
+  userMessage: string,
+  hskLevel = 1
+): Promise<TutorStructuredReply> {
+  const recentHistory = history.slice(-8).map((m) => ({
+    role: m.role,
+    content: m.role === 'assistant' && m.hanzi ? m.hanzi : m.rawText,
+  }));
+
+  const reply = await callChatCompletion(
+    config,
+    [
+      {
+        role: 'system',
+        content: `You are a supportive Mandarin Chinese roleplay partner at HSK ${hskLevel} level. Scenario: ${scenarioPrompt}.
+Respond ONLY as valid JSON with keys:
+{
+  "hanzi": "Natural short Mandarin reply (1-2 sentences, HSK ${hskLevel} vocabulary)",
+  "pinyin": "Full tone-marked Pinyin for your Mandarin reply",
+  "english": "Natural English translation",
+  "grammarTip": "Brief 1-sentence feedback or tip on the user's message (optional)"
+}`,
+      },
+      ...recentHistory,
+      { role: 'user', content: userMessage },
+    ],
+    400
+  );
+
+  return parseTutorJSON(reply);
+}
+
+export interface CustomPracticeItem {
+  hanzi: string;
+  pinyin: string;
+  english: string;
+  quizQuestion: string;
+  options: string[];
+  correctAnswer: string;
+}
+
+export async function generateCustomPracticeForWords(
+  config: AIProviderConfig,
+  words: { hanzi: string; pinyin: string; english: string }[]
+): Promise<CustomPracticeItem[]> {
+  const listText = words
+    .slice(0, 6)
+    .map((w) => `${w.hanzi} (${w.pinyin}: ${w.english})`)
+    .join(', ');
+
+  const raw = await callChatCompletion(
+    config,
+    [
+      {
+        role: 'system',
+        content:
+          'You generate beginner Mandarin practice sentences and mini multiple-choice questions. Return ONLY a valid JSON array.',
+      },
+      {
+        role: 'user',
+        content: `Create 3 short example sentences & mini-quizzes using these study words: ${listText}.
+Return a JSON array of objects with exact keys:
+[
+  {
+    "hanzi": "short Mandarin sentence",
+    "pinyin": "tone-marked pinyin",
+    "english": "English translation",
+    "quizQuestion": "short fill-in-the-blank or comprehension question in English/Hanzi",
+    "options": ["opt1", "opt2", "opt3"],
+    "correctAnswer": "exact string matching one option"
+  }
+]`,
+      },
+    ],
+    650
+  );
+
+  const cleaned = raw
+    .replace(/^```json\s*/i, '')
+    .replace(/^```\s*/i, '')
+    .replace(/```$/i, '')
+    .trim();
+
+  try {
+    const arr = JSON.parse(cleaned) as CustomPracticeItem[];
+    if (Array.isArray(arr)) return arr;
+  } catch {
+    const match = cleaned.match(/\[[\s\S]*\]/);
+    if (match) {
+      const arr = JSON.parse(match[0]) as CustomPracticeItem[];
+      if (Array.isArray(arr)) return arr;
+    }
+  }
+  throw new Error('Could not parse generated practice quiz JSON from AI model.');
+}

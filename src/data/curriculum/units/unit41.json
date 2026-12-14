@@ -1,0 +1,501 @@
+{
+  "id": "unit-41",
+  "unitNumber": 41,
+  "hskLevel": 9,
+  "title": "Jurisprudence, Constitutional Discourse & Civic Rhetoric",
+  "subtitle": "Command HSK 9 legal & institutional prose: 法理, 溯源, 裁决, 豁免, 界定, 纲领, 规避, 缔约, 履约, and 秉公",
+  "icon": "⚖️",
+  "accentColor": "emerald",
+  "lessons": [
+    {
+      "id": "u41-l1",
+      "unitId": "unit-41",
+      "order": 1,
+      "title": "Legal Foundations & Adjudication (法理, 溯源, 裁决, 豁免, 界定, 纲领)",
+      "description": "Trace jurisprudence, define legal immunity, interpret charters, and formulate binding judicial rulings.",
+      "xpReward": 90,
+      "estimatedMinutes": 7,
+      "introCard": {
+        "title": "Jurisprudential Reasoning: 法理溯源与精准界定",
+        "summary": "At HSK 9, legal and constitutional discussion moves beyond ordinary statutes (法规) to foundational 法理 (jurisprudence / legal rationale). Jurists perform doctrinal 溯源 (tracing back to original legal principles), rely on a guiding 纲领 (charter/program), accurately 界定 (demarcate/define) rights and diplomatic 豁免 (exemption/immunity), and issue authoritative 裁决 (rulings/arbitral awards).",
+        "grammarPoints": [
+          {
+            "pattern": "从法理上溯源  |  对……加以严格界定",
+            "pinyin": "cóng fǎlǐ shàng sùyuán / duì ... jiāyǐ yángé jièdìng",
+            "explanation": "溯源 literally means 'paddling upstream against the current (`朔` + `氵`) toward the fountainhead (`源`)'. In legal briefs, 界定 ('set clear boundary + fix') marks precise statutory boundaries—far stricter than casual 定义 (define a word).",
+            "example": {
+              "hanzi": "合议庭在法理上溯源历史先例后，对行政豁免权的适用边界作出了精确界定。",
+              "pinyin": "Héyìtíng zài fǎlǐ shàng sùyuán lìshǐ xiānlì hòu, duì xíngzhèng huòmiǎnquán de shìyòng biānjiè zuòchū le jīngquè jièdìng.",
+              "english": "After tracing historical precedents in jurisprudence, the judicial panel precisely demarcated the boundaries of executive immunity."
+            }
+          },
+          {
+            "pattern": "依据……纲领  |  作出终局裁决",
+            "pinyin": "yījù ... gānglǐng / zuòchū zhōngjú cáijué",
+            "explanation": "纲 is the main headline rope of a fishing net (`纟`); 领 is the collar raising a garment. Combined as 纲领, the compound designates a foundational charter or guiding platform on which specific 裁决 ('judgments/arbitral rulings') depend.",
+            "example": {
+              "hanzi": "仲裁机构依据共同纲领与程序正义原则，作出具有约束力的最终裁决。",
+              "pinyin": "Zhòngcái jīgòu yījù gòngtóng gānglǐng yǔ chéngxù zhèngyì yuánzé, zuòchū jùyǒu yuēshùlì de zuìzhōng cáijué.",
+              "english": "Relying on the joint charter and procedural justice principles, the arbitration body issued a binding final ruling."
+            }
+          }
+        ],
+        "culturalNote": "Both 纲领 (rope of a net + coat collar) and 溯源 (paddling upstream) illustrate how formal Chinese legal prose builds abstract rigor out of concrete classical imagery."
+      },
+      "vocabulary": [
+        {
+          "id": "v-u41-fali",
+          "hanzi": "法理",
+          "pinyin": "fǎlǐ",
+          "english": "jurisprudence / legal principle / rationale of law",
+          "literalBreakdown": "法 (statute/law) + 理 (underlying rational principle)",
+          "radicalHint": "氵 (water/level) in 法; 王 (jade grain) in 理",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "仅看条文字面还不够，判决更须经得起法理与公义的双重检验。",
+            "pinyin": "Jǐn kàn tiáowén zìmiàn hái búgòu, pànjué gèng xū jīngdeqǐ fǎlǐ yǔ gōngyì de shuāngchóng jiǎnyàn.",
+            "english": "Reading statutory wording alone is insufficient; verdicts must withstand scrutiny by both jurisprudence and public justice."
+          }
+        },
+        {
+          "id": "v-u41-suyuan",
+          "hanzi": "溯源",
+          "pinyin": "sùyuán",
+          "english": "to trace to the origin / root-source investigation",
+          "literalBreakdown": "溯 (go upstream against current) + 源 (water source)",
+          "radicalHint": "氵 (water) on both 溯 and 源",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-u41-caijue",
+          "hanzi": "裁决",
+          "pinyin": "cáijué",
+          "english": "ruling / adjudication / judicial or arbitral decision",
+          "literalBreakdown": "裁 (cut cloth cleanly / judge) + 决 (decide)",
+          "radicalHint": "衣 (garment) + 戈 in 裁; 氵 in 决",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-u41-huomian",
+          "hanzi": "豁免",
+          "pinyin": "huòmiǎn",
+          "english": "immunity / exemption (diplomatic, tax, or legal)",
+          "literalBreakdown": "豁 (open wide/clear) + 免 (exempt/forgive)",
+          "radicalHint": "谷 (open valley) in 豁",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-u41-jieding",
+          "hanzi": "界定",
+          "pinyin": "jièdìng",
+          "english": "to define / demarcate boundaries formally",
+          "literalBreakdown": "界 (boundary line) + 定 (fix/determine)",
+          "radicalHint": "田 (fields) in 界; 宀 in 定",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-u41-gangling",
+          "hanzi": "纲领",
+          "pinyin": "gānglǐng",
+          "english": "guiding program / charter / platform",
+          "literalBreakdown": "纲 (main net rope) + 领 (garment collar)",
+          "radicalHint": "纟 (silk rope) in 纲; 页 (head/neck) in 领",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "溯",
+          "pinyin": "sù",
+          "meaning": "trace back / go upstream / recall",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Wading upstream through water (氵) toward the new moon (朔) — tracing jurisprudence back to its fountainhead (溯源, 追溯)."
+        },
+        {
+          "char": "豁",
+          "pinyin": "huò",
+          "meaning": "exempt / open wide / clear / remit",
+          "radical": "谷",
+          "radicalMeaning": "valley",
+          "mnemonic": "An open valley (谷) where obstruction (害) clears away — granting wide exemption and insight (豁免, 豁然)."
+        },
+        {
+          "char": "免",
+          "pinyin": "miǎn",
+          "meaning": "exempt / excuse / avoid / escape",
+          "radical": "儿",
+          "radicalMeaning": "legs / person",
+          "mnemonic": "Slipping out smoothly before a snare snaps shut — legal immunity and exemption (豁免, 避免)."
+        },
+        {
+          "char": "界",
+          "pinyin": "jiè",
+          "meaning": "boundary / realm / scope / limit",
+          "radical": "田",
+          "radicalMeaning": "field",
+          "mnemonic": "Partitioning farmland (田) between two sides (介) — setting crisp statutory limits (界定, 边界)."
+        },
+        {
+          "char": "纲",
+          "pinyin": "gāng",
+          "meaning": "guiding rope / core principle / outline",
+          "radical": "纟",
+          "radicalMeaning": "silk / cord",
+          "mnemonic": "The master silk cord (纟) anchoring an entire net along a ridge (冈) — guiding charter (纲领, 提纲)."
+        },
+        {
+          "char": "领",
+          "pinyin": "lǐng",
+          "meaning": "collar / lead / domain / comprehend",
+          "radical": "页",
+          "radicalMeaning": "head / page",
+          "mnemonic": "Issuing an order (令) that raises the collar below the head (页) — guiding charter (纲领, 领域)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u41-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching legal analysis.",
+          "audioText": "仲裁庭依据宪法纲领进行法理溯源，最终界定了外交豁免范围并作出裁决",
+          "audioPinyin": "Zhòngcáitíng yījù xiànfǎ gānglǐng jìnxíng fǎlǐ sùyuán, zuìzhōng jièdìng le wàijiāo huòmiǎn fànwéi bìng zuòchū cáijué",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "仲裁庭依据宪法纲领进行法理溯源，最终界定了外交豁免范围并作出裁决",
+              "pinyin": "Zhòngcáitíng yījù xiànfǎ gānglǐng jìnxíng fǎlǐ sùyuán, zuìzhōng jièdìng le wàijiāo huòmiǎn fànwéi bìng zuòchū cáijué",
+              "label": "The tribunal traced legal rationale via the constitutional charter, demarcated diplomatic immunity, and issued a ruling"
+            },
+            {
+              "id": "b",
+              "hanzi": "缔约国若恶意规避监督条款，将面临严厉的国际惩戒",
+              "pinyin": "Dìyuēguó ruò èyì guībì jiāndū tiáokuǎn, jiāng miànlín yánlì de guójì chéngjiè",
+              "label": "If signatory states maliciously evade oversight clauses, they will face strict international sanctions"
+            },
+            {
+              "id": "c",
+              "hanzi": "法院应当秉公执法，确保所有公民在程序上享有平等权利",
+              "pinyin": "Fǎyuàn yīngdāng bǐnggōng zhífǎ, quèbǎo suǒyǒu gōngmín zài chéngxù shàng xiǎngyǒu píngděng quánlì",
+              "label": "Courts should uphold law impartially to ensure procedural equality for all citizens"
+            },
+            {
+              "id": "d",
+              "hanzi": "立法机构正在修订旧规章以堵住长期存在的税收漏洞",
+              "pinyin": "Lìfǎ jīgòu zhèngzài xiūdìng jiù guīzhāng yǐ dǔzhù chángqī cúnzài de shuìshōu lòudòng",
+              "label": "Legislators are revising outdated rules to close long-standing tax loopholes"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "法理溯源 = trace legal rationale; 界定豁免范围 = demarcate scope of immunity; 作出裁决 = issue a ruling."
+        },
+        {
+          "id": "u41-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 界 (boundary / scope) in 界定.",
+          "audioText": "界",
+          "baseSyllable": "jie",
+          "options": [
+            { "id": "t1", "hanzi": "阶", "pinyin": "jiē", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "洁", "pinyin": "jié", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "解", "pinyin": "jiě", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "界", "pinyin": "jiè", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "界 (jiè) uses a sharp falling 4th tone."
+        },
+        {
+          "id": "u41-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'The court relies on jurisprudence to demarcate immunity scope and issue a ruling.'",
+          "englishPrompt": "The court relies on jurisprudence to demarcate immunity scope and issue a ruling.",
+          "tiles": [
+            { "id": "s1", "hanzi": "界定豁免范围", "pinyin": "jièdìng huòmiǎn fànwéi" },
+            { "id": "s2", "hanzi": "法院", "pinyin": "fǎyuàn" },
+            { "id": "s3", "hanzi": "并作出裁决", "pinyin": "bìng zuòchū cáijué" },
+            { "id": "s4", "hanzi": "依据法理", "pinyin": "yījù fǎlǐ" },
+            { "id": "s5", "hanzi": "纲领", "pinyin": "gānglǐng" }
+          ],
+          "correctSequence": ["法院", "依据法理", "界定豁免范围", "并作出裁决"],
+          "fullHanzi": "法院依据法理界定豁免范围并作出裁决。",
+          "fullPinyin": "Fǎyuàn yījù fǎlǐ jièdìng huòmiǎn fànwéi bìng zuòchū cáijué.",
+          "explanation": "Subject (法院) + legal basis (依据法理) + first action (界定豁免范围) + second coordinated action (并作出裁决)."
+        },
+        {
+          "id": "u41-l1-d4",
+          "type": "matching",
+          "prompt": "Match each legal concept with its English meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "法理", "pinyin": "fǎlǐ", "english": "jurisprudence / legal rationale" },
+            { "id": "p2", "hanzi": "溯源", "pinyin": "sùyuán", "english": "trace back to origin" },
+            { "id": "p3", "hanzi": "豁免", "pinyin": "huòmiǎn", "english": "immunity / exemption" },
+            { "id": "p4", "hanzi": "裁决", "pinyin": "cáijué", "english": "ruling / adjudication" }
+          ],
+          "explanation": "Essential terms for constitutional law, international arbitration, and policy briefs."
+        },
+        {
+          "id": "u41-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the verb meaning 'demarcate clear boundaries formally'.",
+          "sentenceBefore": "新颁布的条例对个人数据所有权作出了明确",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Xīn bānbù de tiáolì duì gèrén shùjù suǒyǒuquán zuòchū le míngquè ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "The newly promulgated regulation establishes a clear demarcation of personal data ownership.",
+          "options": [
+            { "id": "f1", "hanzi": "界定", "pinyin": "jièdìng" },
+            { "id": "f2", "hanzi": "溯源", "pinyin": "sùyuán" },
+            { "id": "f3", "hanzi": "豁免", "pinyin": "huòmiǎn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "作出明确界定 = establish clear statutory demarcation."
+        }
+      ]
+    },
+    {
+      "id": "u41-l2",
+      "unitId": "unit-41",
+      "order": 2,
+      "title": "Treaty Fidelity & Impartial Rule (规避, 缔约, 履约, 秉公, 宪政)",
+      "description": "Contrast 缔约 vs. 履约, guard against loophole 规避, uphold 秉公 integrity, 宪政, and legal 惩戒.",
+      "xpReward": 90,
+      "estimatedMinutes": 7,
+      "introCard": {
+        "title": "Treaty Integrity & Civic Ethics: 缔约履约, 秉公无私与严禁规避",
+        "summary": "Once sovereign actors complete 缔约 (concluding a treaty/compact), legitimacy depends on faithful 履约 (fulfilling contractual or treaty obligations) rather than trying to 规避 (evade/circumvent) supervision through technicalities. Constitutional accountability (宪政) demands that officials act 秉公 (impartially holding to public duty) and apply calibrated 惩戒 (sanction/disciplinary penalty) when violations occur.",
+        "grammarPoints": [
+          {
+            "pattern": "缔约国 / 缔约方  |  切实履约  |  规避责任",
+            "pinyin": "dìyuēguó / qièshí lǚyuē / guībì zérèn",
+            "explanation": "缔 (bind/conclude) + 约 (treaty) forms the formal starting point (`缔约`); 履 (literally 'tread/walk out one's steps' `尸 + 彳`) + 约 means carrying out a promise in practice (`履约`). Contrast both with 规避风险/监管 ('circumvent risk/oversight').",
+            "example": {
+              "hanzi": "所有缔约方均须诚信履约，不得利用管辖盲区规避环保责任。",
+              "pinyin": "Suǒyǒu dìyuēfāng jūn xū chéngxìn lǚyuē, bùdé lìyòng guǎnxiá mángqū guībì huánbǎo zérèn.",
+              "english": "All signatory parties must fulfill their treaty obligations in good faith and may not exploit jurisdictional blind spots to evade environmental duties."
+            }
+          },
+          {
+            "pattern": "秉公 + 执法 / 办理  |  依法惩戒",
+            "pinyin": "bǐnggōng zhífǎ / yīfǎ chéngjiè",
+            "explanation": "秉 pictures a hand gripping stalks of grain upright (`禾 + 彐`), meaning 'uphold steadfastly'. 秉公执法 / 秉公裁断 means administering law cleanly without favoritism, backed by proportional 惩戒 (disciplinary punishment).",
+            "example": {
+              "hanzi": "监察部门坚持秉公查处违纪行为，对弄虚作假者予以严肃惩戒。",
+              "pinyin": "Jiānchá bùmén jiānchí bǐnggōng cháchǔ wéijì xíngwéi, duì nòngxūzuòjiǎ zhě yǔyǐ yánsù chéngjiè.",
+              "english": "Supervisory authorities uphold impartial investigation of misconduct and impose stern sanctions on those committing fraud."
+            }
+          }
+        ],
+        "culturalNote": "In classical political thought, 秉公 stems from the ideal 秉公无私 ('upholding public justice free of private partiality')."
+      },
+      "vocabulary": [
+        {
+          "id": "v-u41-guibi",
+          "hanzi": "规避",
+          "pinyin": "guībì",
+          "english": "to evade / circumvent / sidestep (risk, law, duty)",
+          "literalBreakdown": "规 (compass/rule, scheme around) + 避 (avoid/shun)",
+          "radicalHint": "辶 (walk away) in 避; 见 in 规",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "企业必须建立透明账目，而不是想方设法规避审计。",
+            "pinyin": "Qǐyè bìxū jiànlì tòumíng zhàngmù, ér búshì xiǎngfāngshèfǎ guībì shěnjì.",
+            "english": "Enterprises must establish transparent accounts rather than scheming to circumvent audits."
+          }
+        },
+        {
+          "id": "v-u41-diyue",
+          "hanzi": "缔约",
+          "pinyin": "dìyuē",
+          "english": "to conclude a treaty / form a binding compact",
+          "literalBreakdown": "缔 (bind knots tightly) + 约 (covenant/pact)",
+          "radicalHint": "纟 (silk thread) on both 缔 and 约",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-u41-lvyue",
+          "hanzi": "履约",
+          "pinyin": "lǚyuē",
+          "english": "to fulfill a contract or treaty / honor one's pledge",
+          "literalBreakdown": "履 (tread/execute in deed) + 约 (agreement)",
+          "radicalHint": "尸 (body/step) + 彳 in 履",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-u41-binggong",
+          "hanzi": "秉公",
+          "pinyin": "bǐnggōng",
+          "english": "impartially / uprightly upholding public duty",
+          "literalBreakdown": "秉 (grasp uprightly in hand) + 公 (public fairness)",
+          "radicalHint": "禾 (grain) in 秉; 八 in 公",
+          "partOfSpeech": "adverb / verb"
+        },
+        {
+          "id": "v-u41-xianzheng",
+          "hanzi": "宪政",
+          "pinyin": "xiànzhèng",
+          "english": "constitutional governance / constitutionalism",
+          "literalBreakdown": "宪 (constitution/fundamental law) + 政 (governance)",
+          "radicalHint": "宀 (roof) + 心 in 宪; 攵 in 政",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-u41-chengjie",
+          "hanzi": "惩戒",
+          "pinyin": "chéngjiè",
+          "english": "disciplinary sanction / punish as warning",
+          "literalBreakdown": "惩 (discipline the heart) + 戒 (warn against repeating)",
+          "radicalHint": "心 (heart) in 惩; 戈 in 戒",
+          "partOfSpeech": "verb / noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "避",
+          "pinyin": "bì",
+          "meaning": "avoid / evade / shun",
+          "radical": "辶",
+          "radicalMeaning": "walk / move",
+          "mnemonic": "Stepping swiftly away (辶) from an official penalty notice (辟) — evading oversight or risk (规避, 回避)."
+        },
+        {
+          "char": "缔",
+          "pinyin": "dì",
+          "meaning": "tie / bind / conclude (a treaty)",
+          "radical": "纟",
+          "radicalMeaning": "silk / knot",
+          "mnemonic": "Binding silk threads (纟) under sovereign authority (帝) — sealing a binding treaty (缔约, 缔造)."
+        },
+        {
+          "char": "履",
+          "pinyin": "lǚ",
+          "meaning": "tread / shoe / carry out / fulfill",
+          "radical": "尸",
+          "radicalMeaning": "body / step",
+          "mnemonic": "A person (尸) walking repeatedly along the road (彳 + 复) — walking out promises through faithful action (履约, 履行)."
+        },
+        {
+          "char": "秉",
+          "pinyin": "bǐng",
+          "meaning": "grasp / hold uprightly / uphold",
+          "radical": "禾",
+          "radicalMeaning": "grain / harvest",
+          "mnemonic": "One steady hand clasping an upright sheaf of grain (禾) — holding fairness unswervingly (秉公, 秉承)."
+        },
+        {
+          "char": "宪",
+          "pinyin": "xiàn",
+          "meaning": "constitution / fundamental statute",
+          "radical": "宀",
+          "radicalMeaning": "roof / house",
+          "mnemonic": "Under the roof of the state (宀), prioritizing shared civic principles (先) — constitutional order (宪政, 宪法)."
+        },
+        {
+          "char": "惩",
+          "pinyin": "chéng",
+          "meaning": "punish / discipline / reprimand",
+          "radical": "心",
+          "radicalMeaning": "heart / mind",
+          "mnemonic": "Confronting misconduct (征) so the heart (心) learns restraint — fair disciplinary sanction (惩戒, 惩罚)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u41-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching civic principle.",
+          "audioText": "宪法精神要求执法者秉公办事，同时防止任何缔约方恶意规避履约义务",
+          "audioPinyin": "Xiànfǎ jīngshén yāoqiú zhífǎzhě bǐnggōng bànshì, tóngshí fángzhǐ rènhé dìyuēfāng èyì guībì lǚyuē yìwù",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "宪法精神要求执法者秉公办事，同时防止任何缔约方恶意规避履约义务",
+              "pinyin": "Xiànfǎ jīngshén yāoqiú zhífǎzhě bǐnggōng bànshì, tóngshí fángzhǐ rènhé dìyuēfāng èyì guībì lǚyuē yìwù",
+              "label": "Constitutional spirit requires enforcers to act impartially while preventing signatories from evading compliance"
+            },
+            {
+              "id": "b",
+              "hanzi": "专家团队正在对古老地方法典的条文来源进行历史溯源",
+              "pinyin": "Zhuānjiā tuánduì zhèngzài duì gǔlǎo dìfāng fǎdiǎn de tiáowén láiyuán jìnxíng lìshǐ sùyuán",
+              "label": "Experts are tracing the historical origins of clauses in an ancient local code"
+            },
+            {
+              "id": "c",
+              "hanzi": "如果无法就赔付比例达成一致，争议将交由国际法庭裁决",
+              "pinyin": "Rúguǒ wúfǎ jiù péifù bǐlì dáchéng yízhì, zhēngyì jiāng jiāoyóu guójì fǎtíng cáijué",
+              "label": "If compensation ratios cannot be agreed upon, the dispute goes to an international tribunal"
+            },
+            {
+              "id": "d",
+              "hanzi": "行业协会发布自律纲领，倡导企业主动披露潜在合规风险",
+              "pinyin": "Hángyè xiéhuì fābù zìlǜ gānglǐng, chàngdǎo qǐyè zhǔdòng pīlù qiánzài héguī fēngxiǎn",
+              "label": "The industry association issued a self-regulation charter urging proactive compliance disclosure"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "秉公办事 = handle affairs impartially; 缔约方 = signatory party; 规避履约义务 = evade fulfillment duties."
+        },
+        {
+          "id": "u41-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 宪 (constitution) in 宪政.",
+          "audioText": "宪",
+          "baseSyllable": "xian",
+          "options": [
+            { "id": "t1", "hanzi": "先", "pinyin": "xiān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "闲", "pinyin": "xián", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "显", "pinyin": "xiǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "宪", "pinyin": "xiàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "宪 (xiàn) uses a crisp falling 4th tone."
+        },
+        {
+          "id": "u41-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Signatory parties must impartially fulfill obligations and must not maliciously evade provisions.'",
+          "englishPrompt": "Signatory parties must impartially fulfill obligations and must not maliciously evade provisions.",
+          "tiles": [
+            { "id": "s1", "hanzi": "必须秉公履约", "pinyin": "bìxū bǐnggōng lǚyuē" },
+            { "id": "s2", "hanzi": "缔约各方", "pinyin": "dìyuē gèfāng" },
+            { "id": "s3", "hanzi": "恶意规避条文", "pinyin": "èyì guībì tiáowén" },
+            { "id": "s4", "hanzi": "不得", "pinyin": "bùdé" },
+            { "id": "s5", "hanzi": "惩戒", "pinyin": "chéngjiè" }
+          ],
+          "correctSequence": ["缔约各方", "必须秉公履约", "不得", "恶意规避条文"],
+          "fullHanzi": "缔约各方必须秉公履约不得恶意规避条文。",
+          "fullPinyin": "Dìyuē gèfāng bìxū bǐnggōng lǚyuē bùdé èyì guībì tiáowén.",
+          "explanation": "Subject (缔约各方) + positive mandate (必须秉公履约) + legal prohibition (不得恶意规避条文)."
+        },
+        {
+          "id": "u41-l2-d4",
+          "type": "matching",
+          "prompt": "Match each treaty & governance term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "规避", "pinyin": "guībì", "english": "circumvent / evade" },
+            { "id": "p2", "hanzi": "缔约", "pinyin": "dìyuē", "english": "conclude a treaty" },
+            { "id": "p3", "hanzi": "履约", "pinyin": "lǚyuē", "english": "honor / fulfill an agreement" },
+            { "id": "p4", "hanzi": "秉公", "pinyin": "bǐnggōng", "english": "uphold impartiality" }
+          ],
+          "explanation": "Distinguishing 缔约 (signing on) from 履约 (keeping one's word) is key in diplomacy and contract law."
+        },
+        {
+          "id": "u41-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the term meaning 'act impartially without favoritism'.",
+          "sentenceBefore": "无论涉案人员地位多高，主审法官始终坚持",
+          "sentenceAfter": "断案，不徇私情。",
+          "sentencePinyinBefore": "Wúlùn shè'àn rényuán dìwèi duō gāo, zhǔshěn fǎguān shǐzhōng jiānchí ",
+          "sentencePinyinAfter": " duàn'àn, bú xùn sīqíng.",
+          "englishTranslation": "Regardless of the defendants' rank, the presiding judge always insists on deciding cases impartially without personal favoritism.",
+          "options": [
+            { "id": "f1", "hanzi": "秉公", "pinyin": "bǐnggōng" },
+            { "id": "f2", "hanzi": "规避", "pinyin": "guībì" },
+            { "id": "f3", "hanzi": "缔约", "pinyin": "dìyuē" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "秉公断案 = adjudicate cases strictly according to public justice."
+        }
+      ]
+    }
+  ]
+}

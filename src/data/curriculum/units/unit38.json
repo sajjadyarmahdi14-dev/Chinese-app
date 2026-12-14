@@ -1,0 +1,501 @@
+{
+  "id": "unit-38",
+  "unitNumber": 38,
+  "hskLevel": 8,
+  "title": "Rhetoric, Satire & Literary Criticism",
+  "subtitle": "Analyze literary craft: 讽刺, 悖论, 铺垫, 渲染, 象征, 叙事, 留白, 升华, 隽永, and 语境",
+  "icon": "🖋️",
+  "accentColor": "rose",
+  "lessons": [
+    {
+      "id": "u38-l1",
+      "unitId": "unit-38",
+      "order": 1,
+      "title": "Irony, Paradox & Setup (讽刺, 悖论, 铺垫, 象征, 语境)",
+      "description": "Dissect sharp satire, logical paradox, narrative setup, symbolism, and discourse context.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Critical Analysis: 语境, 铺垫, 象征与讽刺悖论",
+        "summary": "At HSK 8, literary critique looks beneath surface plot. Critics examine how 语境 (discourse/situational context) shapes irony, how early 铺垫 (groundwork/setup) and 伏笔 (foreshadowing) prepare a climax, and how 象征 (symbolism), 讽刺 (satire), and 悖论 (paradox) expose human contradictions.",
+        "grammarPoints": [
+          {
+            "pattern": "在特定语境中  |  为……作铺垫",
+            "pinyin": "zài tèdìng yǔjìng zhōng / wèi ... zuò pūdiàn",
+            "explanation": "语境 (language + environment/context) determines whether a line reads literally or sarcastically. 铺垫 literally means 'laying down a cushion beforehand'—always collocated as 为下文作铺垫 ('lay groundwork for what follows').",
+            "example": {
+              "hanzi": "前两章看似闲笔，实则为后文的辛辣讽刺作了充分铺垫。",
+              "pinyin": "Qián liǎng zhāng kànsì xiánbǐ, shízé wèi hòuwén de xīnlà fěngcì zuò le chōngfèn pūdiàn.",
+              "english": "Though seemingly casual digressions, the first two chapters actually laid full groundwork for the biting satire later on."
+            }
+          },
+          {
+            "pattern": "陷入……悖论  |  ……具有象征意义",
+            "pinyin": "xiànrù ... bèilùn / ... jùyǒu xiàngzhēng yìyì",
+            "explanation": "悖 (to run counter to / contradict) + 论 (argument) = 'paradox'. A classic ironic satire often traps its protagonist inside a moral 悖论, using concrete objects with 象征意义 ('symbolic significance').",
+            "example": {
+              "hanzi": "小说借一座封闭的钟楼，揭示了现代人追求效率却丧失自由的悖论。",
+              "pinyin": "Xiǎoshuō jiè yí zuò fēngbì de zhōnglóu, jiēshì le xiàndàirén zhuīqiú xiàolǜ què sàngshī zìyóu de bèilùn.",
+              "english": "Through an enclosed clocktower, the novel exposes the paradox of modern people pursuing efficiency while losing freedom."
+            }
+          }
+        ],
+        "culturalNote": "Lu Xun (鲁迅) and Qian Zhongshu (钱锺书) perfected modern Chinese 讽刺 prose—blending classical detachment with incisive psychological irony."
+      },
+      "vocabulary": [
+        {
+          "id": "v-fengci",
+          "hanzi": "讽刺",
+          "pinyin": "fěngcì",
+          "english": "satire / irony / to satirize or mock",
+          "literalBreakdown": "讽 (chant veiled criticism) + 刺 (pierce sharply)",
+          "radicalHint": "讠 (speech) in 讽; 刂 (knife) in 刺",
+          "partOfSpeech": "verb / noun",
+          "exampleSentence": {
+            "hanzi": "他用幽默而克制的语言讽刺了官僚主义作风。",
+            "pinyin": "Tā yòng yōumò ér kèzhì de yǔyán fěngcì le guānliáozhǔyì zuòfēng.",
+            "english": "He satirized bureaucratic habits in humorous yet restrained language."
+          }
+        },
+        {
+          "id": "v-beilun",
+          "hanzi": "悖论",
+          "pinyin": "bèilùn",
+          "english": "paradox",
+          "literalBreakdown": "悖 (contrary to reason/heart) + 论 (proposition)",
+          "radicalHint": "忄 (heart) in 悖; 讠 (speech) in 论",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-pudian",
+          "hanzi": "铺垫",
+          "pinyin": "pūdiàn",
+          "english": "foreshadowing groundwork / buildup / cushion",
+          "literalBreakdown": "铺 (spread out) + 垫 (pad/cushion beneath)",
+          "radicalHint": "钅 (metal/craft) in 铺; 土 (earth) in 垫",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-xiangzheng",
+          "hanzi": "象征",
+          "pinyin": "xiàngzhēng",
+          "english": "symbol / symbolism / to symbolize",
+          "literalBreakdown": "象 (image/shape) + 征 (sign/emblem)",
+          "radicalHint": "彳 (step) in 征",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-yujing",
+          "hanzi": "语境",
+          "pinyin": "yǔjìng",
+          "english": "context (linguistic or cultural setting)",
+          "literalBreakdown": "语 (language/speech) + 境 (surrounding realm)",
+          "radicalHint": "讠 (speech) in 语; 土 (earth) in 境",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-fubi",
+          "hanzi": "伏笔",
+          "pinyin": "fúbǐ",
+          "english": "subtle narrative foreshadowing (hidden brushstroke)",
+          "literalBreakdown": "伏 (crouch/lie hidden) + 笔 (writer's brush)",
+          "radicalHint": "亻 (person) in 伏; 竹 (bamboo) in 笔",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "讽",
+          "pinyin": "fěng",
+          "meaning": "satirize / mock / chant indirectly",
+          "radical": "讠",
+          "radicalMeaning": "speech / words",
+          "mnemonic": "Indirect speech (讠) carried subtly on the wind (风) — sharp satire (讽刺, 嘲讽)."
+        },
+        {
+          "char": "刺",
+          "pinyin": "cì",
+          "meaning": "pierce / stab / thorn / prick",
+          "radical": "刂",
+          "radicalMeaning": "knife / blade",
+          "mnemonic": "A sharp blade (刂) beside thorny wood (朿) — piercing critique (讽刺, 刺激)."
+        },
+        {
+          "char": "悖",
+          "pinyin": "bèi",
+          "meaning": "contrary / perverse / paradoxical",
+          "radical": "忄",
+          "radicalMeaning": "heart / mind",
+          "mnemonic": "Mind (忄) running backward against surging logic (孛) — contradiction and paradox (悖论, 违悖)."
+        },
+        {
+          "char": "铺",
+          "pinyin": "pū",
+          "meaning": "spread out / lay / pave",
+          "radical": "钅",
+          "radicalMeaning": "metal",
+          "mnemonic": "Smoothing and laying down metal tiles smoothly (钅 + 甫) — setting narrative groundwork (铺垫, 铺陈)."
+        },
+        {
+          "char": "垫",
+          "pinyin": "diàn",
+          "meaning": "pad / cushion / underlay / support",
+          "radical": "土",
+          "radicalMeaning": "earth / base",
+          "mnemonic": "Holding weight steadfastly (执) upon firm soil (土) — supporting groundwork beneath (铺垫, 坐垫)."
+        },
+        {
+          "char": "征",
+          "pinyin": "zhēng",
+          "meaning": "sign / emblem / levy / expedition",
+          "radical": "彳",
+          "radicalMeaning": "step / march",
+          "mnemonic": "Steps (彳) advancing in upright order (正) — visible token or emblem (象征, 特征)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u38-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching literary analysis.",
+          "audioText": "作者在特定语境中运用象征手法，揭示出看似荒谬却发人深省的悖论",
+          "audioPinyin": "Zuòzhě zài tèdìng yǔjìng zhōng yùnyòng xiàngzhēng shǒufǎ, jiēshì chū kànsì huāngmiù què fārénshēngxǐng de bèilùn",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "作者在特定语境中运用象征手法，揭示出看似荒谬却发人深省的悖论",
+              "pinyin": "Zuòzhě zài tèdìng yǔjìng zhōng yùnyòng xiàngzhēng shǒufǎ, jiēshì chū kànsì huāngmiù què fārénshēngxǐng de bèilùn",
+              "label": "In a specific context the author uses symbolism to reveal a seemingly absurd yet thought-provoking paradox"
+            },
+            {
+              "id": "b",
+              "hanzi": "前半部分的细节铺垫令结尾的反转显得顺理成章",
+              "pinyin": "Qián bàn bùfen de xìjié pūdiàn lìng jiéwěi de fǎnzhuǎn xiǎnde shùnlǐchéngzhāng",
+              "label": "The detailed setup in the first half makes the ending twist feel completely natural"
+            },
+            {
+              "id": "c",
+              "hanzi": "尖锐的讽刺往往比直接说教更具穿透力",
+              "pinyin": "Jiānruì de fěngcì wǎngwǎng bǐ zhíjiē shuōjiào gèng jù chuāntòulì",
+              "label": "Sharp satire often carries greater piercing force than direct preaching"
+            },
+            {
+              "id": "d",
+              "hanzi": "理解古代文本必须回到当时的社会文化语境",
+              "pinyin": "Lǐjiě gǔdài wénběn bìxū huídào dāngshí de shèhuì wénhuà yǔjìng",
+              "label": "Understanding ancient texts requires returning to the socio-cultural context of the time"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "语境 = context; 象征手法 = symbolic technique; 悖论 = paradox."
+        },
+        {
+          "id": "u38-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 讽 (satire) in 讽刺.",
+          "audioText": "讽",
+          "baseSyllable": "feng",
+          "options": [
+            { "id": "t1", "hanzi": "风", "pinyin": "fēng", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "逢", "pinyin": "féng", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "讽", "pinyin": "fěng", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "凤", "pinyin": "fèng", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "讽 (fěng) takes a low 3rd tone."
+        },
+        {
+          "id": "u38-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'In a specific context, the author uses symbolism and satire.'",
+          "englishPrompt": "In a specific context, the author uses symbolism and satire.",
+          "tiles": [
+            { "id": "s1", "hanzi": "作者", "pinyin": "zuòzhě" },
+            { "id": "s2", "hanzi": "象征与讽刺", "pinyin": "xiàngzhēng yǔ fěngcì" },
+            { "id": "s3", "hanzi": "在特定语境中", "pinyin": "zài tèdìng yǔjìng zhōng" },
+            { "id": "s4", "hanzi": "运用", "pinyin": "yùnyòng" },
+            { "id": "s5", "hanzi": "铺垫", "pinyin": "pūdiàn" }
+          ],
+          "correctSequence": ["作者", "在特定语境中", "运用", "象征与讽刺"],
+          "fullHanzi": "作者在特定语境中运用象征与讽刺。",
+          "fullPinyin": "Zuòzhě zài tèdìng yǔjìng zhōng yùnyòng xiàngzhēng yǔ fěngcì.",
+          "explanation": "Subject (作者) + location/context frame (在特定语境中) + verb (运用) + devices (象征与讽刺)."
+        },
+        {
+          "id": "u38-l1-d4",
+          "type": "matching",
+          "prompt": "Match each rhetorical & critical term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "讽刺", "pinyin": "fěngcì", "english": "satire / irony" },
+            { "id": "p2", "hanzi": "悖论", "pinyin": "bèilùn", "english": "paradox" },
+            { "id": "p3", "hanzi": "铺垫", "pinyin": "pūdiàn", "english": "groundwork / setup" },
+            { "id": "p4", "hanzi": "语境", "pinyin": "yǔjìng", "english": "discourse context" }
+          ],
+          "explanation": "These four terms let you write nuanced book and film reviews in Chinese."
+        },
+        {
+          "id": "u38-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the term meaning 'narrative buildup / groundwork'.",
+          "sentenceBefore": "没有前期细致的人物性格",
+          "sentenceAfter": "，结局的戏剧冲突就会显得突兀。",
+          "sentencePinyinBefore": "Méiyǒu qiánqī xìzhì de rénwù xìnggé ",
+          "sentencePinyinAfter": ", jiéjú de xìjù chōngtū jiù huì xiǎnde tūwù.",
+          "englishTranslation": "Without detailed early groundwork on character psychology, the ending's dramatic conflict would seem abrupt.",
+          "options": [
+            { "id": "f1", "hanzi": "铺垫", "pinyin": "pūdiàn" },
+            { "id": "f2", "hanzi": "悖论", "pinyin": "bèilùn" },
+            { "id": "f3", "hanzi": "语境", "pinyin": "yǔjìng" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "人物性格铺垫 = preparatory buildup of character traits."
+        }
+      ]
+    },
+    {
+      "id": "u38-l2",
+      "unitId": "unit-38",
+      "order": 2,
+      "title": "Narrative Texture & Aesthetics (叙事, 渲染, 留白, 升华, 隽永)",
+      "description": "Shape emotional atmosphere with 渲染, strategic 留白, thematic 升华, and 隽永 resonance.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "High Art of Storytelling: 渲染, 留白, 升华 & 隽永",
+        "summary": "Great storytelling balances abundance and restraint. Writers build mood by 渲染 (heightening atmosphere through sensory detail), yet pause with 留白 (intentional blank space for the reader's imagination). At the close, concrete events undergo thematic 升华 (sublimation/elevation) so the work lingers with 隽永 (deep, lasting flavor).",
+        "grammarPoints": [
+          {
+            "pattern": "渲染 + 气氛 / 情绪  |  恰当留白",
+            "pinyin": "xuànrǎn qìfēn / qiàdàng liúbái",
+            "explanation": "Borrowed from traditional ink-wash painting: 渲染 means repeatedly brushing pale washes to intensify color/atmosphere; 留白 means leaving unpainted white silk so emptiness speaks louder than crowded detail.",
+            "example": {
+              "hanzi": "作者没有过度渲染悲伤，而是用克制的留白让情感自然升华。",
+              "pinyin": "Zuòzhě méiyǒu guòdù xuànrǎn bēishāng, érshì yòng kèzhì de liúbái ràng qínggǎn zìrán shēnghuá.",
+              "english": "Rather than over-dramatizing sorrow, the author used restrained negative space to let emotion naturally elevate."
+            }
+          },
+          {
+            "pattern": "主题升华  |  言辞隽永 (juànyǒng)",
+            "pinyin": "zhǔtí shēnghuá / yáncí juànyǒng",
+            "explanation": "Important HSK 8 pronunciation alert: in 隽永 ('thought-provoking and enduringly flavorful'), 隽 is pronounced juàn (4th tone), NOT jùn! Only when praising graceful appearance (隽秀) is it read jùn.",
+            "example": {
+              "hanzi": "结尾短短几句对话看似平淡，细品却意味隽永，令全篇主题瞬间升华。",
+              "pinyin": "Jiéwěi duǎnduǎn jǐ jù duìhuà kànsì píngdàn, xìpǐn què yìwèi juànyǒng, lìng quánpiān zhǔtí shùnjiān shēnghuá.",
+              "english": "The brief closing dialogue appears plain, yet on close savoring proves richly resonant, instantly elevating the entire piece's theme."
+            }
+          }
+        ],
+        "culturalNote": "Both 渲染 and 留白 enter literary criticism directly from classical Chinese painting theory—treating sentences like ink washes on blank paper."
+      },
+      "vocabulary": [
+        {
+          "id": "v-xushi",
+          "hanzi": "叙事",
+          "pinyin": "xùshì",
+          "english": "narrative / storytelling / to narrate events",
+          "literalBreakdown": "叙 (recount in order) + 事 (events/affairs)",
+          "radicalHint": "又 (hand/order) in 叙",
+          "partOfSpeech": "noun / verb",
+          "exampleSentence": {
+            "hanzi": "这部电影采用了多线交织的非线性叙事结构。",
+            "pinyin": "Zhè bù diànyǐng cǎiyòng le duōxiàn jiāozhī de fēixiànxìng xùshì jiégòu.",
+            "english": "This film adopts an interwoven, nonlinear narrative structure."
+          }
+        },
+        {
+          "id": "v-xuanran",
+          "hanzi": "渲染",
+          "pinyin": "xuànrǎn",
+          "english": "to heighten / exaggerate atmosphere / ink-wash shading",
+          "literalBreakdown": "渲 (wash tint repeatedly) + 染 (dye/color)",
+          "radicalHint": "氵 (water) on both 渲 and 染",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-liubai",
+          "hanzi": "留白",
+          "pinyin": "liúbái",
+          "english": "leaving blank space / deliberate artistic restraint",
+          "literalBreakdown": "留 (leave behind) + 白 (unpainted white space)",
+          "radicalHint": "田 in 留; 白 (white)",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-shenghua",
+          "hanzi": "升华",
+          "pinyin": "shēnghuá",
+          "english": "sublimation / elevation (to a higher plane)",
+          "literalBreakdown": "升 (ascend/rise) + 华 (essence/flower)",
+          "radicalHint": "十 in both 升 and 华",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-juanyong",
+          "hanzi": "隽永",
+          "pinyin": "juànyǒng",
+          "english": "meaningful and lasting / hauntingly evocative (read juànyǒng)",
+          "literalBreakdown": "隽 (savory plump bird-meat = rich flavor) + 永 (eternal/lasting)",
+          "radicalHint": "隹 (short-tailed bird) in 隽; 水 in 永",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-gousi",
+          "hanzi": "构思",
+          "pinyin": "gòusī",
+          "english": "literary conception / plot design / to conceive",
+          "literalBreakdown": "构 (construct framework) + 思 (thought)",
+          "radicalHint": "木 (wood beam) in 构; 心 (mind) in 思",
+          "partOfSpeech": "verb / noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "叙",
+          "pinyin": "xù",
+          "meaning": "narrate / recount / arrange in sequence",
+          "radical": "又",
+          "radicalMeaning": "hand",
+          "mnemonic": "Handing down remaining (余 + 又) details in proper sequence — telling a story (叙事, 叙述)."
+        },
+        {
+          "char": "留",
+          "pinyin": "liú",
+          "meaning": "leave behind / keep / pause / preserve",
+          "radical": "田",
+          "radicalMeaning": "field",
+          "mnemonic": "Pausing calmly above open fields (田) — leaving purposeful blank space (留白, 保留)."
+        },
+        {
+          "char": "升",
+          "pinyin": "shēng",
+          "meaning": "ascend / rise / elevate",
+          "radical": "十",
+          "radicalMeaning": "ten / measure",
+          "mnemonic": "A rising ladle rising upward (十) — ascending to a higher realm (升华, 提升)."
+        },
+        {
+          "char": "华",
+          "pinyin": "huá",
+          "meaning": "splendid / essence / China / blossom",
+          "radical": "十",
+          "radicalMeaning": "ten / stem",
+          "mnemonic": "Flowering transformation (化) crowning a sturdy stem (十) — distilled essence and brilliance (升华, 精华)."
+        },
+        {
+          "char": "隽",
+          "pinyin": "juàn",
+          "meaning": "richly meaningful / savory (juàn); outstanding (jùn)",
+          "radical": "隹",
+          "radicalMeaning": "bird",
+          "mnemonic": "Plump wild bird (隹) drawn by a hunter's bow (乃) — proverbially rich flavor that lingers (隽永)."
+        },
+        {
+          "char": "永",
+          "pinyin": "yǒng",
+          "meaning": "eternal / perpetual / forever",
+          "radical": "水",
+          "radicalMeaning": "water",
+          "mnemonic": "Branching river currents of water (水) flowing endlessly onward — everlasting resonance (隽永, 永远)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u38-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching critique of narrative style.",
+          "audioText": "相比浓墨重彩地渲染情绪，恰当的叙事留白往往更显意味隽永",
+          "audioPinyin": "Xiāngbǐ nóngmòzhòngcǎi de xuànrǎn qíngxù, qiàdàng de xùshì liúbái wǎngwǎng gèng xiǎn yìwèi juànyǒng",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "相比浓墨重彩地渲染情绪，恰当的叙事留白往往更显意味隽永",
+              "pinyin": "Xiāngbǐ nóngmòzhòngcǎi de xuànrǎn qíngxù, qiàdàng de xùshì liúbái wǎngwǎng gèng xiǎn yìwèi juànyǒng",
+              "label": "Compared to heavily tinting emotion, well-timed narrative blank space often feels more deeply evocative"
+            },
+            {
+              "id": "b",
+              "hanzi": "精巧的构思让平凡生活细节实现主题升华",
+              "pinyin": "Jīngqiǎo de gòusī ràng píngfán shēnghuó xìjié shíxiàn zhǔtí shēnghuá",
+              "label": "Ingenious design allows ordinary life details to achieve thematic elevation"
+            },
+            {
+              "id": "c",
+              "hanzi": "过度的情绪渲染反而削弱了作品的真实感",
+              "pinyin": "Guòdù de qíngxù xuànrǎn fǎn'ér xuēruò le zuòpǐn de zhēnshígǎn",
+              "label": "Excessive emotional exaggeration actually weakens a work's realism"
+            },
+            {
+              "id": "d",
+              "hanzi": "读者在空白之处得以展开充分的艺术想象",
+              "pinyin": "Dúzhě zài kòngbái zhī chù déyǐ zhǎnkāi chōngfèn de yìshù xiǎngxiàng",
+              "label": "Readers are able to unfold full artistic imagination within the blank spaces"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "渲染情绪 = heighten emotion; 叙事留白 = narrative blank space; 意味隽永 = richly evocative and lasting."
+        },
+        {
+          "id": "u38-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 留 (leave / keep) in 留白.",
+          "audioText": "留",
+          "baseSyllable": "liu",
+          "options": [
+            { "id": "t1", "hanzi": "溜", "pinyin": "liū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "留", "pinyin": "liú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "柳", "pinyin": "liǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "六", "pinyin": "liù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "留 (liú) carries a clear rising 2nd tone."
+        },
+        {
+          "id": "u38-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Measured negative space elevates the narrative and makes it more lingeringly profound.'",
+          "englishPrompt": "Measured negative space elevates the narrative and makes it more lingeringly profound.",
+          "tiles": [
+            { "id": "s1", "hanzi": "升华", "pinyin": "shēnghuá" },
+            { "id": "s2", "hanzi": "并更显隽永", "pinyin": "bìng gèng xiǎn juànyǒng" },
+            { "id": "s3", "hanzi": "适度留白", "pinyin": "shìdù liúbái" },
+            { "id": "s4", "hanzi": "使叙事", "pinyin": "shǐ xùshì" },
+            { "id": "s5", "hanzi": "渲染", "pinyin": "xuànrǎn" }
+          ],
+          "correctSequence": ["适度留白", "使叙事", "升华", "并更显隽永"],
+          "fullHanzi": "适度留白使叙事升华并更显隽永。",
+          "fullPinyin": "Shìdù liúbái shǐ xùshì shēnghuá bìng gèng xiǎn juànyǒng.",
+          "explanation": "Subject (适度留白) + causative pivot (使叙事升华) + coordinate result (并更显隽永)."
+        },
+        {
+          "id": "u38-l2-d4",
+          "type": "matching",
+          "prompt": "Match each aesthetic & narrative term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "叙事", "pinyin": "xùshì", "english": "narrative / storytelling" },
+            { "id": "p2", "hanzi": "渲染", "pinyin": "xuànrǎn", "english": "heighten mood / ink-wash tinting" },
+            { "id": "p3", "hanzi": "留白", "pinyin": "liúbái", "english": "artistic blank space" },
+            { "id": "p4", "hanzi": "隽永", "pinyin": "juànyǒng", "english": "meaningful and enduring (juànyǒng)" }
+          ],
+          "explanation": "Notice the special HSK 8 reading juànyǒng for 隽永!"
+        },
+        {
+          "id": "u38-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the term meaning 'thematic elevation / sublimation'.",
+          "sentenceBefore": "影片末尾的独白将个人遗憾",
+          "sentenceAfter": "为对时代命运的深沉思考。",
+          "sentencePinyinBefore": "Yǐngpiàn mòwěi de dúbái jiāng gèrén yíhàn ",
+          "sentencePinyinAfter": " wéi duì shídài mìngyùn de shēnchén sīkǎo.",
+          "englishTranslation": "The monologue at the film's close elevates personal regret into deep reflection on the fate of an era.",
+          "options": [
+            { "id": "f1", "hanzi": "升华", "pinyin": "shēnghuá" },
+            { "id": "f2", "hanzi": "留白", "pinyin": "liúbái" },
+            { "id": "f3", "hanzi": "讽刺", "pinyin": "fěngcì" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "将 A 升华为 B = sublimate / elevate A into a higher plane B."
+        }
+      ]
+    }
+  ]
+}

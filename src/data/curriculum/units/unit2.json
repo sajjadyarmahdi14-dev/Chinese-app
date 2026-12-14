@@ -1,0 +1,492 @@
+{
+  "id": "unit-2",
+  "unitNumber": 2,
+  "hskLevel": 1,
+  "title": "Numbers (0–100), Dates & Time",
+  "subtitle": "Count effortlessly, say dates, days of the week, and tell time",
+  "icon": "🗓️",
+  "accentColor": "sky",
+  "lessons": [
+    {
+      "id": "u2-l1",
+      "unitId": "unit-2",
+      "order": 1,
+      "title": "Numbers 0 to 100",
+      "description": "Learn 零 to 百 and Mandarin's super-logical base-10 number system.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "introCard": {
+        "title": "Mandarin Numbers Are Pure Logic!",
+        "summary": "Once you learn 1–10 (一, 二, 三, 四, 五, 六, 七, 八, 九, 十), you already know how to count to 99! Eleven is literally 'ten-one' (十一), twenty is 'two-ten' (二十), and thirty-five is 'three-ten-five' (三十五).",
+        "grammarPoints": [
+          {
+            "pattern": "11–19: 十 + digit | 20–99: digit + 十 (+ digit)",
+            "pinyin": "shí yī = 11, èrshí = 20, sānshí wǔ = 35",
+            "explanation": "No irregular words like 'eleven', 'twelve', or 'twenty'! Just combine digits with 十 (10) and 百 (100).",
+            "example": {
+              "hanzi": "二十五，一百",
+              "pinyin": "èrshí wǔ, yì bǎi",
+              "english": "25, 100"
+            }
+          },
+          {
+            "pattern": "Tone shifts on 一 (yī)",
+            "pinyin": "yī → yí before 4th tone; yì before 1st/2nd/3rd tone",
+            "explanation": "Standalone 一 is 1st tone (yī). Before another syllable in compounds like 一百 (yì bǎi) or 一个人 (yí gè rén), its tone shifts smoothly!",
+            "example": {
+              "hanzi": "一百",
+              "pinyin": "yì bǎi",
+              "english": "one hundred (100)"
+            }
+          }
+        ],
+        "culturalNote": "In China, people can show all numbers 1–10 on ONE hand using traditional finger gestures—essential in noisy markets!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-ling",
+          "hanzi": "零",
+          "pinyin": "líng",
+          "english": "zero (0)",
+          "literalBreakdown": "Raindrops (雨) falling cleanly",
+          "radicalHint": "雨 (rain) on top",
+          "partOfSpeech": "number"
+        },
+        {
+          "id": "v-yi",
+          "hanzi": "一",
+          "pinyin": "yī",
+          "english": "one (1)",
+          "literalBreakdown": "Single horizontal brush stroke",
+          "radicalHint": "一 (one)",
+          "partOfSpeech": "number"
+        },
+        {
+          "id": "v-er",
+          "hanzi": "二",
+          "pinyin": "èr",
+          "english": "two (2)",
+          "literalBreakdown": "Two horizontal strokes",
+          "radicalHint": "二 (two)",
+          "partOfSpeech": "number"
+        },
+        {
+          "id": "v-san",
+          "hanzi": "三",
+          "pinyin": "sān",
+          "english": "three (3)",
+          "literalBreakdown": "Three horizontal strokes",
+          "radicalHint": "一 (one)",
+          "partOfSpeech": "number"
+        },
+        {
+          "id": "v-si-wu",
+          "hanzi": "四 / 五",
+          "pinyin": "sì / wǔ",
+          "english": "four (4) / five (5)",
+          "literalBreakdown": "四 = window frame; 五 = crossed hourglass",
+          "radicalHint": "囗 (enclosure) in 四",
+          "partOfSpeech": "number"
+        },
+        {
+          "id": "v-liu-qi-ba-jiu",
+          "hanzi": "六 / 七 / 八 / 九",
+          "pinyin": "liù / qī / bā / jiǔ",
+          "english": "six (6) / seven (7) / eight (8) / nine (9)",
+          "literalBreakdown": "八 (eight) is considered lucky because it sounds like 发 (wealth)!",
+          "radicalHint": "八 (eight)",
+          "partOfSpeech": "number"
+        },
+        {
+          "id": "v-shi",
+          "hanzi": "十",
+          "pinyin": "shí",
+          "english": "ten (10)",
+          "literalBreakdown": "Cross symbolizing a full bundle of ten",
+          "radicalHint": "十 (ten)",
+          "partOfSpeech": "number"
+        },
+        {
+          "id": "v-bai",
+          "hanzi": "百",
+          "pinyin": "bǎi",
+          "english": "hundred (100)",
+          "literalBreakdown": "一 (one) over 白 (white)",
+          "radicalHint": "白 (white)",
+          "partOfSpeech": "number",
+          "exampleSentence": {
+            "hanzi": "一百块",
+            "pinyin": "yì bǎi kuài",
+            "english": "100 yuan"
+          }
+        }
+      ],
+      "characters": [
+        {
+          "char": "一",
+          "pinyin": "yī",
+          "meaning": "one (1)",
+          "radical": "一",
+          "radicalMeaning": "one",
+          "mnemonic": "A single horizontal line from left to right — 1!"
+        },
+        {
+          "char": "二",
+          "pinyin": "èr",
+          "meaning": "two (2)",
+          "radical": "二",
+          "radicalMeaning": "two",
+          "mnemonic": "Two horizontal lines — short on top, wider base on bottom."
+        },
+        {
+          "char": "三",
+          "pinyin": "sān",
+          "meaning": "three (3)",
+          "radical": "一",
+          "radicalMeaning": "one",
+          "mnemonic": "Three stacked horizontal strokes representing heaven, humanity, and earth."
+        },
+        {
+          "char": "十",
+          "pinyin": "shí",
+          "meaning": "ten (10)",
+          "radical": "十",
+          "radicalMeaning": "ten",
+          "mnemonic": "Horizontal line crossed by a vertical line — a complete set of ten."
+        },
+        {
+          "char": "百",
+          "pinyin": "bǎi",
+          "meaning": "hundred (100)",
+          "radical": "白",
+          "radicalMeaning": "white",
+          "mnemonic": "One (一) sitting cleanly atop white (白) = 100."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u2-l1-d1",
+          "type": "listening",
+          "prompt": "Listen to the Mandarin number and select its value.",
+          "audioText": "二十八",
+          "audioPinyin": "èrshí bā",
+          "options": [
+            { "id": "a", "hanzi": "十八", "pinyin": "shí bā", "label": "18" },
+            { "id": "b", "hanzi": "二十八", "pinyin": "èrshí bā", "label": "28" },
+            { "id": "c", "hanzi": "八十二", "pinyin": "bāshí èr", "label": "82" },
+            { "id": "d", "hanzi": "二十四", "pinyin": "èrshí sì", "label": "24" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "二十八 = 二 (2) + 十 (10) + 八 (8) = 28."
+        },
+        {
+          "id": "u2-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the number and choose its tone.",
+          "audioText": "十",
+          "baseSyllable": "shi",
+          "options": [
+            { "id": "t1", "hanzi": "诗", "pinyin": "shī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "十", "pinyin": "shí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "使", "pinyin": "shǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "是", "pinyin": "shì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "十 (shí, 10) rises crisply in the 2nd tone, distinguishing it from 是 (shì, 4th tone)."
+        },
+        {
+          "id": "u2-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build the number: 47",
+          "englishPrompt": "forty-seven (47)",
+          "tiles": [
+            { "id": "n1", "hanzi": "七", "pinyin": "qī" },
+            { "id": "n2", "hanzi": "四", "pinyin": "sì" },
+            { "id": "n3", "hanzi": "十", "pinyin": "shí" },
+            { "id": "n4", "hanzi": "百", "pinyin": "bǎi" }
+          ],
+          "correctSequence": ["四", "十", "七"],
+          "fullHanzi": "四十七",
+          "fullPinyin": "sìshí qī",
+          "explanation": "4 × 10 + 7 = 四 + 十 + 七 (sìshí qī)."
+        },
+        {
+          "id": "u2-l1-d4",
+          "type": "matching",
+          "prompt": "Match each Chinese number to its numeral.",
+          "pairs": [
+            { "id": "p1", "hanzi": "零", "pinyin": "líng", "english": "0" },
+            { "id": "p2", "hanzi": "六", "pinyin": "liù", "english": "6" },
+            { "id": "p3", "hanzi": "九", "pinyin": "jiǔ", "english": "9" },
+            { "id": "p4", "hanzi": "一百", "pinyin": "yì bǎi", "english": "100" }
+          ],
+          "explanation": "Zero is 零 (líng), and 100 is 一百 (yì bǎi)."
+        },
+        {
+          "id": "u2-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete the Mandarin number for 95.",
+          "sentenceBefore": "九",
+          "sentenceAfter": "五",
+          "sentencePinyinBefore": "jiǔ ",
+          "sentencePinyinAfter": " wǔ",
+          "englishTranslation": "ninety-five (95)",
+          "options": [
+            { "id": "f1", "hanzi": "十", "pinyin": "shí" },
+            { "id": "f2", "hanzi": "百", "pinyin": "bǎi" },
+            { "id": "f3", "hanzi": "零", "pinyin": "líng" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "95 is 九十五 (jiǔshí wǔ)."
+        }
+      ]
+    },
+    {
+      "id": "u2-l2",
+      "unitId": "unit-2",
+      "order": 2,
+      "title": "Dates, Days & Telling Time",
+      "description": "Talk about years, months, weekdays, today/tomorrow, and hours/minutes.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Big-to-Small Time Order",
+        "summary": "Chinese always orders dates from largest unit to smallest: Year (年) → Month (月) → Day (号/日). Months are literally Number + 月 (e.g. 一月 = January, 五月 = May), and weekdays are 星期 + Number (星期一 = Monday)!",
+        "grammarPoints": [
+          {
+            "pattern": "Number + 月 + Number + 号",
+            "pinyin": "yuè (month) + hào (spoken day)",
+            "explanation": "Spoken dates use 号 (hào), while written dates often use 日 (rì). Example: 十月一号 (October 1st).",
+            "example": {
+              "hanzi": "今天是五月十号。",
+              "pinyin": "Jīntiān shì wǔyuè shí hào.",
+              "english": "Today is May 10th."
+            }
+          },
+          {
+            "pattern": "现在 + Hour 点 (+ Minute 分 / 半)",
+            "pinyin": "Xiànzài ... diǎn (... fēn / bàn)",
+            "explanation": "点 (diǎn) means o'clock, 分 (fēn) means minute, and 半 (bàn) means half past. Note: use 两点 (liǎng diǎn) rather than 二点 for 2 o'clock!",
+            "example": {
+              "hanzi": "现在三点半。",
+              "pinyin": "Xiànzài sān diǎn bàn.",
+              "english": "It is 3:30 right now."
+            }
+          }
+        ],
+        "culturalNote": "Sunday is NOT 星期七 — it is 星期天 (xīngqītiān) or 星期日 (xīngqīrì), literally 'heaven/sun day'!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-jintian",
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "english": "today",
+          "literalBreakdown": "今 (now/present) + 天 (sky/day)",
+          "radicalHint": "人 (person/roof) in 今; 大 (big) in 天",
+          "partOfSpeech": "time noun"
+        },
+        {
+          "id": "v-mingtian",
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "english": "tomorrow",
+          "literalBreakdown": "明 (bright: sun 日 + moon 月) + 天 (day)",
+          "radicalHint": "日 (sun) + 月 (moon)",
+          "partOfSpeech": "time noun"
+        },
+        {
+          "id": "v-nian",
+          "hanzi": "年",
+          "pinyin": "nián",
+          "english": "year",
+          "literalBreakdown": "Ancient pictograph of carrying grain from the yearly harvest",
+          "radicalHint": "干 (shield/stem)",
+          "partOfSpeech": "time noun"
+        },
+        {
+          "id": "v-yue",
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "english": "month / moon",
+          "literalBreakdown": "Crescent moon pictograph",
+          "radicalHint": "月 (moon)",
+          "partOfSpeech": "time noun"
+        },
+        {
+          "id": "v-hao",
+          "hanzi": "号 / 日",
+          "pinyin": "hào / rì",
+          "english": "day of the month (spoken / written)",
+          "literalBreakdown": "日 is a stylized sun; 号 is number/date",
+          "radicalHint": "口 (mouth) in 号",
+          "partOfSpeech": "time noun"
+        },
+        {
+          "id": "v-xingqi",
+          "hanzi": "星期",
+          "pinyin": "xīngqī",
+          "english": "week",
+          "literalBreakdown": "星 (star) + 期 (period) — cycle of seven stars",
+          "radicalHint": "日 (sun/star) + 月 (moon)",
+          "partOfSpeech": "time noun",
+          "exampleSentence": {
+            "hanzi": "今天星期三。",
+            "pinyin": "Jīntiān xīngqīsān.",
+            "english": "Today is Wednesday."
+          }
+        },
+        {
+          "id": "v-xianzai",
+          "hanzi": "现在",
+          "pinyin": "xiànzài",
+          "english": "now / right now",
+          "literalBreakdown": "现 (appear) + 在 (at)",
+          "radicalHint": "王 (jade) in 现",
+          "partOfSpeech": "time noun"
+        },
+        {
+          "id": "v-dian-fen-ban",
+          "hanzi": "点 / 分 / 半",
+          "pinyin": "diǎn / fēn / bàn",
+          "english": "o'clock / minute / half",
+          "literalBreakdown": "点 = dot on a clock; 分 = divide; 半 = half",
+          "radicalHint": "灬 (fire dots) in 点",
+          "partOfSpeech": "measure word",
+          "exampleSentence": {
+            "hanzi": "现在八点二十分。",
+            "pinyin": "Xiànzài bā diǎn èrshí fēn.",
+            "english": "It is 8:20 now."
+          }
+        }
+      ],
+      "characters": [
+        {
+          "char": "年",
+          "pinyin": "nián",
+          "meaning": "year",
+          "radical": "干",
+          "radicalMeaning": "dry / stem",
+          "mnemonic": "Grain stalks gathered once each harvest cycle = one year."
+        },
+        {
+          "char": "月",
+          "pinyin": "yuè",
+          "meaning": "month / moon",
+          "radical": "月",
+          "radicalMeaning": "moon",
+          "mnemonic": "A crescent moon with two horizontal cloud bands inside."
+        },
+        {
+          "char": "日",
+          "pinyin": "rì",
+          "meaning": "sun / day",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "A glowing round sun squared off into brush strokes."
+        },
+        {
+          "char": "今",
+          "pinyin": "jīn",
+          "meaning": "now / today",
+          "radical": "人",
+          "radicalMeaning": "person",
+          "mnemonic": "A roof/umbrella covering the present moment."
+        },
+        {
+          "char": "天",
+          "pinyin": "tiān",
+          "meaning": "day / sky",
+          "radical": "大",
+          "radicalMeaning": "big",
+          "mnemonic": "One (一) above big (大) — the vast sky over a person's head."
+        },
+        {
+          "char": "点",
+          "pinyin": "diǎn",
+          "meaning": "o'clock / dot",
+          "radical": "灬",
+          "radicalMeaning": "four dots (fire)",
+          "mnemonic": "占 above four clock-tick dots (灬)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u2-l2-d1",
+          "type": "listening",
+          "prompt": "Listen to the time and select the matching clock.",
+          "audioText": "现在九点半",
+          "audioPinyin": "Xiànzài jiǔ diǎn bàn",
+          "options": [
+            { "id": "a", "hanzi": "九点", "pinyin": "jiǔ diǎn", "label": "9:00" },
+            { "id": "b", "hanzi": "九点半", "pinyin": "jiǔ diǎn bàn", "label": "9:30" },
+            { "id": "c", "hanzi": "十点半", "pinyin": "shí diǎn bàn", "label": "10:30" },
+            { "id": "d", "hanzi": "九点十分", "pinyin": "jiǔ diǎn shí fēn", "label": "9:10" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "九点半 (jiǔ diǎn bàn) literally means '9 o'clock half' = 9:30."
+        },
+        {
+          "id": "u2-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully and pick the right tone for 天 (sky/day).",
+          "audioText": "天",
+          "baseSyllable": "tian",
+          "options": [
+            { "id": "t1", "hanzi": "天", "pinyin": "tiān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "田", "pinyin": "tián", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "舔", "pinyin": "tiǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "添", "pinyin": "tiàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "天 (tiān) is pronounced with a high flat 1st tone."
+        },
+        {
+          "id": "u2-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Say: 'Today is Monday.'",
+          "englishPrompt": "Today is Monday.",
+          "tiles": [
+            { "id": "s1", "hanzi": "星期一", "pinyin": "xīngqīyī" },
+            { "id": "s2", "hanzi": "今天", "pinyin": "jīntiān" },
+            { "id": "s3", "hanzi": "是", "pinyin": "shì" },
+            { "id": "s4", "hanzi": "明天", "pinyin": "míngtiān" }
+          ],
+          "correctSequence": ["今天", "是", "星期一"],
+          "fullHanzi": "今天是星期一。",
+          "fullPinyin": "Jīntiān shì xīngqīyī.",
+          "explanation": "今天 (today) + 是 (is) + 星期一 (Monday)."
+        },
+        {
+          "id": "u2-l2-d4",
+          "type": "matching",
+          "prompt": "Match the date & time words with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "今天", "pinyin": "jīntiān", "english": "today" },
+            { "id": "p2", "hanzi": "明天", "pinyin": "míngtiān", "english": "tomorrow" },
+            { "id": "p3", "hanzi": "月", "pinyin": "yuè", "english": "month" },
+            { "id": "p4", "hanzi": "现在", "pinyin": "xiànzài", "english": "right now" }
+          ],
+          "explanation": "These core time markers go right at the start of a Chinese sentence!"
+        },
+        {
+          "id": "u2-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete the date: 'August 15th'.",
+          "sentenceBefore": "八月十五",
+          "sentenceAfter": "",
+          "sentencePinyinBefore": "Bāyuè shíwǔ ",
+          "sentencePinyinAfter": "",
+          "englishTranslation": "August 15th",
+          "options": [
+            { "id": "f1", "hanzi": "号", "pinyin": "hào" },
+            { "id": "f2", "hanzi": "点", "pinyin": "diǎn" },
+            { "id": "f3", "hanzi": "年", "pinyin": "nián" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "In spoken Mandarin, follow the day number with 号 (hào): 八月十五号."
+        }
+      ]
+    }
+  ]
+}

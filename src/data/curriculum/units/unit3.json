@@ -1,0 +1,469 @@
+{
+  "id": "unit-3",
+  "unitNumber": 3,
+  "hskLevel": 1,
+  "title": "Food, Drinks, Ordering & Prices",
+  "subtitle": "Order tea, coffee, or rice and ask how much something costs",
+  "icon": "🍜",
+  "accentColor": "amber",
+  "lessons": [
+    {
+      "id": "u3-l1",
+      "unitId": "unit-3",
+      "order": 1,
+      "title": "Water, Tea, Coffee & Ordering",
+      "description": "Order drinks and food politely using 请, 想, and 要.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Polite Ordering with 请问, 想, and 要",
+        "summary": "In Mandarin cafes and restaurants, say 我想喝… (I'd like to drink...) or 我要一杯茶 (I want a cup of tea). Putting 请 (qǐng, please) before a verb makes requests warm and courteous!",
+        "grammarPoints": [
+          {
+            "pattern": "想 + Verb vs. 要 + Noun",
+            "pinyin": "xiǎng + Verb / yào + Noun",
+            "explanation": "想 (xiǎng) means 'would like to' (gentle wish, followed by verbs like 喝 drink or 吃 eat). 要 (yào) directly means 'want / will order' in restaurants.",
+            "example": {
+              "hanzi": "我想喝水，我要一碗米饭。",
+              "pinyin": "Wǒ xiǎng hē shuǐ, wǒ yào yì wǎn mǐfàn.",
+              "english": "I'd like to drink water; I'll have a bowl of rice."
+            }
+          },
+          {
+            "pattern": "Number + Measure Word (杯) + Drink",
+            "pinyin": "yì bēi chá / liǎng bēi kāfēi",
+            "explanation": "In Chinese, you never put a number directly before a noun—always insert a measure word! For drinks in cups/glasses, use 杯 (bēi).",
+            "example": {
+              "hanzi": "请给我一杯咖啡。",
+              "pinyin": "Qǐng gěi wǒ yì bēi kāfēi.",
+              "english": "Please give me a cup of coffee."
+            }
+          }
+        ],
+        "culturalNote": "Chinese dining etiquette often serves hot water (热水 rè shuǐ) instead of ice water—believed to aid digestion and balance body warmth!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-shui",
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "english": "water",
+          "literalBreakdown": "Pictograph of rippling flowing water",
+          "radicalHint": "水 (water)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-cha",
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "english": "tea",
+          "literalBreakdown": "Grass (艹) + person (人) + tree (木) — leaves picked from tea trees",
+          "radicalHint": "艹 (grass) on top",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-kafei",
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "english": "coffee",
+          "literalBreakdown": "Phonetically borrowed from 'coffee', both using mouth radical 口",
+          "radicalHint": "口 (mouth) on both characters",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-mifan",
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "english": "cooked rice",
+          "literalBreakdown": "米 (uncooked rice grains) + 饭 (meal / cooked food)",
+          "radicalHint": "米 (rice) + 饣(food radical) in 饭",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-cai",
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "english": "dish / vegetables / cuisine",
+          "literalBreakdown": "Grass (艹) + pick (采) — harvested greens and dishes",
+          "radicalHint": "艹 (grass) on top",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-he",
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "english": "to drink",
+          "literalBreakdown": "口 (mouth) + 曷 — opening the mouth to sip",
+          "radicalHint": "口 (mouth) on the left",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-chi",
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "english": "to eat",
+          "literalBreakdown": "口 (mouth) + 乞 — taking food with the mouth",
+          "radicalHint": "口 (mouth) on the left",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-xiang-yao",
+          "hanzi": "想 / 要",
+          "pinyin": "xiǎng / yào",
+          "english": "would like to / want",
+          "literalBreakdown": "想 has 心 (heart) at the bottom — a wish from the heart",
+          "radicalHint": "心 (heart) in 想",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "水",
+          "pinyin": "shuǐ",
+          "meaning": "water",
+          "radical": "水",
+          "radicalMeaning": "water",
+          "mnemonic": "A vertical stream down the center with splashing droplets on both sides."
+        },
+        {
+          "char": "茶",
+          "pinyin": "chá",
+          "meaning": "tea",
+          "radical": "艹",
+          "radicalMeaning": "grass / plant",
+          "mnemonic": "A person (人) resting beneath plants (艹) and a tree (木) enjoying tea."
+        },
+        {
+          "char": "米",
+          "pinyin": "mǐ",
+          "meaning": "rice (grains)",
+          "radical": "米",
+          "radicalMeaning": "rice",
+          "mnemonic": "Tiny grains of rice scattered around a cross stalk."
+        },
+        {
+          "char": "饭",
+          "pinyin": "fàn",
+          "meaning": "meal / cooked rice",
+          "radical": "饣",
+          "radicalMeaning": "food / eat",
+          "mnemonic": "Food radical (饣) + 反 — everyday cooked food."
+        },
+        {
+          "char": "喝",
+          "pinyin": "hē",
+          "meaning": "to drink",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Mouth (口) tipping back to drink under the sun (日)."
+        },
+        {
+          "char": "吃",
+          "pinyin": "chī",
+          "meaning": "to eat",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Mouth (口) + 乞 — simple 6-stroke character for eating."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u3-l1-d1",
+          "type": "listening",
+          "prompt": "Listen to the order and pick what the speaker wants.",
+          "audioText": "我想喝茶",
+          "audioPinyin": "Wǒ xiǎng hē chá",
+          "options": [
+            { "id": "a", "hanzi": "我想喝水", "pinyin": "Wǒ xiǎng hē shuǐ", "label": "I'd like to drink water" },
+            { "id": "b", "hanzi": "我想喝茶", "pinyin": "Wǒ xiǎng hē chá", "label": "I'd like to drink tea" },
+            { "id": "c", "hanzi": "我要吃米饭", "pinyin": "Wǒ yào chī mǐfàn", "label": "I want to eat rice" },
+            { "id": "d", "hanzi": "我要一杯咖啡", "pinyin": "Wǒ yào yì bēi kāfēi", "label": "I want a cup of coffee" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "我想喝茶 = 我 (I) + 想 (would like to) + 喝 (drink) + 茶 (tea)."
+        },
+        {
+          "id": "u3-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully and pick the tone for 茶 (tea).",
+          "audioText": "茶",
+          "baseSyllable": "cha",
+          "options": [
+            { "id": "t1", "hanzi": "叉", "pinyin": "chā", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "茶", "pinyin": "chá", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "衩", "pinyin": "chǎ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "差", "pinyin": "chà", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "茶 (chá) uses a smooth rising 2nd tone."
+        },
+        {
+          "id": "u3-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'I want to eat rice.'",
+          "englishPrompt": "I want to eat rice.",
+          "tiles": [
+            { "id": "s1", "hanzi": "吃", "pinyin": "chī" },
+            { "id": "s2", "hanzi": "米饭", "pinyin": "mǐfàn" },
+            { "id": "s3", "hanzi": "我", "pinyin": "wǒ" },
+            { "id": "s4", "hanzi": "要", "pinyin": "yào" },
+            { "id": "s5", "hanzi": "喝", "pinyin": "hē" }
+          ],
+          "correctSequence": ["我", "要", "吃", "米饭"],
+          "fullHanzi": "我要吃米饭。",
+          "fullPinyin": "Wǒ yào chī mǐfàn.",
+          "explanation": "我要吃米饭 = I want to eat cooked rice."
+        },
+        {
+          "id": "u3-l1-d4",
+          "type": "matching",
+          "prompt": "Match each food or drink item with its meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "水", "pinyin": "shuǐ", "english": "water" },
+            { "id": "p2", "hanzi": "茶", "pinyin": "chá", "english": "tea" },
+            { "id": "p3", "hanzi": "咖啡", "pinyin": "kāfēi", "english": "coffee" },
+            { "id": "p4", "hanzi": "米饭", "pinyin": "mǐfàn", "english": "cooked rice" }
+          ],
+          "explanation": "Notice 喝 (hē) pairs with 水/茶/咖啡 while 吃 (chī) pairs with 米饭/菜."
+        },
+        {
+          "id": "u3-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the right verb for drinking coffee.",
+          "sentenceBefore": "我想",
+          "sentenceAfter": "一杯咖啡。",
+          "sentencePinyinBefore": "Wǒ xiǎng ",
+          "sentencePinyinAfter": " yì bēi kāfēi.",
+          "englishTranslation": "I would like to drink a cup of coffee.",
+          "options": [
+            { "id": "f1", "hanzi": "喝", "pinyin": "hē" },
+            { "id": "f2", "hanzi": "吃", "pinyin": "chī" },
+            { "id": "f3", "hanzi": "叫", "pinyin": "jiào" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 喝 (hē, drink) for beverages like coffee, tea, and water."
+        }
+      ]
+    },
+    {
+      "id": "u3-l2",
+      "unitId": "unit-3",
+      "order": 2,
+      "title": "Prices, Money & Asking 多少钱",
+      "description": "Ask prices naturally with 多少钱 and answer in 元 / 块.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Asking Prices with 多少钱 (duōshao qián)",
+        "summary": "Literally 'many-few money', 多少钱 (duōshao qián) means 'How much does it cost?'. Just put it right after the item: 这个多少钱？ (How much is this?)",
+        "grammarPoints": [
+          {
+            "pattern": "Item + 多少钱？",
+            "pinyin": "Zhège duōshao qián?",
+            "explanation": "No 'is' (是) is needed when asking prices—just say Item + 多少钱？",
+            "example": {
+              "hanzi": "一杯咖啡多少钱？",
+              "pinyin": "Yì bēi kāfēi duōshao qián?",
+              "english": "How much is a cup of coffee?"
+            }
+          },
+          {
+            "pattern": "Number + 块 (钱)",
+            "pinyin": "èrshí kuài (qián)",
+            "explanation": "While 元 (yuán) is written on price tags and menus, spoken Mandarin almost always uses 块 (kuài) for Chinese currency!",
+            "example": {
+              "hanzi": "二十五块钱。",
+              "pinyin": "Èrshí wǔ kuài qián.",
+              "english": "Twenty-five yuan."
+            }
+          }
+        ],
+        "culturalNote": "Mobile payments (WeChat Pay & Alipay) are ubiquitous across China—even tiny street stalls display a QR code right beside price signs."
+      },
+      "vocabulary": [
+        {
+          "id": "v-duoshao",
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "english": "how much / how many",
+          "literalBreakdown": "多 (many) + 少 (few)",
+          "radicalHint": "夕 (evening) in 多",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "id": "v-qian",
+          "hanzi": "钱",
+          "pinyin": "qián",
+          "english": "money",
+          "literalBreakdown": "钅(metal/gold radical) + 戋 — ancient metal coins",
+          "radicalHint": "钅(metal)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-kuai",
+          "hanzi": "块",
+          "pinyin": "kuài",
+          "english": "yuan (spoken currency) / piece",
+          "literalBreakdown": "土 (earth/lump) + 夬 — piece of silver/money",
+          "radicalHint": "土 (earth)",
+          "partOfSpeech": "measure word"
+        },
+        {
+          "id": "v-bei",
+          "hanzi": "杯",
+          "pinyin": "bēi",
+          "english": "cup / glass (measure word)",
+          "literalBreakdown": "木 (wood) + 不 — originally a wooden cup",
+          "radicalHint": "木 (wood)",
+          "partOfSpeech": "measure word"
+        },
+        {
+          "id": "v-gei",
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "english": "to give / for",
+          "literalBreakdown": "纟(silk) + 合 — joining & handing over",
+          "radicalHint": "纟(silk)",
+          "partOfSpeech": "verb / preposition"
+        },
+        {
+          "id": "v-zhege",
+          "hanzi": "这个",
+          "pinyin": "zhège",
+          "english": "this (one)",
+          "literalBreakdown": "这 (this) + 个 (general measure word)",
+          "radicalHint": "辶 (walk) in 这",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "id": "v-qing",
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "english": "please / invite",
+          "literalBreakdown": "讠(speech) + 青 — courteous words",
+          "radicalHint": "讠(speech)",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "多",
+          "pinyin": "duō",
+          "meaning": "many / much",
+          "radical": "夕",
+          "radicalMeaning": "evening",
+          "mnemonic": "Two evenings (夕) stacked together — plenty of time, 'many'."
+        },
+        {
+          "char": "少",
+          "pinyin": "shǎo",
+          "meaning": "few / little",
+          "radical": "小",
+          "radicalMeaning": "small",
+          "mnemonic": "Small (小) with a slice cut away — 'few / little'."
+        },
+        {
+          "char": "钱",
+          "pinyin": "qián",
+          "meaning": "money",
+          "radical": "钅",
+          "radicalMeaning": "metal / gold",
+          "mnemonic": "Metal coins (钅) guarded by two halberds — 'money'."
+        },
+        {
+          "char": "块",
+          "pinyin": "kuài",
+          "meaning": "piece / yuan",
+          "radical": "土",
+          "radicalMeaning": "earth",
+          "mnemonic": "A chunk of earth/metal (土) — colloquial unit for yuan."
+        },
+        {
+          "char": "杯",
+          "pinyin": "bēi",
+          "meaning": "cup / glass",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "mnemonic": "Wood (木) + 不 — a carved wooden cup."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u3-l2-d1",
+          "type": "listening",
+          "prompt": "Listen to the price and select the matching amount.",
+          "audioText": "十五块钱",
+          "audioPinyin": "shíwǔ kuài qián",
+          "options": [
+            { "id": "a", "hanzi": "五块钱", "pinyin": "wǔ kuài qián", "label": "5 yuan" },
+            { "id": "b", "hanzi": "十五块钱", "pinyin": "shíwǔ kuài qián", "label": "15 yuan" },
+            { "id": "c", "hanzi": "五十块钱", "pinyin": "wǔshí kuài qián", "label": "50 yuan" },
+            { "id": "d", "hanzi": "二十五块钱", "pinyin": "èrshíwǔ kuài qián", "label": "25 yuan" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "十五块钱 = 15 (十五) yuan (块钱)."
+        },
+        {
+          "id": "u3-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully and choose the tone for 钱 (money).",
+          "audioText": "钱",
+          "baseSyllable": "qian",
+          "options": [
+            { "id": "t1", "hanzi": "千", "pinyin": "qiān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "钱", "pinyin": "qián", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "浅", "pinyin": "qiǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "欠", "pinyin": "qiàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "钱 (qián) uses the rising 2nd tone."
+        },
+        {
+          "id": "u3-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Ask: 'How much is this?'",
+          "englishPrompt": "How much is this?",
+          "tiles": [
+            { "id": "s1", "hanzi": "钱", "pinyin": "qián" },
+            { "id": "s2", "hanzi": "这个", "pinyin": "zhège" },
+            { "id": "s3", "hanzi": "多少", "pinyin": "duōshao" },
+            { "id": "s4", "hanzi": "喝", "pinyin": "hē" }
+          ],
+          "correctSequence": ["这个", "多少", "钱"],
+          "fullHanzi": "这个多少钱？",
+          "fullPinyin": "Zhège duōshao qián?",
+          "explanation": "这个 (this) + 多少钱 (how much money)?"
+        },
+        {
+          "id": "u3-l2-d4",
+          "type": "matching",
+          "prompt": "Match the shopping phrases with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "多少钱", "pinyin": "duōshao qián", "english": "how much money" },
+            { "id": "p2", "hanzi": "一杯水", "pinyin": "yì bēi shuǐ", "english": "a glass of water" },
+            { "id": "p3", "hanzi": "请给我", "pinyin": "qǐng gěi wǒ", "english": "please give me" },
+            { "id": "p4", "hanzi": "十块", "pinyin": "shí kuài", "english": "10 yuan" }
+          ],
+          "explanation": "These four phrases let you order and pay anywhere in Mandarin!"
+        },
+        {
+          "id": "u3-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Insert the measure word for a cup of tea.",
+          "sentenceBefore": "我喝两",
+          "sentenceAfter": "茶。",
+          "sentencePinyinBefore": "Wǒ hē liǎng ",
+          "sentencePinyinAfter": " chá.",
+          "englishTranslation": "I drink two cups of tea.",
+          "options": [
+            { "id": "f1", "hanzi": "杯", "pinyin": "bēi" },
+            { "id": "f2", "hanzi": "块", "pinyin": "kuài" },
+            { "id": "f3", "hanzi": "点", "pinyin": "diǎn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 杯 (bēi) for cups or glasses of drinks."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "id": "unit-25",
+  "unitNumber": 25,
+  "hskLevel": 5,
+  "title": "Advanced HSK 5 Grammar, Formal Connectors & Common Chengyu",
+  "subtitle": "Master 与其…不如, 宁可…也, 既然…何必, 哪怕…也, 从而, 进而, 综上所述, and core idioms",
+  "icon": "📜",
+  "accentColor": "violet",
+  "lessons": [
+    {
+      "id": "u25-l1",
+      "unitId": "unit-25",
+      "order": 1,
+      "title": "Preference, Concession & Logical Progression (与其…不如, 宁可…也, 既然…何必, 哪怕…也, 从而, 进而)",
+      "description": "Compare options formally and chain logical causes to deeper consequences.",
+      "xpReward": 65,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "High-Register Connectors: 与其…不如, 宁可…也 & 从而 / 进而",
+        "summary": "Evaluate two undesirable choices with 与其 A，不如 B ('rather than A, it's better to B') or show fierce resolve with 宁可 A，也(要) B ('would rather endure A than give up B'). Use 既然…何必… to gently question why an extra effort is needed, and link cause → result (从而) or step → further step (进而)!",
+        "grammarPoints": [
+          {
+            "pattern": "与其 A，不如 B  |  宁可 A，也(不) B  |  哪怕 A，也 B",
+            "pinyin": "yǔqí A, bùrú B / nìngkě A, yě B / nǎpà A, yě B",
+            "explanation": "与其…不如 prefers option B as wiser (`与其抱怨，不如行动` = 'Better to act than complain'). 宁可…也 accepts sacrifice A (`宁可慢一点，也要保证质量`). 哪怕…也 pushes hypothetical concession even stronger than 即使!",
+            "example": {
+              "hanzi": "与其犹豫不决，不如勇敢试一试！",
+              "pinyin": "Yǔqí yóuyù bù jué, bùrú yǒnggǎn shì yí shì!",
+              "english": "Rather than hesitating endlessly, it's better to bravely give it a try!"
+            }
+          },
+          {
+            "pattern": "既然…何必…  |  从而 (Thus) vs. 进而 (And furthermore)",
+            "pinyin": "jìrán ... hébì / cóng'ér / jìn'ér",
+            "explanation": "既然…何必… asks 'Since X is true, why bother doing Y?'. 从而 connects an action directly to its positive outcome ('and thereby'), while 进而 marks stepping forward to a deeper stage ('and then go further to...').",
+            "example": {
+              "hanzi": "他改进了方法，从而大大提高了效率。",
+              "pinyin": "Tā gǎijìn le fāngfǎ, cóng'ér dàdà tígāo le xiàolǜ.",
+              "english": "He improved his method, thereby greatly raising efficiency."
+            }
+          }
+        ],
+        "culturalNote": "Note the pronunciation of 宁 in 宁可: it is 4th tone nìng ('would rather'), NOT 2nd tone níng ('peaceful')!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-yuqi-buru",
+          "hanzi": "与其…不如…",
+          "pinyin": "yǔqí ... bùrú ...",
+          "english": "rather than A, better to B",
+          "literalBreakdown": "与 (with/compare) + 其 (that) … 不如 (not as good as)",
+          "radicalHint": "女 in 如",
+          "partOfSpeech": "conjunction pair"
+        },
+        {
+          "id": "v-ningke-ye",
+          "hanzi": "宁可…也…",
+          "pinyin": "nìngkě ... yě ...",
+          "english": "would rather (accept A) than / still...",
+          "literalBreakdown": "宁 (rather/prefer) + 可 (allow/accept) … 也 (also)",
+          "radicalHint": "宀 (roof) in 宁; 口 in 可",
+          "partOfSpeech": "conjunction pair",
+          "exampleSentence": {
+            "hanzi": "我宁可多花一点儿时间，也要把工作做好。",
+            "pinyin": "Wǒ nìngkě duō huā yìdiǎnr shíjiān, yě yào bǎ gōngzuò zuòhǎo.",
+            "english": "I would rather spend a bit more time and still do the job well."
+          }
+        },
+        {
+          "id": "v-jiran-hebi",
+          "hanzi": "既然…何必…",
+          "pinyin": "jìrán ... hébì ...",
+          "english": "since (that's the case), why bother...?",
+          "literalBreakdown": "既然 (since) + 何 (why/what) + 必 (must/need)",
+          "radicalHint": "亻in 何; 心 in 必",
+          "partOfSpeech": "rhetorical pattern",
+          "exampleSentence": {
+            "hanzi": "既然已经决定了，何必再后悔呢？",
+            "pinyin": "Jìrán yǐjīng juédìng le, hébì zài hòuhuǐ ne?",
+            "english": "Since you've already decided, why regret it anymore?"
+          }
+        },
+        {
+          "id": "v-napa-ye",
+          "hanzi": "哪怕…也…",
+          "pinyin": "nǎpà ... yě ...",
+          "english": "even if (extreme hypothetical)... still...",
+          "literalBreakdown": "哪 (which/even) + 怕 (fear) … 也 (also/still)",
+          "radicalHint": "口 in 哪; 忄in 怕",
+          "partOfSpeech": "conjunction pair",
+          "exampleSentence": {
+            "hanzi": "哪怕只有百分之一的机会，我们也要试一试。",
+            "pinyin": "Nǎpà zhǐ yǒu bǎifēn zhī yī de jīhuì, wǒmen yě yào shì yí shì.",
+            "english": "Even if there is only a 1% chance, we still have to try."
+          }
+        },
+        {
+          "id": "v-conger",
+          "hanzi": "从而",
+          "pinyin": "cóng'ér",
+          "english": "thus / thereby (leading to result)",
+          "literalBreakdown": "从 (from) + 而 (and then)",
+          "radicalHint": "人 in 从",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "id": "v-jiner",
+          "hanzi": "进而",
+          "pinyin": "jìn'ér",
+          "english": "and then (proceeding further to...)",
+          "literalBreakdown": "进 (advance forward 辶) + 而 (and then)",
+          "radicalHint": "辶 in 进",
+          "partOfSpeech": "conjunction",
+          "exampleSentence": {
+            "hanzi": "先了解问题，进而寻找解决办法。",
+            "pinyin": "Xiān liǎojiě wèntí, jìn'ér xúnzhǎo jiějué bànfǎ.",
+            "english": "First understand the problem, and then move on to find a solution."
+          }
+        },
+        {
+          "id": "v-jielun",
+          "hanzi": "结论",
+          "pinyin": "jiélùn",
+          "english": "conclusion",
+          "literalBreakdown": "结 (tie up/conclude) + 论 (argument/discussion)",
+          "radicalHint": "纟in 结; 讠in 论",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "与",
+          "pinyin": "yǔ",
+          "meaning": "with / compare / and",
+          "radical": "一",
+          "radicalMeaning": "one",
+          "mnemonic": "Two hands linking together — 'with / compared to' (与其…不如)."
+        },
+        {
+          "char": "宁",
+          "pinyin": "nìng",
+          "meaning": "would rather / peaceful (níng)",
+          "radical": "宀",
+          "radicalMeaning": "roof",
+          "mnemonic": "Choosing peace beneath a roof (宀) — 'would rather' (宁可)."
+        },
+        {
+          "char": "何",
+          "pinyin": "hé",
+          "meaning": "what / why / how",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) asking what can be done (可) — 'why bother?' (何必)."
+        },
+        {
+          "char": "必",
+          "pinyin": "bì",
+          "meaning": "must / certainly / need",
+          "radical": "心",
+          "radicalMeaning": "heart",
+          "mnemonic": "A decisive slash crossing the heart (心) — certainty and necessity (必须, 何必)."
+        },
+        {
+          "char": "哪",
+          "pinyin": "nǎ",
+          "meaning": "which / even (哪怕)",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "A questioning mouth (口) asking 'which?' or 'even if!' (哪里, 哪怕)."
+        },
+        {
+          "char": "从",
+          "pinyin": "cóng",
+          "meaning": "from / follow / thereby",
+          "radical": "人",
+          "radicalMeaning": "person",
+          "mnemonic": "One person (人) following right behind another (人) — 'from / thereby' (从而)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u25-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the main recommendation.",
+          "audioText": "与其一直担心，不如马上行动，从而解决问题",
+          "audioPinyin": "Yǔqí yìzhí dānxīn, bùrú mǎshàng xíngdòng, cóng'ér jiějué wèntí",
+          "options": [
+            { "id": "a", "hanzi": "与其一直担心，不如马上行动，从而解决问题", "pinyin": "Yǔqí yìzhí dānxīn, bùrú mǎshàng xíngdòng, cóng'ér jiějué wèntí", "label": "Better to act right away than keep worrying, thereby solving the problem" },
+            { "id": "b", "hanzi": "哪怕路很远，我也要走过去", "pinyin": "Nǎpà lù hěn yuǎn, wǒ yě yào zǒu guòqù", "label": "Even if the road is far, I will still walk there" },
+            { "id": "c", "hanzi": "既然不想去，何必勉强自己呢", "pinyin": "Jìrán bù xiǎng qù, hébì miǎnqiǎng zìjǐ ne", "label": "Since you don't want to go, why force yourself?" },
+            { "id": "d", "hanzi": "她宁可早起，也不想迟到", "pinyin": "Tā nìngkě zǎoqǐ, yě bù xiǎng chídào", "label": "She'd rather wake up early than be late" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "与其…不如 = better to act than worry; 从而 = thereby."
+        },
+        {
+          "id": "u25-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the second character of 何必 (why bother).",
+          "audioText": "必",
+          "baseSyllable": "bi",
+          "options": [
+            { "id": "t1", "hanzi": "逼", "pinyin": "bī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "鼻", "pinyin": "bí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "比", "pinyin": "bǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "必", "pinyin": "bì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "必 (bì) drops sharply in the 4th tone."
+        },
+        {
+          "id": "u25-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Rather than wait, it is better to start right now.'",
+          "englishPrompt": "Rather than waiting, it's better to start now.",
+          "tiles": [
+            { "id": "s1", "hanzi": "不如", "pinyin": "bùrú" },
+            { "id": "s2", "hanzi": "与其", "pinyin": "yǔqí" },
+            { "id": "s3", "hanzi": "等待", "pinyin": "děngdài" },
+            { "id": "s4", "hanzi": "现在开始", "pinyin": "xiànzài kāishǐ" },
+            { "id": "s5", "hanzi": "从而", "pinyin": "cóng'ér" }
+          ],
+          "correctSequence": ["与其", "等待", "不如", "现在开始"],
+          "fullHanzi": "与其等待，不如现在开始。",
+          "fullPinyin": "Yǔqí děngdài, bùrú xiànzài kāishǐ.",
+          "explanation": "与其 + Less Preferred Option (等待), 不如 + Better Option (现在开始)."
+        },
+        {
+          "id": "u25-l1-d4",
+          "type": "matching",
+          "prompt": "Match each formal HSK 5 connector with its English role.",
+          "pairs": [
+            { "id": "p1", "hanzi": "与其…不如…", "pinyin": "yǔqí ... bùrú", "english": "rather than A, better B" },
+            { "id": "p2", "hanzi": "宁可…也…", "pinyin": "nìngkě ... yě", "english": "would rather... than" },
+            { "id": "p3", "hanzi": "既然…何必…", "pinyin": "jìrán ... hébì", "english": "since..., why bother?" },
+            { "id": "p4", "hanzi": "从而", "pinyin": "cóng'ér", "english": "thus / thereby" }
+          ],
+          "explanation": "These four transitions elevate your Chinese to formal essay & debate level!"
+        },
+        {
+          "id": "u25-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Even if it is very difficult, we still must persist.'",
+          "sentenceBefore": "",
+          "sentenceAfter": "再困难，我们也要坚持下去。",
+          "sentencePinyinBefore": "",
+          "sentencePinyinAfter": " zài kùnnan, wǒmen yě yào jiānchí xiàqù.",
+          "englishTranslation": "Even if it's extremely difficult, we still must keep going.",
+          "options": [
+            { "id": "f1", "hanzi": "哪怕", "pinyin": "Nǎpà" },
+            { "id": "f2", "hanzi": "从而", "pinyin": "Cóng'ér" },
+            { "id": "f3", "hanzi": "与其", "pinyin": "Yǔqí" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "哪怕 + Extreme Condition + 也 signals fierce concessive determination."
+        }
+      ]
+    },
+    {
+      "id": "u25-l2",
+      "unitId": "unit-25",
+      "order": 2,
+      "title": "Formal Synthesis & Essential Chengyu (综上所述, 一举两得, 半途而废, 实事求是)",
+      "description": "Summarize arguments with 综上所述 and enrich your speech with high-frequency four-character idioms.",
+      "xpReward": 70,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Formal Conclusions & Classical 4-Character Idioms (成语)",
+        "summary": "Open your closing paragraph in speeches or essays with 综上所述 ('To sum up the above') or 可见 ('Thus it can be seen that...'). Drop crisp four-character Chengyu naturally into conversation: 一举两得 ('kill two birds with one stone'), 半途而废 ('give up halfway'), and 实事求是 ('seek truth from facts')!",
+        "grammarPoints": [
+          {
+            "pattern": "综上所述，…  |  由此可见 / 可见",
+            "pinyin": "zōngshàng suǒshù / kějiàn",
+            "explanation": "综上所述 literally means 'synthesizing what was stated above'. Follow it with your thesis or takeaway!",
+            "example": {
+              "hanzi": "综上所述，坚持锻炼不仅有益健康，还能提高学习效率，真是一举两得。",
+              "pinyin": "Zōngshàng suǒshù, jiānchí duànliàn bùjǐn yǒuyì jiànkāng, hái néng tígāo xuéxí xiàolǜ, zhēn shì yìjǔ liǎngdé.",
+              "english": "To summarize, regular exercise not only benefits health but also boosts study efficiency—truly killing two birds with one stone."
+            }
+          },
+          {
+            "pattern": "半途而废 (Give up halfway)  |  实事求是 (Be practical & factual)",
+            "pinyin": "bàntú ér fèi / shíshì qiúshì",
+            "explanation": "Pair 半途而废 with 不能 / 不要 ('never quit halfway'). Use 实事求是 as an adverb (`实事求是地分析`) or predicate (`做人要实事求是`).",
+            "example": {
+              "hanzi": "做研究一定要实事求是，做任何事都不能半途而废。",
+              "pinyin": "Zuò yánjiū yídìng yào shíshì qiúshì, zuò rènhé shì dōu bù néng bàntú ér fèi.",
+              "english": "In doing research one must seek truth from facts, and in everything one must never quit halfway."
+            }
+          }
+        ],
+        "culturalNote": "Four-character idioms (成语 chéngyǔ) distill millennia of classical stories into vivid, punchy phrases—mastering even a handful transforms your Chinese!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-zongshang",
+          "hanzi": "综上所述",
+          "pinyin": "zōngshàng suǒshù",
+          "english": "to sum up / in conclusion",
+          "literalBreakdown": "综 (synthesize) + 上 (above) + 所 (that which) + 述 (stated)",
+          "radicalHint": "纟in 综; 辶 in 述",
+          "partOfSpeech": "idiom / discourse marker"
+        },
+        {
+          "id": "v-yijuliangde",
+          "hanzi": "一举两得",
+          "pinyin": "yìjǔ liǎngdé",
+          "english": "kill two birds with one stone",
+          "literalBreakdown": "一 (one) + 举 (action/move) + 两 (two) + 得 (gains)",
+          "radicalHint": "丶in 举; 彳in 得",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-bantuerfei",
+          "hanzi": "半途而废",
+          "pinyin": "bàntú ér fèi",
+          "english": "to give up halfway",
+          "literalBreakdown": "半 (half) + 途 (road/way 辶) + 而 (and) + 废 (abandon)",
+          "radicalHint": "辶 in 途; 广 in 废",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-shishiqiushi",
+          "hanzi": "实事求是",
+          "pinyin": "shíshì qiúshì",
+          "english": "seek truth from facts / be pragmatic",
+          "literalBreakdown": "实 (real) + 事 (matters/facts) + 求 (seek) + 是 (truth/right)",
+          "radicalHint": "宀 in 实; 日 in 是",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-kejian",
+          "hanzi": "可见",
+          "pinyin": "kějiàn",
+          "english": "thus it can be seen / clearly shows",
+          "literalBreakdown": "可 (can) + 见 (see)",
+          "radicalHint": "口 in 可; 见 (see)",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "id": "v-yinci",
+          "hanzi": "因此",
+          "pinyin": "yīncǐ",
+          "english": "therefore / consequently",
+          "literalBreakdown": "因 (because of) + 此 (this)",
+          "radicalHint": "囗 in 因; 止 in 此",
+          "partOfSpeech": "conjunction",
+          "exampleSentence": {
+            "hanzi": "他天天练习口语，因此说得很流利。",
+            "pinyin": "Tā tiāntiān liànxí kǒuyǔ, yīncǐ shuō de hěn liúlì.",
+            "english": "He practices speaking every day; therefore he speaks fluently."
+          }
+        },
+        {
+          "id": "v-bujinruci",
+          "hanzi": "不仅如此",
+          "pinyin": "bùjǐn rúcǐ",
+          "english": "not only that / moreover",
+          "literalBreakdown": "不仅 (not only) + 如此 (like this)",
+          "radicalHint": "亻in 仅; 女 in 如",
+          "partOfSpeech": "discourse phrase"
+        }
+      ],
+      "characters": [
+        {
+          "char": "综",
+          "pinyin": "zōng",
+          "meaning": "synthesize / sum up / comprehensive",
+          "radical": "纟",
+          "radicalMeaning": "silk",
+          "mnemonic": "Weaving threads (纟) together under one ancestral roof (宗) — summarizing (综上所述)."
+        },
+        {
+          "char": "述",
+          "pinyin": "shù",
+          "meaning": "state / narrate / explain",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Tracing a story step by step along a path (辶 + 术) — narrating (综上所述)."
+        },
+        {
+          "char": "举",
+          "pinyin": "jǔ",
+          "meaning": "lift / act / move / cite",
+          "radical": "丶",
+          "radicalMeaning": "dot",
+          "mnemonic": "Two hands lifting an object aloft — one move yielding two gains (一举两得)."
+        },
+        {
+          "char": "途",
+          "pinyin": "tú",
+          "meaning": "way / road / journey",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Walking along a road (辶 + 余) — don't stop halfway along the road (半途而废)!"
+        },
+        {
+          "char": "废",
+          "pinyin": "fèi",
+          "meaning": "abandon / waste / abolish",
+          "radical": "广",
+          "radicalMeaning": "shelter / roof",
+          "mnemonic": "Leaving a building (广) abandoned/unused (发) — quitting halfway (半途而废)."
+        },
+        {
+          "char": "求",
+          "pinyin": "qiú",
+          "meaning": "seek / request / strive for",
+          "radical": "水",
+          "radicalMeaning": "water",
+          "mnemonic": "Reaching out eagerly to seek truth (实事求是) or help (请求)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u25-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose which proverb best matches the advice.",
+          "audioText": "学习汉语要坚持下去，千万不要半途而废",
+          "audioPinyin": "Xuéxí Hànyǔ yào jiānchí xiàqù, qiānwàn bú yào bàntú ér fèi",
+          "options": [
+            { "id": "a", "hanzi": "学习汉语要坚持下去，千万不要半途而废", "pinyin": "Xuéxí Hànyǔ yào jiānchí xiàqù, qiānwàn bú yào bàntú ér fèi", "label": "Keep studying Mandarin—never give up halfway" },
+            { "id": "b", "hanzi": "骑车上班既省钱又锻炼身体，真是一举两得", "pinyin": "Qíchē shàngbān jì shěngqián yòu duànliàn shēntǐ, zhēn shì yìjǔ liǎngdé", "label": "Cycling to work saves money and exercises—two birds with one stone" },
+            { "id": "c", "hanzi": "科学实验必须实事求是", "pinyin": "Kēxué shíyàn bìxū shíshì qiúshì", "label": "Scientific experiments must seek truth from facts" },
+            { "id": "d", "hanzi": "综上所述，阅读非常重要", "pinyin": "Zōngshàng suǒshù, yuèdú fēicháng zhòngyào", "label": "In conclusion, reading is very important" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "坚持下去 = keep going; 不要半途而废 = don't quit halfway."
+        },
+        {
+          "id": "u25-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the second character of 一举两得 (one move, two gains).",
+          "audioText": "举",
+          "baseSyllable": "ju",
+          "options": [
+            { "id": "t1", "hanzi": "居", "pinyin": "jū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "局", "pinyin": "jú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "举", "pinyin": "jǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "句", "pinyin": "jù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "举 (jǔ) uses the low-dipping 3rd tone."
+        },
+        {
+          "id": "u25-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'In conclusion, doing this kills two birds with one stone.'",
+          "englishPrompt": "To sum up, doing this achieves two goals at once.",
+          "tiles": [
+            { "id": "s1", "hanzi": "一举两得", "pinyin": "yìjǔ liǎngdé" },
+            { "id": "s2", "hanzi": "这样做", "pinyin": "zhèyàng zuò" },
+            { "id": "s3", "hanzi": "综上所述", "pinyin": "zōngshàng suǒshù" },
+            { "id": "s4", "hanzi": "真是", "pinyin": "zhēn shì" },
+            { "id": "s5", "hanzi": "半途而废", "pinyin": "bàntú ér fèi" }
+          ],
+          "correctSequence": ["综上所述", "这样做", "真是", "一举两得"],
+          "fullHanzi": "综上所述，这样做真是一举两得。",
+          "fullPinyin": "Zōngshàng suǒshù, zhèyàng zuò zhēn shì yìjǔ liǎngdé.",
+          "explanation": "综上所述 (to sum up) + 这样做 + 真是 + 一举两得."
+        },
+        {
+          "id": "u25-l2-d4",
+          "type": "matching",
+          "prompt": "Match each formal phrase or Chengyu with its English meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "综上所述", "pinyin": "zōngshàng suǒshù", "english": "to sum up / in conclusion" },
+            { "id": "p2", "hanzi": "一举两得", "pinyin": "yìjǔ liǎngdé", "english": "two birds, one stone" },
+            { "id": "p3", "hanzi": "半途而废", "pinyin": "bàntú ér fèi", "english": "give up halfway" },
+            { "id": "p4", "hanzi": "实事求是", "pinyin": "shíshì qiúshì", "english": "seek truth from facts" }
+          ],
+          "explanation": "You've unlocked the classic HSK 5 Chengyu quartet!"
+        },
+        {
+          "id": "u25-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the Chengyu meaning 'seek truth from facts'.",
+          "sentenceBefore": "分析数据时，一定要坚持",
+          "sentenceAfter": "的态度。",
+          "sentencePinyinBefore": "Fēnxī shùjù shí, yídìng yào jiānchí ",
+          "sentencePinyinAfter": " de tàidù.",
+          "englishTranslation": "When analyzing data, you must uphold a pragmatic, fact-seeking attitude.",
+          "options": [
+            { "id": "f1", "hanzi": "实事求是", "pinyin": "shíshì qiúshì" },
+            { "id": "f2", "hanzi": "半途而废", "pinyin": "bàntú ér fèi" },
+            { "id": "f3", "hanzi": "一举两得", "pinyin": "yìjǔ liǎngdé" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "实事求是的态度 = pragmatic, fact-based attitude."
+        }
+      ]
+    }
+  ]
+}

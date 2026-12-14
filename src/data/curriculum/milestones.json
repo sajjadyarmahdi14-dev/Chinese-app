@@ -1,0 +1,80 @@
+[
+  {
+    "id": "hsk-2",
+    "hskLevel": 2,
+    "title": "HSK 2 — Elementary Conversations",
+    "subtitle": "Weather, transit, shopping, comparisons (比), and aspect particles (过, 正在)",
+    "wordTarget": 300,
+    "topics": ["Weather & Seasons", "Travel & Directions", "Shopping & Comparisons (比)", "Health & Sports", "Experiences (过) & Connectors"],
+    "locked": false
+  },
+  {
+    "id": "hsk-3",
+    "hskLevel": 3,
+    "title": "HSK 3 — Intermediate Fluency",
+    "subtitle": "Home, work, emotions, culture, and core structures (把, 被, 如果…就, 越…越)",
+    "wordTarget": 600,
+    "topics": ["Home & Neighborhood", "Work & Problem Solving", "Emotions & Etiquette", "Media & Culture", "把/被 & Complex Grammar"],
+    "locked": false
+  },
+  {
+    "id": "hsk-4",
+    "hskLevel": 4,
+    "title": "HSK 4 — Upper Intermediate",
+    "subtitle": "Careers, economy, environment, debate, and nuanced discourse connectors",
+    "wordTarget": 1200,
+    "topics": ["Career & Interviews", "Economy & Shopping", "Society & Environment", "Opinions & Debate", "Discourse Connectors"],
+    "locked": false
+  },
+  {
+    "id": "hsk-5",
+    "hskLevel": 5,
+    "title": "HSK 5 — Advanced Reading & Media",
+    "subtitle": "Science, arts, law, psychology, formal connectors, and essential idioms (成语)",
+    "wordTarget": 2500,
+    "topics": ["Science & Digital Era", "Arts & Literature", "Law & Civic Life", "Psychology & Choices", "Formal Grammar & Chengyu"],
+    "locked": false
+  },
+  {
+    "id": "hsk-6",
+    "hskLevel": 6,
+    "title": "HSK 6 — Mastery & Native Nuance",
+    "subtitle": "Global affairs, philosophy, academic rigor, rhetoric, and mastery Chengyu",
+    "wordTarget": 5000,
+    "topics": ["Global Affairs & Trade", "Philosophy & Civilizations", "Academic & Media Literacy", "Rhetoric & Formal Writing", "Mastery Chengyu & Classics"],
+    "locked": false
+  },
+  {
+    "id": "hsk-7",
+    "hskLevel": 7,
+    "title": "HSK 7 — Advanced Academic & Professional (HSK 3.0)",
+    "subtitle": "Macroeconomics, frontier science, governance, sociology, and formal research syntax",
+    "wordTarget": 7000,
+    "topics": ["Macroeconomics & Finance", "Frontier Science & Biotech", "Governance & Diplomacy", "Sociology & Demographics", "Academic Research Syntax"],
+    "locked": false
+  },
+  {
+    "id": "hsk-8",
+    "hskLevel": 8,
+    "title": "HSK 8 — Specialized Policy, Law & Literary Critique (HSK 3.0)",
+    "subtitle": "Classical poetry, historiography, literary criticism, editorial diplomacy, and Wenyanwen echoes",
+    "wordTarget": 9000,
+    "topics": ["Classical Poetry & Imagery", "Historiography & Schools", "Rhetoric & Criticism", "Editorial & Diplomacy", "Classical Chinese Syntax"],
+    "locked": false
+  },
+  {
+    "id": "hsk-9",
+    "hskLevel": 9,
+    "title": "HSK 9 — Scholarly Mastery & Classical Fluency (HSK 3.0)",
+    "subtitle": "Jurisprudence, translation theory, high-register idioms (成语), philosophical inquiry, and classical synthesis",
+    "wordTarget": 11000,
+    "topics": [
+      "Jurisprudence & Constitutional Rhetoric",
+      "Translation & Cross-Cultural Pragmatics",
+      "High-Register Chengyu & Wisdom",
+      "Philosophical Aesthetics & Inquiry",
+      "Native Oratory & Classical Synthesis"
+    ],
+    "locked": false
+  }
+]

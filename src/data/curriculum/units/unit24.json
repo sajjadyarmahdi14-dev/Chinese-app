@@ -1,0 +1,489 @@
+{
+  "id": "unit-24",
+  "unitNumber": 24,
+  "hskLevel": 5,
+  "title": "Psychology, Growth & Decision Making",
+  "subtitle": "Navigate emotions, independence, overcoming setbacks, choices, and personal maturity",
+  "icon": "🧠",
+  "accentColor": "rose",
+  "lessons": [
+    {
+      "id": "u24-l1",
+      "unitId": "unit-24",
+      "order": 1,
+      "title": "Mindset, Independence & Resilience",
+      "description": "Talk about psychology (心理), emotions (情绪), independence (独立), overcoming obstacles (克服), confidence (自信), and mindset adjustment (调整).",
+      "xpReward": 60,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Mindset Collocations: 调整情绪, 克服困难 & 保持自信",
+        "summary": "Psychology vocabulary in HSK 5 pairs clear action verbs with inner states: 调整情绪 ('regulate/adjust emotions'), 克服困难 ('overcome difficulties'), and 独立思考 ('think independently'). Notice how 心/忄 runs through emotional and cognitive words!",
+        "grammarPoints": [
+          {
+            "pattern": "调整 + 情绪 / 心态  |  克服 + 困难 / 恐惧",
+            "pinyin": "tiáozhěng qíngxù / kèfú kùnnan",
+            "explanation": "调整 (tiáozhěng) works for schedules (`调整时间`), plans (`调整计划`), and feelings (`调整情绪`). 克服 (kèfú) pairs with obstacles, fear, or bad habits.",
+            "example": {
+              "hanzi": "面对压力时，要学会调整自己的情绪。",
+              "pinyin": "Miànduì yālì shí, yào xuéhuì tiáozhěng zìjǐ de qíngxù.",
+              "english": "When facing pressure, learn to regulate your emotions."
+            }
+          },
+          {
+            "pattern": "独立 + Verb (独立思考 / 独立生活) & 自信",
+            "pinyin": "dúlì sīkǎo / chōngmǎn zìxìn",
+            "explanation": "独立 functions as both an adjective ('independent') and an adverb ('independently'). Say 充满自信 ('full of self-confidence') or 对自己有信心.",
+            "example": {
+              "hanzi": "克服困难之后，她变得更加独立和自信。",
+              "pinyin": "Kèfú kùnnan zhīhòu, tā biàn de gèngjiā dúlì hé zìxìn.",
+              "english": "After overcoming difficulties, she became even more independent and confident."
+            }
+          }
+        ],
+        "culturalNote": "Chinese often distinguishes 心理 (psychology / inner mental state) from 心里 (inside one's heart/mind, e.g. 我心里很清楚)!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-xinli",
+          "hanzi": "心理",
+          "pinyin": "xīnlǐ",
+          "english": "psychology / mentality / inner state",
+          "literalBreakdown": "心 (mind/heart) + 理 (principle/logic)",
+          "radicalHint": "心 (heart); 王 in 理",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-qingxu",
+          "hanzi": "情绪",
+          "pinyin": "qíngxù",
+          "english": "emotion / mood / feelings",
+          "literalBreakdown": "情 (feeling with heart 忄) + 绪 (thread of feeling 纟)",
+          "radicalHint": "忄(heart) in 情; 纟(silk) in 绪",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "好音乐能改善我们的情绪。",
+            "pinyin": "Hǎo yīnyuè néng gǎishàn wǒmen de qíngxù.",
+            "english": "Good music can improve our mood."
+          }
+        },
+        {
+          "id": "v-duli",
+          "hanzi": "独立",
+          "pinyin": "dúlì",
+          "english": "independent / stand alone",
+          "literalBreakdown": "独 (alone/sole) + 立 (stand)",
+          "radicalHint": "犭in 独; 立 (stand)",
+          "partOfSpeech": "verb / adjective"
+        },
+        {
+          "id": "v-kefu",
+          "hanzi": "克服",
+          "pinyin": "kèfú",
+          "english": "to overcome / conquer",
+          "literalBreakdown": "克 (subdue/overcome) + 服 (submit/yield)",
+          "radicalHint": "十 in 克; 月 in 服",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "我终于克服了这个困难。",
+            "pinyin": "Wǒ zhōngyú kèfú le zhège kùnnan.",
+            "english": "I finally overcame this difficulty."
+          }
+        },
+        {
+          "id": "v-zixin",
+          "hanzi": "自信",
+          "pinyin": "zìxìn",
+          "english": "self-confident / confidence",
+          "literalBreakdown": "自 (self) + 信 (believe/trust)",
+          "radicalHint": "自 (self); 亻in 信",
+          "partOfSpeech": "adjective / noun"
+        },
+        {
+          "id": "v-tiaozheng",
+          "hanzi": "调整",
+          "pinyin": "tiáozhěng",
+          "english": "to adjust / regulate",
+          "literalBreakdown": "调 (harmonize/tune with speech 讠) + 整 (make neat/orderly)",
+          "radicalHint": "讠in 调; 攵 in 整",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-jiji",
+          "hanzi": "积极",
+          "pinyin": "jījí",
+          "english": "positive / proactive / active",
+          "literalBreakdown": "积 (accumulate grain 禾) + 极 (utmost pole 木)",
+          "radicalHint": "禾 in 积; 木 in 极",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "绪",
+          "pinyin": "xù",
+          "meaning": "mood / thread / order",
+          "radical": "纟",
+          "radicalMeaning": "silk",
+          "mnemonic": "Threads of feeling (纟+ 者) woven through the mind — mood and emotion (情绪)."
+        },
+        {
+          "char": "独",
+          "pinyin": "dú",
+          "meaning": "alone / single / independent",
+          "radical": "犭",
+          "radicalMeaning": "animal / dog",
+          "mnemonic": "Standing independently on one's own (独立) or unique (独特)."
+        },
+        {
+          "char": "克",
+          "pinyin": "kè",
+          "meaning": "overcome / subdue / gram",
+          "radical": "十",
+          "radicalMeaning": "ten / cross",
+          "mnemonic": "Shouldering a heavy weight firmly to conquer obstacles (克服)."
+        },
+        {
+          "char": "整",
+          "pinyin": "zhěng",
+          "meaning": "neat / adjust / whole",
+          "radical": "攵",
+          "radicalMeaning": "action / tap",
+          "mnemonic": "Putting disordered strands neatly upright (正) by hand (攵) — adjusting smoothly (调整)."
+        },
+        {
+          "char": "积",
+          "pinyin": "jī",
+          "meaning": "accumulate / positive",
+          "radical": "禾",
+          "radicalMeaning": "grain",
+          "mnemonic": "Accumulating bundles of grain (禾 + 只) step by step — proactive energy (积极)."
+        },
+        {
+          "char": "极",
+          "pinyin": "jí",
+          "meaning": "extreme / pole / positive",
+          "radical": "木",
+          "radicalMeaning": "tree / pole",
+          "mnemonic": "Reaching the highest ridgepole of wood (木 + 及) — positive and extreme (积极, 极了)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u24-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose how she handled the challenge.",
+          "audioText": "她调整好情绪，克服困难，变得越来越自信",
+          "audioPinyin": "Tā tiáozhěng hǎo qíngxù, kèfú kùnnan, biàn de yuè lái yuè zìxìn",
+          "options": [
+            { "id": "a", "hanzi": "她调整好情绪，克服困难，变得越来越自信", "pinyin": "Tā tiáozhěng hǎo qíngxù, kèfú kùnnan, biàn de yuè lái yuè zìxìn", "label": "She regulated her emotions, overcame difficulties, and grew more confident" },
+            { "id": "b", "hanzi": "孩子需要学会独立生活", "pinyin": "Háizi xūyào xuéhuì dúlì shēnghuó", "label": "Children need to learn to live independently" },
+            { "id": "c", "hanzi": "心理健康和身体健康一样重要", "pinyin": "Xīnlǐ jiànkāng hé shēntǐ jiànkāng yíyàng zhòngyào", "label": "Mental health is as important as physical health" },
+            { "id": "d", "hanzi": "保持积极的态度很有帮助", "pinyin": "Bǎochí jījí de tàidù hěn yǒu bāngzhù", "label": "Maintaining a positive attitude helps a lot" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "调整好情绪 = adjust emotions; 克服困难 = overcome difficulties; 越来越自信 = increasingly confident."
+        },
+        {
+          "id": "u24-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 独立 (independent).",
+          "audioText": "独",
+          "baseSyllable": "du",
+          "options": [
+            { "id": "t1", "hanzi": "都", "pinyin": "dū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "独", "pinyin": "dú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "赌", "pinyin": "dǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "度", "pinyin": "dù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "独 (dú) rises in the 2nd tone."
+        },
+        {
+          "id": "u24-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'We must maintain a positive mindset.'",
+          "englishPrompt": "We should keep a positive mindset.",
+          "tiles": [
+            { "id": "s1", "hanzi": "积极的", "pinyin": "jījí de" },
+            { "id": "s2", "hanzi": "保持", "pinyin": "bǎochí" },
+            { "id": "s3", "hanzi": "我们", "pinyin": "wǒmen" },
+            { "id": "s4", "hanzi": "心态", "pinyin": "xīntài" },
+            { "id": "s5", "hanzi": "应该", "pinyin": "yīnggāi" }
+          ],
+          "correctSequence": ["我们", "应该", "保持", "积极的", "心态"],
+          "fullHanzi": "我们应该保持积极的心态。",
+          "fullPinyin": "Wǒmen yīnggāi bǎochí jījí de xīntài.",
+          "explanation": "保持 (maintain) + 积极的心态 (a positive mindset)."
+        },
+        {
+          "id": "u24-l1-d4",
+          "type": "matching",
+          "prompt": "Match each mindset & psychology word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "情绪", "pinyin": "qíngxù", "english": "emotion / mood" },
+            { "id": "p2", "hanzi": "独立", "pinyin": "dúlì", "english": "independent" },
+            { "id": "p3", "hanzi": "克服", "pinyin": "kèfú", "english": "to overcome" },
+            { "id": "p4", "hanzi": "调整", "pinyin": "tiáozhěng", "english": "to adjust" }
+          ],
+          "explanation": "克服困难 and 调整情绪 are classic HSK 5 expressions."
+        },
+        {
+          "id": "u24-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the verb that pairs with 困难 ('difficulties').",
+          "sentenceBefore": "只要自信，就能",
+          "sentenceAfter": "眼前的困难。",
+          "sentencePinyinBefore": "Zhǐyào zìxìn, jiù néng ",
+          "sentencePinyinAfter": " yǎnqián de kùnnan.",
+          "englishTranslation": "As long as you have confidence, you can overcome current difficulties.",
+          "options": [
+            { "id": "f1", "hanzi": "克服", "pinyin": "kèfú" },
+            { "id": "f2", "hanzi": "欣赏", "pinyin": "xīnshǎng" },
+            { "id": "f3", "hanzi": "浪费", "pinyin": "làngfèi" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "克服困难 (kèfú kùnnan) = overcome difficulties."
+        }
+      ]
+    },
+    {
+      "id": "u24-l2",
+      "unitId": "unit-24",
+      "order": 2,
+      "title": "Choices, Regret, Cherishing & Maturity",
+      "description": "Discuss hesitation (犹豫), regret (后悔), cherishing time (珍惜), maturity (成熟), and making wise choices (选择).",
+      "xpReward": 60,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Decisions & Reflection: 犹豫, 后悔 & 珍惜",
+        "summary": "Express facing tough crossroads with 面临选择 ('face a choice'). If someone cannot decide, describe them as 犹豫不决 ('hesitant and undecided'). Caution against future regret with 免得以后后悔 ('lest you regret it later'), and celebrate growth with 成熟 (mature) and 珍惜 (cherish)!",
+        "grammarPoints": [
+          {
+            "pattern": "后悔 + Verb / 没 + Verb  |  犹豫不决",
+            "pinyin": "hòuhuǐ méi qù / yóuyù bù jué",
+            "explanation": "Put what you regret right after 后悔: 我真后悔没早点学习汉语 ('I really regret not studying Mandarin earlier').",
+            "example": {
+              "hanzi": "机会来了不要犹豫，否则以后可能会后悔。",
+              "pinyin": "Jīhuì lái le bú yào yóuyù, fǒuzé yǐhòu kěnéng huì hòuhuǐ.",
+              "english": "When an opportunity comes, don't hesitate—otherwise you might regret it later."
+            }
+          },
+          {
+            "pattern": "珍惜 + Time / Friendship  |  变得更成熟",
+            "pinyin": "zhēnxī shíjiān / biàn de gèng chéngshú",
+            "explanation": "珍惜 (treasure/cherish) takes precious intangibles like 时间, 机会, or 友谊; 成熟 means both 'ripe' (for fruit) and 'mature' (for people/ideas)!",
+            "example": {
+              "hanzi": "经历过挫折，人会变得更成熟，也更懂得珍惜。",
+              "pinyin": "Jīnglì guo cuòzhé, rén huì biàn de gèng chéngshú, yě gèng dǒngde zhēnxī.",
+              "english": "Having experienced setbacks, people become more mature and know better how to cherish things."
+            }
+          }
+        ],
+        "culturalNote": "Both characters in 珍惜 carry value radicals: 珍 has 王 (jade) and 惜 has 忄(heart)—picturing holding precious jade close to your heart!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-youyu",
+          "hanzi": "犹豫",
+          "pinyin": "yóuyù",
+          "english": "to hesitate / hesitant",
+          "literalBreakdown": "犹 (like/still) + 豫 (hesitant elephant) — ancient proverb of cautious animals",
+          "radicalHint": "犭in 犹; 象 in 豫",
+          "partOfSpeech": "verb / adjective"
+        },
+        {
+          "id": "v-houhui",
+          "hanzi": "后悔",
+          "pinyin": "hòuhuǐ",
+          "english": "to regret / repent",
+          "literalBreakdown": "后 (afterward) + 悔 (regret in heart 忄)",
+          "radicalHint": "忄(heart) in 悔",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-zhenxi",
+          "hanzi": "珍惜",
+          "pinyin": "zhēnxī",
+          "english": "to cherish / treasure / value",
+          "literalBreakdown": "珍 (precious jade 王) + 惜 (pity/treasure in heart 忄)",
+          "radicalHint": "王 (jade) in 珍; 忄(heart) in 惜",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "我们要珍惜眼前的机会。",
+            "pinyin": "Wǒmen yào zhēnxī yǎnqián de jīhuì.",
+            "english": "We must cherish the opportunities right before us."
+          }
+        },
+        {
+          "id": "v-chengshu",
+          "hanzi": "成熟",
+          "pinyin": "chéngshú",
+          "english": "mature / ripe",
+          "literalBreakdown": "成 (complete) + 熟 (cooked/ripe/mature)",
+          "radicalHint": "灬 (fire) in 熟",
+          "partOfSpeech": "adjective / verb"
+        },
+        {
+          "id": "v-mianlin",
+          "hanzi": "面临",
+          "pinyin": "miànlín",
+          "english": "to face / be confronted with",
+          "literalBreakdown": "面 (face) + 临 (approach/overlook)",
+          "radicalHint": "面 (face)",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-xuanze",
+          "hanzi": "选择",
+          "pinyin": "xuǎnzé",
+          "english": "to choose / choice",
+          "literalBreakdown": "选 (select along path 辶) + 择 (pick by hand 扌)",
+          "radicalHint": "辶 in 选; 扌in 择",
+          "partOfSpeech": "verb / noun",
+          "exampleSentence": {
+            "hanzi": "这是一个艰难的选择。",
+            "pinyin": "Zhè shì yí gè jiānnán de xuǎnzé.",
+            "english": "This is a difficult choice."
+          }
+        },
+        {
+          "id": "v-zhide",
+          "hanzi": "值得",
+          "pinyin": "zhídé",
+          "english": "worthwhile / to be worth",
+          "literalBreakdown": "值 (value/worth, person 亻+ straight 直) + 得 (deserve)",
+          "radicalHint": "亻in 值; 彳in 得",
+          "partOfSpeech": "verb / adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "犹",
+          "pinyin": "yóu",
+          "meaning": "hesitate / still / like",
+          "radical": "犭",
+          "radicalMeaning": "animal",
+          "mnemonic": "A cautious animal (犭) looking carefully before stepping — hesitating (犹豫)."
+        },
+        {
+          "char": "豫",
+          "pinyin": "yù",
+          "meaning": "hesitate / beforehand / Henan",
+          "radical": "象",
+          "radicalMeaning": "elephant",
+          "mnemonic": "A big cautious elephant (象) pacing slowly before crossing ice — hesitant (犹豫)."
+        },
+        {
+          "char": "悔",
+          "pinyin": "huǐ",
+          "meaning": "regret / remorse",
+          "radical": "忄",
+          "radicalMeaning": "heart",
+          "mnemonic": "A heavy ache in the heart (忄) wishing every step (每) could be redone — regret (后悔)!"
+        },
+        {
+          "char": "珍",
+          "pinyin": "zhēn",
+          "meaning": "precious / treasure / pearl",
+          "radical": "王",
+          "radicalMeaning": "jade",
+          "mnemonic": "Rare sparkling jade (王) treasured above all — cherishing (珍惜)."
+        },
+        {
+          "char": "惜",
+          "pinyin": "xī",
+          "meaning": "cherish / spare / regret",
+          "radical": "忄",
+          "radicalMeaning": "heart",
+          "mnemonic": "Heart (忄) looking fondly on bygone days (昔) — treasuring what you have (珍惜)."
+        },
+        {
+          "char": "熟",
+          "pinyin": "shú",
+          "meaning": "ripe / mature / familiar / cooked",
+          "radical": "灬",
+          "radicalMeaning": "fire",
+          "mnemonic": "Ripened or cooked over warm fire (灬) until completely ready — mature (成熟)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u24-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the reflection about life choices.",
+          "audioText": "珍惜现在的机会，做出成熟的选择，才不会后悔",
+          "audioPinyin": "Zhēnxī xiànzài de jīhuì, zuòchū chéngshú de xuǎnzé, cái bú huì hòuhuǐ",
+          "options": [
+            { "id": "a", "hanzi": "珍惜现在的机会，做出成熟的选择，才不会后悔", "pinyin": "Zhēnxī xiànzài de jīhuì, zuòchū chéngshú de xuǎnzé, cái bú huì hòuhuǐ", "label": "Cherish today's chances and make mature choices so you won't regret" },
+            { "id": "b", "hanzi": "他面临着一个重要的决定", "pinyin": "Tā miànlín zhe yí gè zhòngyào de juédìng", "label": "He is facing an important decision" },
+            { "id": "c", "hanzi": "别再犹豫了，快决定吧", "pinyin": "Bié zài yóuyù le, kuài juédìng ba", "label": "Stop hesitating and decide quickly" },
+            { "id": "d", "hanzi": "这本书非常值得一看", "pinyin": "Zhè běn shū fēicháng zhídé yí kàn", "label": "This book is very much worth reading" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "珍惜机会 = cherish opportunities; 成熟的选择 = mature choice; 才不会后悔 = only then won't regret."
+        },
+        {
+          "id": "u24-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the second syllable of 成熟 (mature).",
+          "audioText": "熟",
+          "baseSyllable": "shu",
+          "options": [
+            { "id": "t1", "hanzi": "书", "pinyin": "shū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "熟", "pinyin": "shú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "鼠", "pinyin": "shǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "树", "pinyin": "shù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "熟 (shú, mature/ripe) rises in the 2nd tone."
+        },
+        {
+          "id": "u24-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'We should cherish time and stop hesitating.'",
+          "englishPrompt": "We should cherish time and not hesitate.",
+          "tiles": [
+            { "id": "s1", "hanzi": "时间", "pinyin": "shíjiān" },
+            { "id": "s2", "hanzi": "珍惜", "pinyin": "zhēnxī" },
+            { "id": "s3", "hanzi": "不要", "pinyin": "bú yào" },
+            { "id": "s4", "hanzi": "我们应该", "pinyin": "wǒmen yīnggāi" },
+            { "id": "s5", "hanzi": "犹豫", "pinyin": "yóuyù" }
+          ],
+          "correctSequence": ["我们应该", "珍惜", "时间", "不要", "犹豫"],
+          "fullHanzi": "我们应该珍惜时间，不要犹豫。",
+          "fullPinyin": "Wǒmen yīnggāi zhēnxī shíjiān, bú yào yóuyù.",
+          "explanation": "我们应该 + 珍惜时间，不要犹豫."
+        },
+        {
+          "id": "u24-l2-d4",
+          "type": "matching",
+          "prompt": "Match each decision & growth word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "犹豫", "pinyin": "yóuyù", "english": "to hesitate" },
+            { "id": "p2", "hanzi": "后悔", "pinyin": "hòuhuǐ", "english": "to regret" },
+            { "id": "p3", "hanzi": "珍惜", "pinyin": "zhēnxī", "english": "to cherish" },
+            { "id": "p4", "hanzi": "成熟", "pinyin": "chéngshú", "english": "mature / ripe" }
+          ],
+          "explanation": "珍 (jade) + 惜 (heart) = hold dear like precious jade!"
+        },
+        {
+          "id": "u24-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Don't wait until it's too late and regret it.'",
+          "sentenceBefore": "现在不努力，将来一定会",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Xiànzài bù nǔlì, jiānglái yídìng huì ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "If you don't work hard now, you'll definitely regret it in the future.",
+          "options": [
+            { "id": "f1", "hanzi": "后悔", "pinyin": "hòuhuǐ" },
+            { "id": "f2", "hanzi": "珍惜", "pinyin": "zhēnxī" },
+            { "id": "f3", "hanzi": "成熟", "pinyin": "chéngshú" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "后悔 (hòuhuǐ) means 'to regret'."
+        }
+      ]
+    }
+  ]
+}

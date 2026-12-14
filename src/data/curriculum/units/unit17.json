@@ -1,0 +1,499 @@
+{
+  "id": "unit-17",
+  "unitNumber": 17,
+  "hskLevel": 4,
+  "title": "Economy, Money & Modern Shopping",
+  "subtitle": "Handle banking, saving money, discounts, product quality, and express delivery",
+  "icon": "💳",
+  "accentColor": "amber",
+  "lessons": [
+    {
+      "id": "u17-l1",
+      "unitId": "unit-17",
+      "order": 1,
+      "title": "Economy, Banking & Saving Money",
+      "description": "Talk about banks, credit cards, depositing/withdrawing money, and smart spending.",
+      "xpReward": 55,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Banking Verbs: 存 (Deposit), 取 (Withdraw) & 省钱 (Save)",
+        "summary": "At a bank (银行), deposit money with 存钱 (cún qián) and withdraw it with 取钱 (qǔ qián). Put destination right after the verb with 进 or 到: 把钱存进银行 ('deposit money into the bank').",
+        "grammarPoints": [
+          {
+            "pattern": "存钱 vs. 取钱  |  用信用卡付款",
+            "pinyin": "bǎ qián cún jìn yínháng / yòng xìnyòngkǎ fùkuǎn",
+            "explanation": "存 means 'store/deposit/save', while 取 means 'fetch/withdraw'. Use 用 + Payment Method + 付款 ('pay using...').",
+            "example": {
+              "hanzi": "我去银行把工资存起来，顺便办一张信用卡。",
+              "pinyin": "Wǒ qù yínháng bǎ gōngzī cún qǐlái, shùnbiàn bàn yì zhāng xìnyòngkǎ.",
+              "english": "I'm going to the bank to deposit my salary and apply for a credit card while I'm there."
+            }
+          },
+          {
+            "pattern": "省钱 (Save money) & 经济 (Economy / Economical)",
+            "pinyin": "shěngqián / jīngjì fāzhǎn",
+            "explanation": "省 (shěng) means 'save/conserve' (省钱 save money, 省时间 save time); 经济 works as a noun ('economy') or adjective ('affordable/economical').",
+            "example": {
+              "hanzi": "自己做饭既健康又省钱。",
+              "pinyin": "Zìjǐ zuòfàn jì jiànkāng yòu shěngqián.",
+              "english": "Cooking for yourself is both healthy and saves money."
+            }
+          }
+        ],
+        "culturalNote": "Bank cards and credit cards use the measure word 张 (zhāng, for flat objects): 一张银行卡, 一张信用卡!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-jingji",
+          "hanzi": "经济",
+          "pinyin": "jīngjì",
+          "english": "economy / economical",
+          "literalBreakdown": "经 (manage) + 济 (aid/benefit society)",
+          "radicalHint": "纟in 经; 氵in 济",
+          "partOfSpeech": "noun / adjective",
+          "exampleSentence": {
+            "hanzi": "近年来经济发展很快。",
+            "pinyin": "Jìnnián lái jīngjì fāzhǎn hěn kuài.",
+            "english": "In recent years the economy has developed rapidly."
+          }
+        },
+        {
+          "id": "v-yinhang",
+          "hanzi": "银行",
+          "pinyin": "yínháng",
+          "english": "bank",
+          "literalBreakdown": "银 (silver/metal 钅) + 行 (business firm/shop)",
+          "radicalHint": "钅(metal) in 银; 彳in 行",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "请问附近有银行吗？",
+            "pinyin": "Qǐngwèn fùjìn yǒu yínháng ma?",
+            "english": "Excuse me, is there a bank nearby?"
+          }
+        },
+        {
+          "id": "v-xinyongka",
+          "hanzi": "信用卡",
+          "pinyin": "xìnyòngkǎ",
+          "english": "credit card",
+          "literalBreakdown": "信用 (credit/trust) + 卡 (card)",
+          "radicalHint": "亻+ 言 in 信",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-cun",
+          "hanzi": "存",
+          "pinyin": "cún",
+          "english": "to deposit / save / keep",
+          "literalBreakdown": "Protecting a child (子) carefully — preserving/saving",
+          "radicalHint": "子 (child)",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-shengqian",
+          "hanzi": "省钱",
+          "pinyin": "shěngqián",
+          "english": "to save money",
+          "literalBreakdown": "省 (economize/reduce) + 钱 (money)",
+          "radicalHint": "目 (eye) in 省",
+          "partOfSpeech": "verb-object"
+        },
+        {
+          "id": "v-qu-withdraw",
+          "hanzi": "取",
+          "pinyin": "qǔ",
+          "english": "to withdraw / pick up / fetch",
+          "literalBreakdown": "Ear (耳) + hand (又) — taking/claiming something",
+          "radicalHint": "又 (hand) on the right",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "我去取一点儿现金。",
+            "pinyin": "Wǒ qù qǔ yìdiǎnr xiànjīn.",
+            "english": "I'm going to withdraw a little cash."
+          }
+        },
+        {
+          "id": "v-xiaofei",
+          "hanzi": "消费",
+          "pinyin": "xiāofèi",
+          "english": "consumption / to spend money",
+          "literalBreakdown": "消 (melt/consume) + 费 (spend/cost)",
+          "radicalHint": "氵in 消; 贝 (money) in 费",
+          "partOfSpeech": "verb / noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "银",
+          "pinyin": "yín",
+          "meaning": "silver / bank",
+          "radical": "钅",
+          "radicalMeaning": "metal",
+          "mnemonic": "Precious white metal (钅) kept securely — 'silver shop' = bank (银行)."
+        },
+        {
+          "char": "行",
+          "pinyin": "háng",
+          "meaning": "firm / row / walk (xíng)",
+          "radical": "行",
+          "radicalMeaning": "walk / intersection",
+          "mnemonic": "A busy crossroad intersection — commercial rows and banks (银行)."
+        },
+        {
+          "char": "卡",
+          "pinyin": "kǎ",
+          "meaning": "card",
+          "radical": "卜",
+          "radicalMeaning": "divination / tick",
+          "mnemonic": "Both 上 (up) and 下 (down) joined back-to-back — a flat swipe card (信用卡)."
+        },
+        {
+          "char": "存",
+          "pinyin": "cún",
+          "meaning": "save / deposit / exist",
+          "radical": "子",
+          "radicalMeaning": "child",
+          "mnemonic": "Safely sheltering a child (子) — keeping money saved in the bank (存钱)."
+        },
+        {
+          "char": "省",
+          "pinyin": "shěng",
+          "meaning": "save / economize / province",
+          "radical": "目",
+          "radicalMeaning": "eye",
+          "mnemonic": "Keeping a careful eye (目) on spending less (少) — saving money (省钱)!"
+        },
+        {
+          "char": "费",
+          "pinyin": "fèi",
+          "meaning": "spend / fee / cost",
+          "radical": "贝",
+          "radicalMeaning": "shell / money",
+          "mnemonic": "Money (贝) flying outward like arrows (弗) — spending and fees (消费, 免费)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u17-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose why the speaker goes to the bank.",
+          "audioText": "我想去银行存钱，顺便办一张信用卡",
+          "audioPinyin": "Wǒ xiǎng qù yínháng cúnqián, shùnbiàn bàn yì zhāng xìnyòngkǎ",
+          "options": [
+            { "id": "a", "hanzi": "我想去银行存钱，顺便办一张信用卡", "pinyin": "Wǒ xiǎng qù yínháng cúnqián, shùnbiàn bàn yì zhāng xìnyòngkǎ", "label": "I want to deposit money and get a credit card at the bank" },
+            { "id": "b", "hanzi": "我去银行取一点儿钱", "pinyin": "Wǒ qù yínháng qǔ yìdiǎnr qián", "label": "I'm going to withdraw some money at the bank" },
+            { "id": "c", "hanzi": "这样做很省钱", "pinyin": "Zhèyàng zuò hěn shěngqián", "label": "Doing this saves money" },
+            { "id": "d", "hanzi": "国家经济发展很快", "pinyin": "Guójiā jīngjì fāzhǎn hěn kuài", "label": "The national economy is growing fast" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "存钱 = deposit money; 办一张信用卡 = apply for a credit card."
+        },
+        {
+          "id": "u17-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 银行 (bank).",
+          "audioText": "银",
+          "baseSyllable": "yin",
+          "options": [
+            { "id": "t1", "hanzi": "因", "pinyin": "yīn", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "银", "pinyin": "yín", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "饮", "pinyin": "yǐn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "印", "pinyin": "yìn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "银 (yín, silver/bank) uses a rising 2nd tone."
+        },
+        {
+          "id": "u17-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Cooking at home is very money-saving.'",
+          "englishPrompt": "Cooking at home really saves money.",
+          "tiles": [
+            { "id": "s1", "hanzi": "做饭", "pinyin": "zuòfàn" },
+            { "id": "s2", "hanzi": "很", "pinyin": "hěn" },
+            { "id": "s3", "hanzi": "在家", "pinyin": "zài jiā" },
+            { "id": "s4", "hanzi": "省钱", "pinyin": "shěngqián" },
+            { "id": "s5", "hanzi": "银行", "pinyin": "yínháng" }
+          ],
+          "correctSequence": ["在家", "做饭", "很", "省钱"],
+          "fullHanzi": "在家做饭很省钱。",
+          "fullPinyin": "Zài jiā zuòfàn hěn shěngqián.",
+          "explanation": "Subject phrase (在家做饭) + 很 + 省钱."
+        },
+        {
+          "id": "u17-l1-d4",
+          "type": "matching",
+          "prompt": "Match each economy & banking term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "经济", "pinyin": "jīngjì", "english": "economy" },
+            { "id": "p2", "hanzi": "银行", "pinyin": "yínháng", "english": "bank" },
+            { "id": "p3", "hanzi": "信用卡", "pinyin": "xìnyòngkǎ", "english": "credit card" },
+            { "id": "p4", "hanzi": "存钱", "pinyin": "cúnqián", "english": "deposit money" }
+          ],
+          "explanation": "银行 literally means 'silver firm'!"
+        },
+        {
+          "id": "u17-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Please take your bank card and go to the bank to deposit money.'",
+          "sentenceBefore": "我想把钱",
+          "sentenceAfter": "银行里。",
+          "sentencePinyinBefore": "Wǒ xiǎng bǎ qián ",
+          "sentencePinyinAfter": " yínháng lǐ.",
+          "englishTranslation": "I want to deposit the money into the bank.",
+          "options": [
+            { "id": "f1", "hanzi": "存进", "pinyin": "cún jìn" },
+            { "id": "f2", "hanzi": "省", "pinyin": "shěng" },
+            { "id": "f3", "hanzi": "费", "pinyin": "fèi" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "把钱存进银行里 = deposit money into the bank."
+        }
+      ]
+    },
+    {
+      "id": "u17-l2",
+      "unitId": "unit-17",
+      "order": 2,
+      "title": "Discounts, Quality & Express Delivery",
+      "description": "Shop smart using 打折, 质量, 快递, 价格, and 适合.",
+      "xpReward": 55,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Chinese Discount Math: 打八折 = 20% Off!",
+        "summary": "Careful with Chinese discounts! 打 + Number + 折 tells you the percentage you PAY, NOT the percentage taken off: 打八折 (dǎ bā zhé) means pay 80% (= 20% off!), while 打五折 means half-price (50% off!).",
+        "grammarPoints": [
+          {
+            "pattern": "打 + Digit + 折  (打八折 = 20% off, 打七折 = 30% off)",
+            "pinyin": "dǎ bā zhé / dǎ wǔ zhé",
+            "explanation": "Think of 折 (fold/fraction out of 10): 8 out of 10 = pay 80%. Say 全场打折 for 'storewide sale'!",
+            "example": {
+              "hanzi": "这家店今天打八折，价格很合适。",
+              "pinyin": "Zhè jiā diàn jīntiān dǎ bā zhé, jiàgé hěn héshì.",
+              "english": "This shop has 20% off today; the price is very reasonable."
+            }
+          },
+          {
+            "pattern": "质量 (Quality) & 适合 (Suitable for)",
+            "pinyin": "zhìliàng hěn hǎo / hěn shìhé wǒ",
+            "explanation": "适合 is a verb ('suit/fit'): 这件衣服很适合你 ('this outfit suits you well'). Never say 很适合于你—just 适合 + Person directly!",
+            "example": {
+              "hanzi": "虽然网上买东西很便宜，但要注意质量。",
+              "pinyin": "Suīrán wǎngshàng mǎi dōngxi hěn piányi, dàn yào zhùyì zhìliàng.",
+              "english": "Although buying things online is cheap, you must pay attention to quality."
+            }
+          }
+        ],
+        "culturalNote": "Express parcel delivery (快递 kuàidì) in China is remarkably fast—often arriving next-day or even same-day directly to smart lockers near your apartment!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-dazhe",
+          "hanzi": "打折",
+          "pinyin": "dǎzhé",
+          "english": "to give a discount / on sale",
+          "literalBreakdown": "打 (do/strike) + 折 (fold/fraction)",
+          "radicalHint": "扌(hand) in both 打 and 折",
+          "partOfSpeech": "verb-object",
+          "exampleSentence": {
+            "hanzi": "双十一的时候很多网站都打折。",
+            "pinyin": "Shuāng Shíyī de shíhou hěn duō wǎngzhàn dōu dǎzhé.",
+            "english": "Many websites have discounts during Singles' Day (Nov 11)."
+          }
+        },
+        {
+          "id": "v-zhiliang",
+          "hanzi": "质量",
+          "pinyin": "zhìliàng",
+          "english": "quality (of goods)",
+          "literalBreakdown": "质 (substance/nature) + 量 (measure/amount)",
+          "radicalHint": "贝 in 质; 里 in 量",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-kuaidi",
+          "hanzi": "快递",
+          "pinyin": "kuàidì",
+          "english": "express delivery / courier",
+          "literalBreakdown": "快 (fast) + 递 (hand over / pass along)",
+          "radicalHint": "忄in 快; 辶 in 递",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "你的快递到了！",
+            "pinyin": "Nǐ de kuàidì dào le!",
+            "english": "Your express package has arrived!"
+          }
+        },
+        {
+          "id": "v-jiage",
+          "hanzi": "价格",
+          "pinyin": "jiàgé",
+          "english": "price",
+          "literalBreakdown": "价 (price/value) + 格 (standard/grid)",
+          "radicalHint": "亻in 价; 木 in 格",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-shihe",
+          "hanzi": "适合",
+          "pinyin": "shìhé",
+          "english": "to fit / suit / be suitable for",
+          "literalBreakdown": "适 (go smoothly/fit) + 合 (match/join)",
+          "radicalHint": "辶 in 适",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "这个颜色特别适合你。",
+            "pinyin": "Zhège yánsè tèbié shìhé nǐ.",
+            "english": "This color really suits you."
+          }
+        },
+        {
+          "id": "v-tuihuan",
+          "hanzi": "退换",
+          "pinyin": "tuìhuàn",
+          "english": "to return or exchange (goods)",
+          "literalBreakdown": "退 (retreat/return) + 换 (exchange)",
+          "radicalHint": "辶 in 退; 扌in 换",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-huasuan",
+          "hanzi": "划算",
+          "pinyin": "huásuàn",
+          "english": "cost-effective / good deal",
+          "literalBreakdown": "划 (plan/calculate) + 算 (count/compute)",
+          "radicalHint": "刂 in 划; ⺮ in 算",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "折",
+          "pinyin": "zhé",
+          "meaning": "fold / discount / break",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "A hand (扌) with an axe/fold (斤) — folding a price down for a discount (打折)."
+        },
+        {
+          "char": "质",
+          "pinyin": "zhì",
+          "meaning": "quality / substance",
+          "radical": "贝",
+          "radicalMeaning": "shell / value",
+          "mnemonic": "Value (贝) tested carefully under weight — product quality (质量)."
+        },
+        {
+          "char": "量",
+          "pinyin": "liàng",
+          "meaning": "quantity / measure",
+          "radical": "里",
+          "radicalMeaning": "village / unit",
+          "mnemonic": "Measuring crops by the sun (日) and distance (里) — quantity and quality (质量)."
+        },
+        {
+          "char": "递",
+          "pinyin": "dì",
+          "meaning": "deliver / pass on",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Sending packages swiftly down the road (辶) — express delivery (快递)."
+        },
+        {
+          "char": "价",
+          "pinyin": "jià",
+          "meaning": "price / value",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) negotiating a fair price (介) — 价格 (price)."
+        },
+        {
+          "char": "适",
+          "pinyin": "shì",
+          "meaning": "fit / comfortable / suitable",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Traveling along a smooth path (辶) that fits just right (适合)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u17-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose why the buyer likes this product.",
+          "audioText": "这件衣服不仅打折，而且质量也很好",
+          "audioPinyin": "Zhè jiàn yīfu bùjǐn dǎzhé, érqiě zhìliàng yě hěn hǎo",
+          "options": [
+            { "id": "a", "hanzi": "这件衣服不仅打折，而且质量也很好", "pinyin": "Zhè jiàn yīfu bùjǐn dǎzhé, érqiě zhìliàng yě hěn hǎo", "label": "This outfit is not only discounted, its quality is also great" },
+            { "id": "b", "hanzi": "我的快递还没送到", "pinyin": "Wǒ de kuàidì hái méi sòng dào", "label": "My express parcel hasn't arrived yet" },
+            { "id": "c", "hanzi": "价格太贵了，不划算", "pinyin": "Jiàgé tài guì le, bù huásuàn", "label": "The price is too high, not worth it" },
+            { "id": "d", "hanzi": "不合适可以退换", "pinyin": "Bù héshì kěyǐ tuìhuàn", "label": "If it doesn't fit, you can return or exchange it" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "不仅打折 = not only on sale; 而且质量也很好 = and quality is also great."
+        },
+        {
+          "id": "u17-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the second syllable of 打折 (discount).",
+          "audioText": "折",
+          "baseSyllable": "zhe",
+          "options": [
+            { "id": "t1", "hanzi": "遮", "pinyin": "zhē", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "折", "pinyin": "zhé", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "者", "pinyin": "zhě", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "这", "pinyin": "zhè", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "折 (zhé) uses a rising 2nd tone."
+        },
+        {
+          "id": "u17-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'This coat suits you very well.'",
+          "englishPrompt": "This coat really suits you.",
+          "tiles": [
+            { "id": "s1", "hanzi": "适合", "pinyin": "shìhé" },
+            { "id": "s2", "hanzi": "很", "pinyin": "hěn" },
+            { "id": "s3", "hanzi": "这件衣服", "pinyin": "zhè jiàn yīfu" },
+            { "id": "s4", "hanzi": "你", "pinyin": "nǐ" },
+            { "id": "s5", "hanzi": "快递", "pinyin": "kuàidì" }
+          ],
+          "correctSequence": ["这件衣服", "很", "适合", "你"],
+          "fullHanzi": "这件衣服很适合你。",
+          "fullPinyin": "Zhè jiàn yīfu hěn shìhé nǐ.",
+          "explanation": "Subject (这件衣服) + 很 + 适合 (suits) + Object (你)."
+        },
+        {
+          "id": "u17-l2-d4",
+          "type": "matching",
+          "prompt": "Match each modern shopping word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "打折", "pinyin": "dǎzhé", "english": "on sale / discount" },
+            { "id": "p2", "hanzi": "质量", "pinyin": "zhìliàng", "english": "quality" },
+            { "id": "p3", "hanzi": "快递", "pinyin": "kuàidì", "english": "express delivery" },
+            { "id": "p4", "hanzi": "价格", "pinyin": "jiàgé", "english": "price" }
+          ],
+          "explanation": "Shop online or in person effortlessly with these 4 essentials!"
+        },
+        {
+          "id": "u17-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete the 20% off phrase ('pay 80%').",
+          "sentenceBefore": "今天所有衣服都打八",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Jīntiān suǒyǒu yīfu dōu dǎ bā ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "All clothes are 20% off today.",
+          "options": [
+            { "id": "f1", "hanzi": "折", "pinyin": "zhé" },
+            { "id": "f2", "hanzi": "卡", "pinyin": "kǎ" },
+            { "id": "f3", "hanzi": "块", "pinyin": "kuài" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "打八折 (dǎ bā zhé) = 20% off (pay 80% of the sticker price)."
+        }
+      ]
+    }
+  ]
+}

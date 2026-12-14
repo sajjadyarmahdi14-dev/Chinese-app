@@ -1,0 +1,472 @@
+{
+  "id": "unit-31",
+  "unitNumber": 31,
+  "hskLevel": 7,
+  "title": "Macroeconomics, Finance & Industry",
+  "subtitle": "Analyze macro policy, inflation, supply chains, capital, monopoly, equity, and leverage",
+  "icon": "📈",
+  "accentColor": "emerald",
+  "lessons": [
+    {
+      "id": "u31-l1",
+      "unitId": "unit-31",
+      "order": 1,
+      "title": "Macroeconomics, Inflation & Supply Chains",
+      "description": "Discuss macro policy (宏观), inflation (通货膨胀), supply chains (供应链), industrial cycles (产业, 周期), and recovery (复苏).",
+      "xpReward": 75,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Macroeconomic Discourse: 宏观调控, 通货膨胀 & 供应链韧性",
+        "summary": "At HSK 7, distinguish 宏观 (hóngguān, macro-level) from 微观 (wēiguān, micro-level). Pair 产业 (industry/sector) with 升级 ('industrial upgrading'), 周期 (cycle) with 波动 ('cyclical fluctuation'), and 供应链 (supply chain) with 稳定 or 韧性 ('resilience')!",
+        "grammarPoints": [
+          {
+            "pattern": "宏观调控  |  抑制通货膨胀  |  推动产业复苏",
+            "pinyin": "hóngguān tiáokòng / yìzhì tōnghuò péngzhàng / tuīdòng chǎnyè fùsū",
+            "explanation": "通货膨胀 ('currency swelling' = inflation) is often abbreviated to 通胀 (tōngzhàng) in financial headlines! Pair it with 上升 ('rise') or 抑制 ('curb').",
+            "example": {
+              "hanzi": "政府采取宏观调控政策，以抑制通货膨胀并促进经济复苏。",
+              "pinyin": "Zhèngfǔ cǎiqǔ hóngguān tiáokòng zhèngcè, yǐ yìzhì tōnghuò péngzhàng bìng cùjìn jīngjì fùsū.",
+              "english": "The government adopted macroeconomic regulatory policies to curb inflation and spur economic recovery."
+            }
+          },
+          {
+            "pattern": "保障供应链稳定  |  应对产业周期波动",
+            "pinyin": "bǎozhàng gōngyìngliàn wěndìng / yìngduì chǎnyè zhōuqī bōdòng",
+            "explanation": "Notice 供 (supply) + 应 (respond/fulfill) + 链 (chain with metal 钅) = 供应链. Pair 周期 ('cycle') with 经历 ('undergo') or 跨越 ('weather across').",
+            "example": {
+              "hanzi": "全球供应链的稳定直接关系到制造业的产业周期。",
+              "pinyin": "Quánqiú gōngyìngliàn de wěndìng zhíjiē guānxì dào zhìzàoyè de chǎnyè zhōuqī.",
+              "english": "The stability of global supply chains directly impacts manufacturing industry cycles."
+            }
+          }
+        ],
+        "culturalNote": "Financial Chinese relies on crisp four-character compounds like 宏观调控 (macroeconomic regulation) and 产业升级 (industrial upgrading)."
+      },
+      "vocabulary": [
+        {
+          "id": "v-hongguan",
+          "hanzi": "宏观",
+          "pinyin": "hóngguān",
+          "english": "macro / macroscopic / macroeconomic",
+          "literalBreakdown": "宏 (vast/grand under roof 宀) + 观 (view/outlook)",
+          "radicalHint": "宀 in 宏; 见 in 观",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-tonghuopengzhang",
+          "hanzi": "通货膨胀",
+          "pinyin": "tōnghuò péngzhàng",
+          "english": "inflation (currency)",
+          "literalBreakdown": "通货 (circulating currency/goods) + 膨胀 (swell/expand)",
+          "radicalHint": "辶 in 通; 贝 in 货; 月 (flesh/swell) in 膨 and 胀",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-gongyinglian",
+          "hanzi": "供应链",
+          "pinyin": "gōngyìngliàn",
+          "english": "supply chain",
+          "literalBreakdown": "供应 (supply/provide) + 链 (metal chain links 钅)",
+          "radicalHint": "亻in 供; 钅(metal) in 链",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-chanye",
+          "hanzi": "产业",
+          "pinyin": "chǎnyè",
+          "english": "industry / industrial sector",
+          "literalBreakdown": "产 (produce) + 业 (enterprise/trade)",
+          "radicalHint": "立 in 产",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-zhouqi",
+          "hanzi": "周期",
+          "pinyin": "zhōuqī",
+          "english": "cycle / period",
+          "literalBreakdown": "周 (full circle/circumference) + 期 (time period)",
+          "radicalHint": "口 in 周; 月 in 期",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-fusu",
+          "hanzi": "复苏",
+          "pinyin": "fùsū",
+          "english": "to recover / rebound (economy/nature)",
+          "literalBreakdown": "复 (return/revive) + 苏 (awaken/revive)",
+          "radicalHint": "夂 in 复; 艹 in 苏",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-tiaokong",
+          "hanzi": "调控",
+          "pinyin": "tiáokòng",
+          "english": "to regulate and control (macroeconomy)",
+          "literalBreakdown": "调 (adjust/tune) + 控 (control by hand 扌)",
+          "radicalHint": "讠in 调; 扌in 控",
+          "partOfSpeech": "verb / noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "宏",
+          "pinyin": "hóng",
+          "meaning": "grand / vast / macro",
+          "radical": "宀",
+          "radicalMeaning": "roof",
+          "mnemonic": "Expansive space stretching beneath a vast roof (宀) — macroscopic view (宏观)."
+        },
+        {
+          "char": "通",
+          "pinyin": "tōng",
+          "meaning": "circulate / connect / pass through",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Moving unobstructed along a road (辶) — circulating currency (通货) and communication (沟通)."
+        },
+        {
+          "char": "货",
+          "pinyin": "huò",
+          "meaning": "goods / currency / commodity",
+          "radical": "贝",
+          "radicalMeaning": "shell / money",
+          "mnemonic": "Goods transformed (化) into money value (贝) — commodities and currency (通货膨胀)."
+        },
+        {
+          "char": "膨",
+          "pinyin": "péng",
+          "meaning": "swell / inflate / expand",
+          "radical": "月",
+          "radicalMeaning": "flesh / body",
+          "mnemonic": "Tissue (月) bulging outward like a beating drum (彭) — swelling inflation (通货膨胀)."
+        },
+        {
+          "char": "胀",
+          "pinyin": "zhàng",
+          "meaning": "swell / expand / distend",
+          "radical": "月",
+          "radicalMeaning": "flesh / body",
+          "mnemonic": "Body tissue (月) growing long and stretched (长) — price inflation (通货膨胀)."
+        },
+        {
+          "char": "链",
+          "pinyin": "liàn",
+          "meaning": "chain / link",
+          "radical": "钅",
+          "radicalMeaning": "metal",
+          "mnemonic": "Metal links (钅) connected in sequence (连) — a supply chain (供应链)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u31-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the macroeconomic policy targets.",
+          "audioText": "宏观调控有助于抑制通货膨胀，稳定供应链",
+          "audioPinyin": "Hóngguān tiáokòng yǒuzhùyú yìzhì tōnghuò péngzhàng, wěndìng gōngyìngliàn",
+          "options": [
+            { "id": "a", "hanzi": "宏观调控有助于抑制通货膨胀，稳定供应链", "pinyin": "Hóngguān tiáokòng yǒuzhùyú yìzhì tōnghuò péngzhàng, wěndìng gōngyìngliàn", "label": "Macro regulation helps curb inflation and stabilize supply chains" },
+            { "id": "b", "hanzi": "当地产业进入了新一轮复苏周期", "pinyin": "Dāngdì chǎnyè jìnrù le xīn yì lún fùsū zhōuqī", "label": "Local industry entered a new recovery cycle" },
+            { "id": "c", "hanzi": "通货膨胀降低了消费者的购买力", "pinyin": "Tōnghuò péngzhàng jiàngdī le xiāofèizhě de gòumǎilì", "label": "Inflation lowered consumer purchasing power" },
+            { "id": "d", "hanzi": "企业正在优化全球供应链", "pinyin": "Qǐyè zhèngzài yōuhuà quánqiú gōngyìngliàn", "label": "Firms are optimizing global supply chains" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "宏观调控 = macroeconomic regulation; 抑制通货膨胀 = curb inflation; 稳定供应链 = stabilize supply chains."
+        },
+        {
+          "id": "u31-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 通货膨胀 (currency/circulate).",
+          "audioText": "通",
+          "baseSyllable": "tong",
+          "options": [
+            { "id": "t1", "hanzi": "通", "pinyin": "tōng", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "同", "pinyin": "tóng", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "桶", "pinyin": "tǒng", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "痛", "pinyin": "tòng", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "通 (tōng) uses a high steady 1st tone."
+        },
+        {
+          "id": "u31-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Global supply chains directly affect industrial recovery.'",
+          "englishPrompt": "Global supply chains affect industrial recovery.",
+          "tiles": [
+            { "id": "s1", "hanzi": "影响", "pinyin": "yǐngxiǎng" },
+            { "id": "s2", "hanzi": "全球供应链", "pinyin": "quánqiú gōngyìngliàn" },
+            { "id": "s3", "hanzi": "产业复苏", "pinyin": "chǎnyè fùsū" },
+            { "id": "s4", "hanzi": "宏观", "pinyin": "hóngguān" }
+          ],
+          "correctSequence": ["全球供应链", "影响", "产业复苏"],
+          "fullHanzi": "全球供应链影响产业复苏。",
+          "fullPinyin": "Quánqiú gōngyìngliàn yǐngxiǎng chǎnyè fùsū.",
+          "explanation": "Subject (全球供应链) + 影响 + Object (产业复苏)."
+        },
+        {
+          "id": "u31-l1-d4",
+          "type": "matching",
+          "prompt": "Match each macroeconomic term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "宏观", "pinyin": "hóngguān", "english": "macro / macroscopic" },
+            { "id": "p2", "hanzi": "通货膨胀", "pinyin": "tōnghuò péngzhàng", "english": "inflation" },
+            { "id": "p3", "hanzi": "供应链", "pinyin": "gōngyìngliàn", "english": "supply chain" },
+            { "id": "p4", "hanzi": "周期", "pinyin": "zhōuqī", "english": "cycle / period" }
+          ],
+          "explanation": "Both characters in 膨胀 carry the 月 (flesh/swell) radical!"
+        },
+        {
+          "id": "u31-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Effective policy sped up economic recovery.'",
+          "sentenceBefore": "稳健的政策加速了经济",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Wěnjiàn de zhèngcè jiāsù le jīngjì ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "Prudent policy accelerated economic recovery.",
+          "options": [
+            { "id": "f1", "hanzi": "复苏", "pinyin": "fùsū" },
+            { "id": "f2", "hanzi": "垄断", "pinyin": "lǒngduàn" },
+            { "id": "f3", "hanzi": "偏见", "pinyin": "piānjiàn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "经济复苏 (jīngjì fùsū) = economic recovery."
+        }
+      ]
+    },
+    {
+      "id": "u31-l2",
+      "unitId": "unit-31",
+      "order": 2,
+      "title": "Capital, Monopoly, Equity & Financial Leverage",
+      "description": "Discuss capital markets (资本, 金融), market monopoly (垄断), equity (股权), and leverage (杠杆).",
+      "xpReward": 75,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Corporate Finance: 打破垄断, 股权结构 & 金融杠杆",
+        "summary": "Navigate corporate & market Chinese with precision: 吸引资本 ('attract capital'), 打破垄断 ('break a monopoly' / 反垄断法 'antitrust law'), 优化股权结构 ('optimize equity structure'), and 控制金融杠杆 ('control financial leverage') to prevent systemic risk (系统性风险)!",
+        "grammarPoints": [
+          {
+            "pattern": "打破垄断  |  优化资本与股权结构",
+            "pinyin": "dǎpò lǒngduàn / yōuhuà gǔquán jiégòu",
+            "explanation": "垄断 originally referred to a raised earthen ridge (土) in a market where one merchant dominated trade—now 'monopoly'! Pair it with 打破 (break) or 形成 (form).",
+            "example": {
+              "hanzi": "政府加强反垄断监管，防止资本无序扩张。",
+              "pinyin": "Zhèngfǔ jiāqiáng fǎn lǒngduàn jiānguǎn, fángzhǐ zīběn wúxù kuòzhāng.",
+              "english": "The government strengthened antitrust oversight to prevent disorderly capital expansion."
+            }
+          },
+          {
+            "pattern": "金融杠杆 (Financial Leverage) & 化解风险",
+            "pinyin": "jīnróng gànggǎn / huàjiě fēngxiǎn",
+            "explanation": "杠杆 literally means a wooden lever/pole (both characters use 木!)—used in physics and finance alike: 加杠杆 ('leverage up') vs. 去杠杆 ('deleverage').",
+            "example": {
+              "hanzi": "过度使用金融杠杆会放大市场风险。",
+              "pinyin": "Guòdù shǐyòng jīnróng gànggǎn huì fàngdà shìchǎng fēngxiǎn.",
+              "english": "Excessive use of financial leverage amplifies market risk."
+            }
+          }
+        ],
+        "culturalNote": "Notice how 金 (gold) + 融 (melt/circulate) = 金融 (finance)—picturing gold flowing smoothly across markets!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-ziben",
+          "hanzi": "资本",
+          "pinyin": "zīběn",
+          "english": "capital (financial/venture)",
+          "literalBreakdown": "资 (funds/wealth) + 本 (root/principal)",
+          "radicalHint": "贝 in 资; 木 in 本",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-longduan",
+          "hanzi": "垄断",
+          "pinyin": "lǒngduàn",
+          "english": "monopoly / to monopolize",
+          "literalBreakdown": "垄 (high earthen ridge 土) + 断 (cut off/exclusively control)",
+          "radicalHint": "土 in 垄; 斤 in 断",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-guquan",
+          "hanzi": "股权",
+          "pinyin": "gǔquán",
+          "english": "equity / shareholder stake",
+          "literalBreakdown": "股 (share/portion) + 权 (right/ownership)",
+          "radicalHint": "月 in 股; 木 in 权",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-ganggan",
+          "hanzi": "杠杆",
+          "pinyin": "gànggǎn",
+          "english": "leverage / lever",
+          "literalBreakdown": "杠 (thick wooden bar) + 杆 (wooden pole/shaft)",
+          "radicalHint": "木 (wood) in both 杠 and 杆",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jinrong",
+          "hanzi": "金融",
+          "pinyin": "jīnróng",
+          "english": "finance / financial",
+          "literalBreakdown": "金 (gold/metal) + 融 (melt/flow smoothly)",
+          "radicalHint": "金 (gold); 虫 in 融",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-fengxian",
+          "hanzi": "风险",
+          "pinyin": "fēngxiǎn",
+          "english": "risk / hazard",
+          "literalBreakdown": "风 (wind/storm) + 险 (steep danger/cliff)",
+          "radicalHint": "风 (wind); 阝in 险",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "投资之前要充分评估风险。",
+            "pinyin": "Tóuzī zhīqián yào chōngfèn pínggū fēngxiǎn.",
+            "english": "Before investing, assess risks thoroughly."
+          }
+        },
+        {
+          "id": "v-jianguan",
+          "hanzi": "监管",
+          "pinyin": "jiānguǎn",
+          "english": "supervision / regulation / to oversee",
+          "literalBreakdown": "监 (oversee/inspect) + 管 (manage/regulate)",
+          "radicalHint": "皿 in 监; 竹 in 管",
+          "partOfSpeech": "verb / noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "垄",
+          "pinyin": "lǒng",
+          "meaning": "ridge / monopoly",
+          "radical": "土",
+          "radicalMeaning": "earth",
+          "mnemonic": "A dragon (龙) commanding the highest ridge of earth (土) — market monopoly (垄断)."
+        },
+        {
+          "char": "断",
+          "pinyin": "duàn",
+          "meaning": "cut off / break / judge",
+          "radical": "斤",
+          "radicalMeaning": "axe",
+          "mnemonic": "An axe (斤) severing threads cleanly — monopolizing control (垄断) or decisive judgment (判断)."
+        },
+        {
+          "char": "股",
+          "pinyin": "gǔ",
+          "meaning": "share / stock / portion",
+          "radical": "月",
+          "radicalMeaning": "flesh / part",
+          "mnemonic": "A distinct share or limb (月 + 殳) — equity and company shares (股权, 股票)."
+        },
+        {
+          "char": "杠",
+          "pinyin": "gàng",
+          "meaning": "thick bar / lever",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "mnemonic": "A sturdy wooden beam (木 + 工) used as a lever (杠杆)."
+        },
+        {
+          "char": "杆",
+          "pinyin": "gǎn",
+          "meaning": "pole / shaft / lever",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "mnemonic": "A straight wooden shaft (木 + 干) multiplying mechanical or financial force (杠杆)."
+        },
+        {
+          "char": "融",
+          "pinyin": "róng",
+          "meaning": "melt / circulate / finance",
+          "radical": "虫",
+          "radicalMeaning": "insect / blend",
+          "mnemonic": "Steam rising to melt solids into smooth flow — financial circulation (金融) and integration (融合)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u31-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what financial regulation prevents.",
+          "audioText": "加强金融监管，可以控制杠杆风险并打破行业垄断",
+          "audioPinyin": "Jiāqiáng jīnróng jiānguǎn, kěyǐ kòngzhì gànggǎn fēngxiǎn bìng dǎpò hángyè lǒngduàn",
+          "options": [
+            { "id": "a", "hanzi": "加强金融监管，可以控制杠杆风险并打破行业垄断", "pinyin": "Jiāqiáng jīnróng jiānguǎn, kěyǐ kòngzhì gànggǎn fēngxiǎn bìng dǎpò hángyè lǒngduàn", "label": "Strengthening financial regulation controls leverage risk and breaks monopolies" },
+            { "id": "b", "hanzi": "公司正在调整股权结构", "pinyin": "Gōngsī zhèngzài tiáozhěng gǔquán jiégòu", "label": "The company is adjusting its equity structure" },
+            { "id": "c", "hanzi": "风险投资带来了大量资本", "pinyin": "Fēngxiǎn tóuzī dàilái le dàliàng zīběn", "label": "Venture capital brought substantial funding" },
+            { "id": "d", "hanzi": "金融市场波动比较大", "pinyin": "Jīnróng shìchǎng bōdòng bǐjiào dà", "label": "Financial market volatility is fairly large" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "控制杠杆风险 = control leverage risk; 打破行业垄断 = break industry monopoly."
+        },
+        {
+          "id": "u31-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the second syllable of 风险 (risk/danger).",
+          "audioText": "险",
+          "baseSyllable": "xian",
+          "options": [
+            { "id": "t1", "hanzi": "先", "pinyin": "xiān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "闲", "pinyin": "xián", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "险", "pinyin": "xiǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "现", "pinyin": "xiàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "险 (xiǎn) dips in the 3rd tone."
+        },
+        {
+          "id": "u31-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'High leverage amplifies financial risk.'",
+          "englishPrompt": "High leverage amplifies financial risk.",
+          "tiles": [
+            { "id": "s1", "hanzi": "会放大", "pinyin": "huì fàngdà" },
+            { "id": "s2", "hanzi": "高杠杆", "pinyin": "gāo gànggǎn" },
+            { "id": "s3", "hanzi": "金融风险", "pinyin": "jīnróng fēngxiǎn" },
+            { "id": "s4", "hanzi": "垄断", "pinyin": "lǒngduàn" }
+          ],
+          "correctSequence": ["高杠杆", "会放大", "金融风险"],
+          "fullHanzi": "高杠杆会放大金融风险。",
+          "fullPinyin": "Gāo gànggǎn huì fàngdà jīnróng fēngxiǎn.",
+          "explanation": "Subject (高杠杆) + 会放大 (will amplify) + Object (金融风险)."
+        },
+        {
+          "id": "u31-l2-d4",
+          "type": "matching",
+          "prompt": "Match each corporate finance term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "资本", "pinyin": "zīběn", "english": "capital" },
+            { "id": "p2", "hanzi": "垄断", "pinyin": "lǒngduàn", "english": "monopoly" },
+            { "id": "p3", "hanzi": "股权", "pinyin": "gǔquán", "english": "equity / stake" },
+            { "id": "p4", "hanzi": "杠杆", "pinyin": "gànggǎn", "english": "leverage" }
+          ],
+          "explanation": "金融 (gold flowing) + 杠杆 (wooden lever) anchor modern finance vocabulary."
+        },
+        {
+          "id": "u31-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Antitrust laws aim to break unfair market monopolies.'",
+          "sentenceBefore": "法律旨在打破不公平的市场",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Fǎlǜ zhǐzài dǎpò bù gōngpíng de shìchǎng ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "The law aims to break unfair market monopolies.",
+          "options": [
+            { "id": "f1", "hanzi": "垄断", "pinyin": "lǒngduàn" },
+            { "id": "f2", "hanzi": "复苏", "pinyin": "fùsū" },
+            { "id": "f3", "hanzi": "周期", "pinyin": "zhōuqī" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "打破垄断 (dǎpò lǒngduàn) = break a monopoly."
+        }
+      ]
+    }
+  ]
+}

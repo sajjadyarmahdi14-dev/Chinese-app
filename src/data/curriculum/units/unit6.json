@@ -1,0 +1,538 @@
+{
+  "id": "unit-6",
+  "unitNumber": 6,
+  "hskLevel": 2,
+  "title": "Daily Schedule, Weather & Seasons",
+  "subtitle": "Describe forecasts, seasons, daily routines, and already-completed plans",
+  "icon": "⛅",
+  "accentColor": "sky",
+  "lessons": [
+    {
+      "id": "u6-l1",
+      "unitId": "unit-6",
+      "order": 1,
+      "title": "Weather Forecasts & Seasons",
+      "description": "Ask how the weather is with 怎么样 and describe sunny, cloudy, and rainy days.",
+      "xpReward": 45,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Adjectives Need 很 (Not 是!) & Weather Verbs",
+        "summary": "In Mandarin, adjectives like 冷 (cold) or 热 (hot) act like verbs and never take 是. Instead, pair them with 很 (hěn): 今天很热 (Today is hot). For rain or snow, Chinese uses 下 (fall): 下雨 (xià yǔ, 'to rain').",
+        "grammarPoints": [
+          {
+            "pattern": "Subject + 天气 + 怎么样？ / 很 + Adjective",
+            "pinyin": "Jīntiān tiānqì zěnmeyàng? / Hěn lěng.",
+            "explanation": "Use 怎么样 (zěnmeyàng, 'how is it?') to ask about weather or opinions. Answer with 很 + Adjective rather than 是.",
+            "example": {
+              "hanzi": "今天天气怎么样？今天很冷。",
+              "pinyin": "Jīntiān tiānqì zěnmeyàng? Jīntiān hěn lěng.",
+              "english": "How is the weather today? Today is cold."
+            }
+          },
+          {
+            "pattern": "下雨 (xià yǔ) — Verb-Object Weather",
+            "pinyin": "Jīntiān xià yǔ le.",
+            "explanation": "下 means 'to descend/fall' and 雨 means 'rain', so 下雨 literally means 'rain falls'. Add 了 at the end when rain starts or is happening!",
+            "example": {
+              "hanzi": "外面下雨了，天气有点儿阴。",
+              "pinyin": "Wàimiàn xià yǔ le, tiānqì yǒudiǎnr yīn.",
+              "english": "It's raining outside; the weather is a bit overcast."
+            }
+          }
+        ],
+        "culturalNote": "Asking 吃了吗？('Have you eaten?') or talking about seasonal weather (especially 换季 huàn jì, changing seasons) is a classic warm icebreaker across China."
+      },
+      "vocabulary": [
+        {
+          "id": "v-tianqi",
+          "hanzi": "天气",
+          "pinyin": "tiānqì",
+          "english": "weather",
+          "literalBreakdown": "天 (sky) + 气 (air/energy)",
+          "radicalHint": "大 (big) in 天; 气 (air/steam)",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "今天天气非常好。",
+            "pinyin": "Jīntiān tiānqì fēicháng hǎo.",
+            "english": "Today's weather is wonderful."
+          }
+        },
+        {
+          "id": "v-qing",
+          "hanzi": "晴",
+          "pinyin": "qíng",
+          "english": "sunny / clear sky",
+          "literalBreakdown": "日 (sun) + 青 (blue/clear)",
+          "radicalHint": "日 (sun) on the left",
+          "partOfSpeech": "adjective",
+          "exampleSentence": {
+            "hanzi": "明天是晴天。",
+            "pinyin": "Míngtiān shì qíngtiān.",
+            "english": "Tomorrow will be a sunny day."
+          }
+        },
+        {
+          "id": "v-yin",
+          "hanzi": "阴",
+          "pinyin": "yīn",
+          "english": "cloudy / overcast",
+          "literalBreakdown": "阝(mound/shadow) + 月 (moon)",
+          "radicalHint": "阝(hill) + 月 (moon)",
+          "partOfSpeech": "adjective",
+          "exampleSentence": {
+            "hanzi": "今天天气很阴。",
+            "pinyin": "Jīntiān tiānqì hěn yīn.",
+            "english": "Today is very overcast."
+          }
+        },
+        {
+          "id": "v-xiayu",
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "english": "to rain",
+          "literalBreakdown": "下 (fall/descend) + 雨 (rain)",
+          "radicalHint": "雨 (raindrops under a sky line)",
+          "partOfSpeech": "verb-object",
+          "exampleSentence": {
+            "hanzi": "昨天晚上一直下雨。",
+            "pinyin": "Zuótiān wǎnshang yìzhí xià yǔ.",
+            "english": "It kept raining last night."
+          }
+        },
+        {
+          "id": "v-leng-re",
+          "hanzi": "冷 / 热",
+          "pinyin": "lěng / rè",
+          "english": "cold / hot",
+          "literalBreakdown": "冷 has 冫(ice radical); 热 has 灬 (fire dots)",
+          "radicalHint": "冫(ice) in 冷; 灬 (fire) in 热",
+          "partOfSpeech": "adjective",
+          "exampleSentence": {
+            "hanzi": "冬天很冷，夏天很热。",
+            "pinyin": "Dōngtiān hěn lěng, xiàtiān hěn rè.",
+            "english": "Winter is cold; summer is hot."
+          }
+        },
+        {
+          "id": "v-jijie",
+          "hanzi": "季节",
+          "pinyin": "jìjié",
+          "english": "season",
+          "literalBreakdown": "季 (young/season) + 节 (joint/segment of time)",
+          "radicalHint": "子 (child) in 季; 艹 (grass) in 节",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "一年有四个季节。",
+            "pinyin": "Yì nián yǒu sì gè jìjié.",
+            "english": "There are four seasons in a year."
+          }
+        },
+        {
+          "id": "v-chunxiaqiudong",
+          "hanzi": "春 / 夏 / 秋 / 冬",
+          "pinyin": "chūn / xià / qiū / dōng",
+          "english": "spring / summer / autumn / winter",
+          "literalBreakdown": "秋 combines 禾 (grain) + 火 (fire/harvest sun)",
+          "radicalHint": "日 in 春; 禾 in 秋; 冫in 冬",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "我最喜欢秋天。",
+            "pinyin": "Wǒ zuì xǐhuan qiūtiān.",
+            "english": "I like autumn the most."
+          }
+        }
+      ],
+      "characters": [
+        {
+          "char": "气",
+          "pinyin": "qì",
+          "meaning": "air / gas / weather",
+          "radical": "气",
+          "radicalMeaning": "steam / breath",
+          "mnemonic": "Three rising wisps of steam or clouds floating upward in the air."
+        },
+        {
+          "char": "晴",
+          "pinyin": "qíng",
+          "meaning": "sunny / clear",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "Sun (日) shining through a clear blue (青) sky."
+        },
+        {
+          "char": "阴",
+          "pinyin": "yīn",
+          "meaning": "overcast / shade",
+          "radical": "阝",
+          "radicalMeaning": "mound / hill",
+          "mnemonic": "The shaded side of a hill (阝) lit only by the moon (月)."
+        },
+        {
+          "char": "雨",
+          "pinyin": "yǔ",
+          "meaning": "rain",
+          "radical": "雨",
+          "radicalMeaning": "rain",
+          "mnemonic": "Clouds above a window frame with four falling raindrops inside!"
+        },
+        {
+          "char": "冷",
+          "pinyin": "lěng",
+          "meaning": "cold",
+          "radical": "冫",
+          "radicalMeaning": "ice",
+          "mnemonic": "Two ice drops (冫) beside 令 — freezing cold."
+        },
+        {
+          "char": "热",
+          "pinyin": "rè",
+          "meaning": "hot",
+          "radical": "灬",
+          "radicalMeaning": "fire",
+          "mnemonic": "Four blazing fire dots (灬) warming everything above."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u6-l1-d1",
+          "type": "listening",
+          "prompt": "Listen to the weather report and pick what it says.",
+          "audioText": "今天下雨，天气很冷",
+          "audioPinyin": "Jīntiān xià yǔ, tiānqì hěn lěng",
+          "options": [
+            { "id": "a", "hanzi": "今天很晴，天气很热", "pinyin": "Jīntiān hěn qíng, tiānqì hěn rè", "label": "Today is sunny and hot" },
+            { "id": "b", "hanzi": "今天下雨，天气很冷", "pinyin": "Jīntiān xià yǔ, tiānqì hěn lěng", "label": "It's raining today and cold" },
+            { "id": "c", "hanzi": "明天是阴天", "pinyin": "Míngtiān shì yīntiān", "label": "Tomorrow is overcast" },
+            { "id": "d", "hanzi": "夏天很热", "pinyin": "Xiàtiān hěn rè", "label": "Summer is hot" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "下雨 (xià yǔ) means raining, and 很冷 (hěn lěng) means cold."
+        },
+        {
+          "id": "u6-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully and select the correct tone for 晴 (sunny).",
+          "audioText": "晴",
+          "baseSyllable": "qing",
+          "options": [
+            { "id": "t1", "hanzi": "青", "pinyin": "qīng", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "晴", "pinyin": "qíng", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "请", "pinyin": "qǐng", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "庆", "pinyin": "qìng", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "晴 (qíng, sunny) uses a rising 2nd tone, unlike 请 (qǐng, please, 3rd tone)."
+        },
+        {
+          "id": "u6-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Translate: 'Today's weather is very cold.'",
+          "englishPrompt": "Today's weather is very cold.",
+          "tiles": [
+            { "id": "s1", "hanzi": "冷", "pinyin": "lěng" },
+            { "id": "s2", "hanzi": "天气", "pinyin": "tiānqì" },
+            { "id": "s3", "hanzi": "今天", "pinyin": "jīntiān" },
+            { "id": "s4", "hanzi": "很", "pinyin": "hěn" },
+            { "id": "s5", "hanzi": "是", "pinyin": "shì" }
+          ],
+          "correctSequence": ["今天", "天气", "很", "冷"],
+          "fullHanzi": "今天天气很冷。",
+          "fullPinyin": "Jīntiān tiānqì hěn lěng.",
+          "explanation": "Remember: use 很 (not 是) before adjectives like 冷!"
+        },
+        {
+          "id": "u6-l1-d4",
+          "type": "matching",
+          "prompt": "Match each weather or season word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "天气", "pinyin": "tiānqì", "english": "weather" },
+            { "id": "p2", "hanzi": "晴", "pinyin": "qíng", "english": "sunny" },
+            { "id": "p3", "hanzi": "阴", "pinyin": "yīn", "english": "cloudy / overcast" },
+            { "id": "p4", "hanzi": "季节", "pinyin": "jìjié", "english": "season" }
+          ],
+          "explanation": "Notice 日 (sun) in 晴 and 月 (moon/shade) in 阴."
+        },
+        {
+          "id": "u6-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete the verb for 'to rain'.",
+          "sentenceBefore": "明天可能",
+          "sentenceAfter": "雨。",
+          "sentencePinyinBefore": "Míngtiān kěnéng ",
+          "sentencePinyinAfter": " yǔ.",
+          "englishTranslation": "It might rain tomorrow.",
+          "options": [
+            { "id": "f1", "hanzi": "下", "pinyin": "xià" },
+            { "id": "f2", "hanzi": "上", "pinyin": "shàng" },
+            { "id": "f3", "hanzi": "喝", "pinyin": "hē" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "下雨 (xià yǔ) literally means 'fall rain' = to rain."
+        }
+      ]
+    },
+    {
+      "id": "u6-l2",
+      "unitId": "unit-6",
+      "order": 2,
+      "title": "Daily Schedule & Routines",
+      "description": "Talk about waking up, starting/finishing work, and using 已经 (already).",
+      "xpReward": 45,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Daily Time Order & 已经…了 (Already)",
+        "summary": "Specific times always go from largest to smallest before the verb: 每天早上七点 ('every morning at 7 o'clock'). Use 已经 + Verb/Adj + 了 to show something has already happened!",
+        "grammarPoints": [
+          {
+            "pattern": "Subject + Time + Verb",
+            "pinyin": "Wǒ zǎoshang qī diǎn qǐchuáng.",
+            "explanation": "Never put time at the end like English ('wake up at 7 in the morning'). Place it right before or after the subject!",
+            "example": {
+              "hanzi": "我每天早上七点起床，八点上班。",
+              "pinyin": "Wǒ měitiān zǎoshang qī diǎn qǐchuáng, bā diǎn shàngbān.",
+              "english": "I get up at 7:00 AM and start work at 8:00 AM every day."
+            }
+          },
+          {
+            "pattern": "已经 + Verb / Time + 了",
+            "pinyin": "yǐjīng ... le",
+            "explanation": "已经 (yǐjīng, 'already') almost always pairs with 了 at the end of the clause.",
+            "example": {
+              "hanzi": "已经晚上九点了，他还没下班。",
+              "pinyin": "Yǐjīng wǎnshang jiǔ diǎn le, tā hái méi xiàbān.",
+              "english": "It's already 9:00 PM, and he still hasn't gotten off work."
+            }
+          }
+        ],
+        "culturalNote": "In China, lunch break (午休 wǔxiū) is widely respected—many offices and schools take a short midday rest or nap after eating."
+      },
+      "vocabulary": [
+        {
+          "id": "v-shijian",
+          "hanzi": "时间",
+          "pinyin": "shíjiān",
+          "english": "time / period of time",
+          "literalBreakdown": "时 (hour/time) + 间 (interval/space)",
+          "radicalHint": "日 (sun) in 时; 门 (gate) in 间",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "你今天有时间吗？",
+            "pinyin": "Nǐ jīntiān yǒu shíjiān ma?",
+            "english": "Do you have time today?"
+          }
+        },
+        {
+          "id": "v-zaoshang",
+          "hanzi": "早上",
+          "pinyin": "zǎoshang",
+          "english": "morning (early)",
+          "literalBreakdown": "早 (early: sun 日 over ten 十) + 上 (up/above)",
+          "radicalHint": "日 (sun) in 早",
+          "partOfSpeech": "time noun",
+          "exampleSentence": {
+            "hanzi": "早上好！",
+            "pinyin": "Zǎoshang hǎo!",
+            "english": "Good morning!"
+          }
+        },
+        {
+          "id": "v-wanshang",
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang",
+          "english": "evening / night",
+          "literalBreakdown": "晚 (late: sun 日 + 免) + 上",
+          "radicalHint": "日 (sun) in 晚",
+          "partOfSpeech": "time noun",
+          "exampleSentence": {
+            "hanzi": "我晚上十点睡觉。",
+            "pinyin": "Wǒ wǎnshang shí diǎn shuìjiào.",
+            "english": "I go to sleep at 10 PM."
+          }
+        },
+        {
+          "id": "v-qichuang",
+          "hanzi": "起床",
+          "pinyin": "qǐchuáng",
+          "english": "to get up (out of bed)",
+          "literalBreakdown": "起 (rise) + 床 (bed)",
+          "radicalHint": "走 (walk) in 起; 广 (shelter) + 木 (wood) in 床",
+          "partOfSpeech": "verb-object",
+          "exampleSentence": {
+            "hanzi": "你几点起床？",
+            "pinyin": "Nǐ jǐ diǎn qǐchuáng?",
+            "english": "What time do you get up?"
+          }
+        },
+        {
+          "id": "v-shangban",
+          "hanzi": "上班",
+          "pinyin": "shàngbān",
+          "english": "to go to work / start shift",
+          "literalBreakdown": "上 (get on / begin) + 班 (work shift / class)",
+          "radicalHint": "王 (jade) flanking 刂 in 班",
+          "partOfSpeech": "verb-object",
+          "exampleSentence": {
+            "hanzi": "爸爸早上八点去上班。",
+            "pinyin": "Bàba zǎoshang bā diǎn qù shàngbān.",
+            "english": "Dad goes to work at 8 AM."
+          }
+        },
+        {
+          "id": "v-xiaban",
+          "hanzi": "下班",
+          "pinyin": "xiàbān",
+          "english": "to get off work / finish shift",
+          "literalBreakdown": "下 (step down / finish) + 班 (shift)",
+          "radicalHint": "一 in 下",
+          "partOfSpeech": "verb-object",
+          "exampleSentence": {
+            "hanzi": "我五点半下班。",
+            "pinyin": "Wǒ wǔ diǎn bàn xiàbān.",
+            "english": "I get off work at 5:30."
+          }
+        },
+        {
+          "id": "v-yijing",
+          "hanzi": "已经",
+          "pinyin": "yǐjīng",
+          "english": "already",
+          "literalBreakdown": "已 (already/finished) + 经 (pass through)",
+          "radicalHint": "纟(silk) in 经",
+          "partOfSpeech": "adverb",
+          "exampleSentence": {
+            "hanzi": "他已经回家了。",
+            "pinyin": "Tā yǐjīng huí jiā le.",
+            "english": "He has already gone home."
+          }
+        }
+      ],
+      "characters": [
+        {
+          "char": "时",
+          "pinyin": "shí",
+          "meaning": "time / hour",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "Sun (日) measured in inches (寸) across a sundial — 'time'."
+        },
+        {
+          "char": "早",
+          "pinyin": "zǎo",
+          "meaning": "early / morning",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "The morning sun (日) rising just above a cross/horizon (十)."
+        },
+        {
+          "char": "晚",
+          "pinyin": "wǎn",
+          "meaning": "evening / late",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "Sun (日) slipping away — 'late / evening'."
+        },
+        {
+          "char": "起",
+          "pinyin": "qǐ",
+          "meaning": "rise / get up",
+          "radical": "走",
+          "radicalMeaning": "walk / run",
+          "mnemonic": "Person (己) getting ready to walk (走) — 'get up'."
+        },
+        {
+          "char": "床",
+          "pinyin": "chuáng",
+          "meaning": "bed",
+          "radical": "广",
+          "radicalMeaning": "shelter / house",
+          "mnemonic": "A wooden (木) frame tucked inside a shelter (广) — a bed."
+        },
+        {
+          "char": "班",
+          "pinyin": "bān",
+          "meaning": "class / work shift",
+          "radical": "王",
+          "radicalMeaning": "jade",
+          "mnemonic": "Splitting jade tokens evenly among teammates — a work shift or class."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u6-l2-d1",
+          "type": "listening",
+          "prompt": "Listen to the daily schedule and choose what happens at 6:30.",
+          "audioText": "我早上六点半起床",
+          "audioPinyin": "Wǒ zǎoshang liù diǎn bàn qǐchuáng",
+          "options": [
+            { "id": "a", "hanzi": "我早上六点半起床", "pinyin": "Wǒ zǎoshang liù diǎn bàn qǐchuáng", "label": "I get up at 6:30 AM" },
+            { "id": "b", "hanzi": "我晚上六点半下班", "pinyin": "Wǒ wǎnshang liù diǎn bàn xiàbān", "label": "I get off work at 6:30 PM" },
+            { "id": "c", "hanzi": "我早上七点上班", "pinyin": "Wǒ zǎoshang qī diǎn shàngbān", "label": "I start work at 7:00 AM" },
+            { "id": "d", "hanzi": "我已经睡觉了", "pinyin": "Wǒ yǐjīng shuìjiào le", "label": "I already went to sleep" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "早上六点半起床 = morning 6:30 get up."
+        },
+        {
+          "id": "u6-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully and pick the tone for 晚 (evening/late).",
+          "audioText": "晚",
+          "baseSyllable": "wan",
+          "options": [
+            { "id": "t1", "hanzi": "弯", "pinyin": "wān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "玩", "pinyin": "wán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "晚", "pinyin": "wǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "万", "pinyin": "wàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "晚 (wǎn, evening) uses the low-dipping 3rd tone."
+        },
+        {
+          "id": "u6-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'It is already 8 o'clock.'",
+          "englishPrompt": "It is already 8 o'clock.",
+          "tiles": [
+            { "id": "s1", "hanzi": "八点", "pinyin": "bā diǎn" },
+            { "id": "s2", "hanzi": "已经", "pinyin": "yǐjīng" },
+            { "id": "s3", "hanzi": "了", "pinyin": "le" },
+            { "id": "s4", "hanzi": "起床", "pinyin": "qǐchuáng" }
+          ],
+          "correctSequence": ["已经", "八点", "了"],
+          "fullHanzi": "已经八点了。",
+          "fullPinyin": "Yǐjīng bā diǎn le.",
+          "explanation": "已经 + Time + 了 expresses 'It is already [time].'"
+        },
+        {
+          "id": "u6-l2-d4",
+          "type": "matching",
+          "prompt": "Match the schedule words with their English meanings.",
+          "pairs": [
+            { "id": "p1", "hanzi": "时间", "pinyin": "shíjiān", "english": "time" },
+            { "id": "p2", "hanzi": "起床", "pinyin": "qǐchuáng", "english": "get out of bed" },
+            { "id": "p3", "hanzi": "上班", "pinyin": "shàngbān", "english": "start work" },
+            { "id": "p4", "hanzi": "下班", "pinyin": "xiàbān", "english": "finish work" }
+          ],
+          "explanation": "上 (start/go on) and 下 (finish/come off) form pairs like 上班 / 下班!"
+        },
+        {
+          "id": "u6-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Do you have time tomorrow?'",
+          "sentenceBefore": "你明天有",
+          "sentenceAfter": "吗？",
+          "sentencePinyinBefore": "Nǐ míngtiān yǒu ",
+          "sentencePinyinAfter": " ma?",
+          "englishTranslation": "Do you have time tomorrow?",
+          "options": [
+            { "id": "f1", "hanzi": "时间", "pinyin": "shíjiān" },
+            { "id": "f2", "hanzi": "已经", "pinyin": "yǐjīng" },
+            { "id": "f3", "hanzi": "天气", "pinyin": "tiānqì" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "有时间 (yǒu shíjiān) means 'to have time / be free'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "id": "unit-36",
+  "unitNumber": 36,
+  "hskLevel": 8,
+  "title": "Classical Literature, Poetry & Poetic Imagery",
+  "subtitle": "Master HSK 8 literary vocabulary: 诗词, 意境, 韵律, 典故, 抒情, 隐逸, 苍茫, 婉约, 豪放, and 鉴赏",
+  "icon": "🎋",
+  "accentColor": "emerald",
+  "lessons": [
+    {
+      "id": "u36-l1",
+      "unitId": "unit-36",
+      "order": 1,
+      "title": "Poetic Form & Lyric Expression (诗词, 意境, 韵律, 典故, 抒情)",
+      "description": "Analyze classical verse structure, musical meter, allusions, and lyric emotion with 吟诵.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Reading Classical Verse: 意境, 韵律 & 借典故抒情",
+        "summary": "Chinese literary criticism revolves around 诗词 (Shi poetry & Ci lyric verse). Critics judge a poem's 韵律 (tonal cadence and rhyme), whether it weaves 典故 (classical allusions) naturally, and how it achieves 借景抒情 (expressing emotion through scenery) to create a lingering 意境 (poetic atmosphere / artistic conception) when read aloud (吟诵).",
+        "grammarPoints": [
+          {
+            "pattern": "借 + Imagery + 抒情  |  寓情于景",
+            "pinyin": "jiè jǐng shūqíng / yù qíng yú jǐng",
+            "explanation": "In classical poetics, 抒 (to pour out / express, literally scooping with the hand 扌) pairs with 情 as 抒情 ('to express lyric feeling'). Poets rarely state grief bluntly; instead they 借景抒情 ('borrow scenery to express emotion') or embed historical 典故 ('allusions') inside concise lines.",
+            "example": {
+              "hanzi": "李白这首诗词巧用典故抒情，韵律铿锵，意境格外悠远。",
+              "pinyin": "Lǐ Bái zhè shǒu shīcí qiǎoyòng diǎngù shūqíng, yùnlǜ kēngqiāng, yìjìng géwài yōuyuǎn.",
+              "english": "This poem by Li Bai deftly uses allusion to express emotion, with resonant meter and an extraordinarily far-reaching artistic conception."
+            }
+          },
+          {
+            "pattern": "意境深远  |  吟诵诗词",
+            "pinyin": "yìjìng shēnyuǎn / yínsòng shīcí",
+            "explanation": "意境 fuses 意 (inner mood/thought) and 境 (external scene/realm). Because classical lines rely heavily on level-oblique tonal contrast (韵律), traditional scholars 吟诵 (chant/intone) verse slowly rather than reading silently.",
+            "example": {
+              "hanzi": "反复吟诵古典诗词，方能体会其独特的声调韵律。",
+              "pinyin": "Fǎnfù yínsòng gǔdiǎn shīcí, fāng néng tǐhuì qí dútè de shēngdiào yùnlǜ.",
+              "english": "Only by repeatedly chanting classical poetry can one appreciate its distinctive tonal cadence."
+            }
+          }
+        ],
+        "culturalNote": "Tang Shi (唐诗) favors strict five- or seven-character regulated lines, whereas Song Ci (宋词) sets lyrics to fixed musical tune patterns (词牌) with varied line lengths."
+      },
+      "vocabulary": [
+        {
+          "id": "v-shici",
+          "hanzi": "诗词",
+          "pinyin": "shīcí",
+          "english": "classical poetry and lyric verse (Shi and Ci)",
+          "literalBreakdown": "诗 (regulated verse) + 词 (musical lyric poetry)",
+          "radicalHint": "讠 (speech/words) on both 诗 and 词",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "唐宋诗词在中国文学史上占有崇高地位。",
+            "pinyin": "Táng Sòng shīcí zài Zhōngguó wénxué shǐ shàng zhànyǒu chónggāo dìwèi.",
+            "english": "Tang and Song poetry hold an exalted place in Chinese literary history."
+          }
+        },
+        {
+          "id": "v-u36-yijing",
+          "hanzi": "意境",
+          "pinyin": "yìjìng",
+          "english": "artistic conception / poetic realm / atmosphere",
+          "literalBreakdown": "意 (poetic intent/mood) + 境 (external scene/realm)",
+          "radicalHint": "心 (heart) in 意; 土 (earth/realm) in 境",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "这幅山水画与古诗一样，追求空灵的意境。",
+            "pinyin": "Zhè fú shānshuǐhuà yǔ gǔshī yíyàng, zhuīqiú kōnglíng de yìjìng.",
+            "english": "Like classical verse, this landscape painting pursues an ethereal artistic conception."
+          }
+        },
+        {
+          "id": "v-yunlv",
+          "hanzi": "韵律",
+          "pinyin": "yùnlǜ",
+          "english": "meter / rhyme and rhythm / cadence",
+          "literalBreakdown": "韵 (rhyme/resonance) + 律 (strict musical rule)",
+          "radicalHint": "音 (sound) in 韵; 彳 (step/measure) in 律",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-diangu",
+          "hanzi": "典故",
+          "pinyin": "diǎngù",
+          "english": "literary or historical allusion",
+          "literalBreakdown": "典 (classic canon) + 故 (old precedent/story)",
+          "radicalHint": "八 (base) in 典; 攵 (action) in 故",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-shuqing",
+          "hanzi": "抒情",
+          "pinyin": "shūqíng",
+          "english": "to express emotion / lyrical",
+          "literalBreakdown": "抒 (scoop out/vent) + 情 (inner feeling)",
+          "radicalHint": "扌 (hand) in 抒; 忄 (heart) in 情",
+          "partOfSpeech": "verb / adjective"
+        },
+        {
+          "id": "v-yinsong",
+          "hanzi": "吟诵",
+          "pinyin": "yínsòng",
+          "english": "to chant / recite rhythmically (poetry)",
+          "literalBreakdown": "吟 (hum/intone) + 诵 (recite aloud)",
+          "radicalHint": "口 (mouth) in 吟; 讠 (speech) in 诵",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "诗",
+          "pinyin": "shī",
+          "meaning": "poem / poetry / verse",
+          "radical": "讠",
+          "radicalMeaning": "speech / words",
+          "mnemonic": "Spoken words (讠) measured with temple discipline (寺) — structured poetry (诗词, 诗歌)."
+        },
+        {
+          "char": "词",
+          "pinyin": "cí",
+          "meaning": "word / expression / Ci lyric verse",
+          "radical": "讠",
+          "radicalMeaning": "speech / words",
+          "mnemonic": "Words (讠) governed by a musical tune (司) — Song lyric poetry and vocabulary (词典, 宋词)."
+        },
+        {
+          "char": "韵",
+          "pinyin": "yùn",
+          "meaning": "rhyme / charm / lingering tone",
+          "radical": "音",
+          "radicalMeaning": "sound",
+          "mnemonic": "Resonant sound (音) flowing evenly (匀) — rhyme and poetic cadence (韵律, 神韵)."
+        },
+        {
+          "char": "抒",
+          "pinyin": "shū",
+          "meaning": "to express / pour out / vent",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Ladling water outward with the hand (扌 + 予) — pouring forth one's feelings (抒情, 抒发)."
+        },
+        {
+          "char": "吟",
+          "pinyin": "yín",
+          "meaning": "to chant / hum / recite verse",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Mouth (口) holding a present-moment hum (今) — softly chanting verse (吟诵, 吟诗)."
+        },
+        {
+          "char": "诵",
+          "pinyin": "sòng",
+          "meaning": "to recite aloud / read rhythmically",
+          "radical": "讠",
+          "radicalMeaning": "speech / words",
+          "mnemonic": "Words (讠) practiced through repeated recitation (甬) — reciting classics aloud (吟诵, 背诵)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u36-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching literary analysis.",
+          "audioText": "这首古诗词通过韵律与典故抒情，意境深远",
+          "audioPinyin": "Zhè shǒu gǔshīcí tōngguò yùnlǜ yǔ diǎngù shūqíng, yìjìng shēnyuǎn",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "这首古诗词通过韵律与典故抒情，意境深远",
+              "pinyin": "Zhè shǒu gǔshīcí tōngguò yùnlǜ yǔ diǎngù shūqíng, yìjìng shēnyuǎn",
+              "label": "This classical poem expresses emotion through meter and allusion, with deep poetic conception"
+            },
+            {
+              "id": "b",
+              "hanzi": "学者反复吟诵古文以考证历史版本",
+              "pinyin": "Xuézhě fǎnfù yínsòng gǔwén yǐ kǎozhèng lìshǐ bǎnběn",
+              "label": "Scholars repeatedly recite classical prose to verify historical editions"
+            },
+            {
+              "id": "c",
+              "hanzi": "现代作品往往忽略了传统平仄韵律",
+              "pinyin": "Xiàndài zuòpǐn wǎngwǎng hūlüè le chuántǒng píngzè yùnlǜ",
+              "label": "Modern works often overlook traditional level-oblique tonal meter"
+            },
+            {
+              "id": "d",
+              "hanzi": "如果不懂典故，就难以欣赏其中意境",
+              "pinyin": "Rúguǒ bù dǒng diǎngù, jiù nányǐ xīnshǎng qízhōng yìjìng",
+              "label": "Without knowing allusions, it is hard to appreciate the artistic conception inside"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "通过韵律与典故抒情 = express emotion via cadence and allusion; 意境深远 = profound artistic conception."
+        },
+        {
+          "id": "u36-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 诗 (poem).",
+          "audioText": "诗",
+          "baseSyllable": "shi",
+          "options": [
+            { "id": "t1", "hanzi": "诗", "pinyin": "shī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "十", "pinyin": "shí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "史", "pinyin": "shǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "是", "pinyin": "shì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "诗 (shī) carries a steady high 1st tone."
+        },
+        {
+          "id": "u36-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'This classical poem expresses emotion through meter and allusion.'",
+          "englishPrompt": "This classical poem expresses emotion through meter and allusion.",
+          "tiles": [
+            { "id": "s1", "hanzi": "韵律与典故", "pinyin": "yùnlǜ yǔ diǎngù" },
+            { "id": "s2", "hanzi": "这首诗词", "pinyin": "zhè shǒu shīcí" },
+            { "id": "s3", "hanzi": "抒情", "pinyin": "shūqíng" },
+            { "id": "s4", "hanzi": "通过", "pinyin": "tōngguò" },
+            { "id": "s5", "hanzi": "吟诵", "pinyin": "yínsòng" }
+          ],
+          "correctSequence": ["这首诗词", "通过", "韵律与典故", "抒情"],
+          "fullHanzi": "这首诗词通过韵律与典故抒情。",
+          "fullPinyin": "Zhè shǒu shīcí tōngguò yùnlǜ yǔ diǎngù shūqíng.",
+          "explanation": "Subject (这首诗词) + means phrase (通过韵律与典故) + main verb (抒情)."
+        },
+        {
+          "id": "u36-l1-d4",
+          "type": "matching",
+          "prompt": "Match each poetic criticism term with its meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "意境", "pinyin": "yìjìng", "english": "poetic realm / artistic conception" },
+            { "id": "p2", "hanzi": "韵律", "pinyin": "yùnlǜ", "english": "meter and rhyme cadence" },
+            { "id": "p3", "hanzi": "典故", "pinyin": "diǎngù", "english": "literary allusion" },
+            { "id": "p4", "hanzi": "抒情", "pinyin": "shūqíng", "english": "express lyric emotion" }
+          ],
+          "explanation": "These four concepts form the bedrock of Chinese poetry appreciation."
+        },
+        {
+          "id": "u36-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the term meaning 'classical allusion' based on historical precedent.",
+          "sentenceBefore": "诗人巧妙化用历史",
+          "sentenceAfter": "，使短短四句诗蕴含深意。",
+          "sentencePinyinBefore": "Shīrén qiǎomiào huàyòng lìshǐ ",
+          "sentencePinyinAfter": ", shǐ duǎnduǎn sì jù shī yùnhán shēnyì.",
+          "englishTranslation": "The poet deftly adapted historical allusions, filling a brief four-line verse with deep meaning.",
+          "options": [
+            { "id": "f1", "hanzi": "典故", "pinyin": "diǎngù" },
+            { "id": "f2", "hanzi": "吟诵", "pinyin": "yínsòng" },
+            { "id": "f3", "hanzi": "韵律", "pinyin": "yùnlǜ" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "化用历史典故 means 'deftly adapt historical allusions' into verse."
+        }
+      ]
+    },
+    {
+      "id": "u36-l2",
+      "unitId": "unit-36",
+      "order": 2,
+      "title": "Poetic Styles & Landscapes (隐逸, 苍茫, 婉约, 豪放, 鉴赏)",
+      "description": "Distinguish 婉约 vs. 豪放 styles, explore 隐逸/田园 ideals, 苍茫 vistas, and literary 鉴赏.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Styles & Aesthetics: 婉约 vs. 豪放, 隐逸田园 & 苍茫",
+        "summary": "Critics traditionally group Song Ci poetry into two contrasting schools: 婉约 (graceful, restrained, tender) vs. 豪放 (bold, heroic, unrestrained). In subject matter, hermit poets sang of 隐逸 (seclusion) and 田园 (pastoral life), while frontier verse painted 苍茫 (boundless, mist-veiled) horizons—rich material for refined 鉴赏 (connoisseurship).",
+        "grammarPoints": [
+          {
+            "pattern": "婉约派 vs. 豪放派  |  ……为特征的……",
+            "pinyin": "wǎnyuēpài / háofàngpài",
+            "explanation": "婉约 describes delicate, indirect tenderness (like Li Qingzhao or Liu Yong); 豪放 describes sweeping heroic breadth (like Su Shi or Xin Qiji). 鉴赏 goes beyond casual reading (欣赏) to trained critical appreciation of craft and nuance.",
+            "example": {
+              "hanzi": "宋词常以婉约与豪放并称，唯有细心鉴赏方知各自妙处。",
+              "pinyin": "Sòngcí cháng yǐ wǎnyuē yǔ háofàng bìngchēng, wéiyǒu xìxīn jiànshǎng fāng zhī gèzì miàochù.",
+              "english": "Song Ci is often paired into the graceful and bold schools; only careful appreciation reveals each one's brilliance."
+            }
+          },
+          {
+            "pattern": "苍茫 + 大地 / 暮色  |  隐逸田园",
+            "pinyin": "cāngmáng dàdì / yǐnyì tiányuán",
+            "explanation": "苍茫 combines pale-blue vastness (苍) with hazy boundlessness (茫)—ideal for misty mountains, desert twilights, or vast rivers. 隐逸 captures withdrawing from court politics toward simple 田园 (fields and gardens, exemplified by Tao Yuanming).",
+            "example": {
+              "hanzi": "厌倦仕途的文人往往向往隐逸山林与田园生活。",
+              "pinyin": "Yànjuàn shìtú de wénrén wǎngwǎng xiàngwǎng yǐnyì shānlín yǔ tiányuán shēnghuó.",
+              "english": "Literati weary of official careers often yearned for mountain seclusion and pastoral life."
+            }
+          }
+        ],
+        "culturalNote": "Both Tao Yuanming's 田园隐逸 poetry and Su Shi's 豪放词 reshaped Chinese aesthetics by finding nobility outside court ambition."
+      },
+      "vocabulary": [
+        {
+          "id": "v-yinyi",
+          "hanzi": "隐逸",
+          "pinyin": "yǐnyì",
+          "english": "seclusion / living as a recluse / hermitic",
+          "literalBreakdown": "隐 (hide/withdraw) + 逸 (free/unburdened)",
+          "radicalHint": "阝 (mound) in 隐; 辶 (walk away) in 逸",
+          "partOfSpeech": "verb / adjective",
+          "exampleSentence": {
+            "hanzi": "陶渊明的诗歌深刻体现了中国文人的隐逸情怀。",
+            "pinyin": "Táo Yuānmíng de shīgē shēnkè tǐxiàn le Zhōngguó wénrén de yǐnyì qínghuái.",
+            "english": "Tao Yuanming's poetry deeply embodies the hermitic ethos of Chinese literati."
+          }
+        },
+        {
+          "id": "v-cangmang",
+          "hanzi": "苍茫",
+          "pinyin": "cāngmáng",
+          "english": "vast and indistinct / boundless and misty",
+          "literalBreakdown": "苍 (deep blue-gray) + 茫 (vast/hazy water)",
+          "radicalHint": "艹 (grass) on both 苍 and 茫; 氵 in 茫",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-wanyue",
+          "hanzi": "婉约",
+          "pinyin": "wǎnyuē",
+          "english": "graceful and restrained / delicate and subtle",
+          "literalBreakdown": "婉 (gentle/tactful) + 约 (restrained/concise)",
+          "radicalHint": "女 (grace) in 婉; 纟 (silk) in 约",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-haofang",
+          "hanzi": "豪放",
+          "pinyin": "háofàng",
+          "english": "bold and unrestrained / heroic and sweeping",
+          "literalBreakdown": "豪 (grand/heroic) + 放 (unleash/expansive)",
+          "radicalHint": "豕 (boar/boldness) in 豪; 攵 in 放",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-jianshang",
+          "hanzi": "鉴赏",
+          "pinyin": "jiànshǎng",
+          "english": "to appreciate critically / connoisseurship",
+          "literalBreakdown": "鉴 (discern/examine) + 赏 (admire/reward)",
+          "radicalHint": "金 (bronze mirror) in 鉴; 贝 in 赏",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-tianyuan",
+          "hanzi": "田园",
+          "pinyin": "tiányuán",
+          "english": "fields and gardens / pastoral countryside",
+          "literalBreakdown": "田 (cultivated fields) + 园 (walled garden/orchard)",
+          "radicalHint": "田 (field); 囗 (enclosure) in 园",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "逸",
+          "pinyin": "yì",
+          "meaning": "leisurely / flee / reclusive / carefree",
+          "radical": "辶",
+          "radicalMeaning": "walk / movement",
+          "mnemonic": "A hare (兔) bounding freely down a path (辶) — unrestrained seclusion (隐逸, 安逸)."
+        },
+        {
+          "char": "苍",
+          "pinyin": "cāng",
+          "meaning": "deep green-blue / pale / hoary / vast",
+          "radical": "艹",
+          "radicalMeaning": "grass / plant",
+          "mnemonic": "Wild grasses (艹) stretching toward distant storage (仓) hills — boundless blue-gray expanse (苍茫)."
+        },
+        {
+          "char": "茫",
+          "pinyin": "máng",
+          "meaning": "vast / hazy / boundless / bewildered",
+          "radical": "艹",
+          "radicalMeaning": "grass / plant",
+          "mnemonic": "Overgrown reeds (艹) and misty water (氵) vanishing out of sight (亡) — vast haziness (苍茫, 迷茫)."
+        },
+        {
+          "char": "约",
+          "pinyin": "yuē",
+          "meaning": "restrain / pact / concise / graceful",
+          "radical": "纟",
+          "radicalMeaning": "silk / thread",
+          "mnemonic": "Silk thread (纟) lightly tied like a ladle (勺) — subtle restraint and agreements (婉约, 约定)."
+        },
+        {
+          "char": "豪",
+          "pinyin": "háo",
+          "meaning": "heroic / grand / unrestrained / bold",
+          "radical": "豕",
+          "radicalMeaning": "boar / wild strength",
+          "mnemonic": "High tower (高 top) crowned over fierce boar strength (豕) — bold and heroic (豪放, 自豪)."
+        },
+        {
+          "char": "园",
+          "pinyin": "yuán",
+          "meaning": "garden / park / orchard",
+          "radical": "囗",
+          "radicalMeaning": "enclosure",
+          "mnemonic": "An enclosed courtyard (囗) nurturing primal earth vitality (元) — idyllic garden (田园, 园林)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u36-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the literary contrast described.",
+          "audioText": "相比婉约派的细腻含蓄，苏轼词风更显豪放苍茫",
+          "audioPinyin": "Xiāngbǐ wǎnyuēpài de xìnì hánxù, Sū Shì cífēng gèng xiǎn háofàng cāngmáng",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "相比婉约派的细腻含蓄，苏轼词风更显豪放苍茫",
+              "pinyin": "Xiāngbǐ wǎnyuēpài de xìnì hánxù, Sū Shì cífēng gèng xiǎn háofàng cāngmáng",
+              "label": "Compared to the graceful school's subtlety, Su Shi's lyric style appears bolder and more vast"
+            },
+            {
+              "id": "b",
+              "hanzi": "古典诗词鉴赏课程重点讲解隐逸田园主题",
+              "pinyin": "Gǔdiǎn shīcí jiànshǎng kèchéng zhòngdiǎn jiǎngjiě yǐnyì tiányuán zhǔtí",
+              "label": "The classical poetry appreciation course focuses on recluse and pastoral themes"
+            },
+            {
+              "id": "c",
+              "hanzi": "诗人辞去官职后回到故乡过着田园生活",
+              "pinyin": "Shīrén cíqù guānzhí hòu huídào gùxiāng guòzhe tiányuán shēnghuó",
+              "label": "After resigning office, the poet returned home to live a pastoral life"
+            },
+            {
+              "id": "d",
+              "hanzi": "苍茫暮色衬托出全诗悲壮的意境",
+              "pinyin": "Cāngmáng mùsè chèntuō chū quánshī bēizhuàng de yìjìng",
+              "label": "The boundless twilight sets off the tragic majesty of the entire poem"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "婉约 = graceful/restrained; 豪放 = bold/unrestrained; 苍茫 = vast/boundless."
+        },
+        {
+          "id": "u36-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 园 (garden) in 田园.",
+          "audioText": "园",
+          "baseSyllable": "yuan",
+          "options": [
+            { "id": "t1", "hanzi": "冤", "pinyin": "yuān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "园", "pinyin": "yuán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "远", "pinyin": "yuǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "院", "pinyin": "yuàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "园 (yuán) uses a smooth rising 2nd tone."
+        },
+        {
+          "id": "u36-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'He depicts the boundless countryside with bold brushstrokes.'",
+          "englishPrompt": "He depicts the boundless countryside with bold brushstrokes.",
+          "tiles": [
+            { "id": "s1", "hanzi": "苍茫田园", "pinyin": "cāngmáng tiányuán" },
+            { "id": "s2", "hanzi": "他以", "pinyin": "tā yǐ" },
+            { "id": "s3", "hanzi": "描绘", "pinyin": "miáohuì" },
+            { "id": "s4", "hanzi": "豪放笔法", "pinyin": "háofàng bǐfǎ" },
+            { "id": "s5", "hanzi": "婉约", "pinyin": "wǎnyuē" }
+          ],
+          "correctSequence": ["他以", "豪放笔法", "描绘", "苍茫田园"],
+          "fullHanzi": "他以豪放笔法描绘苍茫田园。",
+          "fullPinyin": "Tā yǐ háofàng bǐfǎ miáohuì cāngmáng tiányuán.",
+          "explanation": "他以 + [style] (豪放笔法) + verb (描绘) + object (苍茫田园)."
+        },
+        {
+          "id": "u36-l2-d4",
+          "type": "matching",
+          "prompt": "Match each poetic aesthetic term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "隐逸", "pinyin": "yǐnyì", "english": "reclusive / hermitic life" },
+            { "id": "p2", "hanzi": "苍茫", "pinyin": "cāngmáng", "english": "vast and boundless" },
+            { "id": "p3", "hanzi": "婉约", "pinyin": "wǎnyuē", "english": "graceful and restrained" },
+            { "id": "p4", "hanzi": "鉴赏", "pinyin": "jiànshǎng", "english": "critical appreciation" }
+          ],
+          "explanation": "Mastery of style and mood terms unlocks literary criticism at HSK 8."
+        },
+        {
+          "id": "u36-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the term for expert artistic or literary appreciation.",
+          "sentenceBefore": "提升古典诗歌的",
+          "sentenceAfter": "能力，需要兼顾文本细节与时代背景。",
+          "sentencePinyinBefore": "Tíshēng gǔdiǎn shīgē de ",
+          "sentencePinyinAfter": " nénglì, xūyào jiāngù wénběn xìjié yǔ shídài bèijǐng.",
+          "englishTranslation": "Improving one's ability to appreciate classical poetry requires attending to both textual detail and historical context.",
+          "options": [
+            { "id": "f1", "hanzi": "鉴赏", "pinyin": "jiànshǎng" },
+            { "id": "f2", "hanzi": "苍茫", "pinyin": "cāngmáng" },
+            { "id": "f3", "hanzi": "隐逸", "pinyin": "yǐnyì" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "鉴赏能力 = critical appreciation ability (connoisseurship)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "id": "unit-37",
+  "unitNumber": 37,
+  "hskLevel": 8,
+  "title": "Historiography, Philosophy Schools & Cultural Heritage",
+  "subtitle": "Discuss historical research and thought: 史料, 考证, 朝代, 疆域, 儒家, 道家, 典籍, 兴衰, 脉络, and 瑰宝",
+  "icon": "🏛️",
+  "accentColor": "amber",
+  "lessons": [
+    {
+      "id": "u37-l1",
+      "unitId": "unit-37",
+      "order": 1,
+      "title": "Historiography & Dynastic Cycles (史料, 考证, 朝代, 疆域, 兴衰)",
+      "description": "Examine primary sources, textual verification, imperial borders, and dynastic rise and fall.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Writing History Rigorously: 考证史料与朝代兴衰",
+        "summary": "Serious historiography (史学) rests on scrutinizing primary 史料 (historical materials) through careful 考证 (textual & archaeological verification). Historians trace how successive 朝代 (dynasties) expanded or contracted their 疆域 (territories/frontiers) and analyze the deeper institutional causes behind every 兴衰 (rise and decline).",
+        "grammarPoints": [
+          {
+            "pattern": "依据 / 结合 + 史料 + 加以考证",
+            "pinyin": "yījù shǐliào jiāyǐ kǎozhèng",
+            "explanation": "加以 + disyllabic verb (`加以考证`, `加以印证`) is a hallmark formal structure meaning 'to apply [an action] to'. Combine it with 史料 ('historical sources') to describe evidence-based scholarship.",
+            "example": {
+              "hanzi": "学者结合出土竹简与传世史料，对这一朝代的疆域变迁加以考证。",
+              "pinyin": "Xuézhě jiéhé chūtǔ zhújiǎn yǔ chuánshì shǐliào, duì zhè yí cháodài de jiāngyù biànqiān jiāyǐ kǎozhèng.",
+              "english": "Combining excavated bamboo slips with transmitted sources, scholars verified the territorial shifts of this dynasty."
+            }
+          },
+          {
+            "pattern": "历经 + 朝代兴衰  |  疆域辽阔",
+            "pinyin": "lìjīng cháodài xīngshuāi / jiāngyù liáokuò",
+            "explanation": "兴衰 pairs opposites (兴 rise + 衰 decline) into an abstract noun: 'vicissitudes / rise and fall'. 疆域 specifically designates sovereign imperial or national territory, distinct from geographical terrain (地形).",
+            "example": {
+              "hanzi": "纵观历代兴衰，制度腐败往往比外患更早动摇王朝根基。",
+              "pinyin": "Zòngguān lìdài xīngshuāi, zhìdù fǔbài wǎngwǎng bǐ wàihuàn gèng zǎo dòngyáo wángcháo gēnjī.",
+              "english": "Looking across dynastic rise and fall, institutional corruption often shakes a dynasty's foundation earlier than external threats."
+            }
+          }
+        ],
+        "culturalNote": "Qing-era Qian-Jia evidential scholarship (考据学) raised textual comparison and bronze-stone epigraphy to an exact discipline still respected today."
+      },
+      "vocabulary": [
+        {
+          "id": "v-shiliao",
+          "hanzi": "史料",
+          "pinyin": "shǐliào",
+          "english": "historical materials / archival sources",
+          "literalBreakdown": "史 (history/scribe) + 料 (raw materials/records)",
+          "radicalHint": "口/史 (scribe holding tally); 斗 in 料",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "这批新发现的档案填补了明清地方史料的空白。",
+            "pinyin": "Zhè pī xīn fāxiàn de dàng'àn tiánbǔ le Míng Qīng dìfāng shǐliào de kòngbái.",
+            "english": "This newly discovered batch of archives fills gaps in local Ming-Qing historical sources."
+          }
+        },
+        {
+          "id": "v-kaozheng",
+          "hanzi": "考证",
+          "pinyin": "kǎozhèng",
+          "english": "textual research / verification / corroboration",
+          "literalBreakdown": "考 (investigate/examine) + 证 (prove with evidence)",
+          "radicalHint": "耂/老 top in 考; 讠 in 证",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-chaodai",
+          "hanzi": "朝代",
+          "pinyin": "cháodài",
+          "english": "dynasty / imperial era",
+          "literalBreakdown": "朝 (imperial court/reign) + 代 (generation/era)",
+          "radicalHint": "月 in 朝; 亻 (person) in 代",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jiangyu",
+          "hanzi": "疆域",
+          "pinyin": "jiāngyù",
+          "english": "territory / domain / national boundaries",
+          "literalBreakdown": "疆 (borderline measured by bow/fields) + 域 (bounded region)",
+          "radicalHint": "弓 + 土 + 田 in 疆; 土 (earth) in 域",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-xingshuai",
+          "hanzi": "兴衰",
+          "pinyin": "xīngshuāi",
+          "english": "rise and fall / prosperity and decline",
+          "literalBreakdown": "兴 (flourish/rise) + 衰 (decay/decline)",
+          "radicalHint": "八 (base) in 兴; 衣 (cloak) surrounding 衰",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-shixue",
+          "hanzi": "史学",
+          "pinyin": "shǐxué",
+          "english": "historiography / historical science",
+          "literalBreakdown": "史 (history) + 学 (study/discipline)",
+          "radicalHint": "子 (child/scholar) in 学",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "料",
+          "pinyin": "liào",
+          "meaning": "material / data / expect / measure",
+          "radical": "斗",
+          "radicalMeaning": "ladle / grain measure",
+          "mnemonic": "Measuring rice (米) with a ladle (斗) — weighing raw evidence and materials (史料, 资料)."
+        },
+        {
+          "char": "考",
+          "pinyin": "kǎo",
+          "meaning": "examine / verify / test / investigate",
+          "radical": "老",
+          "radicalMeaning": "elder / old wisdom",
+          "mnemonic": "An elder (老 top) bending over ancient records (丂) to verify their truth (考证, 考察)."
+        },
+        {
+          "char": "朝",
+          "pinyin": "cháo",
+          "meaning": "dynasty / imperial court / facing",
+          "radical": "月",
+          "radicalMeaning": "moon / morning",
+          "mnemonic": "Dawn mist rising between plants (朝 left) as the pale moon (月) fades — royal morning court and dynasty (朝代)."
+        },
+        {
+          "char": "疆",
+          "pinyin": "jiāng",
+          "meaning": "border / frontier / boundary",
+          "radical": "弓",
+          "radicalMeaning": "bow",
+          "mnemonic": "Defending mapped fields (田) and soil ridges (三/土) with a bow (弓) — frontier borders (疆域, 边疆)."
+        },
+        {
+          "char": "域",
+          "pinyin": "yù",
+          "meaning": "region / territory / domain / field",
+          "radical": "土",
+          "radicalMeaning": "earth / land",
+          "mnemonic": "Land (土) guarded by arms and boundary (或) — bounded realm or academic domain (疆域, 领域)."
+        },
+        {
+          "char": "衰",
+          "pinyin": "shuāi",
+          "meaning": "decline / wane / decay / weaken",
+          "radical": "衣",
+          "radicalMeaning": "clothes",
+          "mnemonic": "Rain straw woven into tattered outer robes (衣) — fading vigor and decline (兴衰, 衰退)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u37-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching statement about historiography.",
+          "audioText": "史学家通过严谨考证第一手史料，还原了该朝代疆域的真实范围",
+          "audioPinyin": "Shǐxuéjiā tōngguò yánjǐn kǎozhèng dì-yī shǒu shǐliào, huányuán le gāi cháodài jiāngyù de zhēnshí fànwéi",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "史学家通过严谨考证第一手史料，还原了该朝代疆域的真实范围",
+              "pinyin": "Shǐxuéjiā tōngguò yánjǐn kǎozhèng dì-yī shǒu shǐliào, huányuán le gāi cháodài jiāngyù de zhēnshí fànwéi",
+              "label": "Historians reconstructed the true extent of that dynasty's territory by rigorously verifying firsthand sources"
+            },
+            {
+              "id": "b",
+              "hanzi": "朝代更替往往伴随社会制度与思想脉络的重组",
+              "pinyin": "Cháodài gēngtì wǎngwǎng bànsuí shèhuì zhìdù yǔ sīxiǎng màiluò de chóngzǔ",
+              "label": "Dynastic transitions often accompany reorganization of institutions and intellectual lineages"
+            },
+            {
+              "id": "c",
+              "hanzi": "一部通史难以囊括所有边缘地区的兴衰历程",
+              "pinyin": "Yí bù tōngshǐ nányǐ nángkuò suǒyǒu biānyuán dìqū de xīngshuāi lìchéng",
+              "label": "A single general history cannot encompass the rise and fall of every peripheral region"
+            },
+            {
+              "id": "d",
+              "hanzi": "考古发现为古代典籍的记载提供了重要旁证",
+              "pinyin": "Kǎogǔ fāxiàn wèi gǔdài diǎnjí de jìzǎi tígōng le zhòngyào pángzhèng",
+              "label": "Archaeological finds provide crucial corroborating evidence for records in ancient classics"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "严谨考证第一手史料 = rigorously verify firsthand archival sources; 还原疆域范围 = reconstruct territorial bounds."
+        },
+        {
+          "id": "u37-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 史 (history).",
+          "audioText": "史",
+          "baseSyllable": "shi",
+          "options": [
+            { "id": "t1", "hanzi": "师", "pinyin": "shī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "时", "pinyin": "shí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "史", "pinyin": "shǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "世", "pinyin": "shì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "史 (shǐ) uses the low dipping 3rd tone."
+        },
+        {
+          "id": "u37-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Historians analyze dynastic rise and fall by verifying historical sources.'",
+          "englishPrompt": "Historians analyze dynastic rise and fall by verifying historical sources.",
+          "tiles": [
+            { "id": "s1", "hanzi": "分析", "pinyin": "fēnxī" },
+            { "id": "s2", "hanzi": "历史学者", "pinyin": "lìshǐ xuézhě" },
+            { "id": "s3", "hanzi": "朝代兴衰", "pinyin": "cháodài xīngshuāi" },
+            { "id": "s4", "hanzi": "通过考证史料", "pinyin": "tōngguò kǎozhèng shǐliào" },
+            { "id": "s5", "hanzi": "疆域", "pinyin": "jiāngyù" }
+          ],
+          "correctSequence": ["历史学者", "通过考证史料", "分析", "朝代兴衰"],
+          "fullHanzi": "历史学者通过考证史料分析朝代兴衰。",
+          "fullPinyin": "Lìshǐ xuézhě tōngguò kǎozhèng shǐliào fēnxī cháodài xīngshuāi.",
+          "explanation": "Subject (历史学者) + method (通过考证史料) + verb (分析) + object (朝代兴衰)."
+        },
+        {
+          "id": "u37-l1-d4",
+          "type": "matching",
+          "prompt": "Match each historiography term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "史料", "pinyin": "shǐliào", "english": "historical source materials" },
+            { "id": "p2", "hanzi": "考证", "pinyin": "kǎozhèng", "english": "textual verification / research" },
+            { "id": "p3", "hanzi": "疆域", "pinyin": "jiāngyù", "english": "imperial territory / domain" },
+            { "id": "p4", "hanzi": "兴衰", "pinyin": "xīngshuāi", "english": "rise and fall" }
+          ],
+          "explanation": "Core historical vocabulary allows precise academic discussion of dynastic evolution."
+        },
+        {
+          "id": "u37-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the word meaning 'sovereign territory / borders'.",
+          "sentenceBefore": "盛唐时期国力强盛，版图",
+          "sentenceAfter": "远及中亚腹地。",
+          "sentencePinyinBefore": "Shèng Táng shíqī guólì qiángshèng, bǎntú ",
+          "sentencePinyinAfter": " yuǎn jí Zhōngyà fùdì.",
+          "englishTranslation": "During the High Tang era national strength flourished, and its mapped territory reached far into the heartland of Central Asia.",
+          "options": [
+            { "id": "f1", "hanzi": "疆域", "pinyin": "jiāngyù" },
+            { "id": "f2", "hanzi": "考证", "pinyin": "kǎozhèng" },
+            { "id": "f3", "hanzi": "兴衰", "pinyin": "xīngshuāi" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "版图疆域 refers to the territorial domain shown on imperial maps."
+        }
+      ]
+    },
+    {
+      "id": "u37-l2",
+      "unitId": "unit-37",
+      "order": 2,
+      "title": "Philosophy Schools & Classics (儒家, 道家, 典籍, 脉络, 瑰宝)",
+      "description": "Contrast 儒家 and 道家 ethics, preserve 典籍, trace cultural 脉络, and honor heritage 瑰宝.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Pillars of Thought: 儒道互补, 千年典籍 & 思想脉络",
+        "summary": "Chinese intellectual history is shaped profoundly by 儒家 (Confucianism—social duty, benevolence, ritual) and 道家 (Daoism—natural spontaneity, non-forcing action). Their surviving 典籍 (canonical texts) trace a continuous 脉络 (intellectual thread/lineage) that stands among humanity's enduring cultural 瑰宝 (rare treasures).",
+        "grammarPoints": [
+          {
+            "pattern": "梳理 + 脉络  |  ……一脉相承",
+            "pinyin": "shūlǐ màiluò / yí mài xiāngchéng",
+            "explanation": "脉络 literally refers to vascular channels/veins in the body (`肉/月 + 永/各`), metaphorically describing the clear inner thread running through an argument or centuries of thought. Pairs naturally with 梳理 ('comb through and clarify').",
+            "example": {
+              "hanzi": "这篇论文清晰梳理了先秦儒家与道家思想的发展脉络。",
+              "pinyin": "Zhè piān lùnwén qīngxī shūlǐ le Xiān-Qín Rújiā yǔ Dàojiā sīxiǎng de fāzhǎn màiluò.",
+              "english": "This treatise clearly traces the developmental lineage of pre-Qin Confucian and Daoist thought."
+            }
+          },
+          {
+            "pattern": "传世典籍  |  文化瑰宝  |  互补共生",
+            "pinyin": "chuánshì diǎnjí / wénhuà guībǎo / hùbǔ gòngshēng",
+            "explanation": "典籍 designates authoritative classical books (higher register than 普通书籍). 瑰宝 refers to rare priceless gems—almost always collocated as 人类文明的瑰宝 or 传统文化瑰宝.",
+            "example": {
+              "hanzi": "儒道两家在古代文人身上常形成“入世进取、出世自适”的互补传统。",
+              "pinyin": "Rú Dào liǎngjiā zài gǔdài wénrén shēnshàng cháng xíngchéng 'rùshì jìnqǔ, chūshì zìshì' de hùbǔ chuántǒng.",
+              "english": "Among classical literati, Confucianism and Daoism formed a complementary tradition: civic engagement when serving, inner ease when stepping back."
+            }
+          }
+        ],
+        "culturalNote": "Scholars call this synthesis 儒道互补: Confucianism structures public ethics and family duty, while Daoism nourishes aesthetic harmony with nature."
+      },
+      "vocabulary": [
+        {
+          "id": "v-rujia",
+          "hanzi": "儒家",
+          "pinyin": "Rújiā",
+          "english": "Confucianism / Confucian school of thought",
+          "literalBreakdown": "儒 (learned scholar) + 家 (philosophical school)",
+          "radicalHint": "亻 (person) in 儒; 宀 (house/school) in 家",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "儒家强调仁爱、礼制与修身齐家的社会责任。",
+            "pinyin": "Rújiā qiángdiào rén'ài, lǐzhì yǔ xiūshēn qíjiā de shèhuì zérèn.",
+            "english": "Confucianism emphasizes benevolence, ritual propriety, and moral self-cultivation."
+          }
+        },
+        {
+          "id": "v-daojia",
+          "hanzi": "道家",
+          "pinyin": "Dàojiā",
+          "english": "Daoism / Daoist philosophy (Laozi & Zhuangzi)",
+          "literalBreakdown": "道 (the Way / natural order) + 家 (school)",
+          "radicalHint": "辶 (path/way) in 道",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-dianji",
+          "hanzi": "典籍",
+          "pinyin": "diǎnjí",
+          "english": "ancient classics / canonical texts / codices",
+          "literalBreakdown": "典 (canon/standard book) + 籍 (bamboo scroll register)",
+          "radicalHint": "竹 (bamboo) on 籍",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-mailuo",
+          "hanzi": "脉络",
+          "pinyin": "màiluò",
+          "english": "thread of thought / historical lineage / sequence",
+          "literalBreakdown": "脉 (vein/pulse) + 络 (connecting network)",
+          "radicalHint": "月 (flesh) in 脉; 纟 (threads) in 络",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-guibao",
+          "hanzi": "瑰宝",
+          "pinyin": "guībǎo",
+          "english": "priceless treasure / rare gem (cultural)",
+          "literalBreakdown": "瑰 (precious jasper/rose-jade) + 宝 (treasure)",
+          "radicalHint": "王 (jade) in 瑰; 宀 + 玉 in 宝",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-baijia",
+          "hanzi": "百家",
+          "pinyin": "bǎijiā",
+          "english": "the Hundred Schools of Thought",
+          "literalBreakdown": "百 (hundred/myriad) + 家 (philosophical schools)",
+          "radicalHint": "白 in 百; 宀 in 家",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "儒",
+          "pinyin": "rú",
+          "meaning": "Confucian scholar / learned / refined",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A refined scholar (亻) needed (需) for ritual and governance — Confucianism (儒家, 儒学)."
+        },
+        {
+          "char": "道",
+          "pinyin": "dào",
+          "meaning": "the Way / principle / path / speak",
+          "radical": "辶",
+          "radicalMeaning": "walk / path",
+          "mnemonic": "Head and mind (首) walking a living path (辶) — the Way and ethical principle (道家, 道理)."
+        },
+        {
+          "char": "籍",
+          "pinyin": "jí",
+          "meaning": "ancient books / register / affiliation",
+          "radical": "竹",
+          "radicalMeaning": "bamboo",
+          "mnemonic": "Woven bamboo slips (竹) preserved from antiquity (昔/耤) — classical books and registries (典籍, 国籍)."
+        },
+        {
+          "char": "脉",
+          "pinyin": "mài",
+          "meaning": "vein / pulse / lineage / mountain range",
+          "radical": "月",
+          "radicalMeaning": "flesh / body",
+          "mnemonic": "Eternal branching channels (永) inside the body (月) — pulse and intellectual lineage (脉络, 山脉)."
+        },
+        {
+          "char": "络",
+          "pinyin": "luò",
+          "meaning": "network / connect / thread / wrap",
+          "radical": "纟",
+          "radicalMeaning": "silk / thread",
+          "mnemonic": "Silk threads (纟) linking every branch (各) — connected network and thread of thought (脉络, 网络)."
+        },
+        {
+          "char": "瑰",
+          "pinyin": "guī",
+          "meaning": "extraordinary jade / rare gem / marvelous",
+          "radical": "王",
+          "radicalMeaning": "jade",
+          "mnemonic": "Jade (王) shimmering with unearthly phantom brilliance (鬼) — rare treasure (瑰宝, 瑰丽)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u37-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching statement about Chinese heritage.",
+          "audioText": "梳理儒家与道家典籍的思想脉络，有助于保护这些人类文化瑰宝",
+          "audioPinyin": "Shūlǐ Rújiā yǔ Dàojiā diǎnjí de sīxiǎng màiluò, yǒuzhùyú bǎohù zhèxiē rénlèi wénhuà guībǎo",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "梳理儒家与道家典籍的思想脉络，有助于保护这些人类文化瑰宝",
+              "pinyin": "Shūlǐ Rújiā yǔ Dàojiā diǎnjí de sīxiǎng màiluò, yǒuzhùyú bǎohù zhèxiē rénlèi wénhuà guībǎo",
+              "label": "Tracing the intellectual lineage of Confucian and Daoist classics helps preserve these cultural treasures"
+            },
+            {
+              "id": "b",
+              "hanzi": "战国时期百家争鸣，诞生了无数珍贵文献",
+              "pinyin": "Zhànguó shíqī bǎijiā zhēngmíng, dànshēng le wúshù zhēnguì wénxiàn",
+              "label": "During the Warring States Hundred Schools contended, birthing countless precious texts"
+            },
+            {
+              "id": "c",
+              "hanzi": "仅凭少数几件孤证无法推翻现有历史定论",
+              "pinyin": "Jǐn píng shǎoshù jǐ jiàn gūzhèng wúfǎ tuīfān xiànyǒu lìshǐ dìnglùn",
+              "label": "A few isolated pieces of evidence alone cannot overturn existing historical conclusions"
+            },
+            {
+              "id": "d",
+              "hanzi": "博物馆正在修复一批受损严重的古代书画",
+              "pinyin": "Bówùguǎn zhèngzài xiūfù yì pī shòusǔn yánzhòng de gǔdài shūhuà",
+              "label": "The museum is restoring a batch of severely damaged ancient paintings and calligraphy"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "梳理……思想脉络 = trace intellectual lineage; 典籍 = classics; 文化瑰宝 = cultural treasures."
+        },
+        {
+          "id": "u37-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 家 (school / home) in 儒家.",
+          "audioText": "家",
+          "baseSyllable": "jia",
+          "options": [
+            { "id": "t1", "hanzi": "家", "pinyin": "jiā", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "夹", "pinyin": "jiá", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "甲", "pinyin": "jiǎ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "价", "pinyin": "jià", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "家 (jiā) has a flat high 1st tone (note: in philosophical suffixes like 儒家/道家, it keeps full tone 1)."
+        },
+        {
+          "id": "u37-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Confucian and Daoist classics may truly be called cultural treasures of Chinese civilization.'",
+          "englishPrompt": "Confucian and Daoist classics may truly be called cultural treasures of Chinese civilization.",
+          "tiles": [
+            { "id": "s1", "hanzi": "文化瑰宝", "pinyin": "wénhuà guībǎo" },
+            { "id": "s2", "hanzi": "堪称", "pinyin": "kānchēng" },
+            { "id": "s3", "hanzi": "儒家与道家典籍", "pinyin": "Rújiā yǔ Dàojiā diǎnjí" },
+            { "id": "s4", "hanzi": "中华文明的", "pinyin": "Zhōnghuá wénmíng de" },
+            { "id": "s5", "hanzi": "历史脉络", "pinyin": "lìshǐ màiluò" }
+          ],
+          "correctSequence": ["儒家与道家典籍", "堪称", "中华文明的", "文化瑰宝"],
+          "fullHanzi": "儒家与道家典籍堪称中华文明的文化瑰宝。",
+          "fullPinyin": "Rújiā yǔ Dàojiā diǎnjí kānchēng Zhōnghuá wénmíng de wénhuà guībǎo.",
+          "explanation": "Subject (儒家与道家典籍) + formal verb 堪称 ('deserve to be called') + possessive object (中华文明的文化瑰宝)."
+        },
+        {
+          "id": "u37-l2-d4",
+          "type": "matching",
+          "prompt": "Match each philosophical & cultural term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "儒家", "pinyin": "Rújiā", "english": "Confucian school" },
+            { "id": "p2", "hanzi": "道家", "pinyin": "Dàojiā", "english": "Daoist school" },
+            { "id": "p3", "hanzi": "典籍", "pinyin": "diǎnjí", "english": "ancient canonical books" },
+            { "id": "p4", "hanzi": "脉络", "pinyin": "màiluò", "english": "thread of thought / lineage" }
+          ],
+          "explanation": "These four terms anchor essays on classical Chinese civilization."
+        },
+        {
+          "id": "u37-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the term meaning 'rare, priceless cultural treasure'.",
+          "sentenceBefore": "敦煌莫高窟壁画与文献被公认为全人类共享的艺术",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Dūnhuáng Mògāokū bìhuà yǔ wénxiàn bèi gōngrèn wéi quán rénlèi gòngxiǎng de yìshù ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "The Dunhuang Mogao Caves murals and manuscripts are universally recognized as an artistic treasure shared by all humanity.",
+          "options": [
+            { "id": "f1", "hanzi": "瑰宝", "pinyin": "guībǎo" },
+            { "id": "f2", "hanzi": "脉络", "pinyin": "màiluò" },
+            { "id": "f3", "hanzi": "史料", "pinyin": "shǐliào" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "艺术瑰宝 = rare artistic treasure."
+        }
+      ]
+    }
+  ]
+}

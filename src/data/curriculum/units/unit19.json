@@ -1,0 +1,489 @@
+{
+  "id": "unit-19",
+  "unitNumber": 19,
+  "hskLevel": 4,
+  "title": "Communication, Opinions & Debate",
+  "subtitle": "Share views, resolve misunderstandings, offer suggestions, and argue politely",
+  "icon": "💬",
+  "accentColor": "sky",
+  "lessons": [
+    {
+      "id": "u19-l1",
+      "unitId": "unit-19",
+      "order": 1,
+      "title": "Dialogue, Perspectives & Clearing Misunderstandings",
+      "description": "Use 交流, 看法, 建议, 解释, and 误会 to communicate smoothly.",
+      "xpReward": 55,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Sharing Views (看法), Suggestions (建议) & Clearing Up 误会",
+        "summary": "Ask for someone's perspective with 你对这件事有什么看法？('What is your view on this matter?'). When offering advice, 建议 works as both a verb ('I suggest...') and a noun ('a suggestion': 提出建议). Resolve mix-ups with 解释清楚 ('explain clearly') to 消除误会!",
+        "grammarPoints": [
+          {
+            "pattern": "对 + Topic + 的看法  |  多交流 / 多沟通",
+            "pinyin": "duì zhè jiàn shì de kànfǎ / duō jiāoliú",
+            "explanation": "交流 (exchange ideas/culture) and 沟通 (communicate to reach mutual understanding) often pair with 跟 + Person: 多跟家人沟通!",
+            "example": {
+              "hanzi": "通过交流，我们消除了之前的误会。",
+              "pinyin": "Tōngguò jiāoliú, wǒmen xiāochú le zhīqián de wùhuì.",
+              "english": "Through open dialogue, we cleared up the earlier misunderstanding."
+            }
+          },
+          {
+            "pattern": "我建议 + Clause  |  解释清楚",
+            "pinyin": "Wǒ jiànyì nǐ jiěshì qīngchu.",
+            "explanation": "Put a full clause right after 我建议 (no extra 'that' needed!). Attach 清楚 after 解释 as a result complement: 'explain clearly'.",
+            "example": {
+              "hanzi": "我建议你把原因解释清楚，免得别人误会。",
+              "pinyin": "Wǒ jiànyì nǐ bǎ yuányīn jiěshì qīngchu, miǎnde biérén wùhuì.",
+              "english": "I suggest you explain the reason clearly so others don't misunderstand."
+            }
+          }
+        ],
+        "culturalNote": "Indirect diplomacy matters in Chinese communication—starting advice with 我有个建议 ('I have a suggestion') or 要不要试试… ('Why don't we try...') keeps conversations harmonious."
+      },
+      "vocabulary": [
+        {
+          "id": "v-jiaoliu",
+          "hanzi": "交流",
+          "pinyin": "jiāoliú",
+          "english": "to exchange / communicate / interact",
+          "literalBreakdown": "交 (cross/exchange) + 流 (flow like water 氵)",
+          "radicalHint": "亠 in 交; 氵(water) in 流",
+          "partOfSpeech": "verb / noun",
+          "exampleSentence": {
+            "hanzi": "用汉语跟朋友交流很有意思。",
+            "pinyin": "Yòng Hànyǔ gēn péngyou jiāoliú hěn yǒuyìsi.",
+            "english": "Communicating with friends in Mandarin is fun."
+          }
+        },
+        {
+          "id": "v-kanfa",
+          "hanzi": "看法",
+          "pinyin": "kànfǎ",
+          "english": "view / opinion / perspective",
+          "literalBreakdown": "看 (look/view) + 法 (way/method) — 'way of looking at something'",
+          "radicalHint": "目 in 看; 氵in 法",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jianyi",
+          "hanzi": "建议",
+          "pinyin": "jiànyì",
+          "english": "to suggest / suggestion",
+          "literalBreakdown": "建 (build/propose) + 议 (discuss with speech 讠)",
+          "radicalHint": "廴 in 建; 讠(speech) in 议",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-jieshi",
+          "hanzi": "解释",
+          "pinyin": "jiěshì",
+          "english": "to explain / explanation",
+          "literalBreakdown": "解 (untangle) + 释 (release/clarify)",
+          "radicalHint": "角 in 解; 釆 in 释",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-wuhui",
+          "hanzi": "误会",
+          "pinyin": "wùhuì",
+          "english": "misunderstanding / to misunderstand",
+          "literalBreakdown": "误 (mistake in speech 讠) + 会 (understand)",
+          "radicalHint": "讠(speech) in 误",
+          "partOfSpeech": "noun / verb",
+          "exampleSentence": {
+            "hanzi": "这完全是一个误会。",
+            "pinyin": "Zhè wánquán shì yí gè wùhuì.",
+            "english": "This is completely a misunderstanding."
+          }
+        },
+        {
+          "id": "v-goutong",
+          "hanzi": "沟通",
+          "pinyin": "gōutōng",
+          "english": "to communicate (connect)",
+          "literalBreakdown": "沟 (channel/ditch) + 通 (connect/flow through)",
+          "radicalHint": "氵in 沟; 辶 in 通",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-taidu",
+          "hanzi": "态度",
+          "pinyin": "tàidù",
+          "english": "attitude / manner",
+          "literalBreakdown": "态 (heart's state 心) + 度 (measure/degree)",
+          "radicalHint": "心 in 态; 广 in 度",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "交",
+          "pinyin": "jiāo",
+          "meaning": "exchange / hand over / intersect",
+          "radical": "亠",
+          "radicalMeaning": "lid",
+          "mnemonic": "Crossing arms and legs in mutual exchange — communication and friendship (交流)."
+        },
+        {
+          "char": "流",
+          "pinyin": "liú",
+          "meaning": "flow / circulate",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Flowing water (氵) swirling freely — ideas flowing smoothly in conversation (交流)."
+        },
+        {
+          "char": "建",
+          "pinyin": "jiàn",
+          "meaning": "build / propose",
+          "radical": "廴",
+          "radicalMeaning": "long stride",
+          "mnemonic": "Drawing architectural plans with a brush (聿) — building ideas and suggestions (建议)."
+        },
+        {
+          "char": "解",
+          "pinyin": "jiě",
+          "meaning": "untangle / explain / solve",
+          "radical": "角",
+          "radicalMeaning": "horn",
+          "mnemonic": "Using a knife (刀) to untangle a knot cleanly — solving (解决) and explaining (解释)."
+        },
+        {
+          "char": "误",
+          "pinyin": "wù",
+          "meaning": "mistake / misunderstand",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Words (讠) spoken wrongly (吴) — an error or misunderstanding (误会)."
+        },
+        {
+          "char": "沟",
+          "pinyin": "gōu",
+          "meaning": "channel / ditch / communicate",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Opening a water channel (氵+ 勾) so two sides connect — communication (沟通)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u19-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what resolved the problem.",
+          "audioText": "解释清楚以后，他们之间的误会没有了",
+          "audioPinyin": "Jiěshì qīngchu yǐhòu, tāmen zhījiān de wùhuì méiyǒu le",
+          "options": [
+            { "id": "a", "hanzi": "解释清楚以后，他们之间的误会没有了", "pinyin": "Jiěshì qīngchu yǐhòu, tāmen zhījiān de wùhuì méiyǒu le", "label": "After explaining clearly, the misunderstanding vanished" },
+            { "id": "b", "hanzi": "我建议我们多用汉语交流", "pinyin": "Wǒ jiànyì wǒmen duō yòng Hànyǔ jiāoliú", "label": "I suggest we communicate more in Chinese" },
+            { "id": "c", "hanzi": "你对这件事有什么看法", "pinyin": "Nǐ duì zhè jiàn shì yǒu shénme kànfǎ", "label": "What is your opinion on this?" },
+            { "id": "d", "hanzi": "他的态度很友好", "pinyin": "Tā de tàidù hěn yǒuhǎo", "label": "His attitude is very friendly" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "解释清楚以后 = after explaining clearly; 误会没有了 = the misunderstanding was gone."
+        },
+        {
+          "id": "u19-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 交流 (communicate/exchange).",
+          "audioText": "交",
+          "baseSyllable": "jiao",
+          "options": [
+            { "id": "t1", "hanzi": "交", "pinyin": "jiāo", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "嚼", "pinyin": "jiáo", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "脚", "pinyin": "jiǎo", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "叫", "pinyin": "jiào", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "交 (jiāo) uses a high steady 1st tone."
+        },
+        {
+          "id": "u19-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'What is your opinion on this matter?'",
+          "englishPrompt": "What is your view on this matter?",
+          "tiles": [
+            { "id": "s1", "hanzi": "有", "pinyin": "yǒu" },
+            { "id": "s2", "hanzi": "对这件事", "pinyin": "duì zhè jiàn shì" },
+            { "id": "s3", "hanzi": "你", "pinyin": "nǐ" },
+            { "id": "s4", "hanzi": "什么看法", "pinyin": "shénme kànfǎ" },
+            { "id": "s5", "hanzi": "误会", "pinyin": "wùhuì" }
+          ],
+          "correctSequence": ["你", "对这件事", "有", "什么看法"],
+          "fullHanzi": "你对这件事有什么看法？",
+          "fullPinyin": "Nǐ duì zhè jiàn shì yǒu shénme kànfǎ?",
+          "explanation": "你 + 对 + Topic + 有什么看法？"
+        },
+        {
+          "id": "u19-l1-d4",
+          "type": "matching",
+          "prompt": "Match each communication word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "交流", "pinyin": "jiāoliú", "english": "exchange / interact" },
+            { "id": "p2", "hanzi": "看法", "pinyin": "kànfǎ", "english": "opinion / view" },
+            { "id": "p3", "hanzi": "建议", "pinyin": "jiànyì", "english": "suggest / suggestion" },
+            { "id": "p4", "hanzi": "误会", "pinyin": "wùhuì", "english": "misunderstanding" }
+          ],
+          "explanation": "看法 literally means 'way of looking at' and 误会 means 'wrongly understand'."
+        },
+        {
+          "id": "u19-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Wait—let me explain clearly!'",
+          "sentenceBefore": "别误会，我来",
+          "sentenceAfter": "一下。",
+          "sentencePinyinBefore": "Bié wùhuì, wǒ lái ",
+          "sentencePinyinAfter": " yíxià.",
+          "englishTranslation": "Don't misunderstand—let me explain for a moment.",
+          "options": [
+            { "id": "f1", "hanzi": "解释", "pinyin": "jiěshì" },
+            { "id": "f2", "hanzi": "招聘", "pinyin": "zhāopìn" },
+            { "id": "f3", "hanzi": "打折", "pinyin": "dǎzhé" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "解释一下 (jiěshì yíxià) = explain briefly."
+        }
+      ]
+    },
+    {
+      "id": "u19-l2",
+      "unitId": "unit-19",
+      "order": 2,
+      "title": "Discussion, Evidence, Support & Dissent",
+      "description": "Discuss topics (讨论), prove points (证明), express agreement or dissent (支持, 反对), and articulate views (表达).",
+      "xpReward": 55,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Debating Ideas: 讨论, 证明 & 支持 vs. 反对",
+        "summary": "Debate cleanly in HSK 4 using 讨论 (discuss together), 事实证明 ('facts prove that...'), 支持 (support) vs. 反对 (oppose), and 表达观点 ('express a viewpoint'). Notice how many communication verbs share the speech radical 讠!",
+        "grammarPoints": [
+          {
+            "pattern": "事实证明 + Clause  |  表达 + 观点 / 感谢",
+            "pinyin": "shìshí zhèngmíng ... / biǎodá guāndiǎn",
+            "explanation": "证明 means both 'to prove' and 'a certificate/proof' (工作证明). 表达 means 'express/convey' feelings or ideas.",
+            "example": {
+              "hanzi": "事实证明，他的建议非常有效。",
+              "pinyin": "Shìshí zhèngmíng, tā de jiànyì fēicháng yǒuxiào.",
+              "english": "Facts prove that his suggestion was very effective."
+            }
+          },
+          {
+            "pattern": "支持 (Support) vs. 反对 (Oppose)",
+            "pinyin": "zhīchí vs. fǎnduì",
+            "explanation": "Both take nouns or clauses directly: 大家都支持这个计划, 没有人反对.",
+            "example": {
+              "hanzi": "大家讨论了很久，大多数人支持，少数人反对。",
+              "pinyin": "Dàjiā tǎolùn le hěn jiǔ, dàduōshù rén zhīchí, shǎoshù rén fǎnduì.",
+              "english": "Everyone discussed for a long time; the majority supported it and a minority opposed."
+            }
+          }
+        ],
+        "culturalNote": "In polite debate, Chinese speakers often preface disagreement with 我理解你的想法，不过… ('I understand your point, however...') before stating an opposing view."
+      },
+      "vocabulary": [
+        {
+          "id": "v-taolun",
+          "hanzi": "讨论",
+          "pinyin": "tǎolun",
+          "english": "to discuss / discussion",
+          "literalBreakdown": "讨 (inquire/seek) + 论 (discuss/treatise)",
+          "radicalHint": "讠(speech) on both characters",
+          "partOfSpeech": "verb / noun",
+          "exampleSentence": {
+            "hanzi": "这个问题值得我们好好讨论。",
+            "pinyin": "Zhège wèntí zhídé wǒmen hǎohāo tǎolùn.",
+            "english": "This issue is worth discussing thoroughly."
+          }
+        },
+        {
+          "id": "v-zhengming",
+          "hanzi": "证明",
+          "pinyin": "zhèngmíng",
+          "english": "to prove / proof / certificate",
+          "literalBreakdown": "证 (evidence/testify with speech 讠) + 明 (clear/bright)",
+          "radicalHint": "讠(speech) in 证; 日+月 in 明",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-fandui",
+          "hanzi": "反对",
+          "pinyin": "fǎnduì",
+          "english": "to oppose / object to",
+          "literalBreakdown": "反 (reverse/opposite) + 对 (face/against)",
+          "radicalHint": "又 in 反; 寸 in 对",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-zhichi",
+          "hanzi": "支持",
+          "pinyin": "zhīchí",
+          "english": "to support / back up",
+          "literalBreakdown": "支 (branch/prop up) + 持 (hold steady with hand 扌)",
+          "radicalHint": "支; 扌(hand) in 持",
+          "partOfSpeech": "verb / noun",
+          "exampleSentence": {
+            "hanzi": "谢谢大家一直以来的支持！",
+            "pinyin": "Xièxie dàjiā yìzhí yǐlái de zhīchí!",
+            "english": "Thank you all for your continuous support!"
+          }
+        },
+        {
+          "id": "v-biaoda",
+          "hanzi": "表达",
+          "pinyin": "biǎodá",
+          "english": "to express / convey",
+          "literalBreakdown": "表 (outer/show) + 达 (reach/communicate)",
+          "radicalHint": "衣 in 表; 辶 in 达",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-guandian",
+          "hanzi": "观点",
+          "pinyin": "guāndiǎn",
+          "english": "viewpoint / standpoint",
+          "literalBreakdown": "观 (observe/view) + 点 (point)",
+          "radicalHint": "见 (see) in 观",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-daoli",
+          "hanzi": "道理",
+          "pinyin": "dàolǐ",
+          "english": "reason / logic / truth",
+          "literalBreakdown": "道 (way/principle) + 理 (reason/logic)",
+          "radicalHint": "辶 in 道; 王 in 理",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "讨",
+          "pinyin": "tǎo",
+          "meaning": "discuss / ask for / seek",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Measuring words carefully (讠+ 寸) when debating or discussing (讨论)."
+        },
+        {
+          "char": "论",
+          "pinyin": "lùn",
+          "meaning": "discuss / theory / essay",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Ordered speech (讠) bound cleanly like bamboo scrolls (仑) — discussion and theory (讨论)."
+        },
+        {
+          "char": "证",
+          "pinyin": "zhèng",
+          "meaning": "prove / certificate / evidence",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Words (讠) proven upright and true (正) — proof or ID card (证明)."
+        },
+        {
+          "char": "反",
+          "pinyin": "fǎn",
+          "meaning": "opposite / reverse / oppose",
+          "radical": "又",
+          "radicalMeaning": "hand",
+          "mnemonic": "A hand turning something over against a cliff — opposite or oppose (反对)."
+        },
+        {
+          "char": "支",
+          "pinyin": "zhī",
+          "meaning": "support / branch",
+          "radical": "支",
+          "radicalMeaning": "branch",
+          "mnemonic": "A hand (又) holding up a bamboo branch (十) — propping up and supporting (支持)."
+        },
+        {
+          "char": "达",
+          "pinyin": "dá",
+          "meaning": "reach / convey / express",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Traveling the road (辶) cleanly to reach your listener — expressing clearly (表达)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u19-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the group decided after discussing.",
+          "audioText": "讨论以后，大家都支持这个决定，没有人反对",
+          "audioPinyin": "Tǎolùn yǐhòu, dàjiā dōu zhīchí zhège juédìng, méiyǒu rén fǎnduì",
+          "options": [
+            { "id": "a", "hanzi": "讨论以后，大家都支持这个决定，没有人反对", "pinyin": "Tǎolùn yǐhòu, dàjiā dōu zhīchí zhège juédìng, méiyǒu rén fǎnduì", "label": "After discussing, everyone supported the decision and nobody opposed" },
+            { "id": "b", "hanzi": "事实证明他说得很有道理", "pinyin": "Shìshí zhèngmíng tā shuō de hěn yǒu dàolǐ", "label": "Facts prove what he said makes sense" },
+            { "id": "c", "hanzi": "他清楚地表达了自己的观点", "pinyin": "Tā qīngchu de biǎodá le zìjǐ de guāndiǎn", "label": "He clearly expressed his viewpoint" },
+            { "id": "d", "hanzi": "我们换个时间再讨论", "pinyin": "Wǒmen huàn gè shíjiān zài tǎolùn", "label": "Let's discuss at another time" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "支持 = support; 没有人反对 = nobody opposed."
+        },
+        {
+          "id": "u19-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 讨论 (discuss).",
+          "audioText": "讨",
+          "baseSyllable": "tao",
+          "options": [
+            { "id": "t1", "hanzi": "涛", "pinyin": "tāo", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "逃", "pinyin": "táo", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "讨", "pinyin": "tǎo", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "套", "pinyin": "tào", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "讨 (tǎo) dips in the 3rd tone."
+        },
+        {
+          "id": "u19-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'He expressed his own viewpoint very clearly.'",
+          "englishPrompt": "He clearly expressed his own viewpoint.",
+          "tiles": [
+            { "id": "s1", "hanzi": "表达了", "pinyin": "biǎodá le" },
+            { "id": "s2", "hanzi": "清楚地", "pinyin": "qīngchu de" },
+            { "id": "s3", "hanzi": "他", "pinyin": "tā" },
+            { "id": "s4", "hanzi": "自己的观点", "pinyin": "zìjǐ de guāndiǎn" },
+            { "id": "s5", "hanzi": "反对", "pinyin": "fǎnduì" }
+          ],
+          "correctSequence": ["他", "清楚地", "表达了", "自己的观点"],
+          "fullHanzi": "他清楚地表达了自己的观点。",
+          "fullPinyin": "Tā qīngchu de biǎodá le zìjǐ de guāndiǎn.",
+          "explanation": "Adverb + 地 (清楚地) goes before the verb (表达了) + Object (自己的观点)."
+        },
+        {
+          "id": "u19-l2-d4",
+          "type": "matching",
+          "prompt": "Match each discussion & debate word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "讨论", "pinyin": "tǎolùn", "english": "to discuss" },
+            { "id": "p2", "hanzi": "证明", "pinyin": "zhèngmíng", "english": "to prove / proof" },
+            { "id": "p3", "hanzi": "反对", "pinyin": "fǎnduì", "english": "to oppose" },
+            { "id": "p4", "hanzi": "支持", "pinyin": "zhīchí", "english": "to support" }
+          ],
+          "explanation": "支持 and 反对 form a vital pair for any debate or meeting!"
+        },
+        {
+          "id": "u19-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'What you said makes a lot of sense!'",
+          "sentenceBefore": "你说得很有",
+          "sentenceAfter": "！",
+          "sentencePinyinBefore": "Nǐ shuō de hěn yǒu ",
+          "sentencePinyinAfter": "!",
+          "englishTranslation": "What you said makes a lot of sense!",
+          "options": [
+            { "id": "f1", "hanzi": "道理", "pinyin": "dàolǐ" },
+            { "id": "f2", "hanzi": "误会", "pinyin": "wùhuì" },
+            { "id": "f3", "hanzi": "污染", "pinyin": "wūrǎn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "有道理 (yǒu dàolǐ) is the natural phrase for 'reasonable / makes sense'."
+        }
+      ]
+    }
+  ]
+}

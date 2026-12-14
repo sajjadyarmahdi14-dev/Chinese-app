@@ -1,0 +1,509 @@
+{
+  "id": "unit-7",
+  "unitNumber": 7,
+  "hskLevel": 2,
+  "title": "Travel, Transportation & Directions",
+  "subtitle": "Ride buses, subways, or planes and navigate streets with ease",
+  "icon": "🚅",
+  "accentColor": "emerald",
+  "lessons": [
+    {
+      "id": "u7-l1",
+      "unitId": "unit-7",
+      "order": 1,
+      "title": "Transit, Trains & The Airport",
+      "description": "Use 坐 to take buses, subways, taxis, and planes to major destinations.",
+      "xpReward": 45,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Taking Transport: 坐 + Vehicle + 去 + Place",
+        "summary": "In English we say 'go to the airport by subway' (destination first, transport last). In Mandarin, the mode of transport goes BEFORE the destination verb: 我坐地铁去机场 (I sit-on subway go-to airport)!",
+        "grammarPoints": [
+          {
+            "pattern": "Subject + 坐 + Transport + 去 + Destination",
+            "pinyin": "Wǒ zuò dìtiě qù jīchǎng.",
+            "explanation": "坐 (zuò, literally 'sit') is the universal verb for riding buses, trains, taxis, subways, and airplanes!",
+            "example": {
+              "hanzi": "我坐公共汽车去火车站。",
+              "pinyin": "Wǒ zuò gōnggòng qìchē qù huǒchēzhàn.",
+              "english": "I take the bus to the train station."
+            }
+          },
+          {
+            "pattern": "怎么去？ (How to get there by transport)",
+            "pinyin": "Qù jīchǎng zěnme qù?",
+            "explanation": "怎么 (zěnme, 'how') goes right before 去 or 坐 to ask which transport to take.",
+            "example": {
+              "hanzi": "我们坐出租车去吧！",
+              "pinyin": "Wǒmen zuò chūzūchē qù ba!",
+              "english": "Let's take a taxi there!"
+            }
+          }
+        ],
+        "culturalNote": "China's high-speed rail (高铁 gāotiě) and metro networks are fast and bilingual—station signs almost always show Hanzi, Pinyin, and English."
+      },
+      "vocabulary": [
+        {
+          "id": "v-zuo",
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "english": "to sit / to take (transit)",
+          "literalBreakdown": "Two people (从) sitting on the earth (土)",
+          "radicalHint": "土 (earth) at the bottom",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "请坐！",
+            "pinyin": "Qǐng zuò!",
+            "english": "Please have a seat!"
+          }
+        },
+        {
+          "id": "v-gonggongqiche",
+          "hanzi": "公共汽车",
+          "pinyin": "gōnggòng qìchē",
+          "english": "public bus",
+          "literalBreakdown": "公共 (public) + 汽 (steam/gas) + 车 (vehicle)",
+          "radicalHint": "车 (vehicle/cart)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-ditie",
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "english": "subway / metro",
+          "literalBreakdown": "地 (ground/earth) + 铁 (iron/rail)",
+          "radicalHint": "土 (earth) in 地; 钅(metal) in 铁",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "坐地铁很快。",
+            "pinyin": "Zuò dìtiě hěn kuài.",
+            "english": "Taking the subway is fast."
+          }
+        },
+        {
+          "id": "v-chuzuche",
+          "hanzi": "出租车",
+          "pinyin": "chūzūchē",
+          "english": "taxi",
+          "literalBreakdown": "出 (out) + 租 (rent) + 车 (car)",
+          "radicalHint": "禾 in 租; 车 (car)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jichang",
+          "hanzi": "机场",
+          "pinyin": "jīchǎng",
+          "english": "airport",
+          "literalBreakdown": "机 (aircraft/machine) + 场 (open field)",
+          "radicalHint": "木 (wood) in 机; 土 (earth) in 场",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "我十点到机场。",
+            "pinyin": "Wǒ shí diǎn dào jīchǎng.",
+            "english": "I arrive at the airport at 10 o'clock."
+          }
+        },
+        {
+          "id": "v-huochezhan",
+          "hanzi": "火车站",
+          "pinyin": "huǒchēzhàn",
+          "english": "train station",
+          "literalBreakdown": "火 (fire) + 车 (vehicle) = train + 站 (station/stop)",
+          "radicalHint": "立 (stand) in 站",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-lvyou",
+          "hanzi": "旅游",
+          "pinyin": "lǚyóu",
+          "english": "to travel / trip",
+          "literalBreakdown": "旅 (journey) + 游 (tour/roam)",
+          "radicalHint": "方 in 旅; 氵in 游",
+          "partOfSpeech": "verb / noun",
+          "exampleSentence": {
+            "hanzi": "我想去中国旅游。",
+            "pinyin": "Wǒ xiǎng qù Zhōngguó lǚyóu.",
+            "english": "I'd like to travel to China."
+          }
+        }
+      ],
+      "characters": [
+        {
+          "char": "坐",
+          "pinyin": "zuò",
+          "meaning": "sit / take (transit)",
+          "radical": "土",
+          "radicalMeaning": "earth",
+          "mnemonic": "Two people (人人) sitting side by side on the ground (土)."
+        },
+        {
+          "char": "车",
+          "pinyin": "chē",
+          "meaning": "vehicle / car",
+          "radical": "车",
+          "radicalMeaning": "cart / vehicle",
+          "mnemonic": "Top-down axle and wheels of a wheeled cart."
+        },
+        {
+          "char": "铁",
+          "pinyin": "tiě",
+          "meaning": "iron / rail",
+          "radical": "钅",
+          "radicalMeaning": "metal",
+          "mnemonic": "Metal (钅) + 失 — iron rails for trains and subways (地铁)."
+        },
+        {
+          "char": "机",
+          "pinyin": "jī",
+          "meaning": "machine / plane",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "mnemonic": "Wooden frame (木) + 几 — mechanical contrivance or airplane (飞机)."
+        },
+        {
+          "char": "场",
+          "pinyin": "chǎng",
+          "meaning": "field / venue",
+          "radical": "土",
+          "radicalMeaning": "earth",
+          "mnemonic": "Flat leveled earth (土) cleared as an open field or airfield."
+        },
+        {
+          "char": "站",
+          "pinyin": "zhàn",
+          "meaning": "station / stand",
+          "radical": "立",
+          "radicalMeaning": "stand",
+          "mnemonic": "Standing (立) at a post (占) waiting for the train — a station."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u7-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose how the speaker is getting to the airport.",
+          "audioText": "我坐地铁去机场",
+          "audioPinyin": "Wǒ zuò dìtiě qù jīchǎng",
+          "options": [
+            { "id": "a", "hanzi": "我坐地铁去机场", "pinyin": "Wǒ zuò dìtiě qù jīchǎng", "label": "I take the subway to the airport" },
+            { "id": "b", "hanzi": "我坐出租车去机场", "pinyin": "Wǒ zuò chūzūchē qù jīchǎng", "label": "I take a taxi to the airport" },
+            { "id": "c", "hanzi": "我坐公共汽车去火车站", "pinyin": "Wǒ zuò gōnggòng qìchē qù huǒchēzhàn", "label": "I take the bus to the train station" },
+            { "id": "d", "hanzi": "我去中国旅游", "pinyin": "Wǒ qù Zhōngguó lǚyóu", "label": "I am traveling to China" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "坐地铁 (zuò dìtiě) = take the subway; 去机场 (qù jīchǎng) = go to the airport."
+        },
+        {
+          "id": "u7-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 机场 (airport).",
+          "audioText": "机",
+          "baseSyllable": "ji",
+          "options": [
+            { "id": "t1", "hanzi": "机", "pinyin": "jī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "急", "pinyin": "jí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "几", "pinyin": "jǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "记", "pinyin": "jì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "机 (jī) uses a high steady 1st tone."
+        },
+        {
+          "id": "u7-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'He takes a taxi to the train station.'",
+          "englishPrompt": "He takes a taxi to the train station.",
+          "tiles": [
+            { "id": "s1", "hanzi": "去", "pinyin": "qù" },
+            { "id": "s2", "hanzi": "坐", "pinyin": "zuò" },
+            { "id": "s3", "hanzi": "出租车", "pinyin": "chūzūchē" },
+            { "id": "s4", "hanzi": "他", "pinyin": "tā" },
+            { "id": "s5", "hanzi": "火车站", "pinyin": "huǒchēzhàn" }
+          ],
+          "correctSequence": ["他", "坐", "出租车", "去", "火车站"],
+          "fullHanzi": "他坐出租车去火车站。",
+          "fullPinyin": "Tā zuò chūzūchē qù huǒchēzhàn.",
+          "explanation": "Transport (坐出租车) comes right before 去 + Destination (去火车站)."
+        },
+        {
+          "id": "u7-l1-d4",
+          "type": "matching",
+          "prompt": "Match each transport word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "地铁", "pinyin": "dìtiě", "english": "subway" },
+            { "id": "p2", "hanzi": "出租车", "pinyin": "chūzūchē", "english": "taxi" },
+            { "id": "p3", "hanzi": "机场", "pinyin": "jīchǎng", "english": "airport" },
+            { "id": "p4", "hanzi": "旅游", "pinyin": "lǚyóu", "english": "travel" }
+          ],
+          "explanation": "地铁 literally means 'underground iron' and 出租车 means 'rent-out car'."
+        },
+        {
+          "id": "u7-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the verb used for riding buses, subways, and planes.",
+          "sentenceBefore": "我们",
+          "sentenceAfter": "公共汽车去学校。",
+          "sentencePinyinBefore": "Wǒmen ",
+          "sentencePinyinAfter": " gōnggòng qìchē qù xuéxiào.",
+          "englishTranslation": "We take the bus to school.",
+          "options": [
+            { "id": "f1", "hanzi": "坐", "pinyin": "zuò" },
+            { "id": "f2", "hanzi": "吃", "pinyin": "chī" },
+            { "id": "f3", "hanzi": "叫", "pinyin": "jiào" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 坐 (zuò) for sitting on or riding vehicles."
+        }
+      ]
+    },
+    {
+      "id": "u7-l2",
+      "unitId": "unit-7",
+      "order": 2,
+      "title": "Asking Directions & Distance",
+      "description": "Ask 怎么走, follow left/right/forward turns, and compare distance with 远/近.",
+      "xpReward": 45,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "怎么走 & Measuring Distance with 离 (lí)",
+        "summary": "To ask for walking directions, say 请问，[Place] 怎么走？ ('Excuse me, how do I walk to...?'). To say how far A is from B, use A 离 B 很远 / 很近!",
+        "grammarPoints": [
+          {
+            "pattern": "往 + Direction (左 / 右 / 前) + 走",
+            "pinyin": "wǎng zuǒ zǒu / wǎng yòu zǒu / wǎng qián zǒu",
+            "explanation": "往 (wǎng, 'toward') pairs with 左 (left), 右 (right), or 前 (forward) before 走 (walk/go).",
+            "example": {
+              "hanzi": "往前走，再往左走就到了。",
+              "pinyin": "Wǎng qián zǒu, zài wǎng zuǒ zǒu jiù dào le.",
+              "english": "Walk straight ahead, then turn left and you're there."
+            }
+          },
+          {
+            "pattern": "Place A + 离 + Place B + 很远 / 很近",
+            "pinyin": "Jīchǎng lí zhèlǐ hěn yuǎn.",
+            "explanation": "离 (lí, 'from') connects two locations before stating distance (远 far, 近 near).",
+            "example": {
+              "hanzi": "地铁站离我家很近。",
+              "pinyin": "Dìtiězhàn lí wǒ jiā hěn jìn.",
+              "english": "The subway station is very close to my home."
+            }
+          }
+        ],
+        "culturalNote": "In northern cities like Beijing, locals often give directions using compass points (东 east, 西 west, 南 south, 北 north) instead of left/right!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-zenmezou",
+          "hanzi": "怎么走",
+          "pinyin": "zěnme zǒu",
+          "english": "how to walk/get there",
+          "literalBreakdown": "怎么 (how) + 走 (walk / go)",
+          "radicalHint": "心 in 怎; 走 (walk)",
+          "partOfSpeech": "phrase",
+          "exampleSentence": {
+            "hanzi": "请问，火车站怎么走？",
+            "pinyin": "Qǐngwèn, huǒchēzhàn zěnme zǒu?",
+            "english": "Excuse me, how do I get to the train station?"
+          }
+        },
+        {
+          "id": "v-wang",
+          "hanzi": "往",
+          "pinyin": "wǎng",
+          "english": "toward (direction)",
+          "literalBreakdown": "彳(step) + 主 — stepping toward a direction",
+          "radicalHint": "彳(double person / step)",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "id": "v-zuo-you",
+          "hanzi": "左 / 右",
+          "pinyin": "zuǒ / yòu",
+          "english": "left / right",
+          "literalBreakdown": "左 holds 工 (craftsman's square); 右 holds 口 (mouth — eating hand)",
+          "radicalHint": "工 in 左; 口 in 右",
+          "partOfSpeech": "direction noun",
+          "exampleSentence": {
+            "hanzi": "请往右走。",
+            "pinyin": "Qǐng wǎng yòu zǒu.",
+            "english": "Please go right."
+          }
+        },
+        {
+          "id": "v-qian",
+          "hanzi": "前",
+          "pinyin": "qián",
+          "english": "front / forward / ahead",
+          "literalBreakdown": "Forward movement of a boat/blade",
+          "radicalHint": "刂 (knife)",
+          "partOfSpeech": "direction noun"
+        },
+        {
+          "id": "v-yuan",
+          "hanzi": "远",
+          "pinyin": "yuǎn",
+          "english": "far",
+          "literalBreakdown": "辶 (walk/road radical) + 元",
+          "radicalHint": "辶 (road/walk)",
+          "partOfSpeech": "adjective",
+          "exampleSentence": {
+            "hanzi": "机场离市中心很远。",
+            "pinyin": "Jīchǎng lí shìzhōngxīn hěn yuǎn.",
+            "english": "The airport is far from downtown."
+          }
+        },
+        {
+          "id": "v-jin",
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "english": "near / close",
+          "literalBreakdown": "辶 (walk/road) + 斤 (axe)",
+          "radicalHint": "辶 (road/walk)",
+          "partOfSpeech": "adjective",
+          "exampleSentence": {
+            "hanzi": "学校离我家很近。",
+            "pinyin": "Xuéxiào lí wǒ jiā hěn jìn.",
+            "english": "School is very close to my home."
+          }
+        },
+        {
+          "id": "v-li",
+          "hanzi": "离",
+          "pinyin": "lí",
+          "english": "away from (distance)",
+          "literalBreakdown": "Distance marker between two places A 离 B",
+          "radicalHint": "亠 (lid)",
+          "partOfSpeech": "preposition"
+        }
+      ],
+      "characters": [
+        {
+          "char": "走",
+          "pinyin": "zǒu",
+          "meaning": "walk / go",
+          "radical": "走",
+          "radicalMeaning": "walk",
+          "mnemonic": "Arms swinging over striding legs — walking along."
+        },
+        {
+          "char": "往",
+          "pinyin": "wǎng",
+          "meaning": "toward",
+          "radical": "彳",
+          "radicalMeaning": "step",
+          "mnemonic": "Footsteps (彳) moving toward a beacon (主)."
+        },
+        {
+          "char": "左",
+          "pinyin": "zuǒ",
+          "meaning": "left",
+          "radical": "工",
+          "radicalMeaning": "work / tool",
+          "mnemonic": "A left hand holding a carpenter's square (工)."
+        },
+        {
+          "char": "右",
+          "pinyin": "yòu",
+          "meaning": "right",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Your right hand lifting food to your mouth (口)."
+        },
+        {
+          "char": "远",
+          "pinyin": "yuǎn",
+          "meaning": "far",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Long road (辶) stretching out — 'far'."
+        },
+        {
+          "char": "近",
+          "pinyin": "jìn",
+          "meaning": "near / close",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Short road (辶) with 斤 — right nearby!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "u7-l2-d1",
+          "type": "listening",
+          "prompt": "Listen to the directions and choose the correct instruction.",
+          "audioText": "往前走，再往左走",
+          "audioPinyin": "Wǎng qián zǒu, zài wǎng zuǒ zǒu",
+          "options": [
+            { "id": "a", "hanzi": "往前走，再往左走", "pinyin": "Wǎng qián zǒu, zài wǎng zuǒ zǒu", "label": "Go straight ahead, then turn left" },
+            { "id": "b", "hanzi": "往前走，再往右走", "pinyin": "Wǎng qián zǒu, zài wǎng yòu zǒu", "label": "Go straight ahead, then turn right" },
+            { "id": "c", "hanzi": "机场离这里很远", "pinyin": "Jīchǎng lí zhèlǐ hěn yuǎn", "label": "The airport is far from here" },
+            { "id": "d", "hanzi": "地铁站离我家很近", "pinyin": "Dìtiězhàn lí wǒ jiā hěn jìn", "label": "The subway station is close to home" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "往前走 = walk forward; 再往左走 = then walk left."
+        },
+        {
+          "id": "u7-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully and choose the tone for 远 (far).",
+          "audioText": "远",
+          "baseSyllable": "yuan",
+          "options": [
+            { "id": "t1", "hanzi": "冤", "pinyin": "yuān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "元", "pinyin": "yuán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "远", "pinyin": "yuǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "院", "pinyin": "yuàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "远 (yuǎn, far) dips in the 3rd tone, whereas 院 (yuàn, courtyard/hospital) falls in the 4th."
+        },
+        {
+          "id": "u7-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Translate: 'The airport is very far from here.'",
+          "englishPrompt": "The airport is very far from here.",
+          "tiles": [
+            { "id": "s1", "hanzi": "离", "pinyin": "lí" },
+            { "id": "s2", "hanzi": "很远", "pinyin": "hěn yuǎn" },
+            { "id": "s3", "hanzi": "机场", "pinyin": "jīchǎng" },
+            { "id": "s4", "hanzi": "这里", "pinyin": "zhèlǐ" },
+            { "id": "s5", "hanzi": "在", "pinyin": "zài" }
+          ],
+          "correctSequence": ["机场", "离", "这里", "很远"],
+          "fullHanzi": "机场离这里很远。",
+          "fullPinyin": "Jīchǎng lí zhèlǐ hěn yuǎn.",
+          "explanation": "Pattern: Place A + 离 + Place B + 很远."
+        },
+        {
+          "id": "u7-l2-d4",
+          "type": "matching",
+          "prompt": "Match each direction or distance word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "左", "pinyin": "zuǒ", "english": "left" },
+            { "id": "p2", "hanzi": "右", "pinyin": "yòu", "english": "right" },
+            { "id": "p3", "hanzi": "远", "pinyin": "yuǎn", "english": "far" },
+            { "id": "p4", "hanzi": "近", "pinyin": "jìn", "english": "near / close" }
+          ],
+          "explanation": "左/右 and 远/近 are essential everyday direction opposites."
+        },
+        {
+          "id": "u7-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Insert the distance marker between two places.",
+          "sentenceBefore": "火车站",
+          "sentenceAfter": "学校不远。",
+          "sentencePinyinBefore": "Huǒchēzhàn ",
+          "sentencePinyinAfter": " xuéxiào bù yuǎn.",
+          "englishTranslation": "The train station is not far from the school.",
+          "options": [
+            { "id": "f1", "hanzi": "离", "pinyin": "lí" },
+            { "id": "f2", "hanzi": "往", "pinyin": "wǎng" },
+            { "id": "f3", "hanzi": "坐", "pinyin": "zuò" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 离 (lí) between two places when describing distance."
+        }
+      ]
+    }
+  ]
+}

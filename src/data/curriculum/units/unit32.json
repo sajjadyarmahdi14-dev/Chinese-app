@@ -1,0 +1,468 @@
+{
+  "id": "unit-32",
+  "unitNumber": 32,
+  "hskLevel": 7,
+  "title": "Frontier Science, Biotech & Space",
+  "subtitle": "Discuss genetics, quantum tech, aerospace, compute power, simulation, and nanotech",
+  "icon": "🧬",
+  "accentColor": "sky",
+  "lessons": [
+    {
+      "id": "u32-l1",
+      "unitId": "unit-32",
+      "order": 1,
+      "title": "Genetics, Quantum Computing & Aerospace",
+      "description": "Talk about genes (基因), quantum science (量子), spaceflight (航天), compute power (算力), and iteration (迭代).",
+      "xpReward": 75,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Frontier STEM: 基因解码, 量子算力 & 迅速迭代",
+        "summary": "Frontier science Chinese translates complex concepts cleanly: 基因 ('foundation-cause' = gene), 量子 ('quantum'), 航天 ('navigate heaven' = aerospace, distinct from 航空 aviation!), and 算力 ('computing power'). Pair software/AI progress with 快速迭代 ('rapid iteration')!",
+        "grammarPoints": [
+          {
+            "pattern": "基因解码  |  量子计算  |  载人航天",
+            "pinyin": "jīyīn jiěmǎ / liàngzǐ jìsuàn / zàirén hángtiān",
+            "explanation": "Notice 航 (navigate/sail) differentiates air vs. space: 航空 (hángkōng, aviation in sky) vs. 航天 (hángtiān, aerospace beyond atmosphere)!",
+            "example": {
+              "hanzi": "量子计算和算力迭代正在加速基因解码的进程。",
+              "pinyin": "Liàngzǐ jìsuàn hé suànlì diédài zhèngzài jiāsù jīyīn jiěmǎ de jìnchéng.",
+              "english": "Quantum computing and compute iteration are accelerating gene decoding."
+            }
+          },
+          {
+            "pattern": "算力提升 & 技术迭代升级",
+            "pinyin": "suànlì tíshēng / jìshù diédài shēngjí",
+            "explanation": "迭代 (diédài, 'step-by-step generational replacement') is used universally in software, AI, and chip engineering for rapid version cycles.",
+            "example": {
+              "hanzi": "随着算力的提升，算法模型得以快速迭代。",
+              "pinyin": "Suízhe suànlì de tíshēng, suànfǎ móxíng déyǐ kuàisù diédài.",
+              "english": "As compute power rises, algorithmic models are able to iterate rapidly."
+            }
+          }
+        ],
+        "culturalNote": "China's space exploration missions carry poetic names rooted in mythology—like 天宫 (Tiāngōng, Heavenly Palace) space station and 嫦娥 (Cháng'é) lunar probes!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-jiyin",
+          "hanzi": "基因",
+          "pinyin": "jīyīn",
+          "english": "gene (biology / phonetic)",
+          "literalBreakdown": "基 (foundation/base) + 因 (cause/factor) — phonetic + semantic loan",
+          "radicalHint": "土 in 基; 囗 in 因",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-liangzi",
+          "hanzi": "量子",
+          "pinyin": "liàngzǐ",
+          "english": "quantum",
+          "literalBreakdown": "量 (discrete quantity) + 子 (particle suffix, like 电子 electron)",
+          "radicalHint": "里 in 量; 子 (particle)",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "id": "v-hangtian",
+          "hanzi": "航天",
+          "pinyin": "hángtiān",
+          "english": "spaceflight / aerospace",
+          "literalBreakdown": "航 (sail/navigate boat 舟) + 天 (heaven/space)",
+          "radicalHint": "舟 (boat) in 航",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "id": "v-suanli",
+          "hanzi": "算力",
+          "pinyin": "suànlì",
+          "english": "computing power / compute",
+          "literalBreakdown": "算 (calculate with bamboo abacus 竹) + 力 (power)",
+          "radicalHint": "竹 in 算; 力 (power)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-diedai",
+          "hanzi": "迭代",
+          "pinyin": "diédài",
+          "english": "to iterate / iteration",
+          "literalBreakdown": "迭 (alternate/successively) + 代 (generation/replace)",
+          "radicalHint": "辶 in 迭; 亻in 代",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-jiema",
+          "hanzi": "解码",
+          "pinyin": "jiěmǎ",
+          "english": "to decode / decrypt",
+          "literalBreakdown": "解 (untangle/solve) + 码 (code/symbol)",
+          "radicalHint": "石 (stone weight) in 码",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-zidu",
+          "hanzi": "突破性",
+          "pinyin": "tūpòxìng",
+          "english": "groundbreaking / breakthrough (adj.)",
+          "literalBreakdown": "突破 (breakthrough) + 性 (-ness / nature)",
+          "radicalHint": "忄in 性",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "基",
+          "pinyin": "jī",
+          "meaning": "base / foundation / gene",
+          "radical": "土",
+          "radicalMeaning": "earth",
+          "mnemonic": "Solid earth (土) laid firmly beneath (其) — fundamental basis and genetics (基础, 基因)."
+        },
+        {
+          "char": "航",
+          "pinyin": "háng",
+          "meaning": "navigate / sail / spaceflight",
+          "radical": "舟",
+          "radicalMeaning": "boat",
+          "mnemonic": "A vessel/boat (舟) voyaging across sea, sky, or space (航天, 航空)."
+        },
+        {
+          "char": "算",
+          "pinyin": "suàn",
+          "meaning": "calculate / count / compute",
+          "radical": "竹",
+          "radicalMeaning": "bamboo",
+          "mnemonic": "Bamboo counting rods (竹) read clearly by eyes (目) and hands (廾) — computing (算力)."
+        },
+        {
+          "char": "迭",
+          "pinyin": "dié",
+          "meaning": "alternate / repeatedly / iterate",
+          "radical": "辶",
+          "radicalMeaning": "walk / cycle",
+          "mnemonic": "Cycles passing successively along a path (辶 + 失) — rapid iteration (迭代)."
+        },
+        {
+          "char": "代",
+          "pinyin": "dài",
+          "meaning": "generation / substitute / era",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "One person (亻) passing the torch (弋) to the next generation — iteration and era (迭代, 时代)."
+        },
+        {
+          "char": "码",
+          "pinyin": "mǎ",
+          "meaning": "code / number / weight",
+          "radical": "石",
+          "radicalMeaning": "stone",
+          "mnemonic": "Standard stone weights (石) numbered like swift horses (马) — codes and ciphers (解码, 密码)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u32-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what accelerated the biotech research.",
+          "audioText": "量子算力的快速迭代推动了基因研究取得突破",
+          "audioPinyin": "Liàngzǐ suànlì de kuàisù diédài tuīdòng le jīyīn yánjiū qǔdé tūpò",
+          "options": [
+            { "id": "a", "hanzi": "量子算力的快速迭代推动了基因研究取得突破", "pinyin": "Liàngzǐ suànlì de kuàisù diédài tuīdòng le jīyīn yánjiū qǔdé tūpò", "label": "Rapid iteration of quantum compute drove breakthroughs in gene research" },
+            { "id": "b", "hanzi": "航天工程需要严谨的实验", "pinyin": "Hángtiān gōngchéng xūyào yánjǐn de shíyàn", "label": "Aerospace engineering requires rigorous testing" },
+            { "id": "c", "hanzi": "科学家正在解码古老基因", "pinyin": "Kēxuéjiā zhèngzài jiěmǎ gǔlǎo jīyīn", "label": "Scientists are decoding ancient genes" },
+            { "id": "d", "hanzi": "模型每季度更新迭代一次", "pinyin": "Móxíng měi jìdù gēngxīn diédài yí cì", "label": "The model iterates once every quarter" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "量子算力的快速迭代 = rapid iteration of quantum compute; 推动基因研究取得突破 = drove gene research breakthroughs."
+        },
+        {
+          "id": "u32-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 基因 (gene).",
+          "audioText": "基",
+          "baseSyllable": "ji",
+          "options": [
+            { "id": "t1", "hanzi": "基", "pinyin": "jī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "急", "pinyin": "jí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "几", "pinyin": "jǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "记", "pinyin": "jì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "基 (jī) uses a high steady 1st tone."
+        },
+        {
+          "id": "u32-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Aerospace technology needs strong computing power.'",
+          "englishPrompt": "Aerospace technology requires strong compute power.",
+          "tiles": [
+            { "id": "s1", "hanzi": "需要", "pinyin": "xūyào" },
+            { "id": "s2", "hanzi": "航天技术", "pinyin": "hángtiān jìshù" },
+            { "id": "s3", "hanzi": "强大的", "pinyin": "qiángdà de" },
+            { "id": "s4", "hanzi": "算力", "pinyin": "suànlì" },
+            { "id": "s5", "hanzi": "基因", "pinyin": "jīyīn" }
+          ],
+          "correctSequence": ["航天技术", "需要", "强大的", "算力"],
+          "fullHanzi": "航天技术需要强大的算力。",
+          "fullPinyin": "Hángtiān jìshù xūyào qiángdà de suànlì.",
+          "explanation": "Subject (航天技术) + 需要 + 强大的算力."
+        },
+        {
+          "id": "u32-l1-d4",
+          "type": "matching",
+          "prompt": "Match each frontier tech term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "基因", "pinyin": "jīyīn", "english": "gene" },
+            { "id": "p2", "hanzi": "量子", "pinyin": "liàngzǐ", "english": "quantum" },
+            { "id": "p3", "hanzi": "航天", "pinyin": "hángtiān", "english": "aerospace / spaceflight" },
+            { "id": "p4", "hanzi": "迭代", "pinyin": "diédài", "english": "iterate / iteration" }
+          ],
+          "explanation": "航 (boat) + 天 (sky) = sailing the heavens (aerospace)!"
+        },
+        {
+          "id": "u32-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'As compute power grows, software updates iterate faster.'",
+          "sentenceBefore": "人工智能模型正在不断更新",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Réngōng zhìnéng móxíng zhèngzài búduàn gēngxīn ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "AI models are continuously updating and iterating.",
+          "options": [
+            { "id": "f1", "hanzi": "迭代", "pinyin": "diédài" },
+            { "id": "f2", "hanzi": "垄断", "pinyin": "lǒngduàn" },
+            { "id": "f3", "hanzi": "偏见", "pinyin": "piānjiàn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "更新迭代 (gēngxīn diédài) = update and iterate."
+        }
+      ]
+    },
+    {
+      "id": "u32-l2",
+      "unitId": "unit-32",
+      "order": 2,
+      "title": "Simulation, Catalysis, Ecology & Nanotech",
+      "description": "Discuss simulation (模拟), catalysis (催化), ecosystems (生态), nanomaterials (纳米), and evolution (演化).",
+      "xpReward": 75,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Scientific Modeling: 模拟实验, 催化作用 & 生态演化",
+        "summary": "Frame lab and environmental processes accurately: 计算机模拟 ('computer simulation'), 起到催化作用 ('play a catalytic role'), 生态系统 ('ecosystem'), 纳米材料 ('nanomaterials' — 纳 phonetically mirrors 'nano'), and 长期演化 ('long-term evolution')!",
+        "grammarPoints": [
+          {
+            "pattern": "起到催化作用  |  通过模拟进行测试",
+            "pinyin": "qǐdào cuīhuà zuòyòng / tōngguò mónǐ jìnxíng cèshì",
+            "explanation": "起到 + Noun + 作用 ('play a [Noun] role') is an indispensable HSK 7 pattern: 催化剂 ('catalyst'), 起到催化作用 ('serve as a catalyst').",
+            "example": {
+              "hanzi": "这项纳米技术对能源转型起到了催化作用。",
+              "pinyin": "Zhè xiàng nàmǐ jìshù duì néngyuán zhuǎnxíng qǐdào le cuīhuà zuòyòng.",
+              "english": "This nanotechnology played a catalytic role in the energy transition."
+            }
+          },
+          {
+            "pattern": "生态系统 (Ecosystem) & 演化 (Evolution)",
+            "pinyin": "shēngtài xìtǒng de yǎnhuà",
+            "explanation": "Note: 进化 (jìnhuà) implies progressive biological evolution, while 演化 (yǎnhuà) neutrally describes systemic, cosmic, or ecological evolution over time.",
+            "example": {
+              "hanzi": "科学家用模型模拟了高原生态系统的长期演化。",
+              "pinyin": "Kēxuéjiā yòng móxíng mónǐ le gāoyuán shēngtài xìtǒng de chángqī yǎnhuà.",
+              "english": "Scientists used models to simulate the long-term evolution of plateau ecosystems."
+            }
+          }
+        ],
+        "culturalNote": "Both 模拟 (simulate) and 模型 (model) share 模 (mó, wooden mold/pattern)—imagining casting a replica to test real-world behavior!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-moni",
+          "hanzi": "模拟",
+          "pinyin": "mónǐ",
+          "english": "to simulate / simulation",
+          "literalBreakdown": "模 (mold/model) + 拟 (imitate/draft by hand 扌)",
+          "radicalHint": "木 in 模; 扌in 拟",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-cuihua",
+          "hanzi": "催化",
+          "pinyin": "cuīhuà",
+          "english": "catalysis / to catalyze",
+          "literalBreakdown": "催 (urge/hasten) + 化 (chemical/transform)",
+          "radicalHint": "亻(person) in both 催 and 化",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-shengtai",
+          "hanzi": "生态",
+          "pinyin": "shēngtài",
+          "english": "ecology / ecological state",
+          "literalBreakdown": "生 (living/life) + 态 (state/condition)",
+          "radicalHint": "生 (life); 心 in 态",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "id": "v-nami",
+          "hanzi": "纳米",
+          "pinyin": "nàmǐ",
+          "english": "nanometer / nano-",
+          "literalBreakdown": "纳 (phonetic 'na' + silk 纟) + 米 (meter)",
+          "radicalHint": "纟in 纳; 米 (meter/grain)",
+          "partOfSpeech": "noun / prefix"
+        },
+        {
+          "id": "v-yanhua",
+          "hanzi": "演化",
+          "pinyin": "yǎnhuà",
+          "english": "evolution / to evolve (systems)",
+          "literalBreakdown": "演 (unfold/evolve) + 化 (transform)",
+          "radicalHint": "氵in 演; 亻in 化",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-xitong",
+          "hanzi": "系统",
+          "pinyin": "xìtǒng",
+          "english": "system / systematic",
+          "literalBreakdown": "系 (connect/tie) + 统 (unify silk threads 纟)",
+          "radicalHint": "糸 in 系; 纟in 统",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "id": "v-qianyan",
+          "hanzi": "前沿",
+          "pinyin": "qiányán",
+          "english": "frontier / cutting edge",
+          "literalBreakdown": "前 (front) + 沿 (edge/along water 氵)",
+          "radicalHint": "刂in 前; 氵in 沿",
+          "partOfSpeech": "noun / adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "模",
+          "pinyin": "mó",
+          "meaning": "model / mold / simulate",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "mnemonic": "A carved wooden pattern mold (木 + 莫) — scientific models and simulation (模拟, 模型)."
+        },
+        {
+          "char": "拟",
+          "pinyin": "nǐ",
+          "meaning": "imitate / draft / simulate",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Drafting a careful likeness by hand (扌+ 以) — simulation (模拟)."
+        },
+        {
+          "char": "催",
+          "pinyin": "cuī",
+          "meaning": "urge / hasten / catalyze",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "Urging someone onward swiftly (亻+ 崔) — speeding up reactions (催化)."
+        },
+        {
+          "char": "纳",
+          "pinyin": "nà",
+          "meaning": "receive / accept / nano-",
+          "radical": "纟",
+          "radicalMeaning": "silk",
+          "mnemonic": "Drawing threads inward (纟+ 内) — also used phonetically in 纳米 (nanometer)."
+        },
+        {
+          "char": "态",
+          "pinyin": "tài",
+          "meaning": "state / condition / attitude",
+          "radical": "心",
+          "radicalMeaning": "heart",
+          "mnemonic": "Inner condition (太 + 心) — ecological state (生态) and attitude (态度)."
+        },
+        {
+          "char": "统",
+          "pinyin": "tǒng",
+          "meaning": "system / unify / govern",
+          "radical": "纟",
+          "radicalMeaning": "silk",
+          "mnemonic": "Binding silk threads (纟) smoothly into one whole (充) — an integrated system (系统, 传统)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u32-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the simulation studies.",
+          "audioText": "科研团队利用系统模拟技术研究森林生态演化",
+          "audioPinyin": "Kēyán tuánduì lìyòng xìtǒng mónǐ jìshù yánjiū sēnlín shēngtài yǎnhuà",
+          "options": [
+            { "id": "a", "hanzi": "科研团队利用系统模拟技术研究森林生态演化", "pinyin": "Kēyán tuánduì lìyòng xìtǒng mónǐ jìshù yánjiū sēnlín shēngtài yǎnhuà", "label": "The research team uses system simulation to study forest ecological evolution" },
+            { "id": "b", "hanzi": "纳米材料处于物理研究前沿", "pinyin": "Nàmǐ cáiliào chǔyú wùlǐ yánjiū qiányán", "label": "Nanomaterials are at the physics research frontier" },
+            { "id": "c", "hanzi": "这种酶起到了催化作用", "pinyin": "Zhè zhǒng méi qǐdào le cuīhuà zuòyòng", "label": "This enzyme played a catalytic role" },
+            { "id": "d", "hanzi": "气候变化影响生态系统平衡", "pinyin": "Qìhòu biànhuà yǐngxiǎng shēngtài xìtǒng pínghéng", "label": "Climate change affects ecosystem balance" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "系统模拟技术 = system simulation tech; 森林生态演化 = forest ecological evolution."
+        },
+        {
+          "id": "u32-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 模拟 (simulate).",
+          "audioText": "模",
+          "baseSyllable": "mo",
+          "options": [
+            { "id": "t1", "hanzi": "摸", "pinyin": "mō", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "模", "pinyin": "mó", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "抹", "pinyin": "mǒ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "默", "pinyin": "mò", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "In 模拟 (mónǐ), 模 rises in the 2nd tone."
+        },
+        {
+          "id": "u32-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Nanotechnology is at the scientific frontier.'",
+          "englishPrompt": "Nanotechnology is at the scientific frontier.",
+          "tiles": [
+            { "id": "s1", "hanzi": "处于", "pinyin": "chǔyú" },
+            { "id": "s2", "hanzi": "纳米技术", "pinyin": "nàmǐ jìshù" },
+            { "id": "s3", "hanzi": "科学前沿", "pinyin": "kēxué qiányán" },
+            { "id": "s4", "hanzi": "催化", "pinyin": "cuīhuà" }
+          ],
+          "correctSequence": ["纳米技术", "处于", "科学前沿"],
+          "fullHanzi": "纳米技术处于科学前沿。",
+          "fullPinyin": "Nàmǐ jìshù chǔyú kēxué qiányán.",
+          "explanation": "处于 (be situated at) + 科学前沿 (the scientific frontier)."
+        },
+        {
+          "id": "u32-l2-d4",
+          "type": "matching",
+          "prompt": "Match each frontier science term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "模拟", "pinyin": "mónǐ", "english": "simulate / simulation" },
+            { "id": "p2", "hanzi": "催化", "pinyin": "cuīhuà", "english": "catalyze / catalysis" },
+            { "id": "p3", "hanzi": "生态", "pinyin": "shēngtài", "english": "ecology" },
+            { "id": "p4", "hanzi": "纳米", "pinyin": "nàmǐ", "english": "nanometer" }
+          ],
+          "explanation": "Note 生态 uses 心 (state of life), while 演化 traces unfolding change!"
+        },
+        {
+          "id": "u32-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'AI played a catalytic role in drug discovery.'",
+          "sentenceBefore": "人工智能在科研中起到了",
+          "sentenceAfter": "作用。",
+          "sentencePinyinBefore": "Réngōng zhìnéng zài kēyán zhōng qǐdào le ",
+          "sentencePinyinAfter": " zuòyòng.",
+          "englishTranslation": "AI played a catalytic role in scientific research.",
+          "options": [
+            { "id": "f1", "hanzi": "催化", "pinyin": "cuīhuà" },
+            { "id": "f2", "hanzi": "仲裁", "pinyin": "zhòngcái" },
+            { "id": "f3", "hanzi": "偏见", "pinyin": "piānjiàn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "起到催化作用 = play a catalytic role."
+        }
+      ]
+    }
+  ]
+}

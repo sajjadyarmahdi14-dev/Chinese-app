@@ -1,0 +1,472 @@
+{
+  "id": "unit-26",
+  "unitNumber": 26,
+  "hskLevel": 6,
+  "title": "Global Affairs, Trade & Sustainability",
+  "subtitle": "Discuss globalization, strategic trade, crisis response, reform, policy, and sustainability",
+  "icon": "🌐",
+  "accentColor": "emerald",
+  "lessons": [
+    {
+      "id": "u26-l1",
+      "unitId": "unit-26",
+      "order": 1,
+      "title": "Globalization, Trade & Strategy",
+      "description": "Talk about global integration (全球化), international trade (贸易), cooperation (合作), and strategy (战略).",
+      "xpReward": 65,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Diplomatic & Economic Discourse: 开展合作, 制定战略 & 应对危机",
+        "summary": "At HSK 6, formal verbs elevate standard ideas: pair 合作 (cooperation) with 开展 or 深化 ('deepen cooperation'); pair 战略 (strategy) with 制定 ('formulate'); and pair 危机 (crisis) with 应对 ('respond to / tackle')!",
+        "grammarPoints": [
+          {
+            "pattern": "在…的背景下  |  开展合作 / 制定战略",
+            "pinyin": "zài quánqiúhuà de bèijǐng xià / kāizhǎn màoyì hézuò",
+            "explanation": "在 + Situation + 的背景下 ('against the backdrop of...') sets the macro context cleanly at the start of formal essays or speeches.",
+            "example": {
+              "hanzi": "在全球化的背景下，各国更需要开展贸易合作。",
+              "pinyin": "Zài quánqiúhuà de bèijǐng xià, gè guó gèng xūyào kāizhǎn màoyì hézuò.",
+              "english": "Against the backdrop of globalization, nations have an even greater need to develop trade cooperation."
+            }
+          },
+          {
+            "pattern": "制定长期战略  |  合作共赢 (Win-win cooperation)",
+            "pinyin": "zhìdìng chángqī zhànlüè / hézuò gòngyíng",
+            "explanation": "Notice 化 (-ize/-ization) turns nouns/adjectives into processes: 全球 (globe) → 全球化 (globalization); 现代 → 现代化 (modernization).",
+            "example": {
+              "hanzi": "公司制定了新的国际市场战略，寻求合作共赢。",
+              "pinyin": "Gōngsī zhìdìng le xīn de guójì shìchǎng zhànlüè, xúnqiú hézuò gòngyíng.",
+              "english": "The company formulated a new international market strategy seeking win-win cooperation."
+            }
+          }
+        ],
+        "culturalNote": "互利共赢 (hùlì gòngyíng, 'mutually beneficial win-win') is a signature phrase across modern Chinese economic and diplomatic reporting."
+      },
+      "vocabulary": [
+        {
+          "id": "v-quanqiuhua",
+          "hanzi": "全球化",
+          "pinyin": "quánqiúhuà",
+          "english": "globalization",
+          "literalBreakdown": "全球 (whole globe) + 化 (-ization)",
+          "radicalHint": "入 in 全; 王 in 球; 亻in 化",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-maoyi",
+          "hanzi": "贸易",
+          "pinyin": "màoyì",
+          "english": "trade / commerce",
+          "literalBreakdown": "贸 (barter/trade with shells 贝) + 易 (exchange)",
+          "radicalHint": "贝 (shell/money) in 贸; 日 in 易",
+          "partOfSpeech": "noun / verb",
+          "exampleSentence": {
+            "hanzi": "国际贸易促进了经济发展。",
+            "pinyin": "Guójì màoyì cùjìn le jīngjì fāzhǎn.",
+            "english": "International trade boosted economic growth."
+          }
+        },
+        {
+          "id": "v-hezuo",
+          "hanzi": "合作",
+          "pinyin": "hézuò",
+          "english": "to cooperate / collaboration",
+          "literalBreakdown": "合 (join together) + 作 (work/act)",
+          "radicalHint": "人 in 合; 亻in 作",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-zhanlue",
+          "hanzi": "战略",
+          "pinyin": "zhànlüè",
+          "english": "strategy / strategic",
+          "literalBreakdown": "战 (battle/war with spear 戈) + 略 (plan/outline)",
+          "radicalHint": "戈 in 战; 田 in 略",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "id": "v-waijiao",
+          "hanzi": "外交",
+          "pinyin": "wàijiāo",
+          "english": "diplomacy / foreign affairs",
+          "literalBreakdown": "外 (external/foreign) + 交 (exchange/relations)",
+          "radicalHint": "夕 in 外; 亠 in 交",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-kaizhan",
+          "hanzi": "开展",
+          "pinyin": "kāizhǎn",
+          "english": "to launch / carry out / develop",
+          "literalBreakdown": "开 (open) + 展 (unfold/expand)",
+          "radicalHint": "尸 in 展",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-gongying",
+          "hanzi": "共赢",
+          "pinyin": "gòngyíng",
+          "english": "win-win / mutual benefit",
+          "literalBreakdown": "共 (together) + 赢 (win)",
+          "radicalHint": "贝 in 赢",
+          "partOfSpeech": "verb / noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "全",
+          "pinyin": "quán",
+          "meaning": "whole / complete / entire",
+          "radical": "入",
+          "radicalMeaning": "enter / cover",
+          "mnemonic": "A roof (人) sheltering pure jade (王) — intact and complete (全球化)."
+        },
+        {
+          "char": "贸",
+          "pinyin": "mào",
+          "meaning": "trade / commerce",
+          "radical": "贝",
+          "radicalMeaning": "shell / money",
+          "mnemonic": "Exchanging goods for cowrie shells (贝) in open commerce (贸易)."
+        },
+        {
+          "char": "易",
+          "pinyin": "yì",
+          "meaning": "exchange / easy",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "Sun (日) shifting into clouds/lizard — changing hands in trade (贸易) or easy (容易)."
+        },
+        {
+          "char": "合",
+          "pinyin": "hé",
+          "meaning": "join / combine / cooperate",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Putting lids together over one mouth (人 + 一 + 口) — uniting in cooperation (合作)."
+        },
+        {
+          "char": "战",
+          "pinyin": "zhàn",
+          "meaning": "war / battle / strategy",
+          "radical": "戈",
+          "radicalMeaning": "halberd / spear",
+          "mnemonic": "Holding a spear (戈) in strategic combat (占) — strategy (战略)."
+        },
+        {
+          "char": "略",
+          "pinyin": "lüè",
+          "meaning": "plan / strategy / roughly",
+          "radical": "田",
+          "radicalMeaning": "field",
+          "mnemonic": "Mapping out every field (田 + 各) beforehand — grand strategy (战略)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u26-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what drives win-win outcomes.",
+          "audioText": "在全球化时代，各国通过贸易合作实现共赢",
+          "audioPinyin": "Zài quánqiúhuà shídài, gè guó tōngguò màoyì hézuò shíxiàn gòngyíng",
+          "options": [
+            { "id": "a", "hanzi": "在全球化时代，各国通过贸易合作实现共赢", "pinyin": "Zài quánqiúhuà shídài, gè guó tōngguò màoyì hézuò shíxiàn gòngyíng", "label": "In the era of globalization, nations achieve win-win via trade cooperation" },
+            { "id": "b", "hanzi": "企业需要制定长远战略", "pinyin": "Qǐyè xūyào zhìdìng chángyuǎn zhànlüè", "label": "Enterprises must formulate long-term strategies" },
+            { "id": "c", "hanzi": "外交交流增进了互相理解", "pinyin": "Wàijiāo jiāoliú zēngjìn le hùxiāng lǐjiě", "label": "Diplomatic exchanges deepened mutual understanding" },
+            { "id": "d", "hanzi": "市场竞争越来越激烈", "pinyin": "Shìchǎng jìngzhēng yuè lái yuè jīliè", "label": "Market competition is getting fiercer" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "全球化时代 = era of globalization; 通过贸易合作 = through trade cooperation; 实现共赢 = achieve win-win."
+        },
+        {
+          "id": "u26-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 全球化 (globalization).",
+          "audioText": "全",
+          "baseSyllable": "quan",
+          "options": [
+            { "id": "t1", "hanzi": "圈", "pinyin": "quān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "全", "pinyin": "quán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "犬", "pinyin": "quǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "劝", "pinyin": "quàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "全 (quán, whole/entire) rises in the 2nd tone."
+        },
+        {
+          "id": "u26-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Both sides launched extensive trade cooperation.'",
+          "englishPrompt": "Both sides launched trade cooperation.",
+          "tiles": [
+            { "id": "s1", "hanzi": "开展了", "pinyin": "kāizhǎn le" },
+            { "id": "s2", "hanzi": "双方", "pinyin": "shuāngfāng" },
+            { "id": "s3", "hanzi": "贸易合作", "pinyin": "màoyì hézuò" },
+            { "id": "s4", "hanzi": "全球化", "pinyin": "quánqiúhuà" }
+          ],
+          "correctSequence": ["双方", "开展了", "贸易合作"],
+          "fullHanzi": "双方开展了贸易合作。",
+          "fullPinyin": "Shuāngfāng kāizhǎn le màoyì hézuò.",
+          "explanation": "Subject (双方) + 开展了 (launched) + 贸易合作."
+        },
+        {
+          "id": "u26-l1-d4",
+          "type": "matching",
+          "prompt": "Match each global affairs term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "全球化", "pinyin": "quánqiúhuà", "english": "globalization" },
+            { "id": "p2", "hanzi": "贸易", "pinyin": "màoyì", "english": "trade / commerce" },
+            { "id": "p3", "hanzi": "合作", "pinyin": "hézuò", "english": "cooperation" },
+            { "id": "p4", "hanzi": "战略", "pinyin": "zhànlüè", "english": "strategy" }
+          ],
+          "explanation": "These four terms anchor news, business, and international relations!"
+        },
+        {
+          "id": "u26-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the verb that pairs with 战略 ('strategy').",
+          "sentenceBefore": "为了未来发展，公司",
+          "sentenceAfter": "了新的战略。",
+          "sentencePinyinBefore": "Wèile wèilái fāzhǎn, gōngsī ",
+          "sentencePinyinAfter": " le xīn de zhànlüè.",
+          "englishTranslation": "For future development, the company formulated a new strategy.",
+          "options": [
+            { "id": "f1", "hanzi": "制定", "pinyin": "zhìdìng" },
+            { "id": "f2", "hanzi": "欣赏", "pinyin": "xīnshǎng" },
+            { "id": "f3", "hanzi": "犹豫", "pinyin": "yóuyù" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "制定战略 (zhìdìng zhànlüè) = formulate a strategy."
+        }
+      ]
+    },
+    {
+      "id": "u26-l2",
+      "unitId": "unit-26",
+      "order": 2,
+      "title": "Sustainability, Crisis, Reform & Policy",
+      "description": "Discuss sustainable development (可持续), crisis management (危机), reform (改革), and policy (政策).",
+      "xpReward": 65,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Policy & Sustainability: 可持续发展 & 应对危机",
+        "summary": "可持续发展 ('sustainable development') literally breaks down as 'able to continue endlessly'! Pair 政策 (policy) with 出台 or 实施 ('roll out / implement'), 改革 (reform) with 推进 ('advance'), and 危机 (crisis) with 应对 ('handle') or 化解 ('resolve').",
+        "grammarPoints": [
+          {
+            "pattern": "危机 (wēijī) = 危险 (Danger) + 机会 (Opportunity)",
+            "pinyin": "wēijī yǔ jīyù bìngcún / yìngduì wēijī",
+            "explanation": "While 危机 means 'crisis' (not literally 'danger+opportunity' as a folk myth claims—机 means 'turning point/juncture'), saying 危机与机遇并存 ('crisis and opportunity coexist') is genuinely idiomatic!",
+            "example": {
+              "hanzi": "面对经济危机，必须推进改革并出台有效政策。",
+              "pinyin": "Miànduì jīngjì wēijī, bìxū tuījìn gǎigé bìng chūtái yǒuxiào zhèngcè.",
+              "english": "Facing an economic crisis, we must advance reforms and issue effective policies."
+            }
+          },
+          {
+            "pattern": "可持续发展 & 促进转型",
+            "pinyin": "kě chíxù fāzhǎn / cùjìn lǜsè zhuǎnxíng",
+            "explanation": "可 + Verb often turns verbs into '-able' adjectives: 可持续 (sustainable), 可再生 (renewable), 可靠 (reliable).",
+            "example": {
+              "hanzi": "这项政策旨在促进城市的可持续发展。",
+              "pinyin": "Zhè xiàng zhèngcè zhǐzài cùjìn chéngshì de kě chíxù fāzhǎn.",
+              "english": "This policy aims to promote sustainable urban development."
+            }
+          }
+        ],
+        "culturalNote": "Notice 改革 (gǎigé): 改 means 'change', and 革 means 'leather/remove hide'—literally shedding an old skin to renew institutions!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-kechixu",
+          "hanzi": "可持续",
+          "pinyin": "kě chíxù",
+          "english": "sustainable",
+          "literalBreakdown": "可 (able) + 持 (hold) + 续 (continue) — able to carry on continuously",
+          "radicalHint": "扌in 持; 纟in 续",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-weiji",
+          "hanzi": "危机",
+          "pinyin": "wēijī",
+          "english": "crisis",
+          "literalBreakdown": "危 (danger/precarious) + 机 (critical juncture/turning point)",
+          "radicalHint": "厂 in 危; 木 in 机",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-gaige",
+          "hanzi": "改革",
+          "pinyin": "gǎigé",
+          "english": "reform / to reform",
+          "literalBreakdown": "改 (alter/correct) + 革 (leather/shedding old ways)",
+          "radicalHint": "攵 in 改; 革 (leather)",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-zhengce",
+          "hanzi": "政策",
+          "pinyin": "zhèngcè",
+          "english": "policy",
+          "literalBreakdown": "政 (governance/politics) + 策 (plan/bamboo slip)",
+          "radicalHint": "攵 in 政; 竹 in 策",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-zhuanxing",
+          "hanzi": "转型",
+          "pinyin": "zhuǎnxíng",
+          "english": "transformation / transition",
+          "literalBreakdown": "转 (turn/shift) + 型 (model/mold)",
+          "radicalHint": "车 in 转; 土 in 型",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-cujin",
+          "hanzi": "促进",
+          "pinyin": "cùjìn",
+          "english": "to promote / spur / accelerate",
+          "literalBreakdown": "促 (urge/hasten) + 进 (advance forward)",
+          "radicalHint": "亻in 促; 辶 in 进",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-yingdui",
+          "hanzi": "应对",
+          "pinyin": "yìngduì",
+          "english": "to cope with / respond to / tackle",
+          "literalBreakdown": "应 (respond) + 对 (face)",
+          "radicalHint": "广 in 应; 寸 in 对",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "续",
+          "pinyin": "xù",
+          "meaning": "continue / extend",
+          "radical": "纟",
+          "radicalMeaning": "silk",
+          "mnemonic": "Joining silk threads (纟) continuously (卖) — never breaking (继续, 可持续)."
+        },
+        {
+          "char": "改",
+          "pinyin": "gǎi",
+          "meaning": "change / alter / reform",
+          "radical": "攵",
+          "radicalMeaning": "action / tap",
+          "mnemonic": "Correcting oneself (己) with active effort (攵) — changing and reforming (改变, 改革)."
+        },
+        {
+          "char": "革",
+          "pinyin": "gé",
+          "meaning": "leather / transform / reform",
+          "radical": "革",
+          "radicalMeaning": "leather / hide",
+          "mnemonic": "Stretched animal hide scraped anew — shedding old forms in reform (改革)."
+        },
+        {
+          "char": "政",
+          "pinyin": "zhèng",
+          "meaning": "politics / government / policy",
+          "radical": "攵",
+          "radicalMeaning": "action / tap",
+          "mnemonic": "Setting things upright (正) through active governance (攵) — policy (政策)."
+        },
+        {
+          "char": "策",
+          "pinyin": "cè",
+          "meaning": "plan / strategy / policy",
+          "radical": "竹",
+          "radicalMeaning": "bamboo",
+          "mnemonic": "Policies written carefully on bound bamboo slips (竹 + 朿) — 政策 (policy)."
+        },
+        {
+          "char": "危",
+          "pinyin": "wēi",
+          "meaning": "danger / crisis / precarious",
+          "radical": "厂",
+          "radicalMeaning": "cliff",
+          "mnemonic": "A person kneeling on the edge of a steep cliff (厂) — danger and crisis (危机)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u26-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the goal of the new policy.",
+          "audioText": "新政策有助于应对危机，促进可持续发展",
+          "audioPinyin": "Xīn zhèngcè yǒuzhùyú yìngduì wēijī, cùjìn kě chíxù fāzhǎn",
+          "options": [
+            { "id": "a", "hanzi": "新政策有助于应对危机，促进可持续发展", "pinyin": "Xīn zhèngcè yǒuzhùyú yìngduì wēijī, cùjìn kě chíxù fāzhǎn", "label": "The new policy helps tackle crisis and promote sustainable development" },
+            { "id": "b", "hanzi": "公司正在进行数字化转型", "pinyin": "Gōngsī zhèngzài jìnxíng shùzìhuà zhuǎnxíng", "label": "The company is undergoing digital transformation" },
+            { "id": "c", "hanzi": "这项改革得到了广泛支持", "pinyin": "Zhè xiàng gǎigé dédào le guǎngfàn zhīchí", "label": "This reform received wide support" },
+            { "id": "d", "hanzi": "环保政策越来越严格", "pinyin": "Huánbǎo zhèngcè yuè lái yuè yángé", "label": "Environmental policies are getting stricter" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "应对危机 = cope with crisis; 促进可持续发展 = promote sustainable development."
+        },
+        {
+          "id": "u26-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 危机 (crisis).",
+          "audioText": "危",
+          "baseSyllable": "wei",
+          "options": [
+            { "id": "t1", "hanzi": "危", "pinyin": "wēi", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "围", "pinyin": "wéi", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "伟", "pinyin": "wěi", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "卫", "pinyin": "wèi", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "危 (wēi, danger/crisis) uses a high steady 1st tone."
+        },
+        {
+          "id": "u26-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Reform promoted sustainable development.'",
+          "englishPrompt": "Reform promoted sustainable development.",
+          "tiles": [
+            { "id": "s1", "hanzi": "促进了", "pinyin": "cùjìn le" },
+            { "id": "s2", "hanzi": "改革", "pinyin": "gǎigé" },
+            { "id": "s3", "hanzi": "可持续发展", "pinyin": "kě chíxù fāzhǎn" },
+            { "id": "s4", "hanzi": "危机", "pinyin": "wēijī" }
+          ],
+          "correctSequence": ["改革", "促进了", "可持续发展"],
+          "fullHanzi": "改革促进了可持续发展。",
+          "fullPinyin": "Gǎigé cùjìn le kě chíxù fāzhǎn.",
+          "explanation": "Subject (改革) + 促进了 + Object (可持续发展)."
+        },
+        {
+          "id": "u26-l2-d4",
+          "type": "matching",
+          "prompt": "Match each policy & sustainability word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "可持续", "pinyin": "kě chíxù", "english": "sustainable" },
+            { "id": "p2", "hanzi": "改革", "pinyin": "gǎigé", "english": "reform" },
+            { "id": "p3", "hanzi": "政策", "pinyin": "zhèngcè", "english": "policy" },
+            { "id": "p4", "hanzi": "危机", "pinyin": "wēijī", "english": "crisis" }
+          ],
+          "explanation": "Pair 应对 with 危机 and 促进 with 可持续发展!"
+        },
+        {
+          "id": "u26-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the verb that pairs with 危机 ('crisis').",
+          "sentenceBefore": "我们必须冷静地",
+          "sentenceAfter": "这场危机。",
+          "sentencePinyinBefore": "Wǒmen bìxū lěngjìng de ",
+          "sentencePinyinAfter": " zhè chǎng wēijī.",
+          "englishTranslation": "We must calmly deal with this crisis.",
+          "options": [
+            { "id": "f1", "hanzi": "应对", "pinyin": "yìngduì" },
+            { "id": "f2", "hanzi": "欣赏", "pinyin": "xīnshǎng" },
+            { "id": "f3", "hanzi": "后悔", "pinyin": "hòuhuǐ" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "应对危机 (yìngduì wēijī) means 'respond to / handle a crisis'."
+        }
+      ]
+    }
+  ]
+}

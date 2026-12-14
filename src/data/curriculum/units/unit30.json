@@ -1,0 +1,478 @@
+{
+  "id": "unit-30",
+  "unitNumber": 30,
+  "hskLevel": 6,
+  "title": "Mastery Chengyu, Literary Structures & Classical Echoes",
+  "subtitle": "Command signature Chengyu (循序渐进, 潜移默化, 举一反三, 精益求精) and classical structures",
+  "icon": "🐉",
+  "accentColor": "violet",
+  "lessons": [
+    {
+      "id": "u30-l1",
+      "unitId": "unit-30",
+      "order": 1,
+      "title": "Chengyu of Craft & Subtlety (循序渐进, 潜移默化, 举一反三, 精益求精, 莫名其妙)",
+      "description": "Use 5 high-frequency HSK 6 Chengyu describing gradual mastery, subtle influence, insight, perfectionism, and bewilderment.",
+      "xpReward": 70,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "HSK 6 Mastery Chengyu: Learning, Craft & Subtle Influence",
+        "summary": "Chengyu pack rich imagery into four characters: 循序渐进 ('progress step by step in order'), 潜移默化 ('exert subtle, imperceptible influence over time'), 举一反三 ('draw inferences from one example to three others'), 精益求精 ('constantly strive for ever greater perfection'), and 莫名其妙 ('baffled / inexplicable')!",
+        "grammarPoints": [
+          {
+            "pattern": "循序渐进 (Step by step)  |  举一反三 (Infer broadly)  |  精益求精 (Strive for perfection)",
+            "pinyin": "xúnxù jiànjìn / jǔyī fǎnsān / jīngyì qiújīng",
+            "explanation": "In 精益求精, notice 益 means 'even more' (not 'benefit'): already fine (精), yet seeking even finer (益求精)! In 举一反三, Confucius praised students who infer three corners from one!",
+            "example": {
+              "hanzi": "学习语言要循序渐进，还要学会举一反三。",
+              "pinyin": "Xuéxí yǔyán yào xúnxù jiànjìn, hái yào xuéhuì jǔyī fǎnsān.",
+              "english": "Learning a language requires stepping forward in sequence, and also learning to infer across examples."
+            }
+          },
+          {
+            "pattern": "潜移默化 (Subtle influence)  |  莫名其妙 (Inexplicable)",
+            "pinyin": "qiányí mòhuà / mòmíng qímiào",
+            "explanation": "潜移默化 works as an adverb (`潜移默化地影响`) or predicate. 莫名其妙 describes feeling baffled or something happening without any clear reason.",
+            "example": {
+              "hanzi": "阅读经典会潜移默化地提升一个人的修养。",
+              "pinyin": "Yuèdú jīngdiǎn huì qiányí mòhuà de tíshēng yí gè rén de xiūyǎng.",
+              "english": "Reading classics imperceptibly elevates a person's cultivation."
+            }
+          }
+        ],
+        "culturalNote": "All five idioms here trace directly to classical Chinese texts—using them naturally signals true HSK 6 literary command!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-xunxujianjin",
+          "hanzi": "循序渐进",
+          "pinyin": "xúnxù jiànjìn",
+          "english": "step by step in proper sequence",
+          "literalBreakdown": "循 (follow) + 序 (order) + 渐 (gradually) + 进 (advance)",
+          "radicalHint": "彳in 循; 氵in 渐; 辶 in 进",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-qianyimohua",
+          "hanzi": "潜移默化",
+          "pinyin": "qiányí mòhuà",
+          "english": "exert a subtle, imperceptible influence",
+          "literalBreakdown": "潜 (hidden underwater 氵) + 移 (shift) + 默 (silent) + 化 (transform)",
+          "radicalHint": "氵in 潜; 黑 in 默",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-juyifansan",
+          "hanzi": "举一反三",
+          "pinyin": "jǔyī fǎnsān",
+          "english": "draw inferences about other cases from one instance",
+          "literalBreakdown": "举 (lift/raise) + 一 (one) + 反 (turn/infer) + 三 (three)",
+          "radicalHint": "又 in 反",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-jingyiqiujing",
+          "hanzi": "精益求精",
+          "pinyin": "jīngyì qiújīng",
+          "english": "constantly refine / strive for perfection",
+          "literalBreakdown": "精 (fine/refined) + 益 (even more) + 求 (seek) + 精 (perfection)",
+          "radicalHint": "米 in 精; 皿 in 益",
+          "partOfSpeech": "chengyu (idiom)",
+          "exampleSentence": {
+            "hanzi": "老工匠对待每件作品都精益求精。",
+            "pinyin": "Lǎo gōngjiàng duìdài měi jiàn zuòpǐn dōu jīngyì qiújīng.",
+            "english": "The master artisan strives for perfection with every single piece."
+          }
+        },
+        {
+          "id": "v-momingqimiao",
+          "hanzi": "莫名其妙",
+          "pinyin": "mòmíng qímiào",
+          "english": "baffling / inexplicable / without rhyme or reason",
+          "literalBreakdown": "莫 (unable to) + 名 (name/explain) + 其 (its) + 妙 (mystery)",
+          "radicalHint": "艹 in 莫; 女 in 妙",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-qianneng",
+          "hanzi": "潜能",
+          "pinyin": "qiánnéng",
+          "english": "potential / latent ability",
+          "literalBreakdown": "潜 (hidden beneath surface) + 能 (capability)",
+          "radicalHint": "氵in 潜; 月 in 能",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jingjie",
+          "hanzi": "境界",
+          "pinyin": "jìngjiè",
+          "english": "realm / state / level of mastery",
+          "literalBreakdown": "境 (realm/territory) + 界 (boundary)",
+          "radicalHint": "土 in 境; 田 in 界",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "循",
+          "pinyin": "xún",
+          "meaning": "follow / abide by / cycle",
+          "radical": "彳",
+          "radicalMeaning": "step",
+          "mnemonic": "Stepping faithfully (彳) along a shield-guarded path (盾) — following sequence (循序渐进)."
+        },
+        {
+          "char": "渐",
+          "pinyin": "jiàn",
+          "meaning": "gradually / step by step",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Water (氵) seeping steadily step by step — gradual mastery (循序渐进, 逐渐)."
+        },
+        {
+          "char": "潜",
+          "pinyin": "qián",
+          "meaning": "latent / hidden / dive",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Deep beneath water's surface (氵) — subtle influence (潜移默化) and hidden potential (潜能)."
+        },
+        {
+          "char": "默",
+          "pinyin": "mò",
+          "meaning": "silent / quiet / write from memory",
+          "radical": "黑",
+          "radicalMeaning": "black / dark",
+          "mnemonic": "Dark stillness (黑) with a quiet hound (犬) — silent transformation (潜移默化, 沉默)."
+        },
+        {
+          "char": "精",
+          "pinyin": "jīng",
+          "meaning": "refined / essence / exquisite",
+          "radical": "米",
+          "radicalMeaning": "rice / grain",
+          "mnemonic": "Pure selected white rice (米 + 青) — refined craftsmanship (精益求精)."
+        },
+        {
+          "char": "益",
+          "pinyin": "yì",
+          "meaning": "benefit / increase / even more",
+          "radical": "皿",
+          "radicalMeaning": "vessel / bowl",
+          "mnemonic": "Water overflowing a brimming vessel (皿) — overflowing excellence (精益求精, 利益)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u30-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the secret to mastering Chinese.",
+          "audioText": "学习需要循序渐进，并且对每个细节精益求精",
+          "audioPinyin": "Xuéxí xūyào xúnxù jiànjìn, bìngqiě duì měi gè xìjié jīngyì qiújīng",
+          "options": [
+            { "id": "a", "hanzi": "学习需要循序渐进，并且对每个细节精益求精", "pinyin": "Xuéxí xūyào xúnxù jiànjìn, bìngqiě duì měi gè xìjié jīngyì qiújīng", "label": "Learning needs steady progression and perfecting every detail" },
+            { "id": "b", "hanzi": "环境会潜移默化地影响人", "pinyin": "Huánjìng huì qiányí mòhuà de yǐngxiǎng rén", "label": "Environment subtly influences people over time" },
+            { "id": "c", "hanzi": "聪明的学习者能举一反三", "pinyin": "Cōngming de xuéxízhě néng jǔyī fǎnsān", "label": "Clever learners can infer across examples" },
+            { "id": "d", "hanzi": "他今天莫名其妙地生气了", "pinyin": "Tā jīntiān mòmíng qímiào de shēngqì le", "label": "He got angry today for no clear reason" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "循序渐进 = step by step in sequence; 精益求精 = continually perfect."
+        },
+        {
+          "id": "u30-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 默 in 潜移默化 (silent/subtle).",
+          "audioText": "默",
+          "baseSyllable": "mo",
+          "options": [
+            { "id": "t1", "hanzi": "摸", "pinyin": "mō", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "磨", "pinyin": "mó", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "抹", "pinyin": "mǒ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "默", "pinyin": "mò", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "默 (mò, silent) drops crisply in the 4th tone."
+        },
+        {
+          "id": "u30-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Good habits influence us subtly over time.'",
+          "englishPrompt": "Good habits subtly influence us.",
+          "tiles": [
+            { "id": "s1", "hanzi": "潜移默化地", "pinyin": "qiányí mòhuà de" },
+            { "id": "s2", "hanzi": "好习惯", "pinyin": "hǎo xíguàn" },
+            { "id": "s3", "hanzi": "影响", "pinyin": "yǐngxiǎng" },
+            { "id": "s4", "hanzi": "我们", "pinyin": "wǒmen" },
+            { "id": "s5", "hanzi": "会", "pinyin": "huì" }
+          ],
+          "correctSequence": ["好习惯", "会", "潜移默化地", "影响", "我们"],
+          "fullHanzi": "好习惯会潜移默化地影响我们。",
+          "fullPinyin": "Hǎo xíguàn huì qiányí mòhuà de yǐngxiǎng wǒmen.",
+          "explanation": "好习惯 + 会 + 潜移默化地 + 影响 + 我们."
+        },
+        {
+          "id": "u30-l1-d4",
+          "type": "matching",
+          "prompt": "Match each mastery Chengyu with its English meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "循序渐进", "pinyin": "xúnxù jiànjìn", "english": "step by step in order" },
+            { "id": "p2", "hanzi": "潜移默化", "pinyin": "qiányí mòhuà", "english": "subtle gradual influence" },
+            { "id": "p3", "hanzi": "举一反三", "pinyin": "jǔyī fǎnsān", "english": "infer broadly from one case" },
+            { "id": "p4", "hanzi": "精益求精", "pinyin": "jīngyì qiújīng", "english": "strive for perfection" }
+          ],
+          "explanation": "Four cornerstones of lifelong mastery in Chinese!"
+        },
+        {
+          "id": "u30-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the Chengyu meaning 'for no reason at all / bafflingly'.",
+          "sentenceBefore": "电脑",
+          "sentenceAfter": "地关机了，我什么都没按。",
+          "sentencePinyinBefore": "Diànnǎo ",
+          "sentencePinyinAfter": " de guānjī le, wǒ shénme dōu méi àn.",
+          "englishTranslation": "The computer shut down inexplicably—I didn't press anything.",
+          "options": [
+            { "id": "f1", "hanzi": "莫名其妙", "pinyin": "mòmíng qímiào" },
+            { "id": "f2", "hanzi": "精益求精", "pinyin": "jīngyì qiújīng" },
+            { "id": "f3", "hanzi": "循序渐进", "pinyin": "xúnxù jiànjìn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "莫名其妙 (mòmíng qímiào) = baffling / inexplicable."
+        }
+      ]
+    },
+    {
+      "id": "u30-l2",
+      "unitId": "unit-30",
+      "order": 2,
+      "title": "Rhetorical Certainty & Classical Echoes (显而易见, 归根结底, 毋庸置疑, 既…又…, 非…莫属)",
+      "description": "Command authoritative discourse markers and classical double-negation mastery patterns.",
+      "xpReward": 75,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Classical Echoes: 显而易见, 归根结底, 毋庸置疑 & 非…莫属",
+        "summary": "Conclude HSK 6 essays with unmistakable authority: 显而易见 ('plain to see / self-evident'), 归根结底 ('in the final analysis / at root'), 毋庸置疑 ('beyond a shadow of a doubt'), 既…又… ('both... and...'), and the classical double-negative 非 + Noun + 莫属 ('none other than X deserves it / belongs exclusively to X')!",
+        "grammarPoints": [
+          {
+            "pattern": "显而易见  |  归根结底  |  毋庸置疑",
+            "pinyin": "xiǎn'ér yìjiàn / guīgēn jiédǐ / wúyōng zhìyí",
+            "explanation": "显而易见 ('obvious at a glance'); 归根结底 ('tracing back to the root — ultimately'); 毋庸置疑 (classical 毋庸 = 'no need to' + 置疑 = 'doubt', meaning 'unquestionable!').",
+            "example": {
+              "hanzi": "归根结底，坚持不懈才是成功的关键，这一点毋庸置疑。",
+              "pinyin": "Guīgēn jiédǐ, jiānchí búxiè cái shì chénggōng de guānjiàn, zhè yìdiǎn wúyōng zhìyí.",
+              "english": "In the final analysis, tireless persistence is the key to success—this is beyond doubt."
+            }
+          },
+          {
+            "pattern": "既 + Adj/Verb + 又 + Adj/Verb  |  非 + X + 莫属",
+            "pinyin": "jì kěkào yòu gāoxiào / fēi tā mòshǔ",
+            "explanation": "既…又… is a crisp formal way to balance two positive qualities. 非…莫属 literally means 'if not X, none can claim it' = 'nobody else but X!'",
+            "example": {
+              "hanzi": "这次比赛的冠军，非他莫属！",
+              "pinyin": "Zhè cì bǐsài de guànjūn, fēi tā mòshǔ!",
+              "english": "This competition's champion can be none other than him!"
+            }
+          }
+        ],
+        "culturalNote": "Congratulations on reaching Unit 30 — completing HanziPath from Module 0 Pinyin all the way through HSK 6 Classical Echoes!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-xianeryijian",
+          "hanzi": "显而易见",
+          "pinyin": "xiǎn'ér yìjiàn",
+          "english": "obvious / self-evident",
+          "literalBreakdown": "显 (clear/manifest) + 而 (and) + 易 (easy) + 见 (see)",
+          "radicalHint": "日 in 显 and 易; 见 (see)",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-guigenjiedi",
+          "hanzi": "归根结底",
+          "pinyin": "guīgēn jiédǐ",
+          "english": "in the final analysis / fundamentally",
+          "literalBreakdown": "归 (return to) + 根 (root) + 结 (tie up) + 底 (bottom)",
+          "radicalHint": "木 (tree root) in 根; 广 in 底",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-wuyongzhiyi",
+          "hanzi": "毋庸置疑",
+          "pinyin": "wúyōng zhìyí",
+          "english": "beyond doubt / unquestionable",
+          "literalBreakdown": "毋庸 (no need to) + 置 (place) + 疑 (doubt)",
+          "radicalHint": "广 in 庸; 匕 in 疑",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-ji-you",
+          "hanzi": "既…又…",
+          "pinyin": "jì ... yòu ...",
+          "english": "both... and... (balanced)",
+          "literalBreakdown": "既 (already/both) + … + 又 (also/and)",
+          "radicalHint": "旡 in 既; 又 (hand/again)",
+          "partOfSpeech": "conjunction pair",
+          "exampleSentence": {
+            "hanzi": "这个方法既省时又高效。",
+            "pinyin": "Zhège fāngfǎ jì shěngshí yòu gāoxiào.",
+            "english": "This method is both time-saving and highly efficient."
+          }
+        },
+        {
+          "id": "v-fei-moshu",
+          "hanzi": "非…莫属",
+          "pinyin": "fēi ... mòshǔ",
+          "english": "none other than... / exclusively belong to...",
+          "literalBreakdown": "非 (if not...) + … + 莫 (nobody) + 属 (belongs to)",
+          "radicalHint": "尸 in 属",
+          "partOfSpeech": "classical pattern"
+        },
+        {
+          "id": "v-zongeryanzhi",
+          "hanzi": "总而言之",
+          "pinyin": "zǒng'ér yánzhī",
+          "english": "in short / in a word / all in all",
+          "literalBreakdown": "总 (gather/total) + 而 (and) + 言 (speak) + 之 (it)",
+          "radicalHint": "心 in 总; 言 (words)",
+          "partOfSpeech": "chengyu (idiom)"
+        },
+        {
+          "id": "v-buyaneryu",
+          "hanzi": "不言而喻",
+          "pinyin": "bùyán éryù",
+          "english": "self-evident / goes without saying",
+          "literalBreakdown": "不 (not) + 言 (speak) + 而 (yet) + 喻 (understood)",
+          "radicalHint": "言 (words); 口 in 喻",
+          "partOfSpeech": "chengyu (idiom)"
+        }
+      ],
+      "characters": [
+        {
+          "char": "显",
+          "pinyin": "xiǎn",
+          "meaning": "obvious / display / manifest",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "Bright sunlight (日) shining directly down on plain view (业) — unmistakable (显而易见)."
+        },
+        {
+          "char": "归",
+          "pinyin": "guī",
+          "meaning": "return / revert / trace back",
+          "radical": "彐",
+          "radicalMeaning": "snout / hand",
+          "mnemonic": "Returning home cleanly to the source — tracing back to the root (归根结底)."
+        },
+        {
+          "char": "根",
+          "pinyin": "gēn",
+          "meaning": "root / origin / basis",
+          "radical": "木",
+          "radicalMeaning": "tree",
+          "mnemonic": "Firm wooden root (木 + 艮) anchoring a tree deep underground — fundamentals (归根结底)."
+        },
+        {
+          "char": "底",
+          "pinyin": "dǐ",
+          "meaning": "bottom / base / end",
+          "radical": "广",
+          "radicalMeaning": "shelter / roof",
+          "mnemonic": "The deepest foundation resting underneath a shelter (广 + 氏) — bottom line (归根结底, 到底)."
+        },
+        {
+          "char": "疑",
+          "pinyin": "yí",
+          "meaning": "doubt / question / suspect",
+          "radical": "疋",
+          "radicalMeaning": "foot / bolt",
+          "mnemonic": "Stopping in mid-stride at a crossroads with unanswered questions — doubt (质疑, 毋庸置疑)."
+        },
+        {
+          "char": "属",
+          "pinyin": "shǔ",
+          "meaning": "belong to / category",
+          "radical": "尸",
+          "radicalMeaning": "body / shelter",
+          "mnemonic": "Connected tail-to-tail under one roof (尸 + 禹) — belonging exclusively to (非…莫属)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u30-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what is beyond any doubt.",
+          "audioText": "归根结底，教育的重要性显而易见，毋庸置疑",
+          "audioPinyin": "Guīgēn jiédǐ, jiàoyù de zhòngyàoxìng xiǎn'ér yìjiàn, wúyōng zhìyí",
+          "options": [
+            { "id": "a", "hanzi": "归根结底，教育的重要性显而易见，毋庸置疑", "pinyin": "Guīgēn jiédǐ, jiàoyù de zhòngyàoxìng xiǎn'ér yìjiàn, wúyōng zhìyí", "label": "In the final analysis, education's importance is obvious and beyond doubt" },
+            { "id": "b", "hanzi": "这个荣誉非他莫属", "pinyin": "Zhège róngyù fēi tā mòshǔ", "label": "This honor belongs to none other than him" },
+            { "id": "c", "hanzi": "这套课程既系统又实用", "pinyin": "Zhè tào kèchéng jì xìtǒng yòu shíyòng", "label": "This course is both systematic and practical" },
+            { "id": "d", "hanzi": "总而言之，付出必有收获", "pinyin": "Zǒng'ér yánzhī, fùchū bì yǒu shōuhuò", "label": "In short, effort surely brings reward" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "归根结底 = ultimately; 显而易见 = self-evident; 毋庸置疑 = beyond doubt."
+        },
+        {
+          "id": "u30-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the last character of 毋庸置疑 (doubt).",
+          "audioText": "疑",
+          "baseSyllable": "yi",
+          "options": [
+            { "id": "t1", "hanzi": "衣", "pinyin": "yī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "疑", "pinyin": "yí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "椅", "pinyin": "yǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "意", "pinyin": "yì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "疑 (yí, doubt) rises cleanly in the 2nd tone."
+        },
+        {
+          "id": "u30-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'This championship belongs to none other than her!'",
+          "englishPrompt": "This championship belongs to none other than her!",
+          "tiles": [
+            { "id": "s1", "hanzi": "非她", "pinyin": "fēi tā" },
+            { "id": "s2", "hanzi": "这次冠军", "pinyin": "zhè cì guànjūn" },
+            { "id": "s3", "hanzi": "莫属", "pinyin": "mòshǔ" },
+            { "id": "s4", "hanzi": "归根结底", "pinyin": "guīgēn jiédǐ" }
+          ],
+          "correctSequence": ["这次冠军", "非她", "莫属"],
+          "fullHanzi": "这次冠军非她莫属！",
+          "fullPinyin": "Zhè cì guànjūn fēi tā mòshǔ!",
+          "explanation": "Subject (这次冠军) + 非 + Winner (她) + 莫属!"
+        },
+        {
+          "id": "u30-l2-d4",
+          "type": "matching",
+          "prompt": "Match each formal Chengyu or classical pattern with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "显而易见", "pinyin": "xiǎn'ér yìjiàn", "english": "obvious / self-evident" },
+            { "id": "p2", "hanzi": "归根结底", "pinyin": "guīgēn jiédǐ", "english": "in the final analysis" },
+            { "id": "p3", "hanzi": "毋庸置疑", "pinyin": "wúyōng zhìyí", "english": "beyond any doubt" },
+            { "id": "p4", "hanzi": "非…莫属", "pinyin": "fēi ... mòshǔ", "english": "none other than..." }
+          ],
+          "explanation": "You've mastered the pinnacle of formal Mandarin rhetoric across HSK 6!"
+        },
+        {
+          "id": "u30-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'This method is both efficient and easy to learn.'",
+          "sentenceBefore": "这种方法",
+          "sentenceAfter": "高效，又容易掌握。",
+          "sentencePinyinBefore": "Zhège fāngfǎ ",
+          "sentencePinyinAfter": " gāoxiào, yòu róngyì zhǎngwò.",
+          "englishTranslation": "This method is both highly efficient and easy to master.",
+          "options": [
+            { "id": "f1", "hanzi": "既", "pinyin": "jì" },
+            { "id": "f2", "hanzi": "非", "pinyin": "fēi" },
+            { "id": "f3", "hanzi": "莫", "pinyin": "mò" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "既…又… cleanly balances two complementary positive attributes."
+        }
+      ]
+    }
+  ]
+}

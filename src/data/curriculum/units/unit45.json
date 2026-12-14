@@ -1,0 +1,501 @@
+{
+  "id": "unit-45",
+  "unitNumber": 45,
+  "hskLevel": 9,
+  "title": "Native-Level Synthesis, Oratory & Classical Mastery",
+  "subtitle": "Crowning HSK 9 fluency: 掷地有声, 娓娓道来, 鞭辟入里, 沧海桑田, 薪火相传, 殊途同归, 登峰造极, 游刃有余, 言外之意, and 集大成",
+  "icon": "👑",
+  "accentColor": "rose",
+  "lessons": [
+    {
+      "id": "u45-l1",
+      "unitId": "unit-45",
+      "order": 1,
+      "title": "Incisive Oratory & Unspoken Subtext (掷地有声, 娓娓道来, 鞭辟入里, 沧海桑田, 言外之意)",
+      "description": "Command powerful eloquence, graceful storytelling, razor-sharp critique, cosmic perspective, and implicit nuance.",
+      "xpReward": 90,
+      "estimatedMinutes": 7,
+      "introCard": {
+        "title": "Rhetorical Pinnacle: 掷地有声, 娓娓道来 & 鞭辟入里 (pì)",
+        "summary": "Chinese praises great speakers across three complementary dimensions: `掷地有声` ('ringing like bronze upon stone' = resonant, forceful speech), `娓娓道来` ('relating smoothly without fatigue' = calm, engaging narration), and `鞭辟入里` ('lashing deeply into the marrow' = trenchantly incisive analysis). Behind polished prose, attentive listeners catch `言外之意` ('meaning outside the words' = subtle subtext) that remains `耐人寻味` across `沧海桑田` (vast eras turning seas into mulberry fields).",
+        "grammarPoints": [
+          {
+            "pattern": "掷地有声  |  娓娓道来  |  鞭辟入里 (biānpìrùlǐ)",
+            "pinyin": "zhìdìyǒushēng / wěiwěidàolái / biānpìrùlǐ",
+            "explanation": "Important HSK 9 pronunciation guardrails: 辟 in 鞭辟入里 is pronounced pì (4th tone = incisive), NOT bì! Also notice 娓娓 has two 3rd tones (spoken wéiwěi by tone sandhi). Contrast booming authority (`掷地有声`) against effortless conversational charm (`娓娓道来`).",
+            "example": {
+              "hanzi": "这位学者讲述沧海桑田的历史变迁时既能娓娓道来，剖析人性时又往往鞭辟入里、掷地有声。",
+              "pinyin": "Zhè wèi xuézhě jiǎngshù cānghǎisāngtián de lìshǐ biànqiān shí jì néng wěiwěidàolái, pōuxī rénxìng shí yòu wǎngwǎng biānpìrùlǐ, zhìdìyǒushēng.",
+              "english": "When recounting sweeping historical transformations, this scholar speaks with unhurried grace, yet dissects human nature with resonant, incisive force."
+            }
+          },
+          {
+            "pattern": "言外之意  |  耐人寻味",
+            "pinyin": "yánwàizhīyì / nàirénxúnwèi",
+            "explanation": "Literally 'the intention outside the spoken words', 言外之意 captures diplomatic hints, literary subtext, or gentle understatement—making dialogue 耐人寻味 ('rewarding careful savoring').",
+            "example": {
+              "hanzi": "听懂演讲者弦外之音与言外之意，往往比记住字面数据更重要。",
+              "pinyin": "Tīngdǒng yǎnjiǎngzhě xiánwàizhīyīn yǔ yánwàizhīyì, wǎngwǎng bǐ jìzhù zìmiàn shùjù gèng zhòngyào.",
+              "english": "Grasping a speaker's overtones and unspoken subtext is often more crucial than memorizing literal figures."
+            }
+          }
+        ],
+        "culturalNote": "掷地有声 honors Jin writer Sun Chuo, who boasted his essay on Tiantai Mountain would ring with metallic resonance if tossed onto the floor."
+      },
+      "vocabulary": [
+        {
+          "id": "v-u45-zhidiyousheng",
+          "hanzi": "掷地有声",
+          "pinyin": "zhìdìyǒushēng",
+          "english": "ringing forcefully / weighty and resonant (words or prose)",
+          "literalBreakdown": "掷地 (throw onto the ground) + 有声 (emit clear metallic ring)",
+          "radicalHint": "扌 (hand throw) in 掷; 土 in 地",
+          "partOfSpeech": "idiom (chengyu)",
+          "exampleSentence": {
+            "hanzi": "她最后那番关于公平正义的陈述可谓掷地有声，全场动容。",
+            "pinyin": "Tā zuìhòu nà fān guānyú gōngpíng zhèngyì de chénshù kěwèi zhìdìyǒushēng, quánchǎng dòngróng.",
+            "english": "Her closing statement on fairness and justice rang with unmistakable power, moving the entire hall."
+          }
+        },
+        {
+          "id": "v-u45-weiweidaolai",
+          "hanzi": "娓娓道来",
+          "pinyin": "wěiwěidàolái",
+          "english": "to speak calmly and engagingly without wearying listeners",
+          "literalBreakdown": "娓娓 (gentle, untiring eloquence) + 道来 (recount naturally)",
+          "radicalHint": "女 (graceful poise) + 尾 in 娓",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u45-bianpiruli",
+          "hanzi": "鞭辟入里",
+          "pinyin": "biānpìrùlǐ",
+          "english": "incisive and penetrating to the core (read biānpìrùlǐ)",
+          "literalBreakdown": "鞭 (whip/spur briskly) + 辟 (cut/penetrate) + 入里 (reach innermost lining)",
+          "radicalHint": "革 (leather whip) in 鞭; 辛 in 辟",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u45-canghaisangtian",
+          "hanzi": "沧海桑田",
+          "pinyin": "cānghǎisāngtián",
+          "english": "seas turn into mulberry fields (immense historical upheaval)",
+          "literalBreakdown": "沧海 (vast dark-blue ocean) + 桑田 (calm mulberry orchards)",
+          "radicalHint": "氵 (water) in 沧 and 海; 木 (tree) in 桑",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u45-yanwaizhiyi",
+          "hanzi": "言外之意",
+          "pinyin": "yánwàizhīyì",
+          "english": "unspoken implication / reading between the lines / subtext",
+          "literalBreakdown": "言外 (outside literal words) + 之意 (intended meaning)",
+          "radicalHint": "言 (speech) in 言; 心 in 意",
+          "partOfSpeech": "idiom / noun phrase"
+        },
+        {
+          "id": "v-u45-nairenxunwei",
+          "hanzi": "耐人寻味",
+          "pinyin": "nàirénxúnwèi",
+          "english": "thought-provoking / yielding richer flavor the more one reflects",
+          "literalBreakdown": "耐人 (endures reflection by people) + 寻味 (search out flavor)",
+          "radicalHint": "而 + 寸 in 耐; 口 in 味",
+          "partOfSpeech": "idiom (chengyu)"
+        }
+      ],
+      "characters": [
+        {
+          "char": "掷",
+          "pinyin": "zhì",
+          "meaning": "throw / hurl / toss",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Hurling a heavy bronze plate down with the hand (扌 + 郑) — prose that rings on impact (掷地有声)."
+        },
+        {
+          "char": "娓",
+          "pinyin": "wěi",
+          "meaning": "tirelessly eloquent / graceful and captivating",
+          "radical": "女",
+          "radicalMeaning": "grace / composure",
+          "mnemonic": "Poised elegance (女) unfolding detail after seamless detail (`尾`) — unhurried storytelling (娓娓道来, 娓娓动听)."
+        },
+        {
+          "char": "鞭",
+          "pinyin": "biān",
+          "meaning": "whip / spur sharply / drive to the point",
+          "radical": "革",
+          "radicalMeaning": "leather",
+          "mnemonic": "Supple leather (革) striking swiftly toward precision (`便`) — razor-sharp intellectual penetration (鞭辟入里, 鞭策)."
+        },
+        {
+          "char": "辟",
+          "pinyin": "pì",
+          "meaning": "penetrating / open up / refute (pì); monarch (bì)",
+          "radical": "辛",
+          "radicalMeaning": "chisel / incisive blade",
+          "mnemonic": "Cutting decisively with an incisive chisel (`辛`) to lay bare inner truth (`尸 + 口`) — penetrating argument (鞭辟入里, 精辟)."
+        },
+        {
+          "char": "沧",
+          "pinyin": "cāng",
+          "meaning": "vast blue-gray (ocean) / weather-beaten",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Deep endless ocean water (氵) vast as stored ages (`仓`) — sweeping passage of eras (沧海桑田, 沧桑)."
+        },
+        {
+          "char": "桑",
+          "pinyin": "sāng",
+          "meaning": "mulberry tree",
+          "radical": "木",
+          "radicalMeaning": "tree / wood",
+          "mnemonic": "Busy hands (`又又又`) picking silk leaves atop a tree (木) — farmland succeeding ancient seas (沧海桑田)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u45-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching praise of rhetorical mastery.",
+          "audioText": "她讲述百年沧海桑田时娓娓道来，点评现实弊端则鞭辟入里、掷地有声",
+          "audioPinyin": "Tā jiǎngshù bǎinián cānghǎisāngtián shí wěiwěidàolái, diǎnpíng xiànshí bìduān zé biānpìrùlǐ, zhìdìyǒushēng",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "她讲述百年沧海桑田时娓娓道来，点评现实弊端则鞭辟入里、掷地有声",
+              "pinyin": "Tā jiǎngshù bǎinián cānghǎisāngtián shí wěiwěidàolái, diǎnpíng xiànshí bìduān zé biānpìrùlǐ, zhìdìyǒushēng",
+              "label": "She tells of century-scale upheavals with calm grace, yet critiques present flaws incisively and forcefully"
+            },
+            {
+              "id": "b",
+              "hanzi": "中华学术传统在历代学者手里薪火相传并逐渐集大成",
+              "pinyin": "Zhōnghuá xuéshù chuántǒng zài lìdài xuézhě shǒulǐ xīnhuǒxiāngchuán bìng zhújiàn jídàchéng",
+              "label": "Chinese scholarly traditions passed down like torch-fire across generations and reached grand synthesis"
+            },
+            {
+              "id": "c",
+              "hanzi": "虽然两家研究路径截然不同，最终却殊途同归地验证了同一规律",
+              "pinyin": "Suīrán liǎng jiā yánjiū lùjìng jiérán bùtóng, zuìzhōng què shūtútóngguī de yànzhèng le tóng yì guīlǜ",
+              "label": "Though both teams took sharply different research paths, they converged on verifying the same law"
+            },
+            {
+              "id": "d",
+              "hanzi": "表面上客气寒暄，其实句句都藏着发人深省的言外之意",
+              "pinyin": "Biǎomiàn shàng kèqì hánxuān, qíshí jùjù dōu cángzhe fārénshēngxǐng de yánwàizhīyì",
+              "label": "Though polite small talk on the surface, every line held thought-provoking unspoken subtext"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "沧海桑田 = immense historical change; 娓娓道来 = unhurried eloquence; 鞭辟入里 = incisive; 掷地有声 = weighty and resonant."
+        },
+        {
+          "id": "u45-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 声 (sound / resonance) in 掷地有声.",
+          "audioText": "声",
+          "baseSyllable": "sheng",
+          "options": [
+            { "id": "t1", "hanzi": "声", "pinyin": "shēng", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "绳", "pinyin": "shéng", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "省", "pinyin": "shěng", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "胜", "pinyin": "shèng", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "声 (shēng) uses a steady, ringing 1st tone."
+        },
+        {
+          "id": "u45-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Speaking with unhurried grace to analyze shifting times, the veteran professor is always incisive.'",
+          "englishPrompt": "Speaking with unhurried grace to analyze shifting times, the veteran professor is always incisive.",
+          "tiles": [
+            { "id": "s1", "hanzi": "娓娓道来", "pinyin": "wěiwěidàolái" },
+            { "id": "s2", "hanzi": "老教授", "pinyin": "lǎo jiàoshòu" },
+            { "id": "s3", "hanzi": "总能鞭辟入里", "pinyin": "zǒng néng biānpìrùlǐ" },
+            { "id": "s4", "hanzi": "剖析世事变迁", "pinyin": "pōuxī shìshì biànqiān" },
+            { "id": "s5", "hanzi": "言外之意", "pinyin": "yánwàizhīyì" }
+          ],
+          "correctSequence": ["老教授", "娓娓道来", "剖析世事变迁", "总能鞭辟入里"],
+          "fullHanzi": "老教授娓娓道来剖析世事变迁总能鞭辟入里。",
+          "fullPinyin": "Lǎo jiàoshòu wěiwěidàolái pōuxī shìshì biànqiān zǒng néng biānpìrùlǐ.",
+          "explanation": "Subject (老教授) + manner (娓娓道来) + topic (剖析世事变迁) + incisive result (总能鞭辟入里)."
+        },
+        {
+          "id": "u45-l1-d4",
+          "type": "matching",
+          "prompt": "Match each rhetorical Chengyu with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "掷地有声", "pinyin": "zhìdìyǒushēng", "english": "forceful and resonant speech" },
+            { "id": "p2", "hanzi": "娓娓道来", "pinyin": "wěiwěidàolái", "english": "recount calmly and engagingly" },
+            { "id": "p3", "hanzi": "鞭辟入里", "pinyin": "biānpìrùlǐ", "english": "incisive and penetrating (pì)" },
+            { "id": "p4", "hanzi": "沧海桑田", "pinyin": "cānghǎisāngtián", "english": "dramatic historical transformation" }
+          ],
+          "explanation": "Notice 辟 in 鞭辟入里 is pì, and 娓娓 shifts to wéiwěi in natural speech."
+        },
+        {
+          "id": "u45-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the phrase meaning 'unspoken implication beyond literal words'.",
+          "sentenceBefore": "高手对话常点到为止，留待听者自行揣摩其中的",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Gāoshǒu duìhuà cháng diǎndàowéizhǐ, liúdài tīngzhě zìxíng chuǎimó qízhōng de ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "Masterful conversation often hints just enough and stops, leaving listeners to ponder the unspoken meaning themselves.",
+          "options": [
+            { "id": "f1", "hanzi": "言外之意", "pinyin": "yánwàizhīyì" },
+            { "id": "f2", "hanzi": "沧海桑田", "pinyin": "cānghǎisāngtián" },
+            { "id": "f3", "hanzi": "掷地有声", "pinyin": "zhìdìyǒushēng" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "揣摩其中的言外之意 = ponder the unspoken implication between the lines."
+        }
+      ]
+    },
+    {
+      "id": "u45-l2",
+      "unitId": "unit-45",
+      "order": 2,
+      "title": "Lineage, Convergence & Pinnacle (薪火相传, 殊途同归, 登峰造极, 游刃有余, 集大成)",
+      "description": "Celebrate enduring legacy, convergent truth, pinnacle mastery, effortless skill, and grand culmination.",
+      "xpReward": 100,
+      "estimatedMinutes": 8,
+      "introCard": {
+        "title": "Crowning Mastery: 薪火相传, 殊途同归, 登峰造极, 游刃有余 & 集大成",
+        "summary": "Conclude HSK 9 with five monumental idioms of mastery and legacy: `薪火相传` (torch-fire passing down from master to disciple without dying out), `殊途同归` (different paths converging on the same destination), `登峰造极` (climbing to the summit and reaching ultimate perfection), `游刃有余` (Zhuangzi's Cook Ding moving his blade effortlessly with room to spare), and `集大成` (synthesizing the finest wisdom of an entire tradition into a grand crowning monument).",
+        "grammarPoints": [
+          {
+            "pattern": "薪火相传  |  殊途同归  |  集大成之作",
+            "pinyin": "xīnhuǒxiāngchuán / shūtútóngguī / jídàchéng zhī zuò",
+            "explanation": "From Zhuangzi (`指穷于为薪，火传也`): firewood burns out, yet the flame leaps onward (`薪火相传`). Similarly, diverse schools may be 殊途同归 ('different roads reaching the same truth') until a towering synthesis earns the title 集大成 ('great culmination'—first coined by Mencius praising Confucius).",
+            "example": {
+              "hanzi": "南北画派虽笔法各异，实则殊途同归，经后世名家薪火相传，终成集大成之境界。",
+              "pinyin": "Nánběi huàpài suī bǐfǎ gèyì, shízé shūtútóngguī, jīng hòushì míngjiā xīnhuǒxiāngchuán, zhōng chéng jídàchéng zhī jìngjiè.",
+              "english": "Though northern and southern painting schools differ in brushwork, they converge on the same essence and, passed like torch-fire across masters, culminate in grand synthesis."
+            }
+          },
+          {
+            "pattern": "登峰造极  |  游刃有余  |  炉火纯青",
+            "pinyin": "dēngfēngzàojí / yóurènyǒuyú / lúhuǒchúnqīng",
+            "explanation": "登峰造极 means scaling the highest peak (typically positive for artistry/skill, though occasionally ironic for extremes); 游刃有余 literally recalls Zhuangzi's Cook Ding guiding a razor-sharp knife cleanly through gaps with room to spare (`游` move freely + `刃` blade + `有余` surplus room)—the portrait of effortless HSK 9 fluency!",
+            "example": {
+              "hanzi": "经历长期锤炼，他对文言与现代汉语的驾驭早已达到登峰造极、游刃有余的境界。",
+              "pinyin": "Jīnglì chángqī chuíliàn, tā duì wényán yǔ xiàndài Hànyǔ de jiàyù zǎoyǐ dádào dēngfēngzàojí, yóurènyǒuyú de jìngjiè.",
+              "english": "After years of refinement, his command of both Classical and modern Chinese has reached an effortless pinnacle of mastery."
+            }
+          }
+        ],
+        "culturalNote": "Congratulations on reaching Unit 45 of HSK 9! May your Chinese journey truly exemplify 薪火相传 and 游刃有余."
+      },
+      "vocabulary": [
+        {
+          "id": "v-u45-xinhuoxiangchuan",
+          "hanzi": "薪火相传",
+          "pinyin": "xīnhuǒxiāngchuán",
+          "english": "pass the torch down across generations continuously",
+          "literalBreakdown": "薪火 (firewood & living flame) + 相传 (passed hand to hand)",
+          "radicalHint": "艹 (brushwood/firewood) in 薪; 火 (flame)",
+          "partOfSpeech": "idiom (chengyu)",
+          "exampleSentence": {
+            "hanzi": "几代学者薪火相传，整理出版了完整的古代典籍丛书。",
+            "pinyin": "Jǐ dài xuézhě xīnhuǒxiāngchuán, zhěnglǐ chūbǎn le wánzhěng de gǔdài diǎnjí cóngshū.",
+            "english": "Generations of scholars passed the torch onward to compile and publish the complete classical canon."
+          }
+        },
+        {
+          "id": "v-u45-shututonggui",
+          "hanzi": "殊途同归",
+          "pinyin": "shūtútóngguī",
+          "english": "reach the same goal by different paths",
+          "literalBreakdown": "殊途 (divergent roads) + 同归 (return to same destination)",
+          "radicalHint": "歹 in 殊; 辶 in 途",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u45-dengfengzaoji",
+          "hanzi": "登峰造极",
+          "pinyin": "dēngfēngzàojí",
+          "english": "scale the summit / reach the pinnacle of perfection",
+          "literalBreakdown": "登峰 (ascend mountain peak) + 造极 (reach utmost limit)",
+          "radicalHint": "癶 in 登; 山 (mountain) in 峰; 辶 in 造",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u45-yourunyouyu",
+          "hanzi": "游刃有余",
+          "pinyin": "yóurènyǒuyú",
+          "english": "handle with effortless skill and plenty of room to spare",
+          "literalBreakdown": "游刃 (glide blade freely) + 有余 (having spare ease)",
+          "radicalHint": "氵 in 游; 刀 (blade) in 刃",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u45-jidacheng",
+          "hanzi": "集大成",
+          "pinyin": "jídàchéng",
+          "english": "grand synthesis / bring together the best of an entire era",
+          "literalBreakdown": "集 (gather/synthesize) + 大成 (great complete harmony)",
+          "radicalHint": "隹 + 木 in 集; 戈 in 成",
+          "partOfSpeech": "verb / noun phrase"
+        },
+        {
+          "id": "v-u45-luhuochunqing",
+          "hanzi": "炉火纯青",
+          "pinyin": "lúhuǒchúnqīng",
+          "english": "pure mastery / perfection honed like a furnace burning pure blue",
+          "literalBreakdown": "炉火 (smelting furnace fire) + 纯青 (burns pure blue without smoke)",
+          "radicalHint": "火 (fire) in 炉 and 火",
+          "partOfSpeech": "idiom (chengyu)"
+        }
+      ],
+      "characters": [
+        {
+          "char": "薪",
+          "pinyin": "xīn",
+          "meaning": "firewood / fuel / salary",
+          "radical": "艹",
+          "radicalMeaning": "grass / brushwood",
+          "mnemonic": "Freshly cut herbs and timber (`艹 + 新`) feeding an eternal torch passed across ages (薪火相传, 薪酬)."
+        },
+        {
+          "char": "火",
+          "pinyin": "huǒ",
+          "meaning": "fire / flame / vitality",
+          "radical": "火",
+          "radicalMeaning": "fire",
+          "mnemonic": "Sparks rising on both sides of a central blaze — living cultural fire handed onward (薪火相传, 炉火纯青)."
+        },
+        {
+          "char": "造",
+          "pinyin": "zào",
+          "meaning": "reach / attain / create / build",
+          "radical": "辶",
+          "radicalMeaning": "walk / travel",
+          "mnemonic": "Pressing forward (`辶`) toward a grand announcement (`告`) — attaining the summit of mastery (登峰造极, 深造)."
+        },
+        {
+          "char": "登",
+          "pinyin": "dēng",
+          "meaning": "ascend / climb / mount / publish",
+          "radical": "癶",
+          "radicalMeaning": "striding footsteps",
+          "mnemonic": "Stepping briskly upward above sacred vessels (`癶 + 豆`) — scaling the summit of mastery (登峰造极, 攀登)."
+        },
+        {
+          "char": "峰",
+          "pinyin": "fēng",
+          "meaning": "mountain peak / summit / apex",
+          "radical": "山",
+          "radicalMeaning": "mountain",
+          "mnemonic": "A sharp jagged mountain spire (山 + 夆) towering above clouds — the pinnacle of achievement (登峰造极, 巅峰)."
+        },
+        {
+          "char": "刃",
+          "pinyin": "rèn",
+          "meaning": "blade edge / sharp knife",
+          "radical": "刀",
+          "radicalMeaning": "knife",
+          "mnemonic": "A single notch marking the keenest edge of a knife (刀 + 丶) — gliding effortlessly through complexity (游刃有余, 迎刃而解)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u45-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching tribute to lifelong mastery.",
+          "audioText": "这门经师徒几代薪火相传的传统工艺，到了他这一代可谓集大成且登峰造极、游刃有余",
+          "audioPinyin": "Zhè mén jīng shītú jǐ dài xīnhuǒxiāngchuán de chuántǒng gōngyì, dàole tā zhè yí dài kěwèi jídàchéng qiě dēngfēngzàojí, yóurènyǒuyú",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "这门经师徒几代薪火相传的传统工艺，到了他这一代可谓集大成且登峰造极、游刃有余",
+              "pinyin": "Zhè mén jīng shītú jǐ dài xīnhuǒxiāngchuán de chuántǒng gōngyì, dàole tā zhè yí dài kěwèi jídàchéng qiě dēngfēngzàojí, yóurènyǒuyú",
+              "label": "This craft passed down across generations of masters culminated in his generation as effortless pinnacle perfection"
+            },
+            {
+              "id": "b",
+              "hanzi": "儒家注重修身入世，道家崇尚顺应自然，二者在追求和谐上殊途同归",
+              "pinyin": "Rújiā zhùzhòng xiūshēn rùshì, Dàojiā chóngshàng shùnyìng zìrán, èrzhě zài zhuīqiú héxié shàng shūtútóngguī",
+              "label": "Confucianism stresses civic cultivation and Daoism natural harmony; both converge on seeking harmony"
+            },
+            {
+              "id": "c",
+              "hanzi": "听众被她娓娓道来的叙述节奏吸引，不知不觉听完两小时",
+              "pinyin": "Tīngzhòng bèi tā wěiwěidàolái de xùshù jiézòu xīyǐn, bùzhībùjué tīngwán liǎng xiǎoshí",
+              "label": "Audiences were captivated by her unhurried storytelling pace and listened through two full hours"
+            },
+            {
+              "id": "d",
+              "hanzi": "那篇评论虽短却鞭辟入里，直接点出了问题的体制根源",
+              "pinyin": "Nà piān pínglùn suī duǎn què biānpìrùlǐ, zhíjiē diǎnchū le wèntí de tǐzhì gēnyuán",
+              "label": "Though brief, that commentary pierced straight to the institutional root of the issue"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "薪火相传 = pass the torch down; 集大成 = grand culmination; 登峰造极 = pinnacle of perfection; 游刃有余 = effortless mastery."
+        },
+        {
+          "id": "u45-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 同 (same / together) in 殊途同归.",
+          "audioText": "同",
+          "baseSyllable": "tong",
+          "options": [
+            { "id": "t1", "hanzi": "通", "pinyin": "tōng", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "同", "pinyin": "tóng", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "统", "pinyin": "tǒng", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "痛", "pinyin": "tòng", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "同 (tóng) uses a steady rising 2nd tone."
+        },
+        {
+          "id": "u45-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Passed down like torch-fire across generations, this craft ultimately reached pinnacle perfection.'",
+          "englishPrompt": "Passed down like torch-fire across generations, this craft ultimately reached pinnacle perfection.",
+          "tiles": [
+            { "id": "s1", "hanzi": "经数代薪火相传", "pinyin": "jīng shù dài xīnhuǒxiāngchuán" },
+            { "id": "s2", "hanzi": "这项传统技艺", "pinyin": "zhè xiàng chuántǒng jìyì" },
+            { "id": "s3", "hanzi": "登峰造极", "pinyin": "dēngfēngzàojí" },
+            { "id": "s4", "hanzi": "终究", "pinyin": "zhōngjiū" },
+            { "id": "s5", "hanzi": "殊途同归", "pinyin": "shūtútóngguī" }
+          ],
+          "correctSequence": ["这项传统技艺", "经数代薪火相传", "终究", "登峰造极"],
+          "fullHanzi": "这项传统技艺经数代薪火相传终究登峰造极。",
+          "fullPinyin": "Zhè xiàng chuántǒng jìyì jīng shù dài xīnhuǒxiāngchuán zhōngjiū dēngfēngzàojí.",
+          "explanation": "Subject (这项传统技艺) + lineage process (经数代薪火相传) + culmination (终究登峰造极)."
+        },
+        {
+          "id": "u45-l2-d4",
+          "type": "matching",
+          "prompt": "Match each crowning HSK 9 idiom with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "薪火相传", "pinyin": "xīnhuǒxiāngchuán", "english": "pass the torch continuously" },
+            { "id": "p2", "hanzi": "殊途同归", "pinyin": "shūtútóngguī", "english": "diverse paths converge on one truth" },
+            { "id": "p3", "hanzi": "游刃有余", "pinyin": "yóurènyǒuyú", "english": "handle effortlessly with ease" },
+            { "id": "p4", "hanzi": "集大成", "pinyin": "jídàchéng", "english": "synthesize into grand culmination" }
+          ],
+          "explanation": "Fitting culmination to your entire HSK 1–9 HanziPath journey!"
+        },
+        {
+          "id": "u45-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the Chengyu from Zhuangzi meaning 'handle complex challenges with effortless ease'.",
+          "sentenceBefore": "她不仅精通宏观金融模型，跨文化外交谈判也同样处理得",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Tā bùjǐn jīngtōng hóngguān jīnróng móxíng, kuà wénhuà wàijiāo tánpàn yě tóngyàng chǔlǐ de ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "Not only has she mastered macroeconomic models, she also handles cross-cultural diplomatic negotiations with effortless ease.",
+          "options": [
+            { "id": "f1", "hanzi": "游刃有余", "pinyin": "yóurènyǒuyú" },
+            { "id": "f2", "hanzi": "沧海桑田", "pinyin": "cānghǎisāngtián" },
+            { "id": "f3", "hanzi": "薪火相传", "pinyin": "xīnhuǒxiāngchuán" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "处理得游刃有余 = handle with smooth, unhurried mastery and spare ease."
+        }
+      ]
+    }
+  ]
+}

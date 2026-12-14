@@ -1,0 +1,510 @@
+{
+  "id": "unit-44",
+  "unitNumber": 44,
+  "hskLevel": 9,
+  "title": "Philosophical Aesthetics, Epistemology & Existential Inquiry",
+  "subtitle": "Explore metaphysics, Chan insight & freedom: 本体, 思辨, 虚实, 禅意, 澄明, 桎梏, 悖谬, 超脱, 笃定, and 境界",
+  "icon": "🪷",
+  "accentColor": "indigo",
+  "lessons": [
+    {
+      "id": "u44-l1",
+      "unitId": "unit-44",
+      "order": 1,
+      "title": "Critical Inquiry & Breaking Dogma (虚实, 思辨, 禅意, 澄明, 桎梏, 悖谬)",
+      "description": "Examine dialectics of 虚实, sharpen critical 思辨, glimpse 禅意, reach 澄明 clarity, and shed mental 桎梏.",
+      "xpReward": 90,
+      "estimatedMinutes": 7,
+      "introCard": {
+        "title": "Philosophical Clarity: 思辨破除桎梏，虚实尽显澄明",
+        "summary": "At HSK 9, philosophical prose weaves together dialectical aesthetics (`虚实`—emptiness and fullness), disciplined critical inquiry (`思辨`—speculative reasoning), contemplative `禅意` (Chan stillness), and lucid `澄明` (unclouded clarity). True thinking refuses `悖谬` (absurd contradictions) and breaks free from rigid ideological `桎梏` (fetters & handcuffs of thought).",
+        "grammarPoints": [
+          {
+            "pattern": "虚实相生  |  理性思辨  |  挣脱……桎梏",
+            "pinyin": "xūshí xiāngshēng / lǐxìng sībiàn / zhèngtuō ... zhìgù",
+            "explanation": "桎 originally meant wooden ankle stocks and 梏 meant wooden handcuffs; figuratively, 挣脱传统桎梏 / 打破思想桎梏 means shedding inherited mental shackles. In Daoist and Chan aesthetics, 虚实相生 ('emptiness and substance generate one another') treats silence and blank space as active presence.",
+            "example": {
+              "hanzi": "唯有借助独立思辨挣脱教条桎梏，方能看穿看似严密却暗藏悖谬的伪命题。",
+              "pinyin": "Wéiyǒu jièzhù dúlì sībiàn zhèngtuō jiàotiáo zhìgù, fāng néng kànchuān kànsì yánmì què àncáng bèimiù de wěi mìngtí.",
+              "english": "Only by shedding the shackles of dogma through independent critical thought can one see through pseudo-propositions that appear rigorous yet conceal absurdity."
+            }
+          },
+          {
+            "pattern": "富有禅意  |  心境澄明",
+            "pinyin": "fùyǒu chányì / xīnjìng chéngmíng",
+            "explanation": "澄 literally means muddy water settling until crystal clear (`氵 + 登`). Paired with 明, 澄明 describes both clear morning air and unclouded existential lucidity after passing through 禅意 (meditative reflection).",
+            "example": {
+              "hanzi": "全诗虚实相生、颇具禅意，读毕令原本浮躁的心境骤然澄明。",
+              "pinyin": "Quánshī xūshí xiāngshēng, pō jù chányì, dúbì lìng yuánběn fúzào de xīnjìng zhòurán chéngmíng.",
+              "english": "Weaving emptiness and substance with rich Chan stillness, the poem leaves an anxious mind suddenly crystal clear."
+            }
+          }
+        ],
+        "culturalNote": "In Chinese aesthetics (painting, garden design, and Chan poetry), 虚实相生 treats stillness and empty white space as just as expressive as ink."
+      },
+      "vocabulary": [
+        {
+          "id": "v-u44-xushi",
+          "hanzi": "虚实",
+          "pinyin": "xūshí",
+          "english": "emptiness and substance / illusion and reality",
+          "literalBreakdown": "虚 (empty/void/intangible) + 实 (solid/concrete)",
+          "radicalHint": "虍 in 虚; 宀 in 实",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "中国水墨画讲究虚实结合，于无墨处见天地之阔。",
+            "pinyin": "Zhōngguó shuǐmòhuà jiǎngjiu xūshí jiéhé, yú wú mò chù jiàn tiāndì zhī kuò.",
+            "english": "Chinese ink-wash painting prizes the interplay of void and solid, revealing vast cosmos where no ink falls."
+          }
+        },
+        {
+          "id": "v-u44-sibian",
+          "hanzi": "思辨",
+          "pinyin": "sībiàn",
+          "english": "speculative reasoning / critical philosophical inquiry",
+          "literalBreakdown": "思 (reflect thoughtfully) + 辨 (discern/distinguish)",
+          "radicalHint": "心 in 思; 辛 (sharp analysis) in 辨",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-u44-chanyi",
+          "hanzi": "禅意",
+          "pinyin": "chányì",
+          "english": "Chan (Zen) spirit / serene contemplative depth",
+          "literalBreakdown": "禅 (Chan meditation) + 意 (inner mood/flavor)",
+          "radicalHint": "礻 (spiritual) in 禅; 心 in 意",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-u44-chengming",
+          "hanzi": "澄明",
+          "pinyin": "chéngmíng",
+          "english": "crystal-clear / limpid and lucid (mind, sky, truth)",
+          "literalBreakdown": "澄 (water settling clear) + 明 (bright/luminous)",
+          "radicalHint": "氵 (water) in 澄; 日 + 月 in 明",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-u44-zhigu",
+          "hanzi": "桎梏",
+          "pinyin": "zhìgù",
+          "english": "fetters and shackles (literal or ideological restraints)",
+          "literalBreakdown": "桎 (wooden ankle stocks) + 梏 (wooden handcuffs)",
+          "radicalHint": "木 (heavy wood) on both 桎 and 梏",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-u44-beimiu",
+          "hanzi": "悖谬",
+          "pinyin": "bèimiù",
+          "english": "absurd / paradoxical and fallacious",
+          "literalBreakdown": "悖 (contrary to reason) + 谬 (false/erroneous)",
+          "radicalHint": "忄 in 悖; 讠 in 谬",
+          "partOfSpeech": "adjective / noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "虚",
+          "pinyin": "xū",
+          "meaning": "empty / void / intangible / modest",
+          "radical": "虍",
+          "radicalMeaning": "tiger stripes / hollow cliff",
+          "mnemonic": "An empty hilltop hollow above rising mist (`虍 + 业`) — fertile void balanced against solid reality (虚实, 谦虚)."
+        },
+        {
+          "char": "禅",
+          "pinyin": "chán",
+          "meaning": "Chan (Zen) meditation / quiet contemplation",
+          "radical": "礻",
+          "radicalMeaning": "spirit / altar",
+          "mnemonic": "Spiritual stillness (礻) simplifying scattered thoughts into singleness (单) — serene meditative focus (禅意, 禅宗)."
+        },
+        {
+          "char": "澄",
+          "pinyin": "chéng",
+          "meaning": "clear / settle (sediment) / limpid",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Still water (氵) rising cleanly above settled sediment (登) — luminous lucidity of mind (澄明, 澄清)."
+        },
+        {
+          "char": "桎",
+          "pinyin": "zhì",
+          "meaning": "wooden fetters / ankle stocks / shackle",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "mnemonic": "Heavy wooden beams (木) locking feet down upon the spot (`至`) — dogmatic restraints to break (桎梏)."
+        },
+        {
+          "char": "梏",
+          "pinyin": "gù",
+          "meaning": "wooden handcuffs / constrain",
+          "radical": "木",
+          "radicalMeaning": "wood",
+          "mnemonic": "Thick wooden collar (木) silencing free movement (`告`) — paired shackles (桎梏)."
+        },
+        {
+          "char": "谬",
+          "pinyin": "miù",
+          "meaning": "false / erroneous / absurd / fallacy",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Words (讠) tangled up in feathery illusions (`翏`) — glaring philosophical absurdity (悖谬, 荒谬)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u44-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching philosophical statement.",
+          "audioText": "深刻思辨能揭示貌似合理的悖谬之处，并助人挣脱精神桎梏而抵达澄明禅意",
+          "audioPinyin": "Shēnkè sībiàn néng jiēshì màosì hélǐ de bèimiù zhī chù, bìng zhùrén zhèngtuō jīngshén zhìgù ér dǐdá chéngmíng chányì",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "深刻思辨能揭示貌似合理的悖谬之处，并助人挣脱精神桎梏而抵达澄明禅意",
+              "pinyin": "Shēnkè sībiàn néng jiēshì màosì hélǐ de bèimiù zhī chù, bìng zhùrén zhèngtuō jīngshén zhìgù ér dǐdá chéngmíng chányì",
+              "label": "Deep critical inquiry exposes seemingly plausible absurdities and frees one from mental shackles toward lucid serenity"
+            },
+            {
+              "id": "b",
+              "hanzi": "美学研究不仅关注技巧本身，更追问存在与审美的本体意义",
+              "pinyin": "Měixué yánjiū bùjǐn guānzhù jìqiǎo běnshēn, gèng zhuīwèn cúnzài yǔ shěnměi de běntǐ yìyì",
+              "label": "Aesthetic inquiry examines not just technique, but also the ontological meaning of beauty"
+            },
+            {
+              "id": "c",
+              "hanzi": "经历世事沉浮后，他愈发超脱淡然，信念却前所未有地笃定",
+              "pinyin": "Jīnglì shìshì chénfú hòu, tā yùfā chāotuō dànrán, xìnniàn què qiánsuǒwèiyǒu de dǔdìng",
+              "label": "After worldly ups and downs, he grew ever more detached yet unprecedentedly steadfast in conviction"
+            },
+            {
+              "id": "d",
+              "hanzi": "传统园林运用虚实对比，令有限空间呈现无限气象",
+              "pinyin": "Chuántǒng yuánlín yùnyòng xūshí duìbǐ, lìng yǒuxiàn kōngjiān chéngxiàn wúxiàn qìxiàng",
+              "label": "Classical gardens contrast void and solid so finite space opens into boundless atmosphere"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "思辨 = speculative reasoning; 悖谬 = fallacy/absurdity; 桎梏 = shackles; 澄明禅意 = lucid Chan stillness."
+        },
+        {
+          "id": "u44-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 虚 (void / intangible) in 虚实.",
+          "audioText": "虚",
+          "baseSyllable": "xu",
+          "options": [
+            { "id": "t1", "hanzi": "虚", "pinyin": "xū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "徐", "pinyin": "xú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "许", "pinyin": "xǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "续", "pinyin": "xù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "虚 (xū) carries a high steady 1st tone."
+        },
+        {
+          "id": "u44-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Deep critical inquiry helps shatter the shackles of fixed ideas, bringing the mind to crystal clarity.'",
+          "englishPrompt": "Deep critical inquiry helps shatter the shackles of fixed ideas, bringing the mind to crystal clarity.",
+          "tiles": [
+            { "id": "s1", "hanzi": "有助于打破", "pinyin": "yǒuzhùyú dǎpò" },
+            { "id": "s2", "hanzi": "深刻思辨", "pinyin": "shēnkè sībiàn" },
+            { "id": "s3", "hanzi": "使心境趋于澄明", "pinyin": "shǐ xīnjìng qūyú chéngmíng" },
+            { "id": "s4", "hanzi": "既有观念桎梏", "pinyin": "jìyǒu guānniàn zhìgù" },
+            { "id": "s5", "hanzi": "悖谬", "pinyin": "bèimiù" }
+          ],
+          "correctSequence": ["深刻思辨", "有助于打破", "既有观念桎梏", "使心境趋于澄明"],
+          "fullHanzi": "深刻思辨有助于打破既有观念桎梏使心境趋于澄明。",
+          "fullPinyin": "Shēnkè sībiàn yǒuzhùyú dǎpò jìyǒu guānniàn zhìgù shǐ xīnjìng qūyú chéngmíng.",
+          "explanation": "Subject (深刻思辨) + verb phrase (有助于打破既有观念桎梏) + result clause (使心境趋于澄明)."
+        },
+        {
+          "id": "u44-l1-d4",
+          "type": "matching",
+          "prompt": "Match each philosophical concept with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "思辨", "pinyin": "sībiàn", "english": "critical speculative inquiry" },
+            { "id": "p2", "hanzi": "澄明", "pinyin": "chéngmíng", "english": "crystal-clear lucidity" },
+            { "id": "p3", "hanzi": "桎梏", "pinyin": "zhìgù", "english": "shackles / constraints" },
+            { "id": "p4", "hanzi": "悖谬", "pinyin": "bèimiù", "english": "absurd / fallacious" }
+          ],
+          "explanation": "Notice 桎梏 has the wood radical on both characters—echoing ancient timber restraints."
+        },
+        {
+          "id": "u44-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the term meaning 'ideological fetters / mental shackles'.",
+          "sentenceBefore": "科学革命的起点，往往在于科学家勇于突破权威学说的",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Kēxué gémìng de qǐdiǎn, wǎngwǎng zàiyú kēxuéjiā yǒngyú tūpò quánwēi xuéshuō de ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "The starting point of scientific revolutions often lies in scientists daring to break through the shackles of authoritative doctrine.",
+          "options": [
+            { "id": "f1", "hanzi": "桎梏", "pinyin": "zhìgù" },
+            { "id": "f2", "hanzi": "禅意", "pinyin": "chányì" },
+            { "id": "f3", "hanzi": "虚实", "pinyin": "xūshí" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "突破……桎梏 = break through constraining shackles."
+        }
+      ]
+    },
+    {
+      "id": "u44-l2",
+      "unitId": "unit-44",
+      "order": 2,
+      "title": "Ontology, Realization & Inner Steadfastness (本体, 超脱, 笃定, 境界, 顿悟)",
+      "description": "Probe metaphysical 本体, ascend spiritual 境界, balance 超脱 detachment with 笃定 resolve, and cherish 顿悟.",
+      "xpReward": 90,
+      "estimatedMinutes": 7,
+      "introCard": {
+        "title": "Existential Poise: 本体追问, 豁然顿悟与超脱笃定",
+        "summary": "Ontology (`本体论`) inquires into ultimate being (`本体`). Across Chinese philosophy, cultivating one's spiritual `境界` (state of consciousness / realm of mastery) harmonizes two seemingly opposite virtues: `超脱` (rising cleanly above petty gain and vanity) while remaining `笃定` (quietly resolute and unshakeable in moral conviction)—often crystalized through contemplative stillness (`静寂`) and sudden `顿悟` (awakening insight) into `玄奥` (profound mystery).",
+        "grammarPoints": [
+          {
+            "pattern": "追问 + 本体  |  提升人生境界  |  超脱世俗",
+            "pinyin": "zhuīwèn běntǐ / tíshēng rénshēng jìngjiè / chāotuō shìsú",
+            "explanation": "境界 denotes not merely skill level, but moral, artistic, and existential depth (`艺术境界`, `精神境界`). 超脱 means rising freely above worldly entanglements (`超脱名利`) without becoming cynical.",
+            "example": {
+              "hanzi": "真正的高明之处在于，既能在精神上超脱功利得失，又在追问存在本体时保持笃定。",
+              "pinyin": "Zhēnzhèng de gāomíng zhī chù zàiyú, jì néng zài jīngshén shàng chāotuō gōnglì déshī, yòu zài zhuīwèn cúnzài běntǐ shí bǎochí dǔdìng.",
+              "english": "True wisdom lies in rising spiritually above utilitarian gain and loss while remaining steadfast when questioning the essence of existence."
+            }
+          },
+          {
+            "pattern": "静寂之中的顿悟  |  玄奥幽微",
+            "pinyin": "jìngjì zhī zhōng de dùnwù / xuán'ào yōuwēi",
+            "explanation": "笃 pictures a purebred bamboo horse striding faithfully (`竹 + 马`), meaning calm, earnest certainty (`信念笃定`). Contrast Chan's gradual study with sudden `顿悟` ('instant realization' emerging out of quiet `静寂`).",
+            "example": {
+              "hanzi": "在漫长静寂的思考后，她忽然对这番玄奥道理生出一种通透的顿悟。",
+              "pinyin": "Zài màncháng jìngjì de sīkǎo hòu, tā hūrán duì zhè fān xuán'ào dàolǐ shēngchū yì zhǒng tōngtòu de dùnwù.",
+              "english": "After prolonged quiet contemplation, she suddenly experienced a lucid breakthrough of insight into those profound principles."
+            }
+          }
+        ],
+        "culturalNote": "Scholar Wang Guowei famously outlined 'Three Realms (境界)' of scholarship in classical lyrics—moving from longing through tireless striving to effortless epiphany."
+      },
+      "vocabulary": [
+        {
+          "id": "v-u44-benti",
+          "hanzi": "本体",
+          "pinyin": "běntǐ",
+          "english": "noumenon / essence / ontological entity itself",
+          "literalBreakdown": "本 (fundamental root) + 体 (embodied substance)",
+          "radicalHint": "木 (tree root) in 本; 亻 (body) in 体",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "本体论旨在探讨世界存在最根本的依据与本质。",
+            "pinyin": "Běntǐlùn zhǐzài tàntǎo shìjiè cúnzài zuì gēnběn de yījù yǔ běnzhì.",
+            "english": "Ontology aims to investigate the most fundamental ground and essence of existence."
+          }
+        },
+        {
+          "id": "v-u44-chaotuo",
+          "hanzi": "超脱",
+          "pinyin": "chāotuō",
+          "english": "transcendent / detached from worldly petty concerns",
+          "literalBreakdown": "超 (rise above/transcend) + 脱 (shed/unburden)",
+          "radicalHint": "走 (leap beyond) in 超; 月 in 脱",
+          "partOfSpeech": "adjective / verb"
+        },
+        {
+          "id": "v-u44-duding",
+          "hanzi": "笃定",
+          "pinyin": "dǔdìng",
+          "english": "calmly resolute / deeply convinced / unshakeable",
+          "literalBreakdown": "笃 (earnest/faithful) + 定 (settled/firm)",
+          "radicalHint": "竹 (bamboo) + 马 in 笃",
+          "partOfSpeech": "adjective / adverb"
+        },
+        {
+          "id": "v-u44-jingjie",
+          "hanzi": "境界",
+          "pinyin": "jìngjiè",
+          "english": "realm of consciousness / spiritual or artistic plane",
+          "literalBreakdown": "境 (inner mental landscape) + 界 (horizon/plane)",
+          "radicalHint": "土 in 境; 田 in 界",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-u44-dunwu",
+          "hanzi": "顿悟",
+          "pinyin": "dùnwù",
+          "english": "sudden enlightenment / instant profound realization",
+          "literalBreakdown": "顿 (suddenly/in an instant) + 悟 (awaken/understand)",
+          "radicalHint": "页 in 顿; 忄 (heart/mind) in 悟",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-u44-xuanao",
+          "hanzi": "玄奥",
+          "pinyin": "xuán'ào",
+          "english": "profound and mysterious / abstruse (philosophy)",
+          "literalBreakdown": "玄 (dark subtle mystery) + 奥 (deep inner chamber)",
+          "radicalHint": "玄 (deep skein); 大 in 奥",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-u44-jingji",
+          "hanzi": "静寂",
+          "pinyin": "jìngjì",
+          "english": "profoundly still / serene silence",
+          "literalBreakdown": "静 (tranquil/calm) + 寂 (solitary stillness)",
+          "radicalHint": "青 in 静; 宀 (roof) in 寂",
+          "partOfSpeech": "adjective / noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "超",
+          "pinyin": "chāo",
+          "meaning": "transcend / surpass / exceed",
+          "radical": "走",
+          "radicalMeaning": "walk / leap",
+          "mnemonic": "Leaping forward (走) cleanly out of conventional summons (`召`) — transcending limits (超脱, 超越)."
+        },
+        {
+          "char": "脱",
+          "pinyin": "tuō",
+          "meaning": "shed / take off / escape / unburden",
+          "radical": "月",
+          "radicalMeaning": "flesh / body",
+          "mnemonic": "Sloughing off heavy outer weight from the body (月 + 兑) — liberating detachment (超脱, 摆脱)."
+        },
+        {
+          "char": "笃",
+          "pinyin": "dǔ",
+          "meaning": "steadfast / sincere / earnest",
+          "radical": "竹",
+          "radicalMeaning": "bamboo",
+          "mnemonic": "A trusty horse (马) striding steadily alongside bamboo tallies (竹) — unshakeable inner certainty (笃定, 笃信)."
+        },
+        {
+          "char": "玄",
+          "pinyin": "xuán",
+          "meaning": "profound / subtle / dark mystery (Daoist)",
+          "radical": "玄",
+          "radicalMeaning": "mysterious skein",
+          "mnemonic": "Knotted silk threads disappearing into shadow — Daoist mystery of mysteries (玄奥, 玄妙)."
+        },
+        {
+          "char": "寂",
+          "pinyin": "jì",
+          "meaning": "silent / still / tranquil / solitary",
+          "radical": "宀",
+          "radicalMeaning": "roof / room",
+          "mnemonic": "Beneath a quiet sanctuary roof (宀), only measured stillness (`叔`) remains — meditative silence (静寂, 沉寂)."
+        },
+        {
+          "char": "悟",
+          "pinyin": "wù",
+          "meaning": "realize / awaken / comprehend deeply",
+          "radical": "忄",
+          "radicalMeaning": "heart / mind",
+          "mnemonic": "When one's own true self (`吾`) meets the open heart (忄) — awakening insight (顿悟, 觉悟)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u44-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching statement on existential poise.",
+          "audioText": "经历静寂中的沉思与顿悟后，他对存在本体的理解愈发笃定，精神境界也格外超脱",
+          "audioPinyin": "Jīnglì jìngjì zhōng de chénsī yǔ dùnwù hòu, tā duì cúnzài běntǐ de lǐjiě yùfā dǔdìng, jīngshén jìngjiè yě géwài chāotuō",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "经历静寂中的沉思与顿悟后，他对存在本体的理解愈发笃定，精神境界也格外超脱",
+              "pinyin": "Jīnglì jìngjì zhōng de chénsī yǔ dùnwù hòu, tā duì cúnzài běntǐ de lǐjiě yùfā dǔdìng, jīngshén jìngjiè yě géwài chāotuō",
+              "label": "After silent contemplation and sudden realization, his grasp of being grew steadier and his spiritual realm transcendent"
+            },
+            {
+              "id": "b",
+              "hanzi": "过分晦涩玄奥的表达反而会让哲学失去公共交流价值",
+              "pinyin": "Guòfèn huìsè xuán'ào de biǎodá fǎn'ér huì ràng zhéxué shīqù gōnggòng jiāoliú jiàzhí",
+              "label": "Overly obscure expression actually strips philosophy of public communicative value"
+            },
+            {
+              "id": "c",
+              "hanzi": "面对荒唐悖谬的指控，他选择以冷静证据作出有力回应",
+              "pinyin": "Miànduì huāngtáng bèimiù de zhǐkòng, tā xuǎnzé yǐ lěngjìng zhèngjù zuòchū yǒulì huíyìng",
+              "label": "Facing absurd accusations, he chose to respond forcefully with calm evidence"
+            },
+            {
+              "id": "d",
+              "hanzi": "好的艺术作品往往用最小笔墨展现最丰富的人间禅意",
+              "pinyin": "Hǎo de yìshù zuòpǐn wǎngwǎng yòng zuìxiǎo bǐmò zhǎnxiàn zuì fēngfù de rénjiān chányì",
+              "label": "Great artworks often use minimal brushstrokes to show rich everyday serenity"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "静寂 = serene stillness; 顿悟 = sudden realization; 本体 = essence/being; 笃定 = steadfast; 境界超脱 = transcendent realm."
+        },
+        {
+          "id": "u44-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 悟 (realize / awaken) in 顿悟.",
+          "audioText": "悟",
+          "baseSyllable": "wu",
+          "options": [
+            { "id": "t1", "hanzi": "屋", "pinyin": "wū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "无", "pinyin": "wú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "五", "pinyin": "wǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "悟", "pinyin": "wù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "悟 (wù) has a clear falling 4th tone."
+        },
+        {
+          "id": "u44-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'After contemplation and sudden insight, his spiritual realm became ever more transcendent and steadfast.'",
+          "englishPrompt": "After contemplation and sudden insight, his spiritual realm became ever more transcendent and steadfast.",
+          "tiles": [
+            { "id": "s1", "hanzi": "与顿悟后", "pinyin": "yǔ dùnwù hòu" },
+            { "id": "s2", "hanzi": "历经思考", "pinyin": "lìjīng sīkǎo" },
+            { "id": "s3", "hanzi": "愈发超脱笃定", "pinyin": "yùfā chāotuō dǔdìng" },
+            { "id": "s4", "hanzi": "他的精神境界", "pinyin": "tā de jīngshén jìngjiè" },
+            { "id": "s5", "hanzi": "本体", "pinyin": "běntǐ" }
+          ],
+          "correctSequence": ["历经思考", "与顿悟后", "他的精神境界", "愈发超脱笃定"],
+          "fullHanzi": "历经思考与顿悟后他的精神境界愈发超脱笃定。",
+          "fullPinyin": "Lìjīng sīkǎo yǔ dùnwù hòu tā de jīngshén jìngjiè yùfā chāotuō dǔdìng.",
+          "explanation": "Temporal frame (历经思考与顿悟后) + subject (他的精神境界) + stative predicate (愈发超脱笃定)."
+        },
+        {
+          "id": "u44-l2-d4",
+          "type": "matching",
+          "prompt": "Match each metaphysical & inner-state term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "本体", "pinyin": "běntǐ", "english": "essence / noumenon" },
+            { "id": "p2", "hanzi": "超脱", "pinyin": "chāotuō", "english": "transcendent detachment" },
+            { "id": "p3", "hanzi": "笃定", "pinyin": "dǔdìng", "english": "calmly resolute" },
+            { "id": "p4", "hanzi": "境界", "pinyin": "jìngjiè", "english": "spiritual or artistic realm" }
+          ],
+          "explanation": "These four terms allow poised expression in philosophy, art criticism, and essays."
+        },
+        {
+          "id": "u44-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the adjective meaning 'calmly convinced / unshakeably resolute'.",
+          "sentenceBefore": "无论外界评论如何喧嚣，他对自己追求的方向始终保持",
+          "sentenceAfter": "的信念。",
+          "sentencePinyinBefore": "Wúlùn wàijiè pínglùn rúhé xuānxiāo, tā duì zìjǐ zhuīqiú de fāngxiàng shǐzhōng bǎochí ",
+          "sentencePinyinAfter": " de xìnniàn.",
+          "englishTranslation": "No matter how noisy external commentary grows, he always preserves unshakeable conviction in his chosen path.",
+          "options": [
+            { "id": "f1", "hanzi": "笃定", "pinyin": "dǔdìng" },
+            { "id": "f2", "hanzi": "超脱", "pinyin": "chāotuō" },
+            { "id": "f3", "hanzi": "玄奥", "pinyin": "xuán'ào" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "保持笃定的信念 = maintain calm, unshakeable conviction."
+        }
+      ]
+    }
+  ]
+}

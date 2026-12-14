@@ -1,0 +1,521 @@
+{
+  "id": "unit-1",
+  "unitNumber": 1,
+  "hskLevel": 1,
+  "title": "Greetings, Pronouns & Basic Verbs",
+  "subtitle": "Say hello, introduce yourself, and negate with 不",
+  "icon": "👋",
+  "accentColor": "emerald",
+  "lessons": [
+    {
+      "id": "u1-l1",
+      "unitId": "unit-1",
+      "order": 1,
+      "title": "Hello, Thanks & Goodbye",
+      "description": "Master essential everyday polite expressions and third-tone sandhi.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "introCard": {
+        "title": "Tone Sandhi in 你好 (nǐ hǎo)",
+        "summary": "When two 3rd-tone syllables appear side by side, the first automatically rises into a 2nd tone in natural speech (nǐ hǎo sounds like ní hǎo), even though we still write the tone mark as nǐ hǎo.",
+        "grammarPoints": [
+          {
+            "pattern": "你好 / 您好",
+            "pinyin": "nǐ hǎo / nín hǎo",
+            "explanation": "Use 你好 (nǐ hǎo) casually with peers, and 您好 (nín hǎo) to show polite respect to elders, teachers, or customers.",
+            "example": {
+              "hanzi": "你好，谢谢！",
+              "pinyin": "Nǐ hǎo, xièxie!",
+              "english": "Hello, thank you!"
+            }
+          },
+          {
+            "pattern": "谢谢 → 不客气",
+            "pinyin": "xièxie → bú kèqi",
+            "explanation": "Reply to 谢谢 (thank you) with 不客气 (bú kèqi, 'you're welcome' — literally 'don't be polite/ceremonious'). Notice 不 changes from 4th tone bù to 2nd tone bú before another 4th tone!",
+            "example": {
+              "hanzi": "谢谢！— 不客气。",
+              "pinyin": "Xièxie! — Bú kèqi.",
+              "english": "Thank you! — You're welcome."
+            }
+          }
+        ],
+        "culturalNote": "In casual conversation among close friends, people often skip 谢谢 and instead compliment or offer help back—using 谢谢 too formally with best friends can even sound slightly distant."
+      },
+      "vocabulary": [
+        {
+          "id": "v-nihao",
+          "hanzi": "你好",
+          "pinyin": "nǐ hǎo",
+          "english": "Hello / Hi",
+          "literalBreakdown": "你 (you) + 好 (good)",
+          "radicalHint": "亻(person) + 女(woman) & 子(child)",
+          "partOfSpeech": "greeting",
+          "exampleSentence": {
+            "hanzi": "你好，很高兴认识你。",
+            "pinyin": "Nǐ hǎo, hěn gāoxìng rènshi nǐ.",
+            "english": "Hello, nice to meet you."
+          }
+        },
+        {
+          "id": "v-xiexie",
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "english": "Thank you",
+          "literalBreakdown": "谢 (thank) repeated for warmth; 2nd syllable becomes neutral tone",
+          "radicalHint": "讠(speech radical) — thanking uses words",
+          "partOfSpeech": "verb / phrase",
+          "exampleSentence": {
+            "hanzi": "谢谢你！",
+            "pinyin": "Xièxie nǐ!",
+            "english": "Thank you!"
+          }
+        },
+        {
+          "id": "v-bukeqi",
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "english": "You're welcome",
+          "literalBreakdown": "不 (not) + 客气 (polite / guest-like)",
+          "radicalHint": "宀 (roof) in 客 — welcoming a guest under your roof",
+          "partOfSpeech": "phrase",
+          "exampleSentence": {
+            "hanzi": "不客气，再见！",
+            "pinyin": "Bú kèqi, zàijiàn!",
+            "english": "You're welcome, goodbye!"
+          }
+        },
+        {
+          "id": "v-zaijian",
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "english": "Goodbye",
+          "literalBreakdown": "再 (again) + 见 (see / meet)",
+          "radicalHint": "见 resembles an eye on legs — seeing",
+          "partOfSpeech": "greeting",
+          "exampleSentence": {
+            "hanzi": "明天见，再见！",
+            "pinyin": "Míngtiān jiàn, zàijiàn!",
+            "english": "See you tomorrow, goodbye!"
+          }
+        },
+        {
+          "id": "v-duibuqi",
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "english": "I'm sorry",
+          "literalBreakdown": "对 (face) + 不起 (cannot rise to face)",
+          "radicalHint": "寸 (inch/hand) in 对; 走 (walk) in 起",
+          "partOfSpeech": "phrase",
+          "exampleSentence": {
+            "hanzi": "对不起！— 没关系。",
+            "pinyin": "Duìbuqǐ! — Méi guānxi.",
+            "english": "I'm sorry! — It's okay."
+          }
+        },
+        {
+          "id": "v-meiguanxi",
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "english": "It doesn't matter / It's okay",
+          "literalBreakdown": "没 (no) + 关系 (relation / consequence)",
+          "radicalHint": "氵(water) in 没",
+          "partOfSpeech": "phrase",
+          "exampleSentence": {
+            "hanzi": "没关系，不客气。",
+            "pinyin": "Méi guānxi, bú kèqi.",
+            "english": "It's okay, no problem."
+          }
+        }
+      ],
+      "characters": [
+        {
+          "char": "你",
+          "pinyin": "nǐ",
+          "meaning": "you",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) standing beside 尔 — pointing politely at 'you'."
+        },
+        {
+          "char": "好",
+          "pinyin": "hǎo",
+          "meaning": "good / well",
+          "radical": "女",
+          "radicalMeaning": "woman",
+          "mnemonic": "A mother (女) holding a child (子) is universally 'good'."
+        },
+        {
+          "char": "谢",
+          "pinyin": "xiè",
+          "meaning": "thank",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Speech (讠) + body (身) + inch/courtesy (寸): bowing your body while speaking thanks."
+        },
+        {
+          "char": "再",
+          "pinyin": "zài",
+          "meaning": "again",
+          "radical": "一",
+          "radicalMeaning": "one / horizontal",
+          "mnemonic": "A stacked frame crossed twice — doing something once more ('again')."
+        },
+        {
+          "char": "见",
+          "pinyin": "jiàn",
+          "meaning": "see / meet",
+          "radical": "见",
+          "radicalMeaning": "see",
+          "mnemonic": "A large eye (目-shaped top) perched on walking legs (儿) going out to see someone."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u1-l1-d1",
+          "type": "listening",
+          "prompt": "Listen to the Mandarin phrase and choose its English meaning.",
+          "audioText": "谢谢",
+          "audioPinyin": "xièxie",
+          "options": [
+            { "id": "a", "hanzi": "你好", "pinyin": "nǐ hǎo", "label": "Hello" },
+            { "id": "b", "hanzi": "谢谢", "pinyin": "xièxie", "label": "Thank you" },
+            { "id": "c", "hanzi": "再见", "pinyin": "zàijiàn", "label": "Goodbye" },
+            { "id": "d", "hanzi": "对不起", "pinyin": "duìbuqǐ", "label": "I'm sorry" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "谢谢 (xièxie) means 'Thank you'. Notice the second syllable softens to a light neutral tone."
+        },
+        {
+          "id": "u1-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully and pick the syllable with the matching tone.",
+          "audioText": "好",
+          "baseSyllable": "hao",
+          "options": [
+            { "id": "t1", "hanzi": "薅", "pinyin": "hāo", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "豪", "pinyin": "háo", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "好", "pinyin": "hǎo", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "号", "pinyin": "hào", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "好 (hǎo, good) uses the low-dipping 3rd tone."
+        },
+        {
+          "id": "u1-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Arrange the tiles to say: 'Thank you! — You're welcome.'",
+          "englishPrompt": "Thank you! You're welcome.",
+          "tiles": [
+            { "id": "s1", "hanzi": "谢谢", "pinyin": "xièxie" },
+            { "id": "s2", "hanzi": "不客气", "pinyin": "bú kèqi" },
+            { "id": "s3", "hanzi": "再见", "pinyin": "zàijiàn" }
+          ],
+          "correctSequence": ["谢谢", "不客气"],
+          "fullHanzi": "谢谢，不客气。",
+          "fullPinyin": "Xièxie, bú kèqi.",
+          "explanation": "谢谢 (xièxie) expresses thanks, and 不客气 (bú kèqi) responds 'You're welcome.'"
+        },
+        {
+          "id": "u1-l1-d4",
+          "type": "matching",
+          "prompt": "Match each Chinese greeting with its English meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "你好", "pinyin": "nǐ hǎo", "english": "Hello" },
+            { "id": "p2", "hanzi": "再见", "pinyin": "zàijiàn", "english": "Goodbye" },
+            { "id": "p3", "hanzi": "对不起", "pinyin": "duìbuqǐ", "english": "I'm sorry" },
+            { "id": "p4", "hanzi": "没关系", "pinyin": "méi guānxi", "english": "It's okay" }
+          ],
+          "explanation": "Pairing polite call-and-response expressions helps lock them into conversational memory."
+        },
+        {
+          "id": "u1-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete the polite response.",
+          "sentenceBefore": "对不起！ — ",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Duìbuqǐ! — ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "I'm sorry! — It's okay.",
+          "options": [
+            { "id": "f1", "hanzi": "没关系", "pinyin": "méi guānxi" },
+            { "id": "f2", "hanzi": "再见", "pinyin": "zàijiàn" },
+            { "id": "f3", "hanzi": "你好", "pinyin": "nǐ hǎo" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "When someone apologizes with 对不起 (duìbuqǐ), reply warmly with 没关系 (méi guānxi)."
+        }
+      ]
+    },
+    {
+      "id": "u1-l2",
+      "unitId": "unit-1",
+      "order": 2,
+      "title": "Pronouns, 是 (To Be) & 不 (Not)",
+      "description": "Build your first full Mandarin sentences with 我, 你, 他, 是, and 不.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "No Verb Conjugation! Subject + 是 + Noun",
+        "summary": "Mandarin verbs never change form for I/you/he/they or past/present. 是 (shì) stays 是 for everyone! To make it negative, put 不 (bù) right before 是 — where 不 shifts to 2nd tone bú before 4th-tone shì (bú shì).",
+        "grammarPoints": [
+          {
+            "pattern": "Subject + 是 / 不是 + Noun",
+            "pinyin": "Subject + shì / bú shì + Noun",
+            "explanation": "Use 是 to equate two nouns ('A is B'). Note: do NOT use 是 before standalone adjectives like 'good' or 'happy'!",
+            "example": {
+              "hanzi": "我是学生，他不是老师。",
+              "pinyin": "Wǒ shì xuésheng, tā bú shì lǎoshī.",
+              "english": "I am a student; he is not a teacher."
+            }
+          },
+          {
+            "pattern": "我叫… (Introducing your name)",
+            "pinyin": "Wǒ jiào...",
+            "explanation": "叫 (jiào, 'to be called') introduces names naturally: 我叫李明 (Wǒ jiào Lǐ Míng). Ask someone's name with 你叫什么名字？",
+            "example": {
+              "hanzi": "你叫什么名字？",
+              "pinyin": "Nǐ jiào shénme míngzi?",
+              "english": "What is your name?"
+            }
+          }
+        ],
+        "culturalNote": "他 (he), 她 (she), and 它 (it) are all pronounced identically as tā! In spoken Mandarin, context tells you who is meant, while written Chinese distinguishes the person radical 亻 vs. woman radical 女."
+      },
+      "vocabulary": [
+        {
+          "id": "v-wo",
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "english": "I / me",
+          "literalBreakdown": "Hand holding a halberd — ancient emblem of self",
+          "radicalHint": "戈 (halberd) on the right",
+          "partOfSpeech": "pronoun",
+          "exampleSentence": {
+            "hanzi": "我是李明。",
+            "pinyin": "Wǒ shì Lǐ Míng.",
+            "english": "I am Li Ming."
+          }
+        },
+        {
+          "id": "v-ta-he",
+          "hanzi": "他",
+          "pinyin": "tā",
+          "english": "he / him",
+          "literalBreakdown": "亻(person) + 也 (also)",
+          "radicalHint": "亻(person radical)",
+          "partOfSpeech": "pronoun",
+          "exampleSentence": {
+            "hanzi": "他是我的朋友。",
+            "pinyin": "Tā shì wǒ de péngyou.",
+            "english": "He is my friend."
+          }
+        },
+        {
+          "id": "v-ta-she",
+          "hanzi": "她",
+          "pinyin": "tā",
+          "english": "she / her",
+          "literalBreakdown": "女(woman) + 也 (also)",
+          "radicalHint": "女(woman radical)",
+          "partOfSpeech": "pronoun",
+          "exampleSentence": {
+            "hanzi": "她不是老师。",
+            "pinyin": "Tā bú shì lǎoshī.",
+            "english": "She is not a teacher."
+          }
+        },
+        {
+          "id": "v-women",
+          "hanzi": "我们",
+          "pinyin": "wǒmen",
+          "english": "we / us",
+          "literalBreakdown": "我 (I) + 们 (plural suffix for people)",
+          "radicalHint": "亻(person) + 门(door) in 们",
+          "partOfSpeech": "pronoun",
+          "exampleSentence": {
+            "hanzi": "我们是朋友。",
+            "pinyin": "Wǒmen shì péngyou.",
+            "english": "We are friends."
+          }
+        },
+        {
+          "id": "v-shi",
+          "hanzi": "是",
+          "pinyin": "shì",
+          "english": "to be (am / is / are)",
+          "literalBreakdown": "日 (sun) over 正 (upright) — straight as the midday sun",
+          "radicalHint": "日(sun) at the top",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "我是中国人。",
+            "pinyin": "Wǒ shì Zhōngguórén.",
+            "english": "I am Chinese."
+          }
+        },
+        {
+          "id": "v-bu",
+          "hanzi": "不",
+          "pinyin": "bù",
+          "english": "no / not",
+          "literalBreakdown": "Single negation marker placed before verbs/adjectives",
+          "radicalHint": "一 (horizontal bar)",
+          "partOfSpeech": "adverb",
+          "exampleSentence": {
+            "hanzi": "我不是学生。",
+            "pinyin": "Wǒ bú shì xuésheng.",
+            "english": "I am not a student."
+          }
+        },
+        {
+          "id": "v-jiao",
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "english": "to be called / call",
+          "literalBreakdown": "口 (mouth) + 丩 — calling out a name",
+          "radicalHint": "口 (mouth) on the left",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "你叫什么名字？",
+            "pinyin": "Nǐ jiào shénme míngzi?",
+            "english": "What is your name?"
+          }
+        },
+        {
+          "id": "v-shenme",
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "english": "what",
+          "literalBreakdown": "Interrogative word; stays in-place where the answer goes",
+          "radicalHint": "亻(person) + 十 (ten) in 什",
+          "partOfSpeech": "pronoun",
+          "exampleSentence": {
+            "hanzi": "这是什么？",
+            "pinyin": "Zhè shì shénme?",
+            "english": "What is this?"
+          }
+        }
+      ],
+      "characters": [
+        {
+          "char": "我",
+          "pinyin": "wǒ",
+          "meaning": "I / me",
+          "radical": "戈",
+          "radicalMeaning": "spear / halberd",
+          "mnemonic": "Two intersecting hands and a spear — standing up for oneself ('I')."
+        },
+        {
+          "char": "他",
+          "pinyin": "tā",
+          "meaning": "he / him",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "Person radical (亻) + 也 (also) = another person, 'he'."
+        },
+        {
+          "char": "是",
+          "pinyin": "shì",
+          "meaning": "is / am / are",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "Sun (日) shining directly over straight lines — truth, 'to be'."
+        },
+        {
+          "char": "不",
+          "pinyin": "bù",
+          "meaning": "no / not",
+          "radical": "一",
+          "radicalMeaning": "one",
+          "mnemonic": "A ceiling line (一) blocking a sprout from rising — 'not / no'."
+        },
+        {
+          "char": "们",
+          "pinyin": "men",
+          "meaning": "plural marker (people)",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "Many people (亻) walking through a gate (门) together."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u1-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching English sentence.",
+          "audioText": "我不是老师",
+          "audioPinyin": "Wǒ bú shì lǎoshī",
+          "options": [
+            { "id": "a", "hanzi": "我是老师", "pinyin": "Wǒ shì lǎoshī", "label": "I am a teacher" },
+            { "id": "b", "hanzi": "我不是老师", "pinyin": "Wǒ bú shì lǎoshī", "label": "I am not a teacher" },
+            { "id": "c", "hanzi": "他不是学生", "pinyin": "Tā bú shì xuésheng", "label": "He is not a student" },
+            { "id": "d", "hanzi": "我们是朋友", "pinyin": "Wǒmen shì péngyou", "label": "We are friends" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "不是 (bú shì) negates 是: 'I am not a teacher.'"
+        },
+        {
+          "id": "u1-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully and select the correct tone for 是.",
+          "audioText": "是",
+          "baseSyllable": "shi",
+          "options": [
+            { "id": "t1", "hanzi": "诗", "pinyin": "shī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "十", "pinyin": "shí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "使", "pinyin": "shǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "是", "pinyin": "shì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "是 (shì, to be) has a sharp falling 4th tone."
+        },
+        {
+          "id": "u1-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build the Mandarin question: 'What is your name?'",
+          "englishPrompt": "What is your name?",
+          "tiles": [
+            { "id": "t1", "hanzi": "名字", "pinyin": "míngzi" },
+            { "id": "t2", "hanzi": "你", "pinyin": "nǐ" },
+            { "id": "t3", "hanzi": "什么", "pinyin": "shénme" },
+            { "id": "t4", "hanzi": "叫", "pinyin": "jiào" },
+            { "id": "t5", "hanzi": "不", "pinyin": "bù" }
+          ],
+          "correctSequence": ["你", "叫", "什么", "名字"],
+          "fullHanzi": "你叫什么名字？",
+          "fullPinyin": "Nǐ jiào shénme míngzi?",
+          "explanation": "Question words like 什么 stay in the exact slot of the answer: 你叫 + 什么名字."
+        },
+        {
+          "id": "u1-l2-d4",
+          "type": "matching",
+          "prompt": "Match the pronouns and verbs with their meanings.",
+          "pairs": [
+            { "id": "p1", "hanzi": "我", "pinyin": "wǒ", "english": "I / me" },
+            { "id": "p2", "hanzi": "我们", "pinyin": "wǒmen", "english": "we / us" },
+            { "id": "p3", "hanzi": "是", "pinyin": "shì", "english": "to be" },
+            { "id": "p4", "hanzi": "不", "pinyin": "bù", "english": "no / not" }
+          ],
+          "explanation": "Adding 们 to any singular pronoun (我, 你, 他) makes it plural!"
+        },
+        {
+          "id": "u1-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Negate the sentence to say 'He is not my friend.'",
+          "sentenceBefore": "他",
+          "sentenceAfter": "是我的朋友。",
+          "sentencePinyinBefore": "Tā ",
+          "sentencePinyinAfter": " shì wǒ de péngyou.",
+          "englishTranslation": "He is not my friend.",
+          "options": [
+            { "id": "f1", "hanzi": "不", "pinyin": "bú" },
+            { "id": "f2", "hanzi": "们", "pinyin": "men" },
+            { "id": "f3", "hanzi": "好", "pinyin": "hǎo" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Place 不 directly before 是: 不是 (bú shì)."
+        }
+      ]
+    }
+  ]
+}

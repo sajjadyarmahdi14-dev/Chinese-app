@@ -1,0 +1,508 @@
+{
+  "id": "unit-10",
+  "unitNumber": 10,
+  "hskLevel": 2,
+  "title": "Experiences, Plans & Essential HSK 2 Grammar",
+  "subtitle": "Master 过, 正在, 要…了, 因为…所以, 虽然…但是, and 得 / 地",
+  "icon": "🎓",
+  "accentColor": "violet",
+  "lessons": [
+    {
+      "id": "u10-l1",
+      "unitId": "unit-10",
+      "order": 1,
+      "title": "Experiences (过), Ongoing (正在) & Imminent (要…了)",
+      "description": "Talk about places you've been, what's happening right now, and what's about to happen.",
+      "xpReward": 50,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Mandarin Time Aspects: 过, 正在, and 要…了",
+        "summary": "Instead of changing verb endings for tense, Mandarin uses crisp aspect markers: Verb + 过 (have done before), 正在 + Verb (doing right now), and 快要 / 要 + Verb + 了 (about to happen soon)!",
+        "grammarPoints": [
+          {
+            "pattern": "Subject + Verb + 过 (+ Object) / 没 + Verb + 过",
+            "pinyin": "Wǒ qù guo Běijīng. / Wǒ méi qù guo.",
+            "explanation": "过 (guò) expresses past life experience ('have ever done...'). Negate with 没 (never 不!), and keep 过 right after the verb!",
+            "example": {
+              "hanzi": "我去过中国两次。",
+              "pinyin": "Wǒ qù guo Zhōngguó liǎng cì.",
+              "english": "I have been to China twice."
+            }
+          },
+          {
+            "pattern": "正在 + Verb (+ 呢) | 要 + Verb + 了",
+            "pinyin": "Wǒ zhèngzài xuéxí ne. / Kuài yào xià yǔ le.",
+            "explanation": "正在 (zhèngzài) means 'in the middle of doing right now'. 要…了 / 快要…了 warns that something is about to happen soon!",
+            "example": {
+              "hanzi": "他正在看书呢，快要睡觉了。",
+              "pinyin": "Tā zhèngzài kàn shū ne, kuài yào shuìjiào le.",
+              "english": "He is reading right now and is about to go to sleep."
+            }
+          }
+        ],
+        "culturalNote": "Use 次 (cì, times/occurrences) after 过 to count experiences: 一次 (once), 两次 (twice — always 两 liǎng, never 二!)."
+      },
+      "vocabulary": [
+        {
+          "id": "v-guo",
+          "hanzi": "过",
+          "pinyin": "guo",
+          "english": "past experience particle (have ever)",
+          "literalBreakdown": "辶 (walk/pass) + 寸 — having passed through an experience",
+          "radicalHint": "辶 (walk/road)",
+          "partOfSpeech": "particle",
+          "exampleSentence": {
+            "hanzi": "你吃过北京烤鸭吗？",
+            "pinyin": "Nǐ chī guo Běijīng kǎoyā ma?",
+            "english": "Have you ever eaten Beijing roast duck?"
+          }
+        },
+        {
+          "id": "v-zhengzai",
+          "hanzi": "正在",
+          "pinyin": "zhèngzài",
+          "english": "in the middle of / currently (-ing)",
+          "literalBreakdown": "正 (precisely/right) + 在 (at)",
+          "radicalHint": "止 in 正; 土 in 在",
+          "partOfSpeech": "adverb",
+          "exampleSentence": {
+            "hanzi": "妈妈正在做饭。",
+            "pinyin": "Māma zhèngzài zuòfàn.",
+            "english": "Mom is cooking right now."
+          }
+        },
+        {
+          "id": "v-yaole",
+          "hanzi": "要…了",
+          "pinyin": "yào ... le",
+          "english": "about to / soon going to",
+          "literalBreakdown": "要 (about to) + Verb/Time + 了 (new state)",
+          "radicalHint": "女 in 要",
+          "partOfSpeech": "grammar pattern",
+          "exampleSentence": {
+            "hanzi": "火车要开了。",
+            "pinyin": "Huǒchē yào kāi le.",
+            "english": "The train is about to depart."
+          }
+        },
+        {
+          "id": "v-yiqian",
+          "hanzi": "以前",
+          "pinyin": "yǐqián",
+          "english": "before / previously",
+          "literalBreakdown": "以 (at/by) + 前 (front/earlier)",
+          "radicalHint": "人 in 以; 刂 in 前",
+          "partOfSpeech": "time noun"
+        },
+        {
+          "id": "v-ci",
+          "hanzi": "次",
+          "pinyin": "cì",
+          "english": "time / occurrence (measure word)",
+          "literalBreakdown": "冫(two) + 欠 — counting repeated occurrences",
+          "radicalHint": "冫(two/ice)",
+          "partOfSpeech": "measure word"
+        },
+        {
+          "id": "v-zhidao",
+          "hanzi": "知道",
+          "pinyin": "zhīdào",
+          "english": "to know (a fact)",
+          "literalBreakdown": "知 (know: arrow 矢 + mouth 口) + 道 (way/truth)",
+          "radicalHint": "矢 in 知; 辶 in 道",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-zhunbei",
+          "hanzi": "准备",
+          "pinyin": "zhǔnbèi",
+          "english": "to prepare / plan to",
+          "literalBreakdown": "准 (accurate/ready) + 备 (equip/prepare)",
+          "radicalHint": "冫in 准; 夂 in 备",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "我准备下个月去旅游。",
+            "pinyin": "Wǒ zhǔnbèi xià gè yuè qù lǚyóu.",
+            "english": "I plan to travel next month."
+          }
+        }
+      ],
+      "characters": [
+        {
+          "char": "过",
+          "pinyin": "guò",
+          "meaning": "pass / experience marker",
+          "radical": "辶",
+          "radicalMeaning": "walk / road",
+          "mnemonic": "Footsteps (辶) moving past an inch marker (寸) — having gone through it!"
+        },
+        {
+          "char": "正",
+          "pinyin": "zhèng",
+          "meaning": "right / straight / currently",
+          "radical": "止",
+          "radicalMeaning": "stop / foot",
+          "mnemonic": "Standing upright beneath a level line (一) — right at this moment."
+        },
+        {
+          "char": "准",
+          "pinyin": "zhǔn",
+          "meaning": "accurate / allow / prepare",
+          "radical": "冫",
+          "radicalMeaning": "ice / two",
+          "mnemonic": "Measuring level like water/ice (冫) with a bird's precision (隹)."
+        },
+        {
+          "char": "备",
+          "pinyin": "bèi",
+          "meaning": "prepare / equip",
+          "radical": "夂",
+          "radicalMeaning": "go",
+          "mnemonic": "Carrying supplies over fields (田) to be fully prepared."
+        },
+        {
+          "char": "次",
+          "pinyin": "cì",
+          "meaning": "time / occurrence",
+          "radical": "欠",
+          "radicalMeaning": "lack / yawn",
+          "mnemonic": "Second in line — counting each occurrence (一次, 两次)."
+        },
+        {
+          "char": "知",
+          "pinyin": "zhī",
+          "meaning": "know",
+          "radical": "矢",
+          "radicalMeaning": "arrow",
+          "mnemonic": "Speaking (口) as swift and accurate as an arrow (矢) — 'to know'!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "u10-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and pick the sentence matching what you hear.",
+          "audioText": "我没去过北京",
+          "audioPinyin": "Wǒ méi qù guo Běijīng",
+          "options": [
+            { "id": "a", "hanzi": "我去过北京", "pinyin": "Wǒ qù guo Běijīng", "label": "I have been to Beijing" },
+            { "id": "b", "hanzi": "我没去过北京", "pinyin": "Wǒ méi qù guo Běijīng", "label": "I have never been to Beijing" },
+            { "id": "c", "hanzi": "我正在去北京", "pinyin": "Wǒ zhèngzài qù Běijīng", "label": "I am going to Beijing right now" },
+            { "id": "d", "hanzi": "我要去北京了", "pinyin": "Wǒ yào qù Běijīng le", "label": "I am about to go to Beijing" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "没 + Verb + 过 negates past experience: 'I have never been to Beijing.'"
+        },
+        {
+          "id": "u10-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the full-toned pronunciation of 过.",
+          "audioText": "过",
+          "baseSyllable": "guo",
+          "options": [
+            { "id": "t1", "hanzi": "锅", "pinyin": "guō", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "国", "pinyin": "guó", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "果", "pinyin": "guǒ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "过", "pinyin": "guò", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "过 (guò) carries a 4th tone on its own (and softens to neutral guo as an aspect particle)."
+        },
+        {
+          "id": "u10-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'It is about to rain.'",
+          "englishPrompt": "It is about to rain.",
+          "tiles": [
+            { "id": "s1", "hanzi": "下雨", "pinyin": "xià yǔ" },
+            { "id": "s2", "hanzi": "了", "pinyin": "le" },
+            { "id": "s3", "hanzi": "要", "pinyin": "yào" },
+            { "id": "s4", "hanzi": "过", "pinyin": "guo" }
+          ],
+          "correctSequence": ["要", "下雨", "了"],
+          "fullHanzi": "要下雨了。",
+          "fullPinyin": "Yào xià yǔ le.",
+          "explanation": "要 + Verb + 了 signals that something is about to happen very soon."
+        },
+        {
+          "id": "u10-l1-d4",
+          "type": "matching",
+          "prompt": "Match each HSK 2 aspect marker or word.",
+          "pairs": [
+            { "id": "p1", "hanzi": "过", "pinyin": "guo", "english": "have ever (experience)" },
+            { "id": "p2", "hanzi": "正在", "pinyin": "zhèngzài", "english": "currently doing" },
+            { "id": "p3", "hanzi": "次", "pinyin": "cì", "english": "time / occurrence" },
+            { "id": "p4", "hanzi": "准备", "pinyin": "zhǔnbèi", "english": "prepare / plan to" }
+          ],
+          "explanation": "These four markers let you talk naturally about past, present, and near-future actions!"
+        },
+        {
+          "id": "u10-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Show that he is studying right at this moment.",
+          "sentenceBefore": "他",
+          "sentenceAfter": "学习汉语呢。",
+          "sentencePinyinBefore": "Tā ",
+          "sentencePinyinAfter": " xuéxí Hànyǔ ne.",
+          "englishTranslation": "He is studying Mandarin right now.",
+          "options": [
+            { "id": "f1", "hanzi": "正在", "pinyin": "zhèngzài" },
+            { "id": "f2", "hanzi": "以前", "pinyin": "yǐqián" },
+            { "id": "f3", "hanzi": "过", "pinyin": "guo" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "正在 (zhèngzài) + Verb (+ 呢) expresses an action in progress right now."
+        }
+      ]
+    },
+    {
+      "id": "u10-l2",
+      "unitId": "unit-10",
+      "order": 2,
+      "title": "Connectors (因为…所以, 虽然…但是) & 得 / 地",
+      "description": "Connect complex thoughts and evaluate how actions are done with 得 and 地.",
+      "xpReward": 55,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Paired Connectors & The Three 'de' Particles (的 / 地 / 得)",
+        "summary": "Unlike English ('because... so' is redundant), Mandarin LOVES using paired conjunctions together: 因为…所以… ('because... therefore...') and 虽然…但是… ('although... still/but...'). Also master how 得 (after verbs) and 地 (before verbs) work!",
+        "grammarPoints": [
+          {
+            "pattern": "因为 A，所以 B  |  虽然 A，但是 B",
+            "pinyin": "Yīnwèi xià yǔ, suǒyǐ wǒ zuò dìtiě. / Suīrán hěn guì, dànshì hěn hǎo.",
+            "explanation": "Keep both halves of the pair! Even when you say 虽然 (although), still include 但是 (but) in the second clause.",
+            "example": {
+              "hanzi": "虽然今天很冷，但是我还是去跑步了。",
+              "pinyin": "Suīrán jīntiān hěn lěng, dànshì wǒ háishi qù pǎobù le.",
+              "english": "Although today is cold, I still went jogging."
+            }
+          },
+          {
+            "pattern": "Verb + 得 + Adj (Result/Degree) vs. Adj + 地 + Verb (Manner)",
+            "pinyin": "shuō de hěn qīngchu / gāoxìng de xiào",
+            "explanation": "Use 得 (de) AFTER a verb to evaluate how well it's done (他说汉语说得很好). Use 地 (de) BEFORE a verb as '-ly' (他高兴地说 = happily said)!",
+            "example": {
+              "hanzi": "老师说得很清楚。",
+              "pinyin": "Lǎoshī shuō de hěn qīngchu.",
+              "english": "The teacher speaks very clearly."
+            }
+          }
+        ],
+        "culturalNote": "Congratulations—reaching Unit 10 covers all core HSK 2 sentence connectors, enabling real multi-clause storytelling in Chinese!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-yinwei",
+          "hanzi": "因为",
+          "pinyin": "yīnwèi",
+          "english": "because",
+          "literalBreakdown": "因 (cause/reason) + 为 (for)",
+          "radicalHint": "囗 (enclosure) around 大 in 因",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "id": "v-suoyi",
+          "hanzi": "所以",
+          "pinyin": "suǒyǐ",
+          "english": "therefore / so",
+          "literalBreakdown": "所 (that which) + 以 (by/reason)",
+          "radicalHint": "斤 (axe) in 所",
+          "partOfSpeech": "conjunction",
+          "exampleSentence": {
+            "hanzi": "因为下雨，所以我坐公共汽车。",
+            "pinyin": "Yīnwèi xià yǔ, suǒyǐ wǒ zuò gōnggòng qìchē.",
+            "english": "Because it's raining, I'm taking the bus."
+          }
+        },
+        {
+          "id": "v-suiran",
+          "hanzi": "虽然",
+          "pinyin": "suīrán",
+          "english": "although / even though",
+          "literalBreakdown": "虽 (even though) + 然 (so/thus)",
+          "radicalHint": "口 (mouth) in 虽; 灬 in 然",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "id": "v-danshi",
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "english": "but / however",
+          "literalBreakdown": "但 (only/but) + 是 (is)",
+          "radicalHint": "亻(person) in 但",
+          "partOfSpeech": "conjunction",
+          "exampleSentence": {
+            "hanzi": "虽然工作很忙，但是我很快乐。",
+            "pinyin": "Suīrán gōngzuò hěn máng, dànshì wǒ hěn kuàilè.",
+            "english": "Although work is busy, I am very happy."
+          }
+        },
+        {
+          "id": "v-de-degree",
+          "hanzi": "得",
+          "pinyin": "de",
+          "english": "degree complement particle (Verb + 得 + Adj)",
+          "literalBreakdown": "彳(step) + 旦 + 寸 — attaining a result",
+          "radicalHint": "彳(step) on the left",
+          "partOfSpeech": "particle",
+          "exampleSentence": {
+            "hanzi": "你汉语说得很好！",
+            "pinyin": "Nǐ Hànyǔ shuō de hěn hǎo!",
+            "english": "You speak Mandarin really well!"
+          }
+        },
+        {
+          "id": "v-de-adverb",
+          "hanzi": "地",
+          "pinyin": "de",
+          "english": "adverbial particle (-ly: Adj + 地 + Verb)",
+          "literalBreakdown": "Earth (土) + 也 — also pronounced dì for 'ground/earth'",
+          "radicalHint": "土 (earth)",
+          "partOfSpeech": "particle",
+          "exampleSentence": {
+            "hanzi": "他认真地学习。",
+            "pinyin": "Tā rènzhēn de xuéxí.",
+            "english": "He studies diligently."
+          }
+        },
+        {
+          "id": "v-qingchu",
+          "hanzi": "清楚",
+          "pinyin": "qīngchu",
+          "english": "clear / distinct",
+          "literalBreakdown": "清 (clear water 氵) + 楚 (neat woods 林)",
+          "radicalHint": "氵(water) in 清; 木 (wood) in 楚",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "因",
+          "pinyin": "yīn",
+          "meaning": "because / cause",
+          "radical": "囗",
+          "radicalMeaning": "enclosure",
+          "mnemonic": "A big person (大) inside a room (囗) — the core cause inside ('because')."
+        },
+        {
+          "char": "所",
+          "pinyin": "suǒ",
+          "meaning": "place / therefore (所以)",
+          "radical": "户",
+          "radicalMeaning": "door",
+          "mnemonic": "A door (户) next to an axe (斤) — leading to a result (所以)."
+        },
+        {
+          "char": "虽",
+          "pinyin": "suī",
+          "meaning": "although",
+          "radical": "虫",
+          "radicalMeaning": "insect",
+          "mnemonic": "A mouth (口) speaking over 虫 — introducing a concession ('although')."
+        },
+        {
+          "char": "然",
+          "pinyin": "rán",
+          "meaning": "so / thus (虽然)",
+          "radical": "灬",
+          "radicalMeaning": "fire",
+          "mnemonic": "Roasting over four fire dots (灬) — 'so / thus' in 虽然."
+        },
+        {
+          "char": "但",
+          "pinyin": "dàn",
+          "meaning": "but / however",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) watching the dawn sun (旦) — turning point ('but')."
+        },
+        {
+          "char": "得",
+          "pinyin": "de",
+          "meaning": "degree particle / get",
+          "radical": "彳",
+          "radicalMeaning": "step",
+          "mnemonic": "Walking step (彳) reaching out at dawn (旦+寸) — achieving a degree/result!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "u10-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the meaning of the speaker's sentence.",
+          "audioText": "因为下雨，所以我坐地铁",
+          "audioPinyin": "Yīnwèi xià yǔ, suǒyǐ wǒ zuò dìtiě",
+          "options": [
+            { "id": "a", "hanzi": "因为下雨，所以我坐地铁", "pinyin": "Yīnwèi xià yǔ, suǒyǐ wǒ zuò dìtiě", "label": "Because it's raining, I take the subway" },
+            { "id": "b", "hanzi": "虽然下雨，但是我去跑步", "pinyin": "Suīrán xià yǔ, dànshì wǒ qù pǎobù", "label": "Although it's raining, I go jogging" },
+            { "id": "c", "hanzi": "老师说得很清楚", "pinyin": "Lǎoshī shuō de hěn qīngchu", "label": "The teacher speaks very clearly" },
+            { "id": "d", "hanzi": "你汉语说得很好", "pinyin": "Nǐ Hànyǔ shuō de hěn hǎo", "label": "You speak Chinese very well" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "因为…所以… pairs cause (下雨) with result (我坐地铁)."
+        },
+        {
+          "id": "u10-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first character of 因为 (because).",
+          "audioText": "因",
+          "baseSyllable": "yin",
+          "options": [
+            { "id": "t1", "hanzi": "因", "pinyin": "yīn", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "银", "pinyin": "yín", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "饮", "pinyin": "yǐn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "印", "pinyin": "yìn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "因 (yīn) uses a high flat 1st tone."
+        },
+        {
+          "id": "u10-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Although it is expensive, it is good.'",
+          "englishPrompt": "Although it is expensive, it is good.",
+          "tiles": [
+            { "id": "s1", "hanzi": "但是", "pinyin": "dànshì" },
+            { "id": "s2", "hanzi": "很贵", "pinyin": "hěn guì" },
+            { "id": "s3", "hanzi": "虽然", "pinyin": "suīrán" },
+            { "id": "s4", "hanzi": "很好", "pinyin": "hěn hǎo" },
+            { "id": "s5", "hanzi": "所以", "pinyin": "suǒyǐ" }
+          ],
+          "correctSequence": ["虽然", "很贵", "但是", "很好"],
+          "fullHanzi": "虽然很贵，但是很好。",
+          "fullPinyin": "Suīrán hěn guì, dànshì hěn hǎo.",
+          "explanation": "Pair 虽然 (although) with 但是 (but)!"
+        },
+        {
+          "id": "u10-l2-d4",
+          "type": "matching",
+          "prompt": "Match each connector or particle with its role.",
+          "pairs": [
+            { "id": "p1", "hanzi": "因为", "pinyin": "yīnwèi", "english": "because" },
+            { "id": "p2", "hanzi": "所以", "pinyin": "suǒyǐ", "english": "therefore / so" },
+            { "id": "p3", "hanzi": "虽然", "pinyin": "suīrán", "english": "although" },
+            { "id": "p4", "hanzi": "但是", "pinyin": "dànshì", "english": "but" }
+          ],
+          "explanation": "Because→Therefore (因为…所以) and Although→But (虽然…但是) always travel in pairs!"
+        },
+        {
+          "id": "u10-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the right 'de' particle AFTER a verb to describe how well an action is performed.",
+          "sentenceBefore": "她说汉语说",
+          "sentenceAfter": "很清楚。",
+          "sentencePinyinBefore": "Tā shuō Hànyǔ shuō ",
+          "sentencePinyinAfter": " hěn qīngchu.",
+          "englishTranslation": "She speaks Mandarin very clearly.",
+          "options": [
+            { "id": "f1", "hanzi": "得", "pinyin": "de" },
+            { "id": "f2", "hanzi": "的", "pinyin": "de" },
+            { "id": "f3", "hanzi": "地", "pinyin": "de" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 得 (de) AFTER the verb (说得) to introduce how well the action is performed; 地 goes BEFORE verbs, and 的 modifies nouns!"
+        }
+      ]
+    }
+  ]
+}

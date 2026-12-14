@@ -1,0 +1,468 @@
+{
+  "id": "unit-35",
+  "unitNumber": 35,
+  "hskLevel": 7,
+  "title": "Academic Research Writing & Formal Syntax",
+  "subtitle": "Command HSK 7 scholarly markers: 旨在, 鉴于, 纵观, 诸如, 毋宁, 抑或, 凸显, 衍生, 归纳, and 佐证",
+  "icon": "📚",
+  "accentColor": "violet",
+  "lessons": [
+    {
+      "id": "u35-l1",
+      "unitId": "unit-35",
+      "order": 1,
+      "title": "Academic Framing (旨在, 鉴于, 纵观, 诸如, 毋宁, 抑或)",
+      "description": "Frame research theses, cite grounds, survey history, give examples, and weigh formal alternatives.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Scholarly Introductions: 旨在, 鉴于, 纵观 & 诸如 / 抑或",
+        "summary": "Open formal research papers cleanly: 鉴于 + Fact ('in view of / given that...'), 纵观 + History/Field ('surveying across...'), 本文旨在探讨… ('this paper aims to explore...'), cite examples with 诸如…等 ('such as...'), and weigh alternatives formally with 与其…毋宁… ('rather than..., better...') or A 抑或 B ('A or B?')!",
+        "grammarPoints": [
+          {
+            "pattern": "旨在 + Verb  |  鉴于 + Background  |  纵观 + Scope",
+            "pinyin": "zhǐzài tàntǎo / jiànyú cǐ qíngkuàng / zòngguān lìshǐ",
+            "explanation": "旨在 literally means 'aim lies in' (`本研究旨在分析…`). 鉴于 ('taking mirror-lesson from' = in view of) introduces formal justification at the start of a sentence. 纵观 surveys an entire timeline or global landscape.",
+            "example": {
+              "hanzi": "鉴于上述背景，本研究旨在探讨诸如算力与数据等核心要素。",
+              "pinyin": "Jiànyú shàngshù bèijǐng, běn yánjiū zhǐzài tàntǎo zhūrú suànlì yǔ shùjù děng héxīn yàosù.",
+              "english": "In view of the above context, this study aims to examine core factors such as compute and data."
+            }
+          },
+          {
+            "pattern": "与其说是 A，毋宁说是 B  |  A 抑或 B",
+            "pinyin": "yǔqí shuō shì A, wúnìng shuō shì B / A yìhuò B",
+            "explanation": "毋宁 (wúnìng, 'would rather') elevates the HSK 5 与其…不如 pattern into scholarly prose! 抑或 (yìhuò) is the formal literary equivalent of 还是 ('or') in analytical questions.",
+            "example": {
+              "hanzi": "这究竟是技术瓶颈，抑或制度制约？与其归咎于外部环境，毋宁从内部寻找突破。",
+              "pinyin": "Zhè jiūjìng shì jìshù píngjǐng, yìhuò zhìdù zhìyuē? Yǔqí guījiù yú wàibù huánjìng, wúnìng cóng nèibù xúnzhǎo tūpò.",
+              "english": "Is this ultimately a technical bottleneck or an institutional constraint? Rather than blaming external conditions, it is better to seek breakthroughs internally."
+            }
+          }
+        ],
+        "culturalNote": "Classical particles like 诸 (many/all), 抑 (or), and 毋 (do not) survive inside modern HSK 7 academic connectors, bridging modern Mandarin directly to scholarly Chinese prose!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-zhizai",
+          "hanzi": "旨在",
+          "pinyin": "zhǐzài",
+          "english": "to aim to / be intended to",
+          "literalBreakdown": "旨 (aim/core purpose) + 在 (lie in)",
+          "radicalHint": "日 in 旨; 土 in 在",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-jianyu",
+          "hanzi": "鉴于",
+          "pinyin": "jiànyú",
+          "english": "in view of / given that / considering",
+          "literalBreakdown": "鉴 (mirror/reflect on metal 金) + 于 (at/from)",
+          "radicalHint": "金 (metal mirror) in 鉴",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "id": "v-zongguan",
+          "hanzi": "纵观",
+          "pinyin": "zòngguān",
+          "english": "to survey broadly / look across",
+          "literalBreakdown": "纵 (vertical/sweeping length 纟) + 观 (observe/view)",
+          "radicalHint": "纟in 纵; 见 in 观",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-zhuru",
+          "hanzi": "诸如",
+          "pinyin": "zhūrú",
+          "english": "such as / for instance (formal)",
+          "literalBreakdown": "诸 (various/all with speech 讠) + 如 (like/such as)",
+          "radicalHint": "讠in 诸; 女 in 如",
+          "partOfSpeech": "conjunction / preposition"
+        },
+        {
+          "id": "v-wuning",
+          "hanzi": "毋宁",
+          "pinyin": "wúnìng",
+          "english": "rather / better (paired with 与其)",
+          "literalBreakdown": "毋 (do not) + 宁 (prefer/rather) — formal equivalent of 不如",
+          "radicalHint": "毋 (negation); 宀 in 宁",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "id": "v-yihuo",
+          "hanzi": "抑或",
+          "pinyin": "yìhuò",
+          "english": "or / or else (formal written)",
+          "literalBreakdown": "抑 (or/press) + 或 (or/perhaps)",
+          "radicalHint": "扌in 抑; 戈 in 或",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "id": "v-zongshu",
+          "hanzi": "综述",
+          "pinyin": "zōngshù",
+          "english": "literature review / comprehensive overview",
+          "literalBreakdown": "综 (synthesize) + 述 (narrate/state)",
+          "radicalHint": "纟in 综; 辶 in 述",
+          "partOfSpeech": "noun / verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "旨",
+          "pinyin": "zhǐ",
+          "meaning": "purpose / aim / decree",
+          "radical": "日",
+          "radicalMeaning": "sun",
+          "mnemonic": "Declaring an unmistakable central aim (匕 + 日) — 'aimed at' (旨在, 宗旨)."
+        },
+        {
+          "char": "鉴",
+          "pinyin": "jiàn",
+          "meaning": "mirror / reflect / in view of",
+          "radical": "金",
+          "radicalMeaning": "metal / bronze",
+          "mnemonic": "Polished bronze mirror (金) reflecting historical lessons — 'in view of' (鉴于)."
+        },
+        {
+          "char": "纵",
+          "pinyin": "zòng",
+          "meaning": "vertical / sweeping / across",
+          "radical": "纟",
+          "radicalMeaning": "silk",
+          "mnemonic": "Long vertical threads (纟) running across ages — surveying broadly (纵观)."
+        },
+        {
+          "char": "诸",
+          "pinyin": "zhū",
+          "meaning": "various / all / such as",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Enumerating various topics in speech (讠+ 者) — 'such as' (诸如)."
+        },
+        {
+          "char": "抑",
+          "pinyin": "yì",
+          "meaning": "restrain / or (抑或)",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Pressing lightly by hand (扌+ 卬) — restraining (抑制) or formal alternative (抑或)."
+        },
+        {
+          "char": "毋",
+          "pinyin": "wú",
+          "meaning": "do not / rather (毋宁, 毋庸)",
+          "radical": "毋",
+          "radicalMeaning": "do not",
+          "mnemonic": "Classical barrier crossing out Mother (母) — formal 'do not / rather' (毋庸置疑, 毋宁)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u35-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the scholarly abstract's goal.",
+          "audioText": "鉴于人口变化，本文旨在纵观历史并提出新方案",
+          "audioPinyin": "Jiànyú rénkǒu biànhuà, běnwén zhǐzài zòngguān lìshǐ bìng tíchū xīn fāng'àn",
+          "options": [
+            { "id": "a", "hanzi": "鉴于人口变化，本文旨在纵观历史并提出新方案", "pinyin": "Jiànyú rénkǒu biànhuà, běnwén zhǐzài zòngguān lìshǐ bìng tíchū xīn fāng'àn", "label": "Given demographic shifts, this paper aims to survey history and propose new solutions" },
+            { "id": "b", "hanzi": "诸如量子与纳米等前沿领域发展迅速", "pinyin": "Zhūrú liàngzǐ yǔ nàmǐ děng qiányán lǐngyù fāzhǎn xùnsù", "label": "Frontier fields such as quantum and nano develop swiftly" },
+            { "id": "c", "hanzi": "与其说这是危机，毋宁说是转型机遇", "pinyin": "Yǔqí shuō zhè shì wēijī, wúnìng shuō shì zhuǎnxíng jīyù", "label": "Rather than calling this a crisis, better call it a transformation opportunity" },
+            { "id": "d", "hanzi": "政策究竟是促进公平抑或增加负担", "pinyin": "Zhèngcè jiūjìng shì cùjìn gōngpíng yìhuò zēngjiā fùdān", "label": "Does policy promote fairness or increase burdens?" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "鉴于 = in view of; 本文旨在 = this paper aims to; 纵观历史 = survey history broadly."
+        },
+        {
+          "id": "u35-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first character of 诸如 (such as).",
+          "audioText": "诸",
+          "baseSyllable": "zhu",
+          "options": [
+            { "id": "t1", "hanzi": "诸", "pinyin": "zhū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "竹", "pinyin": "zhú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "主", "pinyin": "zhǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "注", "pinyin": "zhù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "诸 (zhū) uses a high steady 1st tone."
+        },
+        {
+          "id": "u35-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'This study aims to explore urban ecology.'",
+          "englishPrompt": "This study aims to explore urban ecology.",
+          "tiles": [
+            { "id": "s1", "hanzi": "旨在", "pinyin": "zhǐzài" },
+            { "id": "s2", "hanzi": "本研究", "pinyin": "běn yánjiū" },
+            { "id": "s3", "hanzi": "探索", "pinyin": "tànsuǒ" },
+            { "id": "s4", "hanzi": "城市生态", "pinyin": "chéngshì shēngtài" },
+            { "id": "s5", "hanzi": "鉴于", "pinyin": "jiànyú" }
+          ],
+          "correctSequence": ["本研究", "旨在", "探索", "城市生态"],
+          "fullHanzi": "本研究旨在探索城市生态。",
+          "fullPinyin": "Běn yánjiū zhǐzài tànsuǒ chéngshì shēngtài.",
+          "explanation": "Subject (本研究) + 旨在 (aims to) + 探索城市生态."
+        },
+        {
+          "id": "u35-l1-d4",
+          "type": "matching",
+          "prompt": "Match each scholarly framing word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "旨在", "pinyin": "zhǐzài", "english": "aim to / intended to" },
+            { "id": "p2", "hanzi": "鉴于", "pinyin": "jiànyú", "english": "in view of / given" },
+            { "id": "p3", "hanzi": "纵观", "pinyin": "zòngguān", "english": "survey broadly across" },
+            { "id": "p4", "hanzi": "诸如", "pinyin": "zhūrú", "english": "such as (formal)" }
+          ],
+          "explanation": "These four openers anchor formal academic abstracts and policy briefs!"
+        },
+        {
+          "id": "u35-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete the formal 'rather than A, better B' pair: 与其…____…",
+          "sentenceBefore": "与其抱怨环境，",
+          "sentenceAfter": "主动提升自身能力。",
+          "sentencePinyinBefore": "Yǔqí bàoyuàn huánjìng, ",
+          "sentencePinyinAfter": " zhǔdòng tíshēng zìshēn nénglì.",
+          "englishTranslation": "Rather than complaining about the environment, better proactively build your own capabilities.",
+          "options": [
+            { "id": "f1", "hanzi": "毋宁", "pinyin": "wúnìng" },
+            { "id": "f2", "hanzi": "诸如", "pinyin": "zhūrú" },
+            { "id": "f3", "hanzi": "鉴于", "pinyin": "jiànyú" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "与其…毋宁… is the formal scholarly counterpart to 与其…不如…."
+        }
+      ]
+    },
+    {
+      "id": "u35-l2",
+      "unitId": "unit-35",
+      "order": 2,
+      "title": "Analytical Synthesis (凸显, 衍生, 归纳, 佐证)",
+      "description": "Synthesize findings with 凸显, 衍生, 归纳, 佐证, 立足, 阐释, and 范畴.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Academic Synthesis: 凸显问题, 衍生现象, 归纳总结 & 有力佐证",
+        "summary": "Write high-level analytical conclusions cleanly: 凸显 ('highlight/throw into sharp relief'), 衍生出 ('derive/branch off new variants'), 归纳为 ('induce/categorize into'), 提供有力佐证 ('provide strong corroborating evidence'), and 阐释核心范畴 ('interpret core theoretical categories')!",
+        "grammarPoints": [
+          {
+            "pattern": "凸显 + 意义 / 矛盾  |  衍生出 + 新模式  |  提供佐证",
+            "pinyin": "tūxiǎn máodùn / yǎnshēng chū xīn móshì / tígōng yǒulì zuǒzhèng",
+            "explanation": "衍生 literally pictures water branching into secondary streams (`氵+ 行`)—use 衍生出 + New Concept when one innovation spawns new industries or meanings!",
+            "example": {
+              "hanzi": "大量实证数据为这一论点提供了有力佐证，也凸显了制度改革的紧迫性。",
+              "pinyin": "Dàliàng shízhèng shùjù wèi zhè yí lùndiǎn tígōng le yǒulì zuǒzhèng, yě tūxiǎn le zhìdù gǎigé de jǐnpòxìng.",
+              "english": "Extensive empirical data corroborated this thesis and highlighted the urgency of institutional reform."
+            }
+          },
+          {
+            "pattern": "归纳为 (Induce/Categorize into)  |  立足于 (Be grounded in)  |  阐释范畴",
+            "pinyin": "guīnà wéi sān lèi / lìzú yú shíjì / chǎnshì fànchóu",
+            "explanation": "归纳 moves from specific cases to general laws (opposite of 演绎, deduction!). 立足于 grounds an argument in reality (`立足于本土经验`).",
+            "example": {
+              "hanzi": "学者将该理论的演变归纳为三个阶段，并阐释了其哲学范畴。",
+              "pinyin": "Xuézhě jiāng gāi lǐlùn de yǎnbiàn guīnà wéi sān gè jiēduàn, bìng chǎnshì le qí zhéxué fànchóu.",
+              "english": "Scholars summarized the theory's evolution into three stages and expounded its philosophical categories."
+            }
+          }
+        ],
+        "culturalNote": "Congratulations—reaching Unit 35 completes HSK 7 (HSK 3.0 Advanced Academic & Professional), equipping you to read academic papers, policy briefs, and economic commentary!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-tuxian",
+          "hanzi": "凸显",
+          "pinyin": "tūxiǎn",
+          "english": "to highlight / bring into sharp relief / stand out",
+          "literalBreakdown": "凸 (protruding/convex) + 显 (manifest/clear)",
+          "radicalHint": "凵 in 凸; 日 in 显",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-yansheng",
+          "hanzi": "衍生",
+          "pinyin": "yǎnshēng",
+          "english": "to derive / spawn / branch out",
+          "literalBreakdown": "衍 (overflowing branching water 氵+ 行) + 生 (generate)",
+          "radicalHint": "氵in 衍; 生 (grow)",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-guina",
+          "hanzi": "归纳",
+          "pinyin": "guīnà",
+          "english": "to induce / summarize / generalize",
+          "literalBreakdown": "归 (bring back together) + 纳 (gather/receive)",
+          "radicalHint": "彐 in 归; 纟in 纳",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-zuozheng",
+          "hanzi": "佐证",
+          "pinyin": "zuǒzhèng",
+          "english": "corroborating evidence / to corroborate",
+          "literalBreakdown": "佐 (assist/support as person 亻) + 证 (evidence/proof)",
+          "radicalHint": "亻in 佐; 讠in 证",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-lizu",
+          "hanzi": "立足",
+          "pinyin": "lìzú",
+          "english": "to be grounded in / have a foothold",
+          "literalBreakdown": "立 (stand) + 足 (foot)",
+          "radicalHint": "立 (stand); 足 (foot)",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-chanshi",
+          "hanzi": "阐释",
+          "pinyin": "chǎnshì",
+          "english": "to expound / interpret / elucidate",
+          "literalBreakdown": "阐 (open door to explain) + 释 (clarify/release)",
+          "radicalHint": "门 in 阐; 釆 in 释",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-fanchou",
+          "hanzi": "范畴",
+          "pinyin": "fànchóu",
+          "english": "category / domain / scope",
+          "literalBreakdown": "范 (mold/bamboo pattern 草) + 畴 (cultivated field 田)",
+          "radicalHint": "艹 in 范; 田 in 畴",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "凸",
+          "pinyin": "tū",
+          "meaning": "protrude / convex / stand out",
+          "radical": "凵",
+          "radicalMeaning": "box / frame",
+          "mnemonic": "A visual silhouette jutting upward — standing out starkly (凸显, 凹凸)!"
+        },
+        {
+          "char": "衍",
+          "pinyin": "yǎn",
+          "meaning": "overflow / branch out / derive",
+          "radical": "行",
+          "radicalMeaning": "street / go",
+          "mnemonic": "Water (氵) branching outward along crossroads (行) — deriving new forms (衍生)."
+        },
+        {
+          "char": "佐",
+          "pinyin": "zuǒ",
+          "meaning": "assist / support / corroborate",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) offering a helping left hand (左) — supporting evidence (佐证)."
+        },
+        {
+          "char": "释",
+          "pinyin": "shì",
+          "meaning": "explain / interpret / release",
+          "radical": "釆",
+          "radicalMeaning": "discern / distinguish",
+          "mnemonic": "Carefully sorting details apart to clarify meaning — interpretation (解释, 阐释)."
+        },
+        {
+          "char": "范",
+          "pinyin": "fàn",
+          "meaning": "model / scope / category",
+          "radical": "艹",
+          "radicalMeaning": "grass / bamboo",
+          "mnemonic": "Bamboo mold framing clear boundaries — scope and category (范围, 范畴)."
+        },
+        {
+          "char": "畴",
+          "pinyin": "chóu",
+          "meaning": "field / domain / category",
+          "radical": "田",
+          "radicalMeaning": "field",
+          "mnemonic": "Neatly demarcated fields (田 + 寿) — academic categories and domains (范畴)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u35-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the empirical data achieved.",
+          "audioText": "这些案例不仅佐证了观点，还凸显了政策衍生出的新问题",
+          "audioPinyin": "Zhèxiē ànlì bùjǐn zuǒzhèng le guāndiǎn, hái tūxiǎn le zhèngcè yǎnshēng chū de xīn wèntí",
+          "options": [
+            { "id": "a", "hanzi": "这些案例不仅佐证了观点，还凸显了政策衍生出的新问题", "pinyin": "Zhèxiē ànlì bùjǐn zuǒzhèng le guāndiǎn, hái tūxiǎn le zhèngcè yǎnshēng chū de xīn wèntí", "label": "These cases both corroborated the view and highlighted new derived issues" },
+            { "id": "b", "hanzi": "研究者把调查结果归纳为三大类", "pinyin": "Yánjiūzhě bǎ diàochá jiéguǒ guīnà wéi sān dà lèi", "label": "Researchers generalized survey findings into three main categories" },
+            { "id": "c", "hanzi": "学术讨论应当立足于客观事实", "pinyin": "Xuéshù tǎolùn yīngdāng lìzú yú kèguān shìshí", "label": "Academic discussion ought to be grounded in objective facts" },
+            { "id": "d", "hanzi": "论文详细阐释了核心概念范畴", "pinyin": "Lùnwén xiángxì chǎnshì le héxīn gàiniàn fànchóu", "label": "The paper expounded core conceptual categories in detail" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "佐证了观点 = corroborated the view; 凸显了…衍生出的新问题 = highlighted newly derived problems."
+        },
+        {
+          "id": "u35-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the second syllable of 阐释 (expound/interpret).",
+          "audioText": "释",
+          "baseSyllable": "shi",
+          "options": [
+            { "id": "t1", "hanzi": "诗", "pinyin": "shī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "十", "pinyin": "shí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "使", "pinyin": "shǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "释", "pinyin": "shì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "释 (shì) drops sharply in the 4th tone."
+        },
+        {
+          "id": "u35-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Empirical data corroborated this conclusion.'",
+          "englishPrompt": "Empirical data corroborated this conclusion.",
+          "tiles": [
+            { "id": "s1", "hanzi": "佐证了", "pinyin": "zuǒzhèng le" },
+            { "id": "s2", "hanzi": "实证数据", "pinyin": "shízhèng shùjù" },
+            { "id": "s3", "hanzi": "这一结论", "pinyin": "zhè yì jiélùn" },
+            { "id": "s4", "hanzi": "衍生", "pinyin": "yǎnshēng" }
+          ],
+          "correctSequence": ["实证数据", "佐证了", "这一结论"],
+          "fullHanzi": "实证数据佐证了这一结论。",
+          "fullPinyin": "Shízhèng shùjù zuǒzhèng le zhè yì jiélùn.",
+          "explanation": "Subject (实证数据) + 佐证了 + Object (这一结论)."
+        },
+        {
+          "id": "u35-l2-d4",
+          "type": "matching",
+          "prompt": "Match each scholarly synthesis verb with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "凸显", "pinyin": "tūxiǎn", "english": "highlight / stand out" },
+            { "id": "p2", "hanzi": "衍生", "pinyin": "yǎnshēng", "english": "derive / spawn" },
+            { "id": "p3", "hanzi": "归纳", "pinyin": "guīnà", "english": "induce / generalize" },
+            { "id": "p4", "hanzi": "佐证", "pinyin": "zuǒzhèng", "english": "corroborate / evidence" }
+          ],
+          "explanation": "归纳 (induction) pairs cleanly with 佐证 (corroboration) in research papers!"
+        },
+        {
+          "id": "u35-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Digital platforms spawned many new business models.'",
+          "sentenceBefore": "数字平台",
+          "sentenceAfter": "出许多新的商业模式。",
+          "sentencePinyinBefore": "Shùzì píngtái ",
+          "sentencePinyinAfter": " chū xǔduō xīn de shāngyè móshì.",
+          "englishTranslation": "Digital platforms spawned many new business models.",
+          "options": [
+            { "id": "f1", "hanzi": "衍生", "pinyin": "yǎnshēng" },
+            { "id": "f2", "hanzi": "归纳", "pinyin": "guīnà" },
+            { "id": "f3", "hanzi": "佐证", "pinyin": "zuǒzhèng" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "衍生出 (yǎnshēng chū) = branch out / spawn new derivatives."
+        }
+      ]
+    }
+  ]
+}

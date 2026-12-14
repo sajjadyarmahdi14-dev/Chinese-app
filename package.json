@@ -1,0 +1,32 @@
+{
+  "name": "hanzipath",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HanziPath — 100% Free, Offline-First English-to-Chinese Learning PWA",
+  "type": "module",
+  "scripts": {
+    "sync:hanzi": "node scripts/sync-hanzi-data.mjs",
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "node scripts/sync-hanzi-data.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dexie": "^4.4.7",
+    "hanzi-writer": "^3.7.3",
+    "hanzi-writer-data": "^2.0.1",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}

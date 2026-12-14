@@ -1,0 +1,479 @@
+{
+  "id": "unit-22",
+  "unitNumber": 22,
+  "hskLevel": 5,
+  "title": "Arts, Literature & Aesthetics",
+  "subtitle": "Appreciate creative works, artistic styles, inspiration, classics, and drama",
+  "icon": "🎭",
+  "accentColor": "rose",
+  "lessons": [
+    {
+      "id": "u22-l1",
+      "unitId": "unit-22",
+      "order": 1,
+      "title": "Literature, Works & Creative Inspiration",
+      "description": "Talk about literary works (文学, 作品), appreciation (欣赏), style (风格), and inspiration (灵感).",
+      "xpReward": 60,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Appreciating Art (欣赏) & Describing Style (风格)",
+        "summary": "欣赏 (xīnshǎng) goes deeper than 喜欢: it means 'appreciate/admire' music, literature, scenery, or someone's talent! Describe creative breakthroughs with 激发灵感 ('spark inspiration') and 独特的风格 ('unique style').",
+        "grammarPoints": [
+          {
+            "pattern": "欣赏 + Art / Scenery / Person  |  创作 + 作品",
+            "pinyin": "xīnshǎng wénxué zuòpǐn / chuàngzuò yìshù zuòpǐn",
+            "explanation": "Use 部 (bù) as the measure word for books, novels, and films (`一部经典作品`), and 幅 (fú) for paintings!",
+            "example": {
+              "hanzi": "我很欣赏这位作家独特的写作风格。",
+              "pinyin": "Wǒ hěn xīnshǎng zhè wèi zuòjiā dútè de xiězuò fēnggé.",
+              "english": "I really appreciate this author's unique writing style."
+            }
+          },
+          {
+            "pattern": "从…中获得灵感 (Gain inspiration from...)",
+            "pinyin": "cóng zìrán zhōng huòdé línggǎn",
+            "explanation": "Frame sources of inspiration cleanly with 从 + Source + 中 + 获得灵感.",
+            "example": {
+              "hanzi": "设计师常常从大自然中获得创作灵感。",
+              "pinyin": "Shèjìshī chángcháng cóng dàzìrán zhōng huòdé chuàngzuò línggǎn.",
+              "english": "Designers often gain creative inspiration from nature."
+            }
+          }
+        ],
+        "culturalNote": "Classical Chinese aesthetics prize 意境 (yìjìng, 'artistic mood/resonance')—leaving subtle open space so the reader's imagination completes the scene."
+      },
+      "vocabulary": [
+        {
+          "id": "v-wenxue",
+          "hanzi": "文学",
+          "pinyin": "wénxué",
+          "english": "literature",
+          "literalBreakdown": "文 (writing/letters) + 学 (study/field)",
+          "radicalHint": "文 (script); 子 in 学",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "她大学学的是中国现代文学。",
+            "pinyin": "Tā dàxué xué de shì Zhōngguó xiàndài wénxué.",
+            "english": "She majored in modern Chinese literature in college."
+          }
+        },
+        {
+          "id": "v-xinshang",
+          "hanzi": "欣赏",
+          "pinyin": "xīnshǎng",
+          "english": "to appreciate / enjoy / admire",
+          "literalBreakdown": "欣 (delighted/joyful) + 赏 (reward/admire with shells 贝)",
+          "radicalHint": "斤 in 欣; 贝 (value) in 赏",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-zuopin",
+          "hanzi": "作品",
+          "pinyin": "zuòpǐn",
+          "english": "work (of art / literature)",
+          "literalBreakdown": "作 (create/make) + 品 (product/item)",
+          "radicalHint": "亻in 作; 口 (three mouths) in 品",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-fengge",
+          "hanzi": "风格",
+          "pinyin": "fēnggé",
+          "english": "style / manner",
+          "literalBreakdown": "风 (wind/air/demeanor) + 格 (standard/form)",
+          "radicalHint": "风 (wind); 木 in 格",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-linggan",
+          "hanzi": "灵感",
+          "pinyin": "línggǎn",
+          "english": "inspiration",
+          "literalBreakdown": "灵 (spirit/quick spark) + 感 (feeling/sense)",
+          "radicalHint": "火 (fire) in 灵; 心 (heart) in 感",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-chuangzuo",
+          "hanzi": "创作",
+          "pinyin": "chuàngzuò",
+          "english": "to create (art/writing) / creative work",
+          "literalBreakdown": "创 (initiate/carve with knife 刂) + 作 (make)",
+          "radicalHint": "刂(knife) in 创; 亻in 作",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-dute",
+          "hanzi": "独特",
+          "pinyin": "dútè",
+          "english": "unique / distinctive",
+          "literalBreakdown": "独 (alone/sole) + 特 (special)",
+          "radicalHint": "犭in 独; 牛 in 特",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "欣",
+          "pinyin": "xīn",
+          "meaning": "joyful / appreciate",
+          "radical": "欠",
+          "radicalMeaning": "breath / yawn",
+          "mnemonic": "Breathing in fresh joy (斤 + 欠) when admiring beauty (欣赏)."
+        },
+        {
+          "char": "赏",
+          "pinyin": "shǎng",
+          "meaning": "admire / reward / enjoy",
+          "radical": "贝",
+          "radicalMeaning": "shell / treasure",
+          "mnemonic": "Treasuring beauty like precious shells (贝) held aloft (尚) — appreciating art (欣赏)."
+        },
+        {
+          "char": "作",
+          "pinyin": "zuò",
+          "meaning": "create / work / compose",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) crafting creative works (作品, 创作)."
+        },
+        {
+          "char": "品",
+          "pinyin": "pǐn",
+          "meaning": "product / taste / character",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Three mouths (口口口) savoring and evaluating quality — creative works (作品)."
+        },
+        {
+          "char": "风",
+          "pinyin": "fēng",
+          "meaning": "wind / style / custom",
+          "radical": "风",
+          "radicalMeaning": "wind",
+          "mnemonic": "Sweeping sail catching the breeze — wind and artistic style (风格)."
+        },
+        {
+          "char": "灵",
+          "pinyin": "líng",
+          "meaning": "spirit / nimble / inspiration",
+          "radical": "火",
+          "radicalMeaning": "fire",
+          "mnemonic": "A bright spark of fire (火) flashing in the mind — creative inspiration (灵感)!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "u22-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what inspired the writer.",
+          "audioText": "她从旅行中获得灵感，创作了一部风格独特的作品",
+          "audioPinyin": "Tā cóng lǚxíng zhōng huòdé línggǎn, chuàngzuò le yí bù fēnggé dútè de zuòpǐn",
+          "options": [
+            { "id": "a", "hanzi": "她从旅行中获得灵感，创作了一部风格独特的作品", "pinyin": "Tā cóng lǚxíng zhōng huòdé línggǎn, chuàngzuò le yí bù fēnggé dútè de zuòpǐn", "label": "She gained inspiration from traveling and created a uniquely styled work" },
+            { "id": "b", "hanzi": "我非常欣赏中国古典文学", "pinyin": "Wǒ fēicháng xīnshǎng Zhōngguó gǔdiǎn wénxué", "label": "I really appreciate classical Chinese literature" },
+            { "id": "c", "hanzi": "这部电影很有艺术感", "pinyin": "Zhè bù diànyǐng hěn yǒu yìshùgǎn", "label": "This film is very artistic" },
+            { "id": "d", "hanzi": "我们去美术馆看画展", "pinyin": "Wǒmen qù měishùguǎn kàn huàzhǎn", "label": "We are going to the art museum to see a painting exhibition" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "从旅行中获得灵感 = gain inspiration from travel; 风格独特的作品 = work with a unique style."
+        },
+        {
+          "id": "u22-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the second syllable of 作品 (creative work).",
+          "audioText": "品",
+          "baseSyllable": "pin",
+          "options": [
+            { "id": "t1", "hanzi": "拼", "pinyin": "pīn", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "贫", "pinyin": "pín", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "品", "pinyin": "pǐn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "聘", "pinyin": "pìn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "品 (pǐn) uses the dipping 3rd tone."
+        },
+        {
+          "id": "u22-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'I really appreciate his creative style.'",
+          "englishPrompt": "I really appreciate his style.",
+          "tiles": [
+            { "id": "s1", "hanzi": "欣赏", "pinyin": "xīnshǎng" },
+            { "id": "s2", "hanzi": "他的风格", "pinyin": "tā de fēnggé" },
+            { "id": "s3", "hanzi": "我", "pinyin": "wǒ" },
+            { "id": "s4", "hanzi": "非常", "pinyin": "fēicháng" },
+            { "id": "s5", "hanzi": "灵感", "pinyin": "línggǎn" }
+          ],
+          "correctSequence": ["我", "非常", "欣赏", "他的风格"],
+          "fullHanzi": "我非常欣赏他的风格。",
+          "fullPinyin": "Wǒ fēicháng xīnshǎng tā de fēnggé.",
+          "explanation": "Subject (我) + 非常 + 欣赏 + Object (他的风格)."
+        },
+        {
+          "id": "u22-l1-d4",
+          "type": "matching",
+          "prompt": "Match each literature & art word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "文学", "pinyin": "wénxué", "english": "literature" },
+            { "id": "p2", "hanzi": "欣赏", "pinyin": "xīnshǎng", "english": "appreciate / admire" },
+            { "id": "p3", "hanzi": "作品", "pinyin": "zuòpǐn", "english": "work (of art/writing)" },
+            { "id": "p4", "hanzi": "灵感", "pinyin": "línggǎn", "english": "inspiration" }
+          ],
+          "explanation": "Notice 灵 (spark of fire) + 感 (feeling) = 灵感!"
+        },
+        {
+          "id": "u22-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'Nature brings artists endless inspiration.'",
+          "sentenceBefore": "大自然带给艺术家无限的",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Dàzìrán dàigěi yìshùjiā wúxiàn de ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "Nature brings artists boundless inspiration.",
+          "options": [
+            { "id": "f1", "hanzi": "灵感", "pinyin": "línggǎn" },
+            { "id": "f2", "hanzi": "数据", "pinyin": "shùjù" },
+            { "id": "f3", "hanzi": "效率", "pinyin": "xiàolǜ" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "无限的灵感 = boundless inspiration."
+        }
+      ]
+    },
+    {
+      "id": "u22-l2",
+      "unitId": "unit-22",
+      "order": 2,
+      "title": "Classics, Fine Arts, Drama & Impressions",
+      "description": "Discuss classics (经典), art (艺术), theater (戏剧), and leaving deep impressions (印象).",
+      "xpReward": 60,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Leaving Impressions: 给…留下深刻的印象",
+        "summary": "One of HSK 5's most useful idioms/patterns is 给 + Person + 留下(很)深刻的印象 ('leave a deep impression on someone')! Pair 经典 (classic) with 作品 or 戏剧 (drama/theater).",
+        "grammarPoints": [
+          {
+            "pattern": "给 + Person + 留下深刻的印象  |  对…印象深刻",
+            "pinyin": "gěi wǒ liúxià le shēnkè de yìnxiàng",
+            "explanation": "Leave an impression uses 留下 (liúxià, 'leave behind'), NOT 给 alone: 这出戏给我留下了很深的印象!",
+            "example": {
+              "hanzi": "这部经典戏剧给我留下了深刻的印象。",
+              "pinyin": "Zhè bù jīngdiǎn xìjù gěi wǒ liúxià le shēnkè de yìnxiàng.",
+              "english": "This classic play left a deep impression on me."
+            }
+          },
+          {
+            "pattern": "通过 + 艺术 + 表达 + 感受",
+            "pinyin": "tōngguò yìshù biǎodá nèixīn de gǎnshòu",
+            "explanation": "Use 通过 ('through/via') before a medium like 艺术 or 戏剧 to state how inner feelings (感受) are expressed.",
+            "example": {
+              "hanzi": "艺术家往往通过作品表达自己的感受。",
+              "pinyin": "Yìshùjiā wǎngwǎng tōngguò zuòpǐn biǎodá zìjǐ de gǎnshòu.",
+              "english": "Artists often express their own feelings through their works."
+            }
+          }
+        ],
+        "culturalNote": "Traditional Chinese theater (戏曲 xìqǔ), such as Peking Opera (京剧 Jīngjù), blends singing, stylized movement, acrobatics, and symbolic face paint!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-jingdian",
+          "hanzi": "经典",
+          "pinyin": "jīngdiǎn",
+          "english": "classic / timeless masterpiece",
+          "literalBreakdown": "经 (classic scripture/canon) + 典 (standard book/ritual)",
+          "radicalHint": "纟in 经; 八 in 典",
+          "partOfSpeech": "noun / adjective",
+          "exampleSentence": {
+            "hanzi": "这首老歌真是经典！",
+            "pinyin": "Zhè shǒu lǎogē zhēn shì jīngdiǎn!",
+            "english": "This old song is truly a classic!"
+          }
+        },
+        {
+          "id": "v-yishu",
+          "hanzi": "艺术",
+          "pinyin": "yìshù",
+          "english": "art",
+          "literalBreakdown": "艺 (craft/talent, with grass 艹) + 术 (skill/method)",
+          "radicalHint": "艹 (grass) in 艺; 木 in 术",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-xiju",
+          "hanzi": "戏剧",
+          "pinyin": "xìjù",
+          "english": "drama / play / theater",
+          "literalBreakdown": "戏 (play/show) + 剧 (theatrical drama, with knife 刂)",
+          "radicalHint": "戈 in 戏; 刂in 剧",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-yinxiang",
+          "hanzi": "印象",
+          "pinyin": "yìnxiàng",
+          "english": "impression",
+          "literalBreakdown": "印 (stamp/seal) + 象 (image/elephant) — an image stamped in memory",
+          "radicalHint": "卩 in 印; 象 (elephant/image)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-shenke",
+          "hanzi": "深刻",
+          "pinyin": "shēnkè",
+          "english": "deep / profound",
+          "literalBreakdown": "深 (deep water 氵) + 刻 (carved with knife 刂)",
+          "radicalHint": "氵in 深; 刂in 刻",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-ganshou",
+          "hanzi": "感受",
+          "pinyin": "gǎnshòu",
+          "english": "feeling / experience / to feel",
+          "literalBreakdown": "感 (feel in heart 心) + 受 (receive)",
+          "radicalHint": "心 in 感; 又 in 受",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-meishu",
+          "hanzi": "美术",
+          "pinyin": "měishù",
+          "english": "fine arts / painting & sculpture",
+          "literalBreakdown": "美 (beautiful) + 术 (art/skill)",
+          "radicalHint": "羊+大 in 美",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "典",
+          "pinyin": "diǎn",
+          "meaning": "classic / standard / ceremony",
+          "radical": "八",
+          "radicalMeaning": "eight / base",
+          "mnemonic": "Ancient bamboo books resting respectfully on a stand — timeless classics (经典)."
+        },
+        {
+          "char": "艺",
+          "pinyin": "yì",
+          "meaning": "art / skill / craft",
+          "radical": "艹",
+          "radicalMeaning": "grass / plant",
+          "mnemonic": "Cultivating delicate plants (艹) with graceful skill (乙) — art (艺术)."
+        },
+        {
+          "char": "术",
+          "pinyin": "shù",
+          "meaning": "skill / technique / art",
+          "radical": "木",
+          "radicalMeaning": "tree / wood",
+          "mnemonic": "Carving fine craft out of timber (木) — art and technique (艺术, 技术)."
+        },
+        {
+          "char": "剧",
+          "pinyin": "jù",
+          "meaning": "drama / play / intense",
+          "radical": "刂",
+          "radicalMeaning": "knife",
+          "mnemonic": "Sharp dramatic conflict carved cleanly onto the stage (戏剧)."
+        },
+        {
+          "char": "印",
+          "pinyin": "yìn",
+          "meaning": "print / stamp / seal",
+          "radical": "卩",
+          "radicalMeaning": "seal",
+          "mnemonic": "A hand pressing an official stamp (卩) onto paper — an impression (印象)."
+        },
+        {
+          "char": "象",
+          "pinyin": "xiàng",
+          "meaning": "elephant / image / phenomenon",
+          "radical": "豕",
+          "radicalMeaning": "pig / animal",
+          "mnemonic": "Long trunk and sturdy legs of an elephant — image and phenomenon (印象, 现象)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u22-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what made a deep impression.",
+          "audioText": "昨晚那部经典戏剧给我留下了深刻的印象",
+          "audioPinyin": "Zuówǎn nà bù jīngdiǎn xìjù gěi wǒ liúxià le shēnkè de yìnxiàng",
+          "options": [
+            { "id": "a", "hanzi": "昨晚那部经典戏剧给我留下了深刻的印象", "pinyin": "Zuówǎn nà bù jīngdiǎn xìjù gěi wǒ liúxià le shēnkè de yìnxiàng", "label": "Last night's classic play left a deep impression on me" },
+            { "id": "b", "hanzi": "这幅美术作品很有风格", "pinyin": "Zhè fú měishù zuòpǐn hěn yǒu fēnggé", "label": "This painting has a strong style" },
+            { "id": "c", "hanzi": "艺术能丰富人的感受", "pinyin": "Yìshù néng fēngfù rén de gǎnshòu", "label": "Art can enrich people's feelings" },
+            { "id": "d", "hanzi": "他们正在排练新戏", "pinyin": "Tāmen zhèngzài páiliàn xīn xì", "label": "They are rehearsing a new play" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "经典戏剧 = classic play/drama; 留下了深刻的印象 = left a deep impression."
+        },
+        {
+          "id": "u22-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 艺术 (art).",
+          "audioText": "艺",
+          "baseSyllable": "yi",
+          "options": [
+            { "id": "t1", "hanzi": "衣", "pinyin": "yī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "姨", "pinyin": "yí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "椅", "pinyin": "yǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "艺", "pinyin": "yì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "艺 (yì, art) drops cleanly in the 4th tone."
+        },
+        {
+          "id": "u22-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'This city left a deep impression on me.'",
+          "englishPrompt": "This city left a deep impression on me.",
+          "tiles": [
+            { "id": "s1", "hanzi": "给我", "pinyin": "gěi wǒ" },
+            { "id": "s2", "hanzi": "留下了", "pinyin": "liúxià le" },
+            { "id": "s3", "hanzi": "这座城市", "pinyin": "zhè zuò chéngshì" },
+            { "id": "s4", "hanzi": "深刻印象", "pinyin": "shēnkè yìnxiàng" },
+            { "id": "s5", "hanzi": "戏剧", "pinyin": "xìjù" }
+          ],
+          "correctSequence": ["这座城市", "给我", "留下了", "深刻印象"],
+          "fullHanzi": "这座城市给我留下了深刻印象。",
+          "fullPinyin": "Zhè zuò chéngshì gěi wǒ liúxià le shēnkè yìnxiàng.",
+          "explanation": "Subject + 给 + Person + 留下了 + (深刻)印象."
+        },
+        {
+          "id": "u22-l2-d4",
+          "type": "matching",
+          "prompt": "Match each arts & theater word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "经典", "pinyin": "jīngdiǎn", "english": "classic / timeless" },
+            { "id": "p2", "hanzi": "艺术", "pinyin": "yìshù", "english": "art" },
+            { "id": "p3", "hanzi": "戏剧", "pinyin": "xìjù", "english": "drama / theater" },
+            { "id": "p4", "hanzi": "印象", "pinyin": "yìnxiàng", "english": "impression" }
+          ],
+          "explanation": "印 (stamp) + 象 (image) = an impression stamped in your mind!"
+        },
+        {
+          "id": "u22-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the verb used with 印象 ('impression') to mean 'leave behind'.",
+          "sentenceBefore": "他的演讲给大家",
+          "sentenceAfter": "了深刻的印象。",
+          "sentencePinyinBefore": "Tā de yǎnjiǎng gěi dàjiā ",
+          "sentencePinyinAfter": " le shēnkè de yìnxiàng.",
+          "englishTranslation": "His speech left a deep impression on everyone.",
+          "options": [
+            { "id": "f1", "hanzi": "留下", "pinyin": "liúxià" },
+            { "id": "f2", "hanzi": "欣赏", "pinyin": "xīnshǎng" },
+            { "id": "f3", "hanzi": "探索", "pinyin": "tànsuǒ" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Always pair 给…印象 with 留下 (liúxià, 'leave behind')."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "id": "unit-40",
+  "unitNumber": 40,
+  "hskLevel": 8,
+  "title": "Classical Chinese Echoes (文言文) & Literary Syntax",
+  "subtitle": "Bridge modern prose and classical elegance: 乃至, 固然, 诚然, 未必, 岂止, 莫若, 殊不知, 见微知著, 曲径通幽, and 潜心",
+  "icon": "📜",
+  "accentColor": "violet",
+  "lessons": [
+    {
+      "id": "u40-l1",
+      "unitId": "unit-40",
+      "order": 1,
+      "title": "Concession, Escalation & Preference (乃至, 固然, 诚然, 未必, 岂止, 莫若)",
+      "description": "Elevate formal argumentation with literary concessions, rhetorical questions, and decisive recommendations.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Literary Argumentation: 固然/诚然……未必……, 岂止……乃至…… & 莫若",
+        "summary": "HSK 8 essays weave Classical Chinese (文言文) particles seamlessly into modern Mandarin. You concede validity with 固然 ('admittedly') or 诚然 ('granted/truly'), caution against overstatement with 未必 ('not necessarily'), escalate scale with 岂止 ('far more than') and 乃至 ('and even up to'), and endorse the wisest option with 莫若 ('nothing is better than...').",
+        "grammarPoints": [
+          {
+            "pattern": "固然 / 诚然 + Point A，但/却 + 未必 + Overclaim",
+            "pinyin": "gùrán / chéngrán ..., dàn wèibì ...",
+            "explanation": "固然 concedes an objective fact before pivoting (`固然好，却未必适合`); 诚然 carries an even warmer literary ring of sincere agreement ('granted, it is indeed true that...'). Both pair effortlessly with 未必 ('not necessarily') to keep claims measured and scholarly.",
+            "example": {
+              "hanzi": "这套方案固然稳妥，诚然省力，却未必能在短期内彻底破局。",
+              "pinyin": "Zhè tào fāng'àn gùrán wěntuǒ, chéngrán shěnglì, què wèibì néng zài duǎnqī nèi chèdǐ pòjú.",
+              "english": "This proposal is admittedly sound and indeed labor-saving, yet may not thoroughly break the deadlock in the short term."
+            }
+          },
+          {
+            "pattern": "岂止 + A，更是 / 乃至 + B  |  与其……，莫若……",
+            "pinyin": "qǐzhǐ A, nǎizhì B / yǔqí ..., mòruò ...",
+            "explanation": "岂止 uses the classical rhetorical particle 岂 ('how could it merely be...!') to emphasize scale, often stepping upward via 乃至 ('and even extending as far as'). 莫若 literally means 'nothing matches...' = 'best of all is to...', a classical sibling to 毋宁 and 不如.",
+            "example": {
+              "hanzi": "古典诗词影响岂止当代，乃至远播海外；与其空谈理论，莫若亲身吟诵几首。",
+              "pinyin": "Gǔdiǎn shīcí yǐngxiǎng qǐzhǐ dāngdài, nǎizhì yuǎnbō hǎiwài; yǔqí kōngtán lǐlùn, mòruò qīnshēn yínsòng jǐ shǒu.",
+              "english": "The reach of classical poetry extends far beyond the present era, even spreading overseas; rather than discussing empty theory, better recite a few poems yourself."
+            }
+          }
+        ],
+        "culturalNote": "One well-placed classical connector like 莫若 or 乃至 compresses an entire English subordinate clause into two resonant syllables."
+      },
+      "vocabulary": [
+        {
+          "id": "v-naizhi",
+          "hanzi": "乃至",
+          "pinyin": "nǎizhì",
+          "english": "and even / extending up to / or even",
+          "literalBreakdown": "乃 (and so/then) + 至 (reaching all the way to)",
+          "radicalHint": "乃 (classical particle); 至 (arrive)",
+          "partOfSpeech": "conjunction",
+          "exampleSentence": {
+            "hanzi": "这项变革不仅影响企业运作，乃至重塑整个社会认知。",
+            "pinyin": "Zhè xiàng biàngé bùjǐn yǐngxiǎng qǐyè yùnzuò, nǎizhì chóngsù zhěnggè shèhuì rènzhī.",
+            "english": "This transformation affects not only corporate operations, even extending to reshaping societal perception."
+          }
+        },
+        {
+          "id": "v-guran",
+          "hanzi": "固然",
+          "pinyin": "gùrán",
+          "english": "admittedly / it is true that / no doubt",
+          "literalBreakdown": "固 (firmly/inherently) + 然 (so/thus)",
+          "radicalHint": "囗 (enclosure) in 固; 灬/火 in 然",
+          "partOfSpeech": "conjunction / adverb"
+        },
+        {
+          "id": "v-chengran",
+          "hanzi": "诚然",
+          "pinyin": "chéngrán",
+          "english": "indeed / granted / admittedly (high register)",
+          "literalBreakdown": "诚 (sincere/truly) + 然 (so/thus)",
+          "radicalHint": "讠 (speech) in 诚",
+          "partOfSpeech": "adverb / conjunction"
+        },
+        {
+          "id": "v-weibi",
+          "hanzi": "未必",
+          "pinyin": "wèibì",
+          "english": "not necessarily / may not",
+          "literalBreakdown": "未 (not yet) + 必 (certainly/must)",
+          "radicalHint": "木 (not yet/sprout) in 未; 心 in 必",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "id": "v-qizhi",
+          "hanzi": "岂止",
+          "pinyin": "qǐzhǐ",
+          "english": "how could it be only / far more than",
+          "literalBreakdown": "岂 (how could it be?) + 止 (stop at/merely)",
+          "radicalHint": "山 (mountain) over 己 in 岂; 止 (stop)",
+          "partOfSpeech": "adverb / conjunction"
+        },
+        {
+          "id": "v-moruo",
+          "hanzi": "莫若",
+          "pinyin": "mòruò",
+          "english": "nothing is better than / might as well / best to",
+          "literalBreakdown": "莫 (none/nothing) + 若 (comparable to)",
+          "radicalHint": "艹 (grass) in both 莫 and 若",
+          "partOfSpeech": "verb / conjunction"
+        }
+      ],
+      "characters": [
+        {
+          "char": "乃",
+          "pinyin": "nǎi",
+          "meaning": "thus / therefore / to be / even",
+          "radical": "乃",
+          "radicalMeaning": "flowing / therefore",
+          "mnemonic": "A single sweeping classical flourish linking clause A to elevated clause B (乃至, 乃是)."
+        },
+        {
+          "char": "至",
+          "pinyin": "zhì",
+          "meaning": "arrive / until / up to / extreme",
+          "radical": "至",
+          "radicalMeaning": "arrive",
+          "mnemonic": "A bird swooping straight down onto solid earth (土) — reaching the furthest limit (乃至, 至高)."
+        },
+        {
+          "char": "固",
+          "pinyin": "gù",
+          "meaning": "solid / firm / inherently / admittedly",
+          "radical": "囗",
+          "radicalMeaning": "enclosure",
+          "mnemonic": "An ancient fortress wall (囗 + 古) holding steady — undeniably solid fact before a turn (固然, 稳固)."
+        },
+        {
+          "char": "诚",
+          "pinyin": "chéng",
+          "meaning": "sincere / honest / truly / indeed",
+          "radical": "讠",
+          "radicalMeaning": "speech / words",
+          "mnemonic": "Words (讠) faithfully accomplished in deed (成) — sincere admission (诚然, 诚意)."
+        },
+        {
+          "char": "岂",
+          "pinyin": "qǐ",
+          "meaning": "how could / rhetorical 'surely not?'",
+          "radical": "山",
+          "radicalMeaning": "mountain",
+          "mnemonic": "Standing atop a mountain (山) challenging convention (`己`) — rhetorical 'how could it merely be!' (岂止, 岂能)."
+        },
+        {
+          "char": "莫",
+          "pinyin": "mò",
+          "meaning": "none / do not / nothing",
+          "radical": "艹",
+          "radicalMeaning": "grass / twilight",
+          "mnemonic": "The sun (日) sinking deep below tall grasses (艹) — fading away into 'none / nothing better than' (莫若, 莫非)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u40-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching nuanced argument.",
+          "audioText": "此举固然能缓解燃眉之急，却未必治本，莫若从制度层面乃至观念入手",
+          "audioPinyin": "Cǐ jǔ gùrán néng huǎnjiě ránméizhījí, què wèibì zhìběn, mòruò cóng zhìdù céngmiàn nǎizhì guānniàn rùshǒu",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "此举固然能缓解燃眉之急，却未必治本，莫若从制度层面乃至观念入手",
+              "pinyin": "Cǐ jǔ gùrán néng huǎnjiě ránméizhījí, què wèibì zhìběn, mòruò cóng zhìdù céngmiàn nǎizhì guānniàn rùshǒu",
+              "label": "This move admittedly eases the urgent crisis yet may not cure the root; better start with institutions and even mindsets"
+            },
+            {
+              "id": "b",
+              "hanzi": "文学的价值岂止娱乐消遣，更在于启发深层思考",
+              "pinyin": "Wénxué de jiàzhí qǐzhǐ yúlè xiāoqiǎn, gèng zàiyú qǐfā shēncéng sīkǎo",
+              "label": "Literature's value goes far beyond entertainment; it lies in sparking deep reflection"
+            },
+            {
+              "id": "c",
+              "hanzi": "前人经验诚然宝贵，但盲目照搬难免遭遇挫折",
+              "pinyin": "Qiánrén jīngyàn chéngrán bǎoguì, dàn mángmù zhàobān nánmiǎn zāoyù cuòzhé",
+              "label": "Predecessors' experience is indeed precious, yet copying blindly inevitably meets setbacks"
+            },
+            {
+              "id": "d",
+              "hanzi": "看似微小的细节差异，殊不知已悄然改写结局",
+              "pinyin": "Kànsì wēixiǎo de xìjié chāyì, shūbùzhī yǐ qiǎorán gǎixiě jiéjú",
+              "label": "Seemingly tiny differences in detail, little did one realize, had already rewritten the ending"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "固然 = admittedly; 未必 = not necessarily; 莫若 = best to; 乃至 = and even up to."
+        },
+        {
+          "id": "u40-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 至 (up to / extreme) in 乃至.",
+          "audioText": "至",
+          "baseSyllable": "zhi",
+          "options": [
+            { "id": "t1", "hanzi": "知", "pinyin": "zhī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "职", "pinyin": "zhí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "纸", "pinyin": "zhǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "至", "pinyin": "zhì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "至 (zhì) uses a decisive falling 4th tone."
+        },
+        {
+          "id": "u40-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'This proposal is admittedly sound, yet may not swiftly break the deadlock.'",
+          "englishPrompt": "This proposal is admittedly sound, yet may not swiftly break the deadlock.",
+          "tiles": [
+            { "id": "s1", "hanzi": "固然稳妥", "pinyin": "gùrán wěntuǒ" },
+            { "id": "s2", "hanzi": "迅速破局", "pinyin": "xùnsù pòjú" },
+            { "id": "s3", "hanzi": "此方案", "pinyin": "cǐ fāng'àn" },
+            { "id": "s4", "hanzi": "却未必能", "pinyin": "què wèibì néng" },
+            { "id": "s5", "hanzi": "莫若", "pinyin": "mòruò" }
+          ],
+          "correctSequence": ["此方案", "固然稳妥", "却未必能", "迅速破局"],
+          "fullHanzi": "此方案固然稳妥却未必能迅速破局。",
+          "fullPinyin": "Cǐ fāng'àn gùrán wěntuǒ què wèibì néng xùnsù pòjú.",
+          "explanation": "Subject (此方案) + concession (固然稳妥) + measured pivot (却未必能迅速破局)."
+        },
+        {
+          "id": "u40-l1-d4",
+          "type": "matching",
+          "prompt": "Match each classical-echo connector with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "乃至", "pinyin": "nǎizhì", "english": "and even / extending up to" },
+            { "id": "p2", "hanzi": "固然", "pinyin": "gùrán", "english": "admittedly (conceding before pivot)" },
+            { "id": "p3", "hanzi": "岂止", "pinyin": "qǐzhǐ", "english": "how could it merely be / far more than" },
+            { "id": "p4", "hanzi": "莫若", "pinyin": "mòruò", "english": "nothing is better than / best to" }
+          ],
+          "explanation": "Concise two-character literary connectors pack maximum precision into minimal words."
+        },
+        {
+          "id": "u40-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the rhetorical expression meaning 'far more than / not just'.",
+          "sentenceBefore": "翻译古典文学的难度",
+          "sentenceAfter": "词汇障碍，更在于如何再现原文的韵律与意境。",
+          "sentencePinyinBefore": "Fānyì gǔdiǎn wénxué de nándù ",
+          "sentencePinyinAfter": " cíhuì zhàng'ài, gèng zàiyú rúhé zàixiàn yuánwén de yùnlǜ yǔ yìjìng.",
+          "englishTranslation": "The difficulty of translating classical literature goes far beyond vocabulary barriers; even more it lies in recreating meter and artistic conception.",
+          "options": [
+            { "id": "f1", "hanzi": "岂止", "pinyin": "qǐzhǐ" },
+            { "id": "f2", "hanzi": "未必", "pinyin": "wèibì" },
+            { "id": "f3", "hanzi": "莫若", "pinyin": "mòruò" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "难度岂止 A，更在于 B = 'the difficulty is far more than A; even more it lies in B'."
+        }
+      ]
+    },
+    {
+      "id": "u40-l2",
+      "unitId": "unit-40",
+      "order": 2,
+      "title": "Hidden Truths & Literary Idioms (殊不知, 见微知著, 曲径通幽, 潜心)",
+      "description": "Unmask overlooked causes with 殊不知, master 见微知著 and 曲径通幽, and cultivate 潜心 scholarship.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Scholarly Resonance: 殊不知, 见微知著, 曲径通幽 & 潜心",
+        "summary": "To conclude your HSK 8 mastery, explore four jewels echoed directly from 文言文 (Classical Chinese): 殊不知 ('little did one realize...'), 见微知著 ('see the tiny clue and know the grand outcome'), 曲径通幽 ('a winding path leads to quiet seclusion / deeper beauty'), and 潜心 ('devote oneself quietly and wholeheartedly') — true 言简意赅 (concise yet pregnant with meaning) mastery.",
+        "grammarPoints": [
+          {
+            "pattern": "看似……，殊不知……  |  见微知著 (jiànwēizhīzhù)",
+            "pinyin": "kànsì ..., shūbùzhī ... / jiànwēizhīzhù",
+            "explanation": "殊不知 inserts a dramatic realization countering naive appearances ('yet little do people know...'). In 见微知著, 著 is pronounced zhù ('manifest/prominent reality'), meaning one can foresee major shifts from subtle early signs.",
+            "example": {
+              "hanzi": "外行以为那只是几笔闲谈，殊不知行家早已从中见微知著。",
+              "pinyin": "Wàiháng yǐwéi nà zhǐshì jǐ bǐ xiántán, shūbùzhī hángjiā zǎoyǐ cóngzhōng jiànwēizhīzhù.",
+              "english": "Outsiders took those remarks for idle chatter, little realizing experts already foresaw the broader trajectory from subtle clues."
+            }
+          },
+          {
+            "pattern": "曲径通幽 (qūjìng tōngyōu)  |  潜心 + 钻研 / 创作",
+            "pinyin": "qūjìng tōngyōu / qiánxīn zuānyán",
+            "explanation": "Note 曲 in 曲径通幽 is read qū (1st tone = winding/crooked), NOT qǔ (song)! Originally describing classical gardens whose winding footpaths open onto serene pavilions, it figuratively praises subtle indirect writing or gradual intellectual discovery achieved through 潜心 (quiet, submerged concentration).",
+            "example": {
+              "hanzi": "学者若能潜心钻研文言文典籍，自会领略曲径通幽、言简意赅之妙。",
+              "pinyin": "Xuézhě ruò néng qiánxīn zuānyán wényánwén diǎnjí, zì huì lǐnglüè qūjìng tōngyōu, yánjiǎnyìgāi zhī miào.",
+              "english": "If a scholar devotes quiet focus to studying Classical Chinese texts, they will naturally grasp the beauty of winding discovery and concise depth."
+            }
+          }
+        ],
+        "culturalNote": "曲径通幽 comes from Tang poet Chang Jian's famous couplet (`曲径通幽处，禅房花木深`), embodying traditional Chinese aesthetics of indirect discovery."
+      },
+      "vocabulary": [
+        {
+          "id": "v-shubuzhi",
+          "hanzi": "殊不知",
+          "pinyin": "shūbùzhī",
+          "english": "little did one realize / actually, quite the contrary",
+          "literalBreakdown": "殊 (utterly/remarkably) + 不知 (unaware that)",
+          "radicalHint": "歹 in 殊",
+          "partOfSpeech": "conjunction / adverb",
+          "exampleSentence": {
+            "hanzi": "许多人盲目追求速度，殊不知根基不稳终难走远。",
+            "pinyin": "Xǔduō rén mángmù zhuīqiú sùdù, shūbùzhī gēnjī bù wěn zhōng nán zǒuyuǎn.",
+            "english": "Many people chase speed blindly, little realizing that without firm foundations one cannot go far."
+          }
+        },
+        {
+          "id": "v-jianweizhizhu",
+          "hanzi": "见微知著",
+          "pinyin": "jiànwēizhīzhù",
+          "english": "to perceive the big picture from small clues (zhù)",
+          "literalBreakdown": "见 (see) + 微 (subtle/minute) + 知 (know) + 著 (manifest outcome)",
+          "radicalHint": "彳 (step/trace) in 微; 艹 in 著",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-qujingtongyou",
+          "hanzi": "曲径通幽",
+          "pinyin": "qūjìng tōngyōu",
+          "english": "a winding path leads to serene seclusion / indirect mastery",
+          "literalBreakdown": "曲 (winding, read qū) + 径 (footpath) + 通 (leads to) + 幽 (tranquil depth)",
+          "radicalHint": "彳 (footpath) in 径; 幺/山 in 幽",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-qianxin",
+          "hanzi": "潜心",
+          "pinyin": "qiánxīn",
+          "english": "with wholehearted quiet focus / immerse oneself",
+          "literalBreakdown": "潜 (submerge deep under water) + 心 (mind/heart)",
+          "radicalHint": "氵 (water) in 潜; 心 (heart)",
+          "partOfSpeech": "adverb / verb"
+        },
+        {
+          "id": "v-wenyanwen",
+          "hanzi": "文言文",
+          "pinyin": "wényánwén",
+          "english": "Classical Chinese / literary prose style",
+          "literalBreakdown": "文 (literary pattern) + 言 (words) + 文 (written text)",
+          "radicalHint": "言 (speech) in 言",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-yanjianyigai",
+          "hanzi": "言简意赅",
+          "pinyin": "yánjiǎnyìgāi",
+          "english": "concise in wording yet rich and complete in meaning",
+          "literalBreakdown": "言简 (few crisp words) + 意赅 (comprehensive meaning)",
+          "radicalHint": "竹 (bamboo) in 简; 讠 in 赅",
+          "partOfSpeech": "idiom (chengyu)"
+        }
+      ],
+      "characters": [
+        {
+          "char": "殊",
+          "pinyin": "shū",
+          "meaning": "unique / distinct / utterly / remarkably",
+          "radical": "歹",
+          "radicalMeaning": "remnant / cut",
+          "mnemonic": "Cutting away (歹) a distinctive crimson branch (朱) — remarkably different, as in 'little did they know' (殊不知, 特殊)."
+        },
+        {
+          "char": "微",
+          "pinyin": "wēi",
+          "meaning": "subtle / tiny / minute / faint",
+          "radical": "彳",
+          "radicalMeaning": "step / trace",
+          "mnemonic": "Delicate misty footsteps (彳) winding past high peaks (山) — faint, subtle signs revealing the whole (见微知著, 细微)."
+        },
+        {
+          "char": "著",
+          "pinyin": "zhù",
+          "meaning": "manifest / prominent / author / write (also zhe / zháo)",
+          "radical": "艹",
+          "radicalMeaning": "grass / flourishing",
+          "mnemonic": "Lush growth (艹) making a scholar's name (者) unmistakably visible — clear overarching outcome (见微知著, 著作)."
+        },
+        {
+          "char": "曲",
+          "pinyin": "qū",
+          "meaning": "crooked / winding / bend (read qǔ for melody)",
+          "radical": "日",
+          "radicalMeaning": "box / frame",
+          "mnemonic": "A bamboo frame bent in gentle garden turns — winding calmly toward quiet beauty (曲径通幽, 曲折)."
+        },
+        {
+          "char": "径",
+          "pinyin": "jìng",
+          "meaning": "footpath / narrow trail / direct means / diameter",
+          "radical": "彳",
+          "radicalMeaning": "step / path",
+          "mnemonic": "Footsteps (彳) tracing an underground stream (圣/巠) — narrow winding trail (曲径通幽, 途径)."
+        },
+        {
+          "char": "幽",
+          "pinyin": "yōu",
+          "meaning": "secluded / tranquil / deep / subtle",
+          "radical": "山",
+          "radicalMeaning": "mountain",
+          "mnemonic": "Fine silk threads of mist (幺幺) nestled quietly inside mountains (山) — serene secluded calm (曲径通幽, 幽静)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u40-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching classical aesthetic observation.",
+          "audioText": "很多人以为这只是普通园景设计，殊不知曲径通幽处正见匠心",
+          "audioPinyin": "Hěnduō rén yǐwéi zhè zhǐshì pǔtōng yuánjǐng shèjì, shūbùzhī qūjìng tōngyōu chù zhèng jiàn jiàngxīn",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "很多人以为这只是普通园景设计，殊不知曲径通幽处正见匠心",
+              "pinyin": "Hěnduō rén yǐwéi zhè zhǐshì pǔtōng yuánjǐng shèjì, shūbùzhī qūjìng tōngyōu chù zhèng jiàn jiàngxīn",
+              "label": "Many assume this is ordinary garden design, little realizing true craftsmanship shines where winding paths reach quiet seclusion"
+            },
+            {
+              "id": "b",
+              "hanzi": "潜心研读文言文能帮助学者在日常观察中见微知著",
+              "pinyin": "Qiánxīn yándú wényánwén néng bāngzhù xuézhě zài rìcháng guānchá zhōng jiànwēizhīzhù",
+              "label": "Devotedly studying Classical Chinese helps scholars see grand patterns from tiny daily details"
+            },
+            {
+              "id": "c",
+              "hanzi": "优秀译文应当力求言简意赅，切忌繁琐拖沓",
+              "pinyin": "Yōuxiù yìwén yīngdāng lìqiú yánjiǎnyìgāi, qièjì fánsuǒ tuōtà",
+              "label": "An excellent translation should strive for concise depth and avoid wordy drag"
+            },
+            {
+              "id": "d",
+              "hanzi": "学者们在静谧山林中潜心校勘古代传世典籍",
+              "pinyin": "Xuézhěmen zài jìngmì shānlín zhōng qiánxīn jiàokān gǔdài chuánshì diǎnjí",
+              "label": "Scholars immerse themselves in quiet mountains collating transmitted ancient classics"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "殊不知 = little did people realize; 曲径通幽 = winding path leading to serene seclusion; 匠心 = ingenious craftsmanship."
+        },
+        {
+          "id": "u40-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 微 (subtle / minute) in 见微知著.",
+          "audioText": "微",
+          "baseSyllable": "wei",
+          "options": [
+            { "id": "t1", "hanzi": "微", "pinyin": "wēi", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "围", "pinyin": "wéi", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "伟", "pinyin": "wěi", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "卫", "pinyin": "wèi", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "微 (wēi) is pronounced with a high flat 1st tone."
+        },
+        {
+          "id": "u40-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Only by immersing oneself in studying classical texts can one foresee broad truths from tiny clues.'",
+          "englishPrompt": "Only by immersing oneself in studying classical texts can one foresee broad truths from tiny clues.",
+          "tiles": [
+            { "id": "s1", "hanzi": "文言典籍", "pinyin": "wényán diǎnjí" },
+            { "id": "s2", "hanzi": "唯有", "pinyin": "wéiyǒu" },
+            { "id": "s3", "hanzi": "方能见微知著", "pinyin": "fāng néng jiànwēizhīzhù" },
+            { "id": "s4", "hanzi": "潜心研读", "pinyin": "qiánxīn yándú" },
+            { "id": "s5", "hanzi": "殊不知", "pinyin": "shūbùzhī" }
+          ],
+          "correctSequence": ["唯有", "潜心研读", "文言典籍", "方能见微知著"],
+          "fullHanzi": "唯有潜心研读文言典籍方能见微知著。",
+          "fullPinyin": "Wéiyǒu qiánxīn yándú wényán diǎnjí fāng néng jiànwēizhīzhù.",
+          "explanation": "Classical correlative frame 唯有 [condition] 方能 [result] ('only by... can one...')."
+        },
+        {
+          "id": "u40-l2-d4",
+          "type": "matching",
+          "prompt": "Match each classical expression with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "殊不知", "pinyin": "shūbùzhī", "english": "little did one realize" },
+            { "id": "p2", "hanzi": "见微知著", "pinyin": "jiànwēizhīzhù", "english": "foresee big trends from subtle signs" },
+            { "id": "p3", "hanzi": "曲径通幽", "pinyin": "qūjìng tōngyōu", "english": "winding path leads to serene depth" },
+            { "id": "p4", "hanzi": "潜心", "pinyin": "qiánxīn", "english": "immerse oneself wholeheartedly" }
+          ],
+          "explanation": "Remember: 著 in 见微知著 is zhù, and 曲 in 曲径通幽 is qū!"
+        },
+        {
+          "id": "u40-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the classical idiom meaning 'foresee big outcomes from tiny clues'.",
+          "sentenceBefore": "经验丰富的编辑能从只言片语的细微变化中",
+          "sentenceAfter": "，预判整篇文章的成败。",
+          "sentencePinyinBefore": "Jīngyàn fēngfù de biānjí néng cóng zhīyánpiànyǔ de xìwēi biànhuà zhōng ",
+          "sentencePinyinAfter": ", yùpàn zhěng piān wénzhāng de chéngbài.",
+          "englishTranslation": "An experienced editor can perceive the whole from tiny changes in fleeting phrasing and predict the entire essay's success or failure.",
+          "options": [
+            { "id": "f1", "hanzi": "见微知著", "pinyin": "jiànwēizhīzhù" },
+            { "id": "f2", "hanzi": "曲径通幽", "pinyin": "qūjìng tōngyōu" },
+            { "id": "f3", "hanzi": "殊不知", "pinyin": "shūbùzhī" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "从细微变化中见微知著 = spot broad outcomes from subtle tiny changes."
+        }
+      ]
+    }
+  ]
+}

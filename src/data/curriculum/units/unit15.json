@@ -1,0 +1,481 @@
+{
+  "id": "unit-15",
+  "unitNumber": 15,
+  "hskLevel": 3,
+  "title": "Essential HSK 3 Grammar & Complex Structures",
+  "subtitle": "Master 把, 被, 除了…以外, 如果…就, 越…越, 一边…一边, 先…然后, and 才/就",
+  "icon": "🧩",
+  "accentColor": "violet",
+  "lessons": [
+    {
+      "id": "u15-l1",
+      "unitId": "unit-15",
+      "order": 1,
+      "title": "Disposal (把), Passive (被) & Exceptions (除了…以外)",
+      "description": "Control focus in sentences using 把, express passive outcomes with 被, and exclude/add with 除了…以外.",
+      "xpReward": 55,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "把 (Handling Objects), 被 (Passive) & 除了…以外",
+        "summary": "把 (bǎ) moves a specific object BEFORE the verb to highlight what happened to it (`我把书放在桌子上`). 被 (bèi) marks passive voice (`蛋糕被他吃了`). 除了 A 以外 means either 'except A (all...)' with 都, or 'in addition to A (also...)' with 还!",
+        "grammarPoints": [
+          {
+            "pattern": "Subject + 把 + Object + Verb + Result/Location",
+            "pinyin": "Qǐng bǎ shū fàng zài zhuōzi shàng.",
+            "explanation": "With 把, the verb MUST have a result, direction, or 了—never leave a bare 1-syllable verb alone at the end!",
+            "example": {
+              "hanzi": "我已经把房间打扫干净了。",
+              "pinyin": "Wǒ yǐjīng bǎ fángjiān dǎsǎo gānjìng le.",
+              "english": "I have already cleaned the room spotless."
+            }
+          },
+          {
+            "pattern": "Receiver + 被 (+ Doer) + Verb + Result  |  除了…以外",
+            "pinyin": "Diànnǎo bèi tā nòng huài le. / Chúle Zhōumò yǐwài, wǒ dōu shàngbān.",
+            "explanation": "被 emphasizes something happened to the subject (often unexpected or unfortunate). 除了 A 以外 + 都 = 'except A'; 除了 A 以外 + 还/也 = 'besides A, also...'.",
+            "example": {
+              "hanzi": "除了汉语以外，他还会说英语。",
+              "pinyin": "Chúle Hànyǔ yǐwài, tā hái huì shuō Yīngyǔ.",
+              "english": "Besides Chinese, he can also speak English."
+            }
+          }
+        ],
+        "culturalNote": "Mastering 把 and 被 is the #1 milestone separating HSK 2 beginners from true HSK 3 conversational speakers!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-ba-disposal",
+          "hanzi": "把",
+          "pinyin": "bǎ",
+          "english": "disposal marker (brings object before verb)",
+          "literalBreakdown": "扌(hand) + 巴 — grasping/handling an object",
+          "radicalHint": "扌(hand) on the left",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "id": "v-bei-passive",
+          "hanzi": "被",
+          "pinyin": "bèi",
+          "english": "by (passive voice marker)",
+          "literalBreakdown": "衤(clothes/blanket) + 皮 — covered/affected by an action",
+          "radicalHint": "衤(clothing radical)",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "id": "v-chule-yiwai",
+          "hanzi": "除了…以外",
+          "pinyin": "chúle ... yǐwài",
+          "english": "besides / except for",
+          "literalBreakdown": "除 (exclude/remove) + 了 … 以 + 外 (outside)",
+          "radicalHint": "阝in 除; 夕 in 外",
+          "partOfSpeech": "preposition pattern",
+          "exampleSentence": {
+            "hanzi": "除了小王以外，大家都来了。",
+            "pinyin": "Chúle Xiǎo Wáng yǐwài, dàjiā dōu lái le.",
+            "english": "Everyone came except Xiao Wang."
+          }
+        },
+        {
+          "id": "v-fang",
+          "hanzi": "放",
+          "pinyin": "fàng",
+          "english": "to put / place / release",
+          "literalBreakdown": "方 (square/direction) + 攵 (action)",
+          "radicalHint": "攵 (tap/action)",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-na",
+          "hanzi": "拿",
+          "pinyin": "ná",
+          "english": "to hold / take / bring",
+          "literalBreakdown": "合 (close/join) over 手 (hand) — closing your hand around something",
+          "radicalHint": "手 (hand) at the bottom",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-huai",
+          "hanzi": "坏",
+          "pinyin": "huài",
+          "english": "broken / bad / spoiled",
+          "literalBreakdown": "土 (earth/wall) + 不 — crumbling, no longer intact",
+          "radicalHint": "土 (earth) on the left",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "把",
+          "pinyin": "bǎ",
+          "meaning": "grasp / object marker",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "A hand (扌) grabbing hold of an object (巴) to place or move it."
+        },
+        {
+          "char": "被",
+          "pinyin": "bèi",
+          "meaning": "quilt / passive 'by'",
+          "radical": "衤",
+          "radicalMeaning": "clothes",
+          "mnemonic": "A quilt (衤) draped over skin (皮) — being acted upon ('passive')."
+        },
+        {
+          "char": "除",
+          "pinyin": "chú",
+          "meaning": "remove / except",
+          "radical": "阝",
+          "radicalMeaning": "mound / steps",
+          "mnemonic": "Setting one item aside on the steps (阝) — 'except / besides' (除了)."
+        },
+        {
+          "char": "外",
+          "pinyin": "wài",
+          "meaning": "outside / foreign",
+          "radical": "夕",
+          "radicalMeaning": "evening",
+          "mnemonic": "Divination (卜) outside in the evening (夕) — 'outside' (以外)."
+        },
+        {
+          "char": "放",
+          "pinyin": "fàng",
+          "meaning": "put / place / let go",
+          "radical": "攵",
+          "radicalMeaning": "action / tap",
+          "mnemonic": "Using a hand action (攵) to set something squarely (方) in place."
+        },
+        {
+          "char": "拿",
+          "pinyin": "ná",
+          "meaning": "hold / take",
+          "radical": "手",
+          "radicalMeaning": "hand",
+          "mnemonic": "Closing (合) your hand (手) firmly around an item — holding or taking!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "u15-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what happened to the computer.",
+          "audioText": "我的电脑被弟弟弄坏了",
+          "audioPinyin": "Wǒ de diànnǎo bèi dìdi nòng huài le",
+          "options": [
+            { "id": "a", "hanzi": "我的电脑被弟弟弄坏了", "pinyin": "Wǒ de diànnǎo bèi dìdi nòng huài le", "label": "My computer was broken by my younger brother" },
+            { "id": "b", "hanzi": "请把电脑放在桌子上", "pinyin": "Qǐng bǎ diànnǎo fàng zài zhuōzi shàng", "label": "Please put the computer on the table" },
+            { "id": "c", "hanzi": "除了他以外，大家都来了", "pinyin": "Chúle tā yǐwài, dàjiā dōu lái le", "label": "Except for him, everyone came" },
+            { "id": "d", "hanzi": "我把空调打开了", "pinyin": "Wǒ bǎ kōngtiáo dǎkāi le", "label": "I turned on the AC" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "被弟弟弄坏了 = was broken by younger brother."
+        },
+        {
+          "id": "u15-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 把 (grasp / disposal marker).",
+          "audioText": "把",
+          "baseSyllable": "ba",
+          "options": [
+            { "id": "t1", "hanzi": "八", "pinyin": "bā", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "拔", "pinyin": "bá", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "把", "pinyin": "bǎ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "爸", "pinyin": "bà", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "把 (bǎ) dips in the 3rd tone."
+        },
+        {
+          "id": "u15-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build using 把: 'Please put the book on the table.'",
+          "englishPrompt": "Please put the book on the table.",
+          "tiles": [
+            { "id": "s1", "hanzi": "放在", "pinyin": "fàng zài" },
+            { "id": "s2", "hanzi": "把", "pinyin": "bǎ" },
+            { "id": "s3", "hanzi": "请", "pinyin": "qǐng" },
+            { "id": "s4", "hanzi": "书", "pinyin": "shū" },
+            { "id": "s5", "hanzi": "桌子上", "pinyin": "zhuōzi shàng" }
+          ],
+          "correctSequence": ["请", "把", "书", "放在", "桌子上"],
+          "fullHanzi": "请把书放在桌子上。",
+          "fullPinyin": "Qǐng bǎ shū fàng zài zhuōzi shàng.",
+          "explanation": "请 + 把 + Object (书) + Verb + Location (放在桌子上)."
+        },
+        {
+          "id": "u15-l1-d4",
+          "type": "matching",
+          "prompt": "Match each HSK 3 structure or verb with its meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "把", "pinyin": "bǎ", "english": "object-focus marker" },
+            { "id": "p2", "hanzi": "被", "pinyin": "bèi", "english": "passive ('by')" },
+            { "id": "p3", "hanzi": "除了…以外", "pinyin": "chúle ... yǐwài", "english": "besides / except" },
+            { "id": "p4", "hanzi": "拿", "pinyin": "ná", "english": "to hold / take" }
+          ],
+          "explanation": "把 highlights handling an object; 被 highlights the passive receiver."
+        },
+        {
+          "id": "u15-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Mark the passive agent ('eaten BY the cat').",
+          "sentenceBefore": "鱼",
+          "sentenceAfter": "猫吃掉了。",
+          "sentencePinyinBefore": "Yú ",
+          "sentencePinyinAfter": " māo chīdiào le.",
+          "englishTranslation": "The fish was eaten up by the cat.",
+          "options": [
+            { "id": "f1", "hanzi": "被", "pinyin": "bèi" },
+            { "id": "f2", "hanzi": "把", "pinyin": "bǎ" },
+            { "id": "f3", "hanzi": "比", "pinyin": "bǐ" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Receiver (鱼) + 被 + Doer (猫) + Verb + Result (吃掉了)."
+        }
+      ]
+    },
+    {
+      "id": "u15-l2",
+      "unitId": "unit-15",
+      "order": 2,
+      "title": "Conditionals (如果…就), 越…越, 一边…一边 & 才 / 就",
+      "description": "Master multi-clause fluency: 如果…就, 越…越, 一边…一边, 先…然后, and 才 vs. 就.",
+      "xpReward": 60,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Complex Fluency: 如果…就, 越…越, 一边…一边 & 才 vs. 就",
+        "summary": "These four patterns make your Mandarin flow naturally: 如果 A，就 B ('if A, then B'); 越 A 越 B ('the more A, the more B'); 一边 A，一边 B ('doing A while doing B'); and 先 A，然后 B ('first A, then B'). Also watch 才 (later than expected, no 了!) vs. 就 (sooner than expected, takes 了!).",
+        "grammarPoints": [
+          {
+            "pattern": "如果 A，就 B  |  越 + Verb/Adj + 越 + Adj/Verb",
+            "pinyin": "Rúguǒ xià yǔ, wǒmen jiù zuò dìtiě. / Hànyǔ yuè xué yuè hǎo.",
+            "explanation": "Notice 就 goes right BEFORE the verb (even after the subject in clause 2: 我就…). With 越…越…, describe accelerating change like 雨越下越大 ('rain falls heavier and heavier').",
+            "example": {
+              "hanzi": "如果明天晴天，我们就去游泳。",
+              "pinyin": "Rúguǒ míngtiān qíngtiān, wǒmen jiù qù yóuyǒng.",
+              "english": "If tomorrow is sunny, we'll go swimming."
+            }
+          },
+          {
+            "pattern": "一边…一边…  |  先…然后…  |  才 (late) vs. 就 (early)",
+            "pinyin": "yìbiān hē chá yìbiān kàn shū / bā diǎn jiù lái le vs. shí diǎn cái lái",
+            "explanation": "一边…一边… expresses two simultaneous actions. 就 shows something happened earlier than expected (`八点就来了`), while 才 shows it happened late (`十点才来` — no 了!).",
+            "example": {
+              "hanzi": "我们先复习，然后一边喝茶一边聊天。",
+              "pinyin": "Wǒmen xiān fùxí, ránhòu yìbiān hē chá yìbiān liáotiān.",
+              "english": "First we'll review, then chat while drinking tea."
+            }
+          }
+        ],
+        "culturalNote": "You've completed the entire HSK 3 core grammar toolkit! Combine these connectors to tell stories, negotiate plans, and explain cause and nuance smoothly."
+      },
+      "vocabulary": [
+        {
+          "id": "v-ruguo",
+          "hanzi": "如果",
+          "pinyin": "rúguǒ",
+          "english": "if",
+          "literalBreakdown": "如 (like/as) + 果 (fruit/result) — 'supposing the result is...'",
+          "radicalHint": "女 in 如; 木 in 果",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "id": "v-jiu",
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "english": "then / as early as / right away",
+          "literalBreakdown": "Pairs with 如果…就 or marks an action happening sooner than expected",
+          "radicalHint": "尤 on the right",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "id": "v-yue-more",
+          "hanzi": "越…越…",
+          "pinyin": "yuè ... yuè ...",
+          "english": "the more... the more...",
+          "literalBreakdown": "越 (cross/exceed, with 走 radical) repeated across two clauses",
+          "radicalHint": "走 (walk/stride) in 越",
+          "partOfSpeech": "grammar pattern",
+          "exampleSentence": {
+            "hanzi": "你的汉语越说越好！",
+            "pinyin": "Nǐ de Hànyǔ yuè shuō yuè hǎo!",
+            "english": "The more you speak Mandarin, the better it gets!"
+          }
+        },
+        {
+          "id": "v-yibian",
+          "hanzi": "一边…一边…",
+          "pinyin": "yìbiān ... yìbiān ...",
+          "english": "doing A while doing B simultaneously",
+          "literalBreakdown": "一 (one) + 边 (side) repeated for parallel actions",
+          "radicalHint": "辶 in 边",
+          "partOfSpeech": "grammar pattern",
+          "exampleSentence": {
+            "hanzi": "他喜欢一边听音乐一边跑步。",
+            "pinyin": "Tā xǐhuan yìbiān tīng yīnyuè yìbiān pǎobù.",
+            "english": "He likes listening to music while jogging."
+          }
+        },
+        {
+          "id": "v-xian-ranhou",
+          "hanzi": "先…然后…",
+          "pinyin": "xiān ... ránhòu ...",
+          "english": "first... then...",
+          "literalBreakdown": "先 (first/ahead) + 然后 (after that)",
+          "radicalHint": "儿 in 先; 彳in 后",
+          "partOfSpeech": "conjunction pattern"
+        },
+        {
+          "id": "v-cai",
+          "hanzi": "才",
+          "pinyin": "cái",
+          "english": "not until / only then (later than expected)",
+          "literalBreakdown": "Marks lateness or a strict condition (no 了 at end!)",
+          "radicalHint": "扌-like stroke",
+          "partOfSpeech": "adverb",
+          "exampleSentence": {
+            "hanzi": "昨天他晚上十一点才回家。",
+            "pinyin": "Zuótiān tā wǎnshang shíyī diǎn cái huí jiā.",
+            "english": "Yesterday he didn't come home until 11 PM."
+          }
+        },
+        {
+          "id": "v-zhongyu",
+          "hanzi": "终于",
+          "pinyin": "zhōngyú",
+          "english": "finally / at last",
+          "literalBreakdown": "终 (end/finish) + 于 (at)",
+          "radicalHint": "纟in 终",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "如",
+          "pinyin": "rú",
+          "meaning": "if / like / as",
+          "radical": "女",
+          "radicalMeaning": "woman",
+          "mnemonic": "A woman (女) speaking (口) harmoniously — 'if / as if' (如果)."
+        },
+        {
+          "char": "果",
+          "pinyin": "guǒ",
+          "meaning": "fruit / result / if",
+          "radical": "木",
+          "radicalMeaning": "tree",
+          "mnemonic": "Ripe fruit (田-shaped orb) hanging on top of a tree (木) — 'result / if' (如果)."
+        },
+        {
+          "char": "就",
+          "pinyin": "jiù",
+          "meaning": "then / right away / early",
+          "radical": "尤",
+          "radicalMeaning": "especially",
+          "mnemonic": "Tall capital gate (京) + 尤 — arriving swiftly right at the threshold!"
+        },
+        {
+          "char": "越",
+          "pinyin": "yuè",
+          "meaning": "exceed / the more...",
+          "radical": "走",
+          "radicalMeaning": "walk / run",
+          "mnemonic": "Striding (走) further past boundaries — 'more and more' (越来越好)."
+        },
+        {
+          "char": "先",
+          "pinyin": "xiān",
+          "meaning": "first / earlier / ahead",
+          "radical": "儿",
+          "radicalMeaning": "legs / person",
+          "mnemonic": "Person's legs (儿) stepping out ahead in front — 'first' (先…然后)."
+        },
+        {
+          "char": "才",
+          "pinyin": "cái",
+          "meaning": "only then / late / talent",
+          "radical": "才",
+          "radicalMeaning": "talent / sprout",
+          "mnemonic": "A young sprout pushing up slowly — only after waiting (十点才来)!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "u15-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the speaker says.",
+          "audioText": "汉语越学越有意思",
+          "audioPinyin": "Hànyǔ yuè xué yuè yǒuyìsi",
+          "options": [
+            { "id": "a", "hanzi": "汉语越学越有意思", "pinyin": "Hànyǔ yuè xué yuè yǒuyìsi", "label": "The more you study Chinese, the more interesting it gets" },
+            { "id": "b", "hanzi": "如果下雨，我就不去了", "pinyin": "Rúguǒ xià yǔ, wǒ jiù bú qù le", "label": "If it rains, I won't go" },
+            { "id": "c", "hanzi": "我一边吃饭一边看新闻", "pinyin": "Wǒ yìbiān chīfàn yìbiān kàn xīnwén", "label": "I read the news while eating" },
+            { "id": "d", "hanzi": "他十点才起床", "pinyin": "Tā shí diǎn cái qǐchuáng", "label": "He didn't get up until 10 o'clock" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "越学越有意思 = the more (you) study, the more interesting."
+        },
+        {
+          "id": "u15-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 才 (not until / only then).",
+          "audioText": "才",
+          "baseSyllable": "cai",
+          "options": [
+            { "id": "t1", "hanzi": "猜", "pinyin": "cāi", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "才", "pinyin": "cái", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "彩", "pinyin": "cǎi", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "菜", "pinyin": "cài", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "才 (cái) rises in the 2nd tone."
+        },
+        {
+          "id": "u15-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'If you have time, we'll go together.'",
+          "englishPrompt": "If you have time, then we'll go.",
+          "tiles": [
+            { "id": "s1", "hanzi": "就", "pinyin": "jiù" },
+            { "id": "s2", "hanzi": "有时间", "pinyin": "yǒu shíjiān" },
+            { "id": "s3", "hanzi": "如果", "pinyin": "rúguǒ" },
+            { "id": "s4", "hanzi": "你", "pinyin": "nǐ" },
+            { "id": "s5", "hanzi": "我们", "pinyin": "wǒmen" },
+            { "id": "s6", "hanzi": "去", "pinyin": "qù" }
+          ],
+          "correctSequence": ["如果", "你", "有时间", "我们", "就", "去"],
+          "fullHanzi": "如果你有时间，我们就去。",
+          "fullPinyin": "Rúguǒ nǐ yǒu shíjiān, wǒmen jiù qù.",
+          "explanation": "Remember: 就 always sits AFTER the subject (我们) and BEFORE the verb (去)!"
+        },
+        {
+          "id": "u15-l2-d4",
+          "type": "matching",
+          "prompt": "Match each HSK 3 grammar connector with its meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "如果…就", "pinyin": "rúguǒ ... jiù", "english": "if... then" },
+            { "id": "p2", "hanzi": "越…越", "pinyin": "yuè ... yuè", "english": "the more... the more" },
+            { "id": "p3", "hanzi": "一边…一边", "pinyin": "yìbiān ... yìbiān", "english": "while doing..." },
+            { "id": "p4", "hanzi": "先…然后", "pinyin": "xiān ... ránhòu", "english": "first... then" }
+          ],
+          "explanation": "Combining these four paired patterns lets you link multi-step stories naturally!"
+        },
+        {
+          "id": "u15-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Show that he arrived LATE (11 o'clock, later than expected — no 了 at the end!).",
+          "sentenceBefore": "昨晚他十一点",
+          "sentenceAfter": "回家。",
+          "sentencePinyinBefore": "Zuówǎn tā shíyī diǎn ",
+          "sentencePinyinAfter": " huí jiā.",
+          "englishTranslation": "Last night he didn't get home until 11 o'clock.",
+          "options": [
+            { "id": "f1", "hanzi": "才", "pinyin": "cái" },
+            { "id": "f2", "hanzi": "就", "pinyin": "jiù" },
+            { "id": "f3", "hanzi": "越", "pinyin": "yuè" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 才 (cái) when something happens later than expected (and omit 了 at the end of the clause!)."
+        }
+      ]
+    }
+  ]
+}

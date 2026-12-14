@@ -1,0 +1,501 @@
+{
+  "id": "unit-42",
+  "unitNumber": 42,
+  "hskLevel": 9,
+  "title": "Advanced Translation, Cross-Cultural Nuance & Pragmatics",
+  "subtitle": "Master translation craft and intercultural dialogue: 信达雅, 意译, 直译, 语用, 契合, 传神, 斟酌, 融会贯通, 隔阂, and 互鉴",
+  "icon": "🌐",
+  "accentColor": "sky",
+  "lessons": [
+    {
+      "id": "u42-l1",
+      "unitId": "unit-42",
+      "order": 1,
+      "title": "Translation Craft & Pragmatics (信达雅, 意译, 直译, 语用, 传神, 斟酌)",
+      "description": "Balance literal vs. free translation, honor 信达雅 standards, capture vivid spirit, and weigh pragmatic nuance.",
+      "xpReward": 90,
+      "estimatedMinutes": 7,
+      "introCard": {
+        "title": "The Art of Translation: 信达雅, 直译意译与语用斟酌",
+        "summary": "Qing translator Yan Fu articulated Chinese translation's gold standard: 信 (faithfulness to source meaning), 达 (fluency/intelligibility), and 雅 (stylistic elegance). Skilled translators weigh 直译 (literal translation) against 意译 (free/sense-for-sense translation), inspect 语用 (pragmatic context—who speaks to whom and why), and repeatedly 斟酌 (weigh carefully drop by drop) wording until the rendering feels 传神 (vividly lifelike).",
+        "grammarPoints": [
+          {
+            "pattern": "兼顾信达雅  |  直译 vs. 意译  |  语用功能",
+            "pinyin": "jiāngù xìndáyǎ / zhíyì yǔ yìyì / yǔyòng gōngnéng",
+            "explanation": "Over-relying on 直译 preserves foreign imagery at the risk of stiffness, whereas 意译 preserves 语用 ('pragmatic communicative intent')—essential when translating humor, irony, or diplomatic understatement.",
+            "example": {
+              "hanzi": "遇到双关语时，单纯直译往往失味，须结合语用场景采取意译才能传神。",
+              "pinyin": "Yùdào shuāngguānyǔ shí, dānchún zhíyì wǎngwǎng shīwèi, xū jiéhé yǔyòng chǎngjǐng cǎiqǔ yìyì cáinéng chuánshén.",
+              "english": "When encountering puns, pure literal translation often loses the flavor; one must adopt sense-for-sense translation grounded in pragmatics to convey the living spirit."
+            }
+          },
+          {
+            "pattern": "反复斟酌  |  译笔传神",
+            "pinyin": "fǎnfù zhēnzhuó / yìbǐ chuánshén",
+            "explanation": "斟酌 literally means pouring wine delicately (`斟`) and scooping accurately (`酌`), figuratively describing weighing every syllable for tone, register, and cultural weight until the version is 传神 ('transmitting the original spirit').",
+            "example": {
+              "hanzi": "哪怕只是一个虚词，大师也会反复斟酌，力求译文信达雅兼备。",
+              "pinyin": "Nǎpà zhǐshì yí gè xūcí, dàshī yě huì fǎnfù zhēnzhuó, lìqiú yìwén xìndáyǎ jiānbèi.",
+              "english": "Even over a single grammatical particle, a master deliberates repeatedly to achieve faithfulness, fluency, and elegance alike."
+            }
+          }
+        ],
+        "culturalNote": "Yan Fu (严复) proposed 信、达、雅 in his 1898 preface to Evolution and Ethics (《天演论》); it remains the touchstone of every Chinese translation seminar."
+      },
+      "vocabulary": [
+        {
+          "id": "v-u42-xindaya",
+          "hanzi": "信达雅",
+          "pinyin": "xìndáyǎ",
+          "english": "faithfulness, expressiveness/fluency, and elegance (translation ideal)",
+          "literalBreakdown": "信 (faithful accuracy) + 达 (clear flow) + 雅 (literary grace)",
+          "radicalHint": "亻 + 言 in 信; 辶 in 达; 隹 in 雅",
+          "partOfSpeech": "noun phrase",
+          "exampleSentence": {
+            "hanzi": "严复提出的“信达雅”至今仍是翻译理论的核心准则。",
+            "pinyin": "Yán Fù tíchū de 'xìndáyǎ' zhìjīn réng shì fānyì lǐlùn de héxīn zhǔnzé.",
+            "english": "Yan Fu's 'faithfulness, fluency, and elegance' remains a core standard of translation theory today."
+          }
+        },
+        {
+          "id": "v-u42-yiyi",
+          "hanzi": "意译",
+          "pinyin": "yìyì",
+          "english": "free / sense-for-sense translation",
+          "literalBreakdown": "意 (intended meaning) + 译 (translate)",
+          "radicalHint": "心 in 意; 讠 (speech) in 译",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-u42-zhiyi",
+          "hanzi": "直译",
+          "pinyin": "zhíyì",
+          "english": "literal / word-for-word translation",
+          "literalBreakdown": "直 (straight/direct) + 译 (translate)",
+          "radicalHint": "目 (straight sight) in 直; 讠 in 译",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-u42-yuyong",
+          "hanzi": "语用",
+          "pinyin": "yǔyòng",
+          "english": "pragmatics / pragmatic language usage",
+          "literalBreakdown": "语 (language) + 用 (practical use in context)",
+          "radicalHint": "讠 in 语",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-u42-chuanshen",
+          "hanzi": "传神",
+          "pinyin": "chuánshén",
+          "english": "vivid / capturing the true spirit",
+          "literalBreakdown": "传 (transmit) + 神 (vital spirit)",
+          "radicalHint": "亻 in 传; 礻 (spirit) in 神",
+          "partOfSpeech": "adjective / verb"
+        },
+        {
+          "id": "v-u42-zhenzhuo",
+          "hanzi": "斟酌",
+          "pinyin": "zhēnzhuó",
+          "english": "to deliberate / weigh carefully (words or options)",
+          "literalBreakdown": "斟 (pour carefully) + 酌 (ladle wine thoughtfully)",
+          "radicalHint": "斗 (dipper) in 斟; 酉 (wine vessel) in 酌",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "译",
+          "pinyin": "yì",
+          "meaning": "translate / interpret",
+          "radical": "讠",
+          "radicalMeaning": "speech / language",
+          "mnemonic": "Choosing exact words (讠) across two tongues (`又 + 丰`) — skillful translation (直译, 意译)."
+        },
+        {
+          "char": "雅",
+          "pinyin": "yǎ",
+          "meaning": "elegant / refined / graceful / standard",
+          "radical": "隹",
+          "radicalMeaning": "bird",
+          "mnemonic": "A poised bird (隹) perched beside balanced form (牙) — cultivated elegance (信达雅, 典雅)."
+        },
+        {
+          "char": "直",
+          "pinyin": "zhí",
+          "meaning": "straight / direct / literal / frank",
+          "radical": "目",
+          "radicalMeaning": "eye",
+          "mnemonic": "Ten eyes (十 + 目) checking an unbent plumb line — faithful directness (直译, 正直)."
+        },
+        {
+          "char": "神",
+          "pinyin": "shén",
+          "meaning": "spirit / expression / lifelike essence",
+          "radical": "礻",
+          "radicalMeaning": "spirit / altar",
+          "mnemonic": "Sacred clarity (礻) stretching skyward (申) — capturing the living essence beyond literal words (传神, 神韵)."
+        },
+        {
+          "char": "斟",
+          "pinyin": "zhēn",
+          "meaning": "pour / consider carefully",
+          "radical": "斗",
+          "radicalMeaning": "ladle / measure",
+          "mnemonic": "Pouring very delicately (甚) with a fine ladle (斗) — weighing nuance drop by drop (斟酌)."
+        },
+        {
+          "char": "酌",
+          "pinyin": "zhuó",
+          "meaning": "pour wine / deliberate / adjust accordingly",
+          "radical": "酉",
+          "radicalMeaning": "wine vessel",
+          "mnemonic": "Ladling (勺) vintage wine from a ceremonial jar (酉) — careful judgment (斟酌, 酌情)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u42-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching translation principle.",
+          "audioText": "优秀翻译需兼顾语用语境，在直译与意译间反复斟酌以追求信达雅的传神境界",
+          "audioPinyin": "Yōuxiù fānyì xū jiāngù yǔyòng yǔjìng, zài zhíyì yǔ yìyì jiān fǎnfù zhēnzhuó yǐ zhuīqiú xìndáyǎ de chuánshén jìngjiè",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "优秀翻译需兼顾语用语境，在直译与意译间反复斟酌以追求信达雅的传神境界",
+              "pinyin": "Yōuxiù fānyì xū jiāngù yǔyòng yǔjìng, zài zhíyì yǔ yìyì jiān fǎnfù zhēnzhuó yǐ zhuīqiú xìndáyǎ de chuánshén jìngjiè",
+              "label": "Fine translation considers pragmatic context, weighing literal vs. free choices to reach vivid fidelity, fluency, and grace"
+            },
+            {
+              "id": "b",
+              "hanzi": "双方代表虽然背景不同，但对核心价值的契合促成了深度互鉴",
+              "pinyin": "Shuāngfāng dàibiǎo suīrán bèijǐng bùtóng, dàn duì héxīn jiàzhí de qìhé cùchéng le shēndù hùjiàn",
+              "label": "Despite different backgrounds, alignment on core values fostered deep mutual learning"
+            },
+            {
+              "id": "c",
+              "hanzi": "长期缺乏直接对话会加剧跨文化交流中的心理隔阂",
+              "pinyin": "Chángqī quēfá zhíjiē duìhuà huì jiājù kuà wénhuà jiāoliú zhōng de xīnlǐ géhé",
+              "label": "Prolonged lack of direct dialogue deepens psychological barriers in intercultural exchange"
+            },
+            {
+              "id": "d",
+              "hanzi": "只有将东西方哲学融会贯通，才能写出更具视野的学术专著",
+              "pinyin": "Zhǐyǒu jiāng dōngxīfāng zhéxué rónghuìguàntōng, cáinéng xiěchū gèng jù shìyě de xuéshù zhuānzhù",
+              "label": "Only by synthesizing Eastern and Western philosophy can one write broader monographs"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "语用语境 = pragmatic context; 直译与意译 = literal vs. free translation; 斟酌 = deliberate carefully; 信达雅 = fidelity, fluency, elegance."
+        },
+        {
+          "id": "u42-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 直 (direct / literal) in 直译.",
+          "audioText": "直",
+          "baseSyllable": "zhi",
+          "options": [
+            { "id": "t1", "hanzi": "之", "pinyin": "zhī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "直", "pinyin": "zhí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "指", "pinyin": "zhǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "志", "pinyin": "zhì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "直 (zhí) uses a crisp rising 2nd tone."
+        },
+        {
+          "id": "u42-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Seasoned translators carefully weigh wording, balancing literal and free translation to capture the spirit.'",
+          "englishPrompt": "Seasoned translators carefully weigh wording, balancing literal and free translation to capture the spirit.",
+          "tiles": [
+            { "id": "s1", "hanzi": "反复斟酌词句", "pinyin": "fǎnfù zhēnzhuó cíjù" },
+            { "id": "s2", "hanzi": "资深译者", "pinyin": "zīshēn yìzhě" },
+            { "id": "s3", "hanzi": "以求传神", "pinyin": "yǐqiú chuánshén" },
+            { "id": "s4", "hanzi": "兼顾直译与意译", "pinyin": "jiāngù zhíyì yǔ yìyì" },
+            { "id": "s5", "hanzi": "隔阂", "pinyin": "géhé" }
+          ],
+          "correctSequence": ["资深译者", "反复斟酌词句", "兼顾直译与意译", "以求传神"],
+          "fullHanzi": "资深译者反复斟酌词句兼顾直译与意译以求传神。",
+          "fullPinyin": "Zīshēn yìzhě fǎnfù zhēnzhuó cíjù jiāngù zhíyì yǔ yìyì yǐqiú chuánshén.",
+          "explanation": "Subject (资深译者) + craft process (反复斟酌词句) + balance (兼顾直译与意译) + literary goal (以求传神)."
+        },
+        {
+          "id": "u42-l1-d4",
+          "type": "matching",
+          "prompt": "Match each translation concept with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "信达雅", "pinyin": "xìndáyǎ", "english": "faithful, fluent, and elegant" },
+            { "id": "p2", "hanzi": "意译", "pinyin": "yìyì", "english": "free / sense-for-sense translation" },
+            { "id": "p3", "hanzi": "传神", "pinyin": "chuánshén", "english": "vividly capturing the spirit" },
+            { "id": "p4", "hanzi": "斟酌", "pinyin": "zhēnzhuó", "english": "deliberate / weigh carefully" }
+          ],
+          "explanation": "Mastering these four concepts separates mechanical glossing from literary translation."
+        },
+        {
+          "id": "u42-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the term describing linguistics' study of meaning in real communicative context.",
+          "sentenceBefore": "同一个感叹句在不同交际场合承担截然不同的",
+          "sentenceAfter": "功能。",
+          "sentencePinyinBefore": "Tóng yí gè gǎntànjù zài bùtóng jiāojì chǎnghé chéngdān jiérán bùtóng de ",
+          "sentencePinyinAfter": " gōngnéng.",
+          "englishTranslation": "The very same exclamation performs sharply different pragmatic functions across communicative settings.",
+          "options": [
+            { "id": "f1", "hanzi": "语用", "pinyin": "yǔyòng" },
+            { "id": "f2", "hanzi": "直译", "pinyin": "zhíyì" },
+            { "id": "f3", "hanzi": "斟酌", "pinyin": "zhēnzhuó" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "语用功能 = pragmatic function (meaning shaped by speaker intent & social situation)."
+        }
+      ]
+    },
+    {
+      "id": "u42-l2",
+      "unitId": "unit-42",
+      "order": 2,
+      "title": "Cultural Bridge & Mutual Learning (契合, 融会贯通, 隔阂, 互鉴, 共鸣)",
+      "description": "Achieve semantic alignment, synthesize cross-cultural insights, overcome barriers, and inspire 互鉴.",
+      "xpReward": 90,
+      "estimatedMinutes": 7,
+      "introCard": {
+        "title": "Intercultural Fluency: 高度契合, 融会贯通 & 文明互鉴",
+        "summary": "Beyond word-level translation lies genuine intercultural dialogue. Scholars strive to bridge psychological 隔阂 (estrangement/barriers) and cultural 鸿沟 (wide chasms), find areas where traditions naturally 契合 (dovetail/align seamlessly), spark emotional 共鸣 (resonance), and achieve true 融会贯通 (thorough synthesis) through equal 互鉴 (mutual learning).",
+        "grammarPoints": [
+          {
+            "pattern": "消除隔阂  |  跨越文化鸿沟  |  高度契合",
+            "pinyin": "xiāochú géhé / kuàyuè wénhuà hónggōu / gāodù qìhé",
+            "explanation": "隔阂 pairs 'separated partition' (`隔`) with 'blocked gate' (`阂`)—subtle misunderstanding or aloofness between groups. When two expressions or worldviews align like two halves of a carved tally, Chinese uses 高度契合 ('align seamlessly').",
+            "example": {
+              "hanzi": "这句译文不仅消除了语境隔阂，而且在审美气质上与原文高度契合。",
+              "pinyin": "Zhè jù yìwén bùjǐn xiāochú le yǔjìng géhé, érqiě zài shěnměi qìzhì shàng yǔ yuánwén gāodù qìhé.",
+              "english": "This translated line not only dispels contextual barriers, it also aligns closely with the original in aesthetic temperament."
+            }
+          },
+          {
+            "pattern": "融会贯通  |  交流互鉴  |  产生共鸣",
+            "pinyin": "rónghuìguàntōng / jiāoliú hùjiàn / chǎnshēng gòngmíng",
+            "explanation": "融会贯通 fuses 'melt together' (融会) and 'thread all the way through' (贯通)—complete mastery across disciplines or cultures. 互鉴 ('using each other as mirrors') is HSK 9's signature term for reciprocal civilizational exchange.",
+            "example": {
+              "hanzi": "通过平等的文明互鉴，不同文化传统能在对话中融会贯通、激荡共鸣。",
+              "pinyin": "Tōngguò píngděng de wénmíng hùjiàn, bùtóng wénhuà chuántǒng néng zài duìhuà zhōng rónghuìguàntōng, jīdàng gòngmíng.",
+              "english": "Through equal civilizational mutual learning, diverse cultural traditions synthesize in dialogue and spark deep resonance."
+            }
+          }
+        ],
+        "culturalNote": "互鉴 echoes the classical mirror metaphor (`以史为鉴`, `以人为鉴`): looking into another culture clarifies one's own blind spots."
+      },
+      "vocabulary": [
+        {
+          "id": "v-u42-qihe",
+          "hanzi": "契合",
+          "pinyin": "qìhé",
+          "english": "to fit together / tally / align seamlessly",
+          "literalBreakdown": "契 (matching tally halves) + 合 (fit into one)",
+          "radicalHint": "大 in 契; 口 in 合",
+          "partOfSpeech": "verb / adjective",
+          "exampleSentence": {
+            "hanzi": "他的舞台设计理念与剧本的古典精神十分契合。",
+            "pinyin": "Tā de wǔtái shèjì lǐniàn yǔ jùběn de gǔdiǎn jīngshén shífēn qìhé.",
+            "english": "His stage design philosophy aligns closely with the classical spirit of the script."
+          }
+        },
+        {
+          "id": "v-u42-ronghuiguantong",
+          "hanzi": "融会贯通",
+          "pinyin": "rónghuìguàntōng",
+          "english": "to master thoroughly through comprehensive synthesis",
+          "literalBreakdown": "融会 (melt and merge together) + 贯通 (thread cleanly through)",
+          "radicalHint": "贝 in 贯; 辶 in 通",
+          "partOfSpeech": "idiom (chengyu)"
+        },
+        {
+          "id": "v-u42-gehe",
+          "hanzi": "隔阂",
+          "pinyin": "géhé",
+          "english": "estrangement / barrier / misunderstanding",
+          "literalBreakdown": "隔 (partition wall) + 阂 (closed door/obstruction)",
+          "radicalHint": "阝 (wall) in 隔; 门 (gate) in 阂",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-u42-hujian",
+          "hanzi": "互鉴",
+          "pinyin": "hùjiàn",
+          "english": "mutual learning / reciprocal reflection",
+          "literalBreakdown": "互 (mutual/reciprocal) + 鉴 (mirror/learn from)",
+          "radicalHint": "金 (bronze mirror) in 鉴",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-u42-gongming",
+          "hanzi": "共鸣",
+          "pinyin": "gòngmíng",
+          "english": "resonance / sympathetic echo",
+          "literalBreakdown": "共 (together) + 鸣 (sing/resound)",
+          "radicalHint": "口 (mouth) + 鸟 (bird) in 鸣",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-u42-honggou",
+          "hanzi": "鸿沟",
+          "pinyin": "hónggōu",
+          "english": "chasm / deep divide / gulf",
+          "literalBreakdown": "鸿 (vast wild swan/ancient canal) + 沟 (ditch/trench)",
+          "radicalHint": "氵 (water) on both 鸿 and 沟; 鸟 in 鸿",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "贯",
+          "pinyin": "guàn",
+          "meaning": "pierce through / string together / consistent",
+          "radical": "贝",
+          "radicalMeaning": "cowrie shell / value",
+          "mnemonic": "A cord passing cleanly through stacked strings of cowrie coins (毌 + 贝) — linking dispersed knowledge into one chain (融会贯通, 贯彻)."
+        },
+        {
+          "char": "隔",
+          "pinyin": "gé",
+          "meaning": "separate / partition / isolate",
+          "radical": "阝",
+          "radicalMeaning": "mound / wall",
+          "mnemonic": "A high wall (阝) blocking an earthen tripod room (鬲) — separation and estrangement (隔阂, 隔离)."
+        },
+        {
+          "char": "阂",
+          "pinyin": "hé",
+          "meaning": "obstruct / closed gate / barrier",
+          "radical": "门",
+          "radicalMeaning": "gate / door",
+          "mnemonic": "A locked door (门) keeping communication shut away (亥) — unseen barrier between minds (隔阂)."
+        },
+        {
+          "char": "互",
+          "pinyin": "hù",
+          "meaning": "mutual / reciprocal / each other",
+          "radical": "二",
+          "radicalMeaning": "two",
+          "mnemonic": "Two interlocking hooks twisting evenly together — reciprocal exchange (互鉴, 互补)."
+        },
+        {
+          "char": "鸣",
+          "pinyin": "míng",
+          "meaning": "resound / ring / cry of bird",
+          "radical": "鸟",
+          "radicalMeaning": "bird",
+          "mnemonic": "Mouth (口) and bird (鸟) calling out together — shared resonance echoing across hearts (共鸣, 百家争鸣)."
+        },
+        {
+          "char": "鸿",
+          "pinyin": "hóng",
+          "meaning": "vast / grand / wild swan goose",
+          "radical": "鸟",
+          "radicalMeaning": "bird",
+          "mnemonic": "Mighty river (江/水+工) spanned by soaring swans (鸟) — both grand ambition and the historic Hong Canal boundary (鸿沟, 鸿篇)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u42-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching intercultural insight.",
+          "audioText": "将多元知识融会贯通的学者，最能通过文明互鉴消除偏见隔阂并觅得思想契合",
+          "audioPinyin": "Jiāng duōyuán zhīshi rónghuìguàntōng de xuézhě, zuì néng tōngguò wénmíng hùjiàn xiāochú piānjiàn géhé bìng mìdé sīxiǎng qìhé",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "将多元知识融会贯通的学者，最能通过文明互鉴消除偏见隔阂并觅得思想契合",
+              "pinyin": "Jiāng duōyuán zhīshi rónghuìguàntōng de xuézhě, zuì néng tōngguò wénmíng hùjiàn xiāochú piānjiàn géhé bìng mìdé sīxiǎng qìhé",
+              "label": "Scholars who synthesize diverse knowledge are best able to remove prejudice barriers through mutual learning and find intellectual alignment"
+            },
+            {
+              "id": "b",
+              "hanzi": "如果只依赖机械直译，很难保留原诗中的韵律美感",
+              "pinyin": "Rúguǒ zhǐ yīlài jīxiè zhíyì, hěn nán bǎoliú yuánshī zhōng de yùnlǜ měigǎn",
+              "label": "Relying solely on mechanical literal translation makes it hard to keep original metrical beauty"
+            },
+            {
+              "id": "c",
+              "hanzi": "外交公文的每个用词都必须经过专家组反复斟酌",
+              "pinyin": "Wàijiāo gōngwén de měi gè yòngcí dōu bìxū jīngguò zhuānjiāzǔ fǎnfù zhēnzhuó",
+              "label": "Every word in a diplomatic note must undergo repeated deliberation by experts"
+            },
+            {
+              "id": "d",
+              "hanzi": "数字时代虽然信息密集，却可能扩大代际之间的沟通鸿沟",
+              "pinyin": "Shùzì shídài suīrán xìnxī mìjí, què kěnéng kuòdà dàijì zhījiān de gōutōng hónggōu",
+              "label": "Though information-dense, the digital age may widen the communication chasm across generations"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "融会贯通 = synthesize thoroughly; 文明互鉴 = mutual civilizational learning; 消除隔阂 = dispel barriers; 契合 = align."
+        },
+        {
+          "id": "u42-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 互 (mutual) in 互鉴.",
+          "audioText": "互",
+          "baseSyllable": "hu",
+          "options": [
+            { "id": "t1", "hanzi": "呼", "pinyin": "hū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "胡", "pinyin": "hú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "虎", "pinyin": "hǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "互", "pinyin": "hù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "互 (hù) carries a firm falling 4th tone."
+        },
+        {
+          "id": "u42-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Mutual learning between civilizations can dispel cultural barriers and spark resonance.'",
+          "englishPrompt": "Mutual learning between civilizations can dispel cultural barriers and spark resonance.",
+          "tiles": [
+            { "id": "s1", "hanzi": "文化隔阂", "pinyin": "wénhuà géhé" },
+            { "id": "s2", "hanzi": "文明互鉴", "pinyin": "wénmíng hùjiàn" },
+            { "id": "s3", "hanzi": "并引发共鸣", "pinyin": "bìng yǐnfā gòngmíng" },
+            { "id": "s4", "hanzi": "能够消除", "pinyin": "nénggòu xiāochú" },
+            { "id": "s5", "hanzi": "意译", "pinyin": "yìyì" }
+          ],
+          "correctSequence": ["文明互鉴", "能够消除", "文化隔阂", "并引发共鸣"],
+          "fullHanzi": "文明互鉴能够消除文化隔阂并引发共鸣。",
+          "fullPinyin": "Wénmíng hùjiàn nénggòu xiāochú wénhuà géhé bìng yǐnfā gòngmíng.",
+          "explanation": "Subject (文明互鉴) + capability + verb-object (能够消除文化隔阂) + coordinated result (并引发共鸣)."
+        },
+        {
+          "id": "u42-l2-d4",
+          "type": "matching",
+          "prompt": "Match each intercultural dialogue term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "契合", "pinyin": "qìhé", "english": "align seamlessly / fit" },
+            { "id": "p2", "hanzi": "融会贯通", "pinyin": "rónghuìguàntōng", "english": "master by synthesis" },
+            { "id": "p3", "hanzi": "隔阂", "pinyin": "géhé", "english": "estrangement / barrier" },
+            { "id": "p4", "hanzi": "互鉴", "pinyin": "hùjiàn", "english": "mutual learning" }
+          ],
+          "explanation": "These four expressions are indispensable for comparative essays and speeches."
+        },
+        {
+          "id": "u42-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the idiom meaning 'bring disparate studies together into unified mastery'.",
+          "sentenceBefore": "学习汉语不能死记硬背，唯有把词汇、语用与文化历史",
+          "sentenceAfter": "，表达才会地道。",
+          "sentencePinyinBefore": "Xuéxí Hànyǔ bùnéng sǐjìyìngbèi, wéiyǒu bǎ cíhuì, yǔyòng yǔ wénhuà lìshǐ ",
+          "sentencePinyinAfter": ", biǎodá cái huì dìdào.",
+          "englishTranslation": "Learning Chinese cannot rely on rote memorization; only by synthesizing vocabulary, pragmatics, and cultural history will expression become idiomatic.",
+          "options": [
+            { "id": "f1", "hanzi": "融会贯通", "pinyin": "rónghuìguàntōng" },
+            { "id": "f2", "hanzi": "斟酌", "pinyin": "zhēnzhuó" },
+            { "id": "f3", "hanzi": "隔阂", "pinyin": "géhé" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "把……融会贯通 = synthesize X cleanly into unified mastery."
+        }
+      ]
+    }
+  ]
+}

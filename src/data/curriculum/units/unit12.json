@@ -1,0 +1,494 @@
+{
+  "id": "unit-12",
+  "unitNumber": 12,
+  "hskLevel": 3,
+  "title": "Work, Study & Problem Solving",
+  "subtitle": "Navigate meetings, teamwork, studying hard, and finding solutions",
+  "icon": "💼",
+  "accentColor": "sky",
+  "lessons": [
+    {
+      "id": "u12-l1",
+      "unitId": "unit-12",
+      "order": 1,
+      "title": "Office Life, Meetings & Teamwork",
+      "description": "Talk about colleagues, managers, attending meetings, and working conscientiously.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Attending Events (参加) & Manner Adverbs (认真地)",
+        "summary": "Use 参加 (cānjiā, participate in) for meetings, classes, or activities — never 去 alone if emphasizing active participation! Use 认真地 + Verb ('conscientiously/seriously') or Verb + 得 + 很认真 to praise work ethic.",
+        "grammarPoints": [
+          {
+            "pattern": "参加 + Event (会议 / 比赛 / 活动)",
+            "pinyin": "cānjiā huìyì",
+            "explanation": "参加 covers attending meetings, joining competitions, or taking part in events.",
+            "example": {
+              "hanzi": "经理和同事们都要参加这个会议。",
+              "pinyin": "Jīnglǐ hé tóngshìmen dōu yào cānjiā zhège huìyì.",
+              "english": "Both the manager and the colleagues have to attend this meeting."
+            }
+          },
+          {
+            "pattern": "跟 + Someone + 一起 + Verb",
+            "pinyin": "gēn tóngshì yìqǐ gōngzuò",
+            "explanation": "Place 跟 (with) + person BEFORE the action to say who you're working alongside.",
+            "example": {
+              "hanzi": "她每天都认真地跟同事一起准备报告。",
+              "pinyin": "Tā měitiān dōu rènzhēn de gēn tóngshì yìqǐ zhǔnbèi bàogào.",
+              "english": "Every day she earnestly prepares reports together with colleagues."
+            }
+          }
+        ],
+        "culturalNote": "In Chinese workplaces, titles like 王经理 (Manager Wang) or 李老师 (Teacher Li) go AFTER the surname rather than before!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-tongshi",
+          "hanzi": "同事",
+          "pinyin": "tóngshì",
+          "english": "colleague / coworker",
+          "literalBreakdown": "同 (same) + 事 (work/affair) — sharing the same work",
+          "radicalHint": "口 in 同; 亅 in 事",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "我的同事们都很友好。",
+            "pinyin": "Wǒ de tóngshìmen dōu hěn yǒuhǎo.",
+            "english": "My colleagues are all very friendly."
+          }
+        },
+        {
+          "id": "v-jingli",
+          "hanzi": "经理",
+          "pinyin": "jīnglǐ",
+          "english": "manager",
+          "literalBreakdown": "经 (manage/pass through) + 理 (govern/order)",
+          "radicalHint": "纟in 经; 王 (jade) in 理",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-huiyi",
+          "hanzi": "会议",
+          "pinyin": "huìyì",
+          "english": "meeting / conference",
+          "literalBreakdown": "会 (gather) + 议 (discuss)",
+          "radicalHint": "人 in 会; 讠(speech) in 议",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "下午两点有一个重要会议。",
+            "pinyin": "Xiàwǔ liǎng diǎn yǒu yí gè zhòngyào huìyì.",
+            "english": "There is an important meeting at 2:00 PM."
+          }
+        },
+        {
+          "id": "v-canjia",
+          "hanzi": "参加",
+          "pinyin": "cānjiā",
+          "english": "to attend / participate in",
+          "literalBreakdown": "参 (join) + 加 (add)",
+          "radicalHint": "厶 in 参; 力 in 加",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-renzhen",
+          "hanzi": "认真",
+          "pinyin": "rènzhēn",
+          "english": "serious / conscientious / earnest",
+          "literalBreakdown": "认 (recognize) + 真 (true/real)",
+          "radicalHint": "讠(speech) in 认",
+          "partOfSpeech": "adjective / adverb",
+          "exampleSentence": {
+            "hanzi": "他工作非常认真。",
+            "pinyin": "Tā gōngzuò fēicháng rènzhēn.",
+            "english": "He is very conscientious in his work."
+          }
+        },
+        {
+          "id": "v-bangmang",
+          "hanzi": "帮忙",
+          "pinyin": "bāngmáng",
+          "english": "to help / do a favor",
+          "literalBreakdown": "帮 (help) + 忙 (busyness)",
+          "radicalHint": "巾 in 帮; 忄(heart) in 忙",
+          "partOfSpeech": "verb-object"
+        },
+        {
+          "id": "v-gongsi",
+          "hanzi": "公司",
+          "pinyin": "gōngsī",
+          "english": "company / firm",
+          "literalBreakdown": "公 (public) + 司 (manage/department)",
+          "radicalHint": "八 in 公",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "同",
+          "pinyin": "tóng",
+          "meaning": "same / together",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "Everyone under one roof speaking with one voice (口) — 'the same'."
+        },
+        {
+          "char": "事",
+          "pinyin": "shì",
+          "meaning": "matter / affair / work",
+          "radical": "亅",
+          "radicalMeaning": "hook",
+          "mnemonic": "A hand holding a writing brush over records — handling tasks and affairs."
+        },
+        {
+          "char": "经",
+          "pinyin": "jīng",
+          "meaning": "pass through / manage",
+          "radical": "纟",
+          "radicalMeaning": "silk",
+          "mnemonic": "Warp silk threads (纟) running straight — managing threads in a company (经理)."
+        },
+        {
+          "char": "理",
+          "pinyin": "lǐ",
+          "meaning": "reason / manage / logic",
+          "radical": "王",
+          "radicalMeaning": "jade",
+          "mnemonic": "Polishing raw jade (王) along its natural grain (里) — organizing and managing."
+        },
+        {
+          "char": "会",
+          "pinyin": "huì",
+          "meaning": "meeting / can",
+          "radical": "人",
+          "radicalMeaning": "person",
+          "mnemonic": "People gathering under one roof (人) above clouds (云) — holding a meeting."
+        },
+        {
+          "char": "认",
+          "pinyin": "rèn",
+          "meaning": "recognize / earnest",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Speaking (讠) to acknowledge a person (人) — recognizing or taking seriously."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u12-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the manager is doing.",
+          "audioText": "经理正在公司参加会议",
+          "audioPinyin": "Jīnglǐ zhèngzài gōngsī cānjiā huìyì",
+          "options": [
+            { "id": "a", "hanzi": "经理正在公司参加会议", "pinyin": "Jīnglǐ zhèngzài gōngsī cānjiā huìyì", "label": "The manager is attending a meeting at the company" },
+            { "id": "b", "hanzi": "同事们去机场了", "pinyin": "Tóngshìmen qù jīchǎng le", "label": "The colleagues went to the airport" },
+            { "id": "c", "hanzi": "请认真地复习", "pinyin": "Qǐng rènzhēn de fùxí", "label": "Please review conscientiously" },
+            { "id": "d", "hanzi": "谢谢你的帮忙", "pinyin": "Xièxie nǐ de bāngmáng", "label": "Thank you for your help" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "参加会议 (cānjiā huìyì) = attend a meeting; 正在公司 = currently at the company."
+        },
+        {
+          "id": "u12-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 同事 (colleague).",
+          "audioText": "同",
+          "baseSyllable": "tong",
+          "options": [
+            { "id": "t1", "hanzi": "通", "pinyin": "tōng", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "同", "pinyin": "tóng", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "桶", "pinyin": "tǒng", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "痛", "pinyin": "tòng", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "同 (tóng, same/together) uses a rising 2nd tone."
+        },
+        {
+          "id": "u12-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'My colleague studies very conscientiously.'",
+          "englishPrompt": "My colleague works very conscientiously.",
+          "tiles": [
+            { "id": "s1", "hanzi": "认真", "pinyin": "rènzhēn" },
+            { "id": "s2", "hanzi": "工作", "pinyin": "gōngzuò" },
+            { "id": "s3", "hanzi": "同事", "pinyin": "tóngshì" },
+            { "id": "s4", "hanzi": "很", "pinyin": "hěn" },
+            { "id": "s5", "hanzi": "参加", "pinyin": "cānjiā" }
+          ],
+          "correctSequence": ["同事", "工作", "很", "认真"],
+          "fullHanzi": "同事工作很认真。",
+          "fullPinyin": "Tóngshì gōngzuò hěn rènzhēn.",
+          "explanation": "Subject (同事) + Verb (工作) + 很 + Adjective (认真)."
+        },
+        {
+          "id": "u12-l1-d4",
+          "type": "matching",
+          "prompt": "Match each workplace word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "同事", "pinyin": "tóngshì", "english": "colleague" },
+            { "id": "p2", "hanzi": "经理", "pinyin": "jīnglǐ", "english": "manager" },
+            { "id": "p3", "hanzi": "会议", "pinyin": "huìyì", "english": "meeting" },
+            { "id": "p4", "hanzi": "参加", "pinyin": "cānjiā", "english": "to attend / join" }
+          ],
+          "explanation": "These four terms cover the essentials of daily office communication."
+        },
+        {
+          "id": "u12-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the right verb for attending a meeting.",
+          "sentenceBefore": "我明天上午要",
+          "sentenceAfter": "一个会议。",
+          "sentencePinyinBefore": "Wǒ míngtiān shàngwǔ yào ",
+          "sentencePinyinAfter": " yí gè huìyì.",
+          "englishTranslation": "I have to attend a meeting tomorrow morning.",
+          "options": [
+            { "id": "f1", "hanzi": "参加", "pinyin": "cānjiā" },
+            { "id": "f2", "hanzi": "搬家", "pinyin": "bānjiā" },
+            { "id": "f3", "hanzi": "游泳", "pinyin": "yóuyǒng" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 参加 (cānjiā) for attending meetings, classes, or events."
+        }
+      ]
+    },
+    {
+      "id": "u12-l2",
+      "unitId": "unit-12",
+      "order": 2,
+      "title": "Effort, Grades & Solving Problems",
+      "description": "Talk about studying hard (努力), reviewing (复习), grades (成绩), and decisions (决定).",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Collocations: 解决问题 & 提高成绩",
+        "summary": "Chinese pairs specific verbs and nouns naturally: 解决问题 ('solve a problem'), 复习功课 ('review lessons'), 提高成绩 ('improve grades'), and 决定 + Verb ('decide to do...').",
+        "grammarPoints": [
+          {
+            "pattern": "决定 + Action / 已经决定了",
+            "pinyin": "Wǒ juédìng měitiān fùxí.",
+            "explanation": "决定 (juédìng) works as both a verb ('decide to...') and a noun ('a decision': 这是一个好决定).",
+            "example": {
+              "hanzi": "她决定每天努力复习汉语。",
+              "pinyin": "Tā juédìng měitiān nǔlì fùxí Hànyǔ.",
+              "english": "She decided to review Mandarin diligently every day."
+            }
+          },
+          {
+            "pattern": "解决 + 问题 (jiějué wèntí)",
+            "pinyin": "zhǎodào bànfǎ jiějué wèntí",
+            "explanation": "Remember: 问题 means both 'question' AND 'problem/issue' depending on the verb (问问题 ask a question vs. 解决问题 solve a problem)!",
+            "example": {
+              "hanzi": "我们一定能想办法解决这个问题。",
+              "pinyin": "Wǒmen yídìng néng xiǎng bànfǎ jiějué zhège wèntí.",
+              "english": "We can definitely find a way to solve this problem."
+            }
+          }
+        ],
+        "culturalNote": "Chinese encourages resilience with the famous encouragement 加油 (jiāyóu, literally 'add oil/fuel' — 'Keep going! You got this!')."
+      },
+      "vocabulary": [
+        {
+          "id": "v-nuli",
+          "hanzi": "努力",
+          "pinyin": "nǔlì",
+          "english": "hardworking / make great effort",
+          "literalBreakdown": "努 (exert) + 力 (strength/power)",
+          "radicalHint": "力 (strength) in both 努 and 力",
+          "partOfSpeech": "adjective / adverb",
+          "exampleSentence": {
+            "hanzi": "只要努力，成绩就会提高。",
+            "pinyin": "Zhǐyào nǔlì, chéngjì jiù huì tígāo.",
+            "english": "As long as you work hard, your grades will improve."
+          }
+        },
+        {
+          "id": "v-chengji",
+          "hanzi": "成绩",
+          "pinyin": "chéngjì",
+          "english": "grade / achievement / result",
+          "literalBreakdown": "成 (accomplish) + 绩 (merit/thread)",
+          "radicalHint": "戈 in 成; 纟in 绩",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-fuxi",
+          "hanzi": "复习",
+          "pinyin": "fùxí",
+          "english": "to review (lessons)",
+          "literalBreakdown": "复 (repeat/again) + 习 (practice)",
+          "radicalHint": "夂 in 复",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "考试前要好好复习。",
+            "pinyin": "Kǎoshì qián yào hǎohāo fùxí.",
+            "english": "Review well before the exam."
+          }
+        },
+        {
+          "id": "v-jiejue",
+          "hanzi": "解决",
+          "pinyin": "jiějué",
+          "english": "to solve / settle / resolve",
+          "literalBreakdown": "解 (untie horn/knot) + 决 (break open / decide)",
+          "radicalHint": "角 in 解; 冫in 决",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-jueding",
+          "hanzi": "决定",
+          "pinyin": "juédìng",
+          "english": "to decide / decision",
+          "literalBreakdown": "决 (decide) + 定 (settle firmly under roof 宀)",
+          "radicalHint": "冫in 决; 宀 in 定",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-banfa",
+          "hanzi": "办法",
+          "pinyin": "bànfǎ",
+          "english": "method / way / solution",
+          "literalBreakdown": "办 (handle/do) + 法 (law/method)",
+          "radicalHint": "力 in 办; 氵in 法",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-wenti",
+          "hanzi": "问题",
+          "pinyin": "wèntí",
+          "english": "problem / question / issue",
+          "literalBreakdown": "问 (ask: mouth 口 inside door 门) + 题 (topic/question)",
+          "radicalHint": "门 in 问; 页 in 题",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "努",
+          "pinyin": "nǔ",
+          "meaning": "strive / exert effort",
+          "radical": "力",
+          "radicalMeaning": "strength",
+          "mnemonic": "Putting all your strength (力) forward — striving hard (努力)."
+        },
+        {
+          "char": "力",
+          "pinyin": "lì",
+          "meaning": "power / strength",
+          "radical": "力",
+          "radicalMeaning": "strength / muscle",
+          "mnemonic": "A flexed muscular arm or plow blade — raw strength and energy."
+        },
+        {
+          "char": "成",
+          "pinyin": "chéng",
+          "meaning": "accomplish / succeed",
+          "radical": "戈",
+          "radicalMeaning": "halberd",
+          "mnemonic": "Defending a city to completion — achieving success and grades (成绩)."
+        },
+        {
+          "char": "复",
+          "pinyin": "fù",
+          "meaning": "repeat / review",
+          "radical": "夂",
+          "radicalMeaning": "walk / go",
+          "mnemonic": "Walking back over the same steps again (夂) — reviewing material (复习)."
+        },
+        {
+          "char": "决",
+          "pinyin": "jué",
+          "meaning": "decide / burst open",
+          "radical": "冫",
+          "radicalMeaning": "ice / water",
+          "mnemonic": "Melting ice breaking cleanly — making a crisp decision (决定) or solving (解决)."
+        },
+        {
+          "char": "题",
+          "pinyin": "tí",
+          "meaning": "topic / problem / question",
+          "radical": "页",
+          "radicalMeaning": "page / head",
+          "mnemonic": "Putting the right answer (是) down on a page (页) — a test problem or topic."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u12-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what they are working on.",
+          "audioText": "我们想办法解决这个问题",
+          "audioPinyin": "Wǒmen xiǎng bànfǎ jiějué zhège wèntí",
+          "options": [
+            { "id": "a", "hanzi": "我们想办法解决这个问题", "pinyin": "Wǒmen xiǎng bànfǎ jiějué zhège wèntí", "label": "We think of a way to solve this problem" },
+            { "id": "b", "hanzi": "他努力复习，成绩很好", "pinyin": "Tā nǔlì fùxí, chéngjì hěn hǎo", "label": "He reviews hard and has great grades" },
+            { "id": "c", "hanzi": "我决定明天去参加会议", "pinyin": "Wǒ juédìng míngtiān qù cānjiā huìyì", "label": "I decided to attend the meeting tomorrow" },
+            { "id": "d", "hanzi": "这没有问题", "pinyin": "Zhè méiyǒu wèntí", "label": "This is no problem" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "想办法 = think of a method; 解决这个问题 = solve this problem."
+        },
+        {
+          "id": "u12-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 题 (problem/topic).",
+          "audioText": "题",
+          "baseSyllable": "ti",
+          "options": [
+            { "id": "t1", "hanzi": "梯", "pinyin": "tī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "题", "pinyin": "tí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "体", "pinyin": "tǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "替", "pinyin": "tì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "题 (tí) uses a rising 2nd tone."
+        },
+        {
+          "id": "u12-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'I decided to review every day.'",
+          "englishPrompt": "I decided to review every day.",
+          "tiles": [
+            { "id": "s1", "hanzi": "复习", "pinyin": "fùxí" },
+            { "id": "s2", "hanzi": "决定", "pinyin": "juédìng" },
+            { "id": "s3", "hanzi": "我", "pinyin": "wǒ" },
+            { "id": "s4", "hanzi": "每天", "pinyin": "měitiān" },
+            { "id": "s5", "hanzi": "成绩", "pinyin": "chéngjì" }
+          ],
+          "correctSequence": ["我", "决定", "每天", "复习"],
+          "fullHanzi": "我决定每天复习。",
+          "fullPinyin": "Wǒ juédìng měitiān fùxí.",
+          "explanation": "Subject (我) + 决定 (decide) + Time (每天) + Verb (复习)."
+        },
+        {
+          "id": "u12-l2-d4",
+          "type": "matching",
+          "prompt": "Match the study & problem-solving words.",
+          "pairs": [
+            { "id": "p1", "hanzi": "努力", "pinyin": "nǔlì", "english": "hardworking" },
+            { "id": "p2", "hanzi": "成绩", "pinyin": "chéngjì", "english": "grades / results" },
+            { "id": "p3", "hanzi": "复习", "pinyin": "fùxí", "english": "review lessons" },
+            { "id": "p4", "hanzi": "解决", "pinyin": "jiějué", "english": "solve / resolve" }
+          ],
+          "explanation": "Pair 努力 + 复习 to boost 成绩!"
+        },
+        {
+          "id": "u12-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the verb that pairs naturally with 问题 ('problem').",
+          "sentenceBefore": "我们必须",
+          "sentenceAfter": "这个问题。",
+          "sentencePinyinBefore": "Wǒmen bìxū ",
+          "sentencePinyinAfter": " zhège wèntí.",
+          "englishTranslation": "We must solve this problem.",
+          "options": [
+            { "id": "f1", "hanzi": "解决", "pinyin": "jiějué" },
+            { "id": "f2", "hanzi": "复习", "pinyin": "fùxí" },
+            { "id": "f3", "hanzi": "参加", "pinyin": "cānjiā" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "解决问题 (jiějué wèntí) is the standard collocation for 'solve a problem'."
+        }
+      ]
+    }
+  ]
+}

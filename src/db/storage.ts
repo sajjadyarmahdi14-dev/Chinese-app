@@ -1,0 +1,344 @@
+import Dexie, { type Table } from 'dexie';
+import type {
+  AIProviderConfig,
+  AITutorMessage,
+  AppBackupPayload,
+  LessonProgress,
+  SRSCard,
+  UnlockedCharacterRecord,
+  UserSettings,
+  UserStats,
+} from '../types/app';
+import type { CharacterFocus } from '../types/curriculum';
+
+export interface HanziStrokeCacheEntry {
+  char: string;
+  data: unknown;
+  cachedAt: number;
+}
+
+class HanziPathDatabase extends Dexie {
+  lessonProgress!: Table<LessonProgress, string>;
+  srsCards!: Table<SRSCard, string>;
+  unlockedCharacters!: Table<UnlockedCharacterRecord, string>;
+  hanziStrokeCache!: Table<HanziStrokeCacheEntry, string>;
+  aiMessages!: Table<AITutorMessage, string>;
+
+  constructor() {
+    super('HanziPathDB');
+    this.version(1).stores({
+      lessonProgress: 'lessonId, completed, lastCompletedAt',
+      srsCards: 'id, dueAt, lessonId, itemType',
+      unlockedCharacters: 'char, lessonId, mastered, unlockedAt',
+      hanziStrokeCache: 'char, cachedAt',
+      aiMessages: 'id, createdAt, scenarioId',
+    });
+  }
+}
+
+export const db = new HanziPathDatabase();
+
+const STORAGE_KEYS = {
+  STATS: 'hanzipath_stats_v1',
+  SETTINGS: 'hanzipath_settings_v1',
+  AI_CONFIG: 'hanzipath_ai_config_v1',
+  PINYIN_SCORE: 'hanzipath_pinyin_score_v1',
+} as const;
+
+export function getLocalDateString(date = new Date()): string {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+export function getYesterdayDateString(): string {
+  const d = new Date();
+  d.setDate(d.getDate() - 1);
+  return getLocalDateString(d);
+}
+
+export const DEFAULT_STATS: UserStats = {
+  xp: 0,
+  streakDays: 0,
+  lastActiveDate: '',
+  totalReviews: 0,
+  dailyGoalXp: 50,
+  todayXp: 0,
+  todayDate: getLocalDateString(),
+};
+
+export const DEFAULT_SETTINGS: UserSettings = {
+  theme: 'system',
+  pinyinMode: 'both',
+  ttsVoiceURI: '',
+  ttsSpeed: 'normal',
+  showStrokeHints: true,
+};
+
+export const DEFAULT_AI_CONFIG: AIProviderConfig = {
+  baseUrl: 'https://openrouter.ai/api/v1',
+  apiKey: '',
+  selectedModel: '',
+  showAllModels: false,
+};
+
+export function loadStats(): UserStats {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.STATS);
+    if (!raw) return { ...DEFAULT_STATS, todayDate: getLocalDateString() };
+    const parsed = JSON.parse(raw) as Partial<UserStats>;
+    const today = getLocalDateString();
+    const yesterday = getYesterdayDateString();
+    const sameDay = parsed.todayDate === today;
+    const streakBroken =
+      parsed.lastActiveDate &&
+      parsed.lastActiveDate !== today &&
+      parsed.lastActiveDate !== yesterday;
+
+    return {
+      ...DEFAULT_STATS,
+      ...parsed,
+      todayDate: today,
+      todayXp: sameDay ? parsed.todayXp ?? 0 : 0,
+      streakDays: streakBroken ? 0 : parsed.streakDays ?? 0,
+    };
+  } catch {
+    return { ...DEFAULT_STATS, todayDate: getLocalDateString() };
+  }
+}
+
+export function saveStats(stats: UserStats): void {
+  localStorage.setItem(STORAGE_KEYS.STATS, JSON.stringify(stats));
+}
+
+export function awardXPAndUpdateStreak(xpDelta: number): UserStats {
+  const current = loadStats();
+  const today = getLocalDateString();
+  const yesterday = getYesterdayDateString();
+
+  let newStreak = current.streakDays;
+  if (current.lastActiveDate === today) {
+    newStreak = Math.max(1, current.streakDays);
+  } else if (current.lastActiveDate === yesterday || !current.lastActiveDate) {
+    newStreak = current.streakDays + 1;
+  } else {
+    newStreak = 1;
+  }
+
+  const next: UserStats = {
+    ...current,
+    xp: current.xp + Math.max(0, xpDelta),
+    todayXp: (current.todayDate === today ? current.todayXp : 0) + Math.max(0, xpDelta),
+    todayDate: today,
+    lastActiveDate: today,
+    streakDays: newStreak,
+  };
+  saveStats(next);
+  return next;
+}
+
+export function incrementReviewCount(): UserStats {
+  const current = loadStats();
+  const next: UserStats = {
+    ...current,
+    totalReviews: current.totalReviews + 1,
+  };
+  saveStats(next);
+  return next;
+}
+
+export function loadSettings(): UserSettings {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.SETTINGS);
+    if (!raw) return { ...DEFAULT_SETTINGS };
+    return { ...DEFAULT_SETTINGS, ...(JSON.parse(raw) as Partial<UserSettings>) };
+  } catch {
+    return { ...DEFAULT_SETTINGS };
+  }
+}
+
+export function saveSettings(settings: UserSettings): void {
+  localStorage.setItem(STORAGE_KEYS.SETTINGS, JSON.stringify(settings));
+}
+
+export function loadAIConfig(): AIProviderConfig {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.AI_CONFIG);
+    if (!raw) return { ...DEFAULT_AI_CONFIG };
+    return { ...DEFAULT_AI_CONFIG, ...(JSON.parse(raw) as Partial<AIProviderConfig>) };
+  } catch {
+    return { ...DEFAULT_AI_CONFIG };
+  }
+}
+
+export function saveAIConfig(config: AIProviderConfig): void {
+  localStorage.setItem(STORAGE_KEYS.AI_CONFIG, JSON.stringify(config));
+}
+
+export function loadPinyinLabScore(): { attempts: number; correct: number } {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.PINYIN_SCORE);
+    if (!raw) return { attempts: 0, correct: 0 };
+    const parsed = JSON.parse(raw) as { attempts?: number; correct?: number };
+    return {
+      attempts: Number(parsed.attempts ?? 0),
+      correct: Number(parsed.correct ?? 0),
+    };
+  } catch {
+    return { attempts: 0, correct: 0 };
+  }
+}
+
+export function savePinyinLabScore(score: { attempts: number; correct: number }): void {
+  localStorage.setItem(STORAGE_KEYS.PINYIN_SCORE, JSON.stringify(score));
+}
+
+export async function getAllLessonProgress(): Promise<LessonProgress[]> {
+  return db.lessonProgress.toArray();
+}
+
+export async function saveLessonCompletion(
+  lessonId: string,
+  accuracy: number,
+  xpEarned: number
+): Promise<void> {
+  const existing = await db.lessonProgress.get(lessonId);
+  const record: LessonProgress = {
+    lessonId,
+    completed: true,
+    bestAccuracy: Math.max(existing?.bestAccuracy ?? 0, accuracy),
+    completions: (existing?.completions ?? 0) + 1,
+    lastCompletedAt: Date.now(),
+    xpEarned: (existing?.xpEarned ?? 0) + xpEarned,
+  };
+  await db.lessonProgress.put(record);
+}
+
+export async function unlockCharacters(
+  characters: CharacterFocus[],
+  lessonId: string
+): Promise<void> {
+  const now = Date.now();
+  await db.transaction('rw', db.unlockedCharacters, async () => {
+    for (const item of characters) {
+      const existing = await db.unlockedCharacters.get(item.char);
+      if (!existing) {
+        await db.unlockedCharacters.put({
+          char: item.char,
+          pinyin: item.pinyin,
+          meaning: item.meaning,
+          radical: item.radical,
+          radicalMeaning: item.radicalMeaning,
+          mnemonic: item.mnemonic,
+          components: item.components,
+          lessonId,
+          practiceCount: 0,
+          mastered: false,
+          unlockedAt: now,
+        });
+      }
+    }
+  });
+}
+
+export async function markCharacterPracticed(
+  char: string,
+  completedQuiz = false
+): Promise<void> {
+  const existing = await db.unlockedCharacters.get(char);
+  if (!existing) return;
+  const nextCount = existing.practiceCount + 1;
+  await db.unlockedCharacters.put({
+    ...existing,
+    practiceCount: nextCount,
+    mastered: existing.mastered || completedQuiz || nextCount >= 3,
+  });
+}
+
+export async function getAllUnlockedCharacters(): Promise<UnlockedCharacterRecord[]> {
+  return db.unlockedCharacters.orderBy('unlockedAt').toArray();
+}
+
+export async function exportAllProgress(): Promise<AppBackupPayload> {
+  const [lessonProgress, srsCards, unlockedCharacters] = await Promise.all([
+    db.lessonProgress.toArray(),
+    db.srsCards.toArray(),
+    db.unlockedCharacters.toArray(),
+  ]);
+
+  return {
+    schemaVersion: 1,
+    exportedAt: new Date().toISOString(),
+    stats: loadStats(),
+    settings: loadSettings(),
+    lessonProgress,
+    srsCards,
+    unlockedCharacters,
+    pinyinLabScore: loadPinyinLabScore(),
+  };
+}
+
+export async function importAllProgress(rawJson: string): Promise<{
+  lessons: number;
+  srsCards: number;
+  characters: number;
+}> {
+  const parsed = JSON.parse(rawJson) as Partial<AppBackupPayload>;
+  if (!parsed || typeof parsed !== 'object' || parsed.schemaVersion !== 1) {
+    throw new Error('Invalid HanziPath backup file (unsupported or missing schemaVersion).');
+  }
+
+  if (parsed.stats) {
+    saveStats({ ...DEFAULT_STATS, ...parsed.stats });
+  }
+  if (parsed.settings) {
+    saveSettings({ ...DEFAULT_SETTINGS, ...parsed.settings });
+  }
+  if (parsed.pinyinLabScore) {
+    savePinyinLabScore(parsed.pinyinLabScore);
+  }
+
+  const lessons = Array.isArray(parsed.lessonProgress) ? parsed.lessonProgress : [];
+  const cards = Array.isArray(parsed.srsCards) ? parsed.srsCards : [];
+  const chars = Array.isArray(parsed.unlockedCharacters) ? parsed.unlockedCharacters : [];
+
+  await db.transaction(
+    'rw',
+    db.lessonProgress,
+    db.srsCards,
+    db.unlockedCharacters,
+    async () => {
+      await db.lessonProgress.clear();
+      await db.srsCards.clear();
+      await db.unlockedCharacters.clear();
+      if (lessons.length > 0) await db.lessonProgress.bulkPut(lessons);
+      if (cards.length > 0) await db.srsCards.bulkPut(cards);
+      if (chars.length > 0) await db.unlockedCharacters.bulkPut(chars);
+    }
+  );
+
+  return {
+    lessons: lessons.length,
+    srsCards: cards.length,
+    characters: chars.length,
+  };
+}
+
+export async function resetAllProgress(): Promise<void> {
+  localStorage.removeItem(STORAGE_KEYS.STATS);
+  localStorage.removeItem(STORAGE_KEYS.PINYIN_SCORE);
+  await db.transaction(
+    'rw',
+    db.lessonProgress,
+    db.srsCards,
+    db.unlockedCharacters,
+    db.aiMessages,
+    async () => {
+      await db.lessonProgress.clear();
+      await db.srsCards.clear();
+      await db.unlockedCharacters.clear();
+      await db.aiMessages.clear();
+    }
+  );
+}

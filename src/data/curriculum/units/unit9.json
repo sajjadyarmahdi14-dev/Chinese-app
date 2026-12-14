@@ -1,0 +1,492 @@
+{
+  "id": "unit-9",
+  "unitNumber": 9,
+  "hskLevel": 2,
+  "title": "Health, Hobbies & Sports",
+  "subtitle": "Describe feeling sick, taking medicine, resting, and playing sports",
+  "icon": "⚽",
+  "accentColor": "rose",
+  "lessons": [
+    {
+      "id": "u9-l1",
+      "unitId": "unit-9",
+      "order": 1,
+      "title": "Health, Visiting the Doctor & Resting",
+      "description": "Talk about 生病, 药, 医院, and giving warm advice with 应该 and 多.",
+      "xpReward": 45,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Saying 'Take Medicine' (吃药) & Giving Care Advice",
+        "summary": "In Mandarin, you always 'eat' medicine — 吃药 (chī yào) — never 喝药! To give warm advice like 'you should drink more water' or 'rest more', place 多 (duō, more) right before the verb: 多喝水，多休息!",
+        "grammarPoints": [
+          {
+            "pattern": "吃药 (chī yào) & 生病了 (shēngbìng le)",
+            "pinyin": "Tā shēngbìng le, yīnggāi qù yīyuàn chī yào.",
+            "explanation": "生病 (literally 'give birth to illness') means 'to get sick'. Add 了 to show a new change of state: 我生病了 (I got sick).",
+            "example": {
+              "hanzi": "我发烧了，要去医院看病。",
+              "pinyin": "Wǒ fāshāo le, yào qù yīyuàn kànbìng.",
+              "english": "I have a fever; I need to go to the hospital to see a doctor."
+            }
+          },
+          {
+            "pattern": "多 + Verb (Advice: Do X more!)",
+            "pinyin": "Duō hē shuǐ, duō xiūxi.",
+            "explanation": "Place 多 before verbs like 喝水 or 休息 to give caring encouragement ('drink plenty of water', 'get plenty of rest').",
+            "example": {
+              "hanzi": "你生病了，应该多喝水，多休息。",
+              "pinyin": "Nǐ shēngbìng le, yīnggāi duō hē shuǐ, duō xiūxi.",
+              "english": "You're sick—you should drink more water and rest more."
+            }
+          }
+        ],
+        "culturalNote": "Notice the 疒 ('sickness') radical wrapping characters like 病 (bìng, illness) and 疼 (téng, ache/pain) — spotting 疒 immediately tells you a word relates to health!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-shengbing",
+          "hanzi": "生病",
+          "pinyin": "shēngbìng",
+          "english": "to get sick / fall ill",
+          "literalBreakdown": "生 (arise/produce) + 病 (illness)",
+          "radicalHint": "疒 (sickness radical) in 病",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "他今天生病了，没来上班。",
+            "pinyin": "Tā jīntiān shēngbìng le, méi lái shàngbān.",
+            "english": "He fell ill today and didn't come to work."
+          }
+        },
+        {
+          "id": "v-shenti",
+          "hanzi": "身体",
+          "pinyin": "shēntǐ",
+          "english": "body / health",
+          "literalBreakdown": "身 (torso/body) + 体 (person 亻+ 本 root/frame)",
+          "radicalHint": "身 (body); 亻(person) in 体",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "你最近身体怎么样？",
+            "pinyin": "Nǐ zuìjìn shēntǐ zěnmeyàng?",
+            "english": "How has your health been lately?"
+          }
+        },
+        {
+          "id": "v-fashao",
+          "hanzi": "发烧",
+          "pinyin": "fāshāo",
+          "english": "to have a fever",
+          "literalBreakdown": "发 (emit/break out) + 烧 (burn/heat)",
+          "radicalHint": "火 (fire) in 烧",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-touteng",
+          "hanzi": "头疼",
+          "pinyin": "tóuténg",
+          "english": "headache / head hurts",
+          "literalBreakdown": "头 (head) + 疼 (ache/pain)",
+          "radicalHint": "疒 (sickness) in 疼",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-yao",
+          "hanzi": "药",
+          "pinyin": "yào",
+          "english": "medicine / drug",
+          "literalBreakdown": "艹 (grass/herbs) + 约 — medicinal herbs",
+          "radicalHint": "艹 (grass/plant) on top",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "别忘了吃药。",
+            "pinyin": "Bié wàng le chī yào.",
+            "english": "Don't forget to take your medicine."
+          }
+        },
+        {
+          "id": "v-yiyuan",
+          "hanzi": "医院",
+          "pinyin": "yīyuàn",
+          "english": "hospital",
+          "literalBreakdown": "医 (medical/heal) + 院 (courtyard/institution)",
+          "radicalHint": "匚 (box) in 医; 阝in 院",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-xiuxi",
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "english": "to rest / take a break",
+          "literalBreakdown": "休 (person 亻 leaning on a tree 木) + 息 (breath/heart)",
+          "radicalHint": "亻+ 木 in 休; 心 in 息",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "我们休息十分钟吧。",
+            "pinyin": "Wǒmen xiūxi shí fēnzhōng ba.",
+            "english": "Let's rest for ten minutes."
+          }
+        }
+      ],
+      "characters": [
+        {
+          "char": "病",
+          "pinyin": "bìng",
+          "meaning": "illness / sick",
+          "radical": "疒",
+          "radicalMeaning": "sickness",
+          "mnemonic": "A person resting inside a sickbed shelter (疒) — 'illness'."
+        },
+        {
+          "char": "体",
+          "pinyin": "tǐ",
+          "meaning": "body / form",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) and their fundamental root (本) — the human body."
+        },
+        {
+          "char": "药",
+          "pinyin": "yào",
+          "meaning": "medicine",
+          "radical": "艹",
+          "radicalMeaning": "grass / herb",
+          "mnemonic": "Healing plants (艹) gathered and bundled (约) — herbal medicine."
+        },
+        {
+          "char": "医",
+          "pinyin": "yī",
+          "meaning": "medicine / doctor",
+          "radical": "匚",
+          "radicalMeaning": "box / kit",
+          "mnemonic": "An arrow (矢) neatly kept inside a medical box (匚) — healing craft."
+        },
+        {
+          "char": "院",
+          "pinyin": "yuàn",
+          "meaning": "courtyard / institute",
+          "radical": "阝",
+          "radicalMeaning": "mound / wall",
+          "mnemonic": "Walled enclosure (阝) housing complete buildings (完) — hospital or college."
+        },
+        {
+          "char": "休",
+          "pinyin": "xiū",
+          "meaning": "rest",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A tired person (亻) leaning against a shady tree (木) to rest!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "u9-l1-d1",
+          "type": "listening",
+          "prompt": "Listen to the health advice and choose what it says.",
+          "audioText": "你生病了，多休息",
+          "audioPinyin": "Nǐ shēngbìng le, duō xiūxi",
+          "options": [
+            { "id": "a", "hanzi": "你生病了，多休息", "pinyin": "Nǐ shēngbìng le, duō xiūxi", "label": "You're sick, rest more" },
+            { "id": "b", "hanzi": "我去医院买药", "pinyin": "Wǒ qù yīyuàn mǎi yào", "label": "I'm going to the hospital to buy medicine" },
+            { "id": "c", "hanzi": "他发烧了", "pinyin": "Tā fāshāo le", "label": "He has a fever" },
+            { "id": "d", "hanzi": "你身体很好", "pinyin": "Nǐ shēntǐ hěn hǎo", "label": "Your health is great" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "生病了 = fell sick; 多休息 = rest more."
+        },
+        {
+          "id": "u9-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 药 (medicine).",
+          "audioText": "药",
+          "baseSyllable": "yao",
+          "options": [
+            { "id": "t1", "hanzi": "腰", "pinyin": "yāo", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "摇", "pinyin": "yáo", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "咬", "pinyin": "yǎo", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "药", "pinyin": "yào", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "药 (yào, medicine) drops sharply in the 4th tone."
+        },
+        {
+          "id": "u9-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'He went to the hospital to see a doctor / take medicine.' (He goes to the hospital.)",
+          "englishPrompt": "He is going to the hospital.",
+          "tiles": [
+            { "id": "s1", "hanzi": "医院", "pinyin": "yīyuàn" },
+            { "id": "s2", "hanzi": "去", "pinyin": "qù" },
+            { "id": "s3", "hanzi": "他", "pinyin": "tā" },
+            { "id": "s4", "hanzi": "生病", "pinyin": "shēngbìng" }
+          ],
+          "correctSequence": ["他", "去", "医院"],
+          "fullHanzi": "他去医院。",
+          "fullPinyin": "Tā qù yīyuàn.",
+          "explanation": "Subject (他) + Verb (去) + Destination (医院)."
+        },
+        {
+          "id": "u9-l1-d4",
+          "type": "matching",
+          "prompt": "Match each health word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "生病", "pinyin": "shēngbìng", "english": "get sick" },
+            { "id": "p2", "hanzi": "药", "pinyin": "yào", "english": "medicine" },
+            { "id": "p3", "hanzi": "医院", "pinyin": "yīyuàn", "english": "hospital" },
+            { "id": "p4", "hanzi": "休息", "pinyin": "xiūxi", "english": "to rest" }
+          ],
+          "explanation": "Notice 休 (person leaning on a tree) vividly pictures resting!"
+        },
+        {
+          "id": "u9-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the right verb Mandarin uses for taking medicine.",
+          "sentenceBefore": "生病了应该按时",
+          "sentenceAfter": "药。",
+          "sentencePinyinBefore": "Shēngbìng le yīnggāi ànshí ",
+          "sentencePinyinAfter": " yào.",
+          "englishTranslation": "When sick, you should take medicine on time.",
+          "options": [
+            { "id": "f1", "hanzi": "吃", "pinyin": "chī" },
+            { "id": "f2", "hanzi": "喝", "pinyin": "hē" },
+            { "id": "f3", "hanzi": "坐", "pinyin": "zuò" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Always say 吃药 (chī yào) — even for liquid medicine in modern Mandarin!"
+        }
+      ]
+    },
+    {
+      "id": "u9-l2",
+      "unitId": "unit-9",
+      "order": 2,
+      "title": "Sports, Hobbies & Skills",
+      "description": "Talk about soccer, basketball, swimming, running, and what you know how to do.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "踢 (Kick) vs. 打 (Hit) Sports & 会 (Know How To)",
+        "summary": "Chinese picks different verbs depending on how you play a sport: foot sports use 踢 (tī, kick) like 踢足球 (play soccer), while hand/racket sports use 打 (dǎ, hit) like 打篮球 (play basketball)! Use 会 (huì) for learned skills.",
+        "grammarPoints": [
+          {
+            "pattern": "踢足球 (kick soccer) vs. 打篮球 (hit basketball)",
+            "pinyin": "tī zúqiú vs. dǎ lánqiú",
+            "explanation": "Notice the radicals: 踢 has 足 (foot) on the left; 打 has 扌(hand) on the left!",
+            "example": {
+              "hanzi": "我喜欢踢足球，哥哥喜欢打篮球。",
+              "pinyin": "Wǒ xǐhuan tī zúqiú, gēge xǐhuan dǎ lánqiú.",
+              "english": "I like playing soccer; my older brother likes playing basketball."
+            }
+          },
+          {
+            "pattern": "会 + Verb (Learned Ability)",
+            "pinyin": "Wǒ huì yóuyǒng, nǐ ne?",
+            "explanation": "会 (huì) expresses a skill you learned how to do ('know how to'). Negate with 不会!",
+            "example": {
+              "hanzi": "你会游泳吗？— 我会游泳。",
+              "pinyin": "Nǐ huì yóuyǒng ma? — Wǒ huì yóuyǒng.",
+              "english": "Do you know how to swim? — Yes, I can swim."
+            }
+          }
+        ],
+        "culturalNote": "Table tennis (打乒乓球) and badminton (打羽毛球) are wildly popular across China—morning park courts are lively by 6:30 AM!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-yundong",
+          "hanzi": "运动",
+          "pinyin": "yùndòng",
+          "english": "sports / exercise",
+          "literalBreakdown": "运 (transport/move) + 动 (move/action)",
+          "radicalHint": "辶 in 运; 力 (strength) in 动",
+          "partOfSpeech": "noun / verb",
+          "exampleSentence": {
+            "hanzi": "每天运动对身体很好。",
+            "pinyin": "Měitiān yùndòng duì shēntǐ hěn hǎo.",
+            "english": "Exercising every day is good for your health."
+          }
+        },
+        {
+          "id": "v-tizuqiu",
+          "hanzi": "踢足球",
+          "pinyin": "tī zúqiú",
+          "english": "to play soccer / football",
+          "literalBreakdown": "踢 (kick) + 足 (foot) + 球 (ball)",
+          "radicalHint": "足 (foot) in 踢; 王 (jade/round) in 球",
+          "partOfSpeech": "verb-object"
+        },
+        {
+          "id": "v-dalanqiu",
+          "hanzi": "打篮球",
+          "pinyin": "dǎ lánqiú",
+          "english": "to play basketball",
+          "literalBreakdown": "打 (hit/play) + 篮 (basket) + 球 (ball)",
+          "radicalHint": "扌(hand) in 打; 竹 (bamboo) in 篮",
+          "partOfSpeech": "verb-object"
+        },
+        {
+          "id": "v-youyong",
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "english": "to swim",
+          "literalBreakdown": "Both characters carry the 氵(water) radical",
+          "radicalHint": "氵(three drops of water) in both 游 and 泳",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-paobu",
+          "hanzi": "跑步",
+          "pinyin": "pǎobù",
+          "english": "to run / jog",
+          "literalBreakdown": "跑 (run, with foot 足) + 步 (step)",
+          "radicalHint": "⻊(foot) in 跑",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-xihuan",
+          "hanzi": "喜欢",
+          "pinyin": "xǐhuan",
+          "english": "to like",
+          "literalBreakdown": "喜 (joy/happiness) + 欢 (cheerful)",
+          "radicalHint": "口 (mouth) in 喜; 欠 in 欢",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-hui",
+          "hanzi": "会",
+          "pinyin": "huì",
+          "english": "can / know how to / will",
+          "literalBreakdown": "Meeting/gathering skill",
+          "radicalHint": "人 (person roof)",
+          "partOfSpeech": "modal verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "运",
+          "pinyin": "yùn",
+          "meaning": "move / transport / luck",
+          "radical": "辶",
+          "radicalMeaning": "walk / move",
+          "mnemonic": "Clouds (云) drifting swiftly along a path (辶) — movement."
+        },
+        {
+          "char": "动",
+          "pinyin": "dòng",
+          "meaning": "move / action",
+          "radical": "力",
+          "radicalMeaning": "power / strength",
+          "mnemonic": "Moving clouds (云) with physical power (力) — athletic motion!"
+        },
+        {
+          "char": "踢",
+          "pinyin": "tī",
+          "meaning": "to kick",
+          "radical": "⻊",
+          "radicalMeaning": "foot",
+          "mnemonic": "Foot radical (⻊) on the left — kicking a ball!"
+        },
+        {
+          "char": "球",
+          "pinyin": "qiú",
+          "meaning": "ball / sphere",
+          "radical": "王",
+          "radicalMeaning": "jade / round gem",
+          "mnemonic": "Smooth round jade (王) + 求 — any sports ball (足球, 篮球)."
+        },
+        {
+          "char": "游",
+          "pinyin": "yóu",
+          "meaning": "swim / travel",
+          "radical": "氵",
+          "radicalMeaning": "water",
+          "mnemonic": "Water drops (氵) on the left — swimming or roaming around."
+        },
+        {
+          "char": "跑",
+          "pinyin": "pǎo",
+          "meaning": "to run",
+          "radical": "⻊",
+          "radicalMeaning": "foot",
+          "mnemonic": "Foot radical (⻊) sprinting swiftly beside 包."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u9-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose which sport the speaker likes.",
+          "audioText": "我喜欢游泳和跑步",
+          "audioPinyin": "Wǒ xǐhuan yóuyǒng hé pǎobù",
+          "options": [
+            { "id": "a", "hanzi": "我喜欢踢足球", "pinyin": "Wǒ xǐhuan tī zúqiú", "label": "I like playing soccer" },
+            { "id": "b", "hanzi": "我喜欢游泳和跑步", "pinyin": "Wǒ xǐhuan yóuyǒng hé pǎobù", "label": "I like swimming and running" },
+            { "id": "c", "hanzi": "我会打篮球", "pinyin": "Wǒ huì dǎ lánqiú", "label": "I can play basketball" },
+            { "id": "d", "hanzi": "他每天运动", "pinyin": "Tā měitiān yùndòng", "label": "He exercises every day" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "游泳 (yóuyǒng) = swimming; 和 (hé) = and; 跑步 (pǎobù) = running."
+        },
+        {
+          "id": "u9-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 跑 (to run).",
+          "audioText": "跑",
+          "baseSyllable": "pao",
+          "options": [
+            { "id": "t1", "hanzi": "抛", "pinyin": "pāo", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "袍", "pinyin": "páo", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "跑", "pinyin": "pǎo", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "泡", "pinyin": "pào", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "跑 (pǎo, to run) uses the dipping 3rd tone."
+        },
+        {
+          "id": "u9-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'I know how to swim.'",
+          "englishPrompt": "I know how to swim.",
+          "tiles": [
+            { "id": "s1", "hanzi": "游泳", "pinyin": "yóuyǒng" },
+            { "id": "s2", "hanzi": "我", "pinyin": "wǒ" },
+            { "id": "s3", "hanzi": "会", "pinyin": "huì" },
+            { "id": "s4", "hanzi": "跑步", "pinyin": "pǎobù" }
+          ],
+          "correctSequence": ["我", "会", "游泳"],
+          "fullHanzi": "我会游泳。",
+          "fullPinyin": "Wǒ huì yóuyǒng.",
+          "explanation": "Subject (我) + 会 (know how to) + 游泳 (swim)."
+        },
+        {
+          "id": "u9-l2-d4",
+          "type": "matching",
+          "prompt": "Match each sport or hobby with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "运动", "pinyin": "yùndòng", "english": "sports / exercise" },
+            { "id": "p2", "hanzi": "踢足球", "pinyin": "tī zúqiú", "english": "play soccer" },
+            { "id": "p3", "hanzi": "打篮球", "pinyin": "dǎ lánqiú", "english": "play basketball" },
+            { "id": "p4", "hanzi": "游泳", "pinyin": "yóuyǒng", "english": "to swim" }
+          ],
+          "explanation": "Notice 踢 (foot radical ⻊) for soccer and 打 (hand radical 扌) for basketball!"
+        },
+        {
+          "id": "u9-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the matching verb for playing soccer.",
+          "sentenceBefore": "哥哥喜欢",
+          "sentenceAfter": "足球。",
+          "sentencePinyinBefore": "Gēge xǐhuan ",
+          "sentencePinyinAfter": " zúqiú.",
+          "englishTranslation": "My older brother likes playing soccer.",
+          "options": [
+            { "id": "f1", "hanzi": "踢", "pinyin": "tī" },
+            { "id": "f2", "hanzi": "打", "pinyin": "dǎ" },
+            { "id": "f3", "hanzi": "穿", "pinyin": "chuān" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Soccer is played with the feet, so Mandarin uses 踢 (tī, kick)."
+        }
+      ]
+    }
+  ]
+}

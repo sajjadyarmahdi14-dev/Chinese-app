@@ -1,0 +1,84 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+import { VitePWA } from 'vite-plugin-pwa';
+
+declare const process: {
+  env: Record<string, string | undefined>;
+};
+
+const base = process.env.GITHUB_ACTIONS ? '/Chinese-app/' : '/';
+
+export default defineConfig({
+  base,
+  plugins: [
+    react(),
+    tailwindcss(),
+    VitePWA({
+      registerType: 'autoUpdate',
+      includeAssets: ['favicon.svg', 'pwa-192x192.png', 'pwa-512x512.png', 'hanzi-data/*.json'],
+      manifest: {
+        name: 'HanziPath — Learn Mandarin Chinese',
+        short_name: 'HanziPath',
+        description:
+          '100% Free, Offline-First English-to-Mandarin Chinese learning PWA with Pinyin lab, stroke writing, lessons, and SRS flashcards.',
+        theme_color: '#059669',
+        background_color: '#0f172a',
+        display: 'standalone',
+        orientation: 'portrait',
+        start_url: base,
+        scope: base,
+        icons: [
+          {
+            src: `${base}pwa-192x192.png`,
+            sizes: '192x192',
+            type: 'image/png',
+            purpose: 'any maskable',
+          },
+          {
+            src: `${base}pwa-512x512.png`,
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'any maskable',
+          },
+        ],
+      },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
+        maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+        runtimeCaching: [
+          {
+            urlPattern: /^https:\/\/cdn\.jsdelivr\.net\/npm\/hanzi-writer-data/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'hanzi-writer-cdn-cache',
+              expiration: {
+                maxEntries: 500,
+                maxAgeSeconds: 60 * 60 * 24 * 365,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
+              },
+            },
+          },
+        ],
+      },
+    }),
+  ],
+  build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            { name: 'hanzi-writer', test: /hanzi-writer/ },
+            { name: 'dexie', test: /dexie/ },
+            { name: 'icons', test: /lucide-react/ },
+            { name: 'curriculum-hsk7-9', test: /\/data\/curriculum\/units\/unit(3[1-9]|4\d)\.json/ },
+            { name: 'curriculum-hsk4-6', test: /\/data\/curriculum\/units\/unit(1[6-9]|2\d|30)\.json/ },
+            { name: 'curriculum-hsk1-3', test: /\/data\/curriculum\// },
+          ],
+        },
+      },
+    },
+  },
+});

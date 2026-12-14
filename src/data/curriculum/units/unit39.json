@@ -1,0 +1,501 @@
+{
+  "id": "unit-39",
+  "unitNumber": 39,
+  "hskLevel": 8,
+  "title": "Editorial Commentary, Diplomacy & Strategic Discourse",
+  "subtitle": "Command media and diplomatic language: 社论, 斡旋, 僵局, 契机, 权衡, 审慎, 立场, 破局, 纵深, and 掣肘",
+  "icon": "📰",
+  "accentColor": "sky",
+  "lessons": [
+    {
+      "id": "u39-l1",
+      "unitId": "unit-39",
+      "order": 1,
+      "title": "Mediation, Deadlocks & Turning Points (斡旋, 僵局, 契机, 立场, 破局)",
+      "description": "Analyze diplomatic mediation, entrenched impasses, breakthrough opportunities, firm stances, and turning points.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Strategic Commentary: 斡旋打破僵局与破局契机",
+        "summary": "In foreign affairs and strategic journalism, parties clarify their 立场 (official stance), shuttle in back-channel 斡旋 (mediation/good offices), seek a 破局 (breakthrough out of deadlock) when talks hit a 僵局 (impasse), and seize a fleeting 契机 (turning point / window of opportunity) toward a broader 转折 (strategic turn).",
+        "grammarPoints": [
+          {
+            "pattern": "打破 + 僵局  |  ……为破局提供了契机",
+            "pinyin": "dǎpò jiāngjú / ... wèi pòjú tígōng le qìjī",
+            "explanation": "Both 僵局 ('frozen chessboard / stalemate') and 破局 ('break open the game board') come from classical strategy metaphors (`局`). When talks freeze, mediators engage in 从中斡旋 ('mediate between sides') to turn a crisis into a constructive 契机.",
+            "example": {
+              "hanzi": "尽管双方立场仍有分歧，第三方的积极斡旋还是为打破僵局创造了契机。",
+              "pinyin": "Jǐnguǎn shuāngfāng lìchǎng réng yǒu fēnqí, dì-sānfāng de jījí wòxuán háishì wèi dǎpò jiāngjú chuàngzào le qìjī.",
+              "english": "Although differences remain between both parties' positions, active third-party mediation nonetheless created an opening to break the deadlock."
+            }
+          },
+          {
+            "pattern": "重申 / 坚持 + 立场  |  迎来重要转折",
+            "pinyin": "chóngshēn lìchǎng / yínglái zhòngyào zhuǎnzhé",
+            "explanation": "立场 literally means 'standing ground' (where you plant your feet). Official communiqués typically use 阐述立场 ('expound one's position'), 重申一贯立场 ('reiterate consistent stance'), or 迎来破局转折 ('usher in a breakthrough turn').",
+            "example": {
+              "hanzi": "这一联合声明标志地区局势迎来关键转折，有望实现外交破局。",
+              "pinyin": "Zhè yí liánhé shēngmíng biāozhì dìqū júshì yínglái guānjiàn zhuǎnzhé, yǒuwàng shíxiàn wàijiāo pòjú.",
+              "english": "This joint statement marks a pivotal turning point in regional dynamics, offering hope for a diplomatic breakthrough."
+            }
+          }
+        ],
+        "culturalNote": "Notice 斡旋 is pronounced wòxuán (often misread gànxuán due to 干); it originally meant turning the Big Dipper handle (`斡`) to guide cosmic movement."
+      },
+      "vocabulary": [
+        {
+          "id": "v-woxuan",
+          "hanzi": "斡旋",
+          "pinyin": "wòxuán",
+          "english": "to mediate / exercise good offices (diplomatic)",
+          "literalBreakdown": "斡 (turn a pivot/dipper) + 旋 (revolve smoothly)",
+          "radicalHint": "斗 (dipper ladle) in 斡; 方 in 旋",
+          "partOfSpeech": "verb / noun",
+          "exampleSentence": {
+            "hanzi": "经过数月秘密斡旋，双方终于同意重回谈判桌。",
+            "pinyin": "Jīngguò shù yuè mìmì wòxuán, shuāngfāng zhōngyú tóngyì chónghuí tánpànzhuō.",
+            "english": "After months of quiet mediation, both sides finally agreed to return to the negotiating table."
+          }
+        },
+        {
+          "id": "v-jiangju",
+          "hanzi": "僵局",
+          "pinyin": "jiāngjú",
+          "english": "deadlock / stalemate / impasse",
+          "literalBreakdown": "僵 (stiff/frozen body) + 局 (chessboard/situation)",
+          "radicalHint": "亻 (person) in 僵; 尸 (frame) in 局",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-qiji",
+          "hanzi": "契机",
+          "pinyin": "qìjī",
+          "english": "turning point / opportune moment / catalyst",
+          "literalBreakdown": "契 (carved tally matching halves) + 机 (pivot/opportunity)",
+          "radicalHint": "大 (large) in 契; 木 (wooden trigger) in 机",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-lichang",
+          "hanzi": "立场",
+          "pinyin": "lìchǎng",
+          "english": "position / standpoint / official stance",
+          "literalBreakdown": "立 (stand upright) + 场 (arena/ground)",
+          "radicalHint": "立 (stand); 土 (earth) in 场",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-poju",
+          "hanzi": "破局",
+          "pinyin": "pòjú",
+          "english": "to break a deadlock / achieve strategic breakthrough",
+          "literalBreakdown": "破 (break/shatter) + 局 (locked setup/impasse)",
+          "radicalHint": "石 (stone) in 破",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-zhuanzhe",
+          "hanzi": "转折",
+          "pinyin": "zhuǎnzhé",
+          "english": "turning point / twist / shift in course",
+          "literalBreakdown": "转 (turn round) + 折 (bend/shift direction)",
+          "radicalHint": "车 (wheel/turn) in 转; 扌 (hand) in 折",
+          "partOfSpeech": "noun / verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "斡",
+          "pinyin": "wò",
+          "meaning": "turn / revolve / mediate / manage",
+          "radical": "斗",
+          "radicalMeaning": "dipper / ladle",
+          "mnemonic": "Using a dipper handle (斗) to pivot complex affairs smoothly — diplomatic mediation (斡旋)."
+        },
+        {
+          "char": "旋",
+          "pinyin": "xuán",
+          "meaning": "revolve / spin / return / maneuver",
+          "radical": "方",
+          "radicalMeaning": "banner / direction",
+          "mnemonic": "Footsteps (疋) wheeling gracefully beneath a banner (方) — maneuvering smoothly (斡旋, 凯旋)."
+        },
+        {
+          "char": "僵",
+          "pinyin": "jiāng",
+          "meaning": "stiff / rigid / deadlocked / numb",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) standing rigid like stacked boundary stones (畺) — frozen impasse (僵局, 僵持)."
+        },
+        {
+          "char": "契",
+          "pinyin": "qì",
+          "meaning": "contract / tally / agree / turning pivot",
+          "radical": "大",
+          "radicalMeaning": "big / covenant",
+          "mnemonic": "Notches carved (丰 + 刀) into a grand tally stick (大) where two halves meet — timely alignment (契机, 默契)."
+        },
+        {
+          "char": "立",
+          "pinyin": "lì",
+          "meaning": "stand / establish / position / immediately",
+          "radical": "立",
+          "radicalMeaning": "stand",
+          "mnemonic": "A figure standing firmly grounded on earth — holding a clear stance (立场, 立足)."
+        },
+        {
+          "char": "转",
+          "pinyin": "zhuǎn",
+          "meaning": "turn / shift / revolve / transfer",
+          "radical": "车",
+          "radicalMeaning": "vehicle / wheel",
+          "mnemonic": "Spinning a chariot wheel (车) with specialized skill (专) — shifting momentum (转折, 转变)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u39-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching diplomatic report.",
+          "audioText": "各方代表阐明各自立场后，观察人士认为斡旋已为破局带来新契机",
+          "audioPinyin": "Gèfāng dàibiǎo chǎnmíng gèzì lìchǎng hòu, guānchá rénshì rènwéi wòxuán yǐ wèi pòjú dàilái xīn qìjī",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "各方代表阐明各自立场后，观察人士认为斡旋已为破局带来新契机",
+              "pinyin": "Gèfāng dàibiǎo chǎnmíng gèzì lìchǎng hòu, guānchá rénshì rènwéi wòxuán yǐ wèi pòjú dàilái xīn qìjī",
+              "label": "After delegates stated their positions, observers believe mediation has brought a fresh opening for a breakthrough"
+            },
+            {
+              "id": "b",
+              "hanzi": "连续三轮磋商均无果而终，谈判陷入更深僵局",
+              "pinyin": "Liánxù sān lún cuōshāng jūn wúguǒérzhōng, tánpàn xiànrù gèng shēn jiāngjú",
+              "label": "Three consecutive rounds of talks ended fruitlessly, plunging negotiations deeper into deadlock"
+            },
+            {
+              "id": "c",
+              "hanzi": "战略纵深不足往往成为应急响应的主要掣肘",
+              "pinyin": "Zhànlüè zòngshēn bùzú wǎngwǎng chéngwéi yìngjí xiǎngyìng de zhǔyào chèzhǒu",
+              "label": "Insufficient strategic depth often becomes the main constraint on emergency response"
+            },
+            {
+              "id": "d",
+              "hanzi": "重要社论指出，历史转折点需要审慎权衡",
+              "pinyin": "Zhòngyào shèlùn zhǐchū, lìshǐ zhuǎnzhédiǎn xūyào shěnshèn quánhéng",
+              "label": "A major editorial noted that historical turning points demand prudent balancing"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "阐明立场 = expound stance; 斡旋 = mediate; 破局契机 = catalyst for breaking the deadlock."
+        },
+        {
+          "id": "u39-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 旋 (revolve / maneuver) in 斡旋.",
+          "audioText": "旋",
+          "baseSyllable": "xuan",
+          "options": [
+            { "id": "t1", "hanzi": "宣", "pinyin": "xuān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "旋", "pinyin": "xuán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "选", "pinyin": "xuǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "炫", "pinyin": "xuàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "旋 in 斡旋 (wòxuán) takes a clean rising 2nd tone."
+        },
+        {
+          "id": "u39-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Active multilateral mediation provided a precious opening to break the deadlock.'",
+          "englishPrompt": "Active multilateral mediation provided a precious opening to break the deadlock.",
+          "tiles": [
+            { "id": "s1", "hanzi": "为打破僵局", "pinyin": "wèi dǎpò jiāngjú" },
+            { "id": "s2", "hanzi": "多方积极斡旋", "pinyin": "duōfāng jījí wòxuán" },
+            { "id": "s3", "hanzi": "宝贵契机", "pinyin": "bǎoguì qìjī" },
+            { "id": "s4", "hanzi": "提供了", "pinyin": "tígōng le" },
+            { "id": "s5", "hanzi": "坚定立场", "pinyin": "jiāndìng lìchǎng" }
+          ],
+          "correctSequence": ["多方积极斡旋", "为打破僵局", "提供了", "宝贵契机"],
+          "fullHanzi": "多方积极斡旋为打破僵局提供了宝贵契机。",
+          "fullPinyin": "Duōfāng jījí wòxuán wèi dǎpò jiāngjú tígōng le bǎoguì qìjī.",
+          "explanation": "Subject (多方积极斡旋) + beneficiary/purpose (为打破僵局) + 提供了 + 宝贵契机."
+        },
+        {
+          "id": "u39-l1-d4",
+          "type": "matching",
+          "prompt": "Match each diplomatic term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "斡旋", "pinyin": "wòxuán", "english": "diplomatic mediation" },
+            { "id": "p2", "hanzi": "僵局", "pinyin": "jiāngjú", "english": "impasse / deadlock" },
+            { "id": "p3", "hanzi": "契机", "pinyin": "qìjī", "english": "opportune catalyst" },
+            { "id": "p4", "hanzi": "破局", "pinyin": "pòjú", "english": "break out of a deadlock" }
+          ],
+          "explanation": "Wait: check Pinyin tone mark—僵局 is jiāngjú! These four verbs and nouns power press briefings and diplomacy essays."
+        },
+        {
+          "id": "u39-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the term meaning 'official stance / position'.",
+          "sentenceBefore": "发言人在记者会上清晰表达了本方的一贯",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Fāyánrén zài jìzhěhuì shàng qīngxī biǎodá le běnfāng de yíguàn ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "At the press briefing, the spokesperson clearly expressed this side's consistent stance.",
+          "options": [
+            { "id": "f1", "hanzi": "立场", "pinyin": "lìchǎng" },
+            { "id": "f2", "hanzi": "契机", "pinyin": "qìjī" },
+            { "id": "f3", "hanzi": "僵局", "pinyin": "jiāngjú" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "一贯立场 = consistent stance / position."
+        }
+      ]
+    },
+    {
+      "id": "u39-l2",
+      "unitId": "unit-39",
+      "order": 2,
+      "title": "Editorial Judgment & Constraints (社论, 权衡, 审慎, 纵深, 掣肘)",
+      "description": "Write balanced commentary with 社论, 审慎权衡利弊, strategic 纵深, and institutional 掣肘.",
+      "xpReward": 80,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Editorial Reasoning: 审慎权衡, 战略纵深 & 互相掣肘",
+        "summary": "Authoritative 社论 (newspaper editorials / leading articles) avoid rash claims. Commentators call for 审慎 (prudent/cautious) deliberation to 权衡 (weigh carefully on a balance scale) long-term 利弊 (pros and cons), evaluate reforms advancing toward 纵深 (greater depth), and identify structural 掣肘 (mutual restraints/bottlenecks holding action back).",
+        "grammarPoints": [
+          {
+            "pattern": "审慎权衡 + 利弊 / 得失  |  向纵深推进",
+            "pinyin": "shěnshèn quánhéng lìbì / xiàng zòngshēn tuījìn",
+            "explanation": "权 (steelyard sliding weight) + 衡 (balance beam) literally pictures weighing pros and cons empirically. Pairing it with 审慎 ('examine carefully & cautiously') creates classic editorial gravity. Meanwhile, 改革向纵深发展 means deepening structural reform beyond surface fixes.",
+            "example": {
+              "hanzi": "今天的社论提醒决策者，在向改革纵深推进时须审慎权衡短期阵痛与长期收益。",
+              "pinyin": "Jīntiān de shèlùn tíxǐng juécèzhě, zài xiàng gǎigé zòngshēn tuījìn shí xū shěnshèn quánhéng duǎnqī zhèntòng yǔ chángqī shōuyì.",
+              "english": "Today's editorial reminds policymakers that while advancing deeper into reform, one must prudently weigh short-term pain against long-term gains."
+            }
+          },
+          {
+            "pattern": "受到……掣肘  |  彼此掣肘",
+            "pinyin": "shòudào ... chèzhǒu / bǐcǐ chèzhǒu",
+            "explanation": "掣肘 literally means 'pulling someone's elbow' as they write or shoot (`掣` pull + `肘` elbow)—hindering freedom of action through competing interests, bureaucratic friction, or external constraints.",
+            "example": {
+              "hanzi": "若缺乏统一协调机制，跨部门项目极易因利益分歧而彼此掣肘。",
+              "pinyin": "Ruò quēfá tǒngyī xiétiáo jīzhì, kuà bùmén xiàngmù jíyì yīn lìyì fēnqí ér bǐcǐ chèzhǒu.",
+              "english": "Without unified coordination, cross-departmental projects easily hamper each other's movement due to conflicting interests."
+            }
+          }
+        ],
+        "culturalNote": "Both 掣肘 (from a classical story of Confucius' disciple Mizi Zijian struggling to write when officials tugged his elbow) and 权衡 derive from vivid physical metaphors."
+      },
+      "vocabulary": [
+        {
+          "id": "v-shelun",
+          "hanzi": "社论",
+          "pinyin": "shèlùn",
+          "english": "editorial / leading article (of a publication)",
+          "literalBreakdown": "社 (news agency / press) + 论 (commentary treatise)",
+          "radicalHint": "礻 (spirit/altar) in 社; 讠 in 论",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "这份财经报纸的周末社论在业内影响颇大。",
+            "pinyin": "Zhè fèn cáijīng bàozhǐ de zhōumò shèlùn zài yènèi yǐngxiǎng pō dà.",
+            "english": "The weekend editorial of this financial newspaper carries considerable weight in the industry."
+          }
+        },
+        {
+          "id": "v-quanheng",
+          "hanzi": "权衡",
+          "pinyin": "quánhéng",
+          "english": "to weigh carefully / balance (options, pros & cons)",
+          "literalBreakdown": "权 (steelyard counterweight) + 衡 (balance beam)",
+          "radicalHint": "木 (wood) in 权; 行 (crossroads/frame) in 衡",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-shenshen",
+          "hanzi": "审慎",
+          "pinyin": "shěnshèn",
+          "english": "prudent / cautious and deliberate",
+          "literalBreakdown": "审 (scrutinize carefully) + 慎 (cautious/attentive)",
+          "radicalHint": "宀 (roof) in 审; 忄 (mind) in 慎",
+          "partOfSpeech": "adjective / adverb"
+        },
+        {
+          "id": "v-zongshen",
+          "hanzi": "纵深",
+          "pinyin": "zòngshēn",
+          "english": "strategic depth / depth of development",
+          "literalBreakdown": "纵 (front-to-back vertical span) + 深 (deep)",
+          "radicalHint": "纟 in 纵; 氵 (water) in 深",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-chezhou",
+          "hanzi": "掣肘",
+          "pinyin": "chèzhǒu",
+          "english": "to hamper / restrain from behind / drag at one's elbow",
+          "literalBreakdown": "掣 (tug/pull) + 肘 (elbow)",
+          "radicalHint": "手 (hand) in 掣; 月 (arm/body) in 肘",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-libi",
+          "hanzi": "利弊",
+          "pinyin": "lìbì",
+          "english": "advantages and disadvantages / pros and cons",
+          "literalBreakdown": "利 (benefit/profit) + 弊 (malady/drawback)",
+          "radicalHint": "刂 in 利; 廾 (two hands) in 弊",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "衡",
+          "pinyin": "héng",
+          "meaning": "weigh / balance / scale beam / measure",
+          "radical": "行",
+          "radicalMeaning": "street / frame",
+          "mnemonic": "A calibrated crossbar set inside an open frame (行) — weighing every factor evenly (权衡, 平衡)."
+        },
+        {
+          "char": "审",
+          "pinyin": "shěn",
+          "meaning": "examine / scrutinize / try (a case)",
+          "radical": "宀",
+          "radicalMeaning": "roof / chamber",
+          "mnemonic": "Carefully verifying facts beneath a quiet roof (宀 + 申) — thorough scrutiny (审慎, 审查)."
+        },
+        {
+          "char": "慎",
+          "pinyin": "shèn",
+          "meaning": "cautious / prudent / conscientious",
+          "radical": "忄",
+          "radicalMeaning": "heart / mind",
+          "mnemonic": "Keeping one's heart (忄) genuinely mindful of truth (真) — careful prudence (审慎, 谨慎)."
+        },
+        {
+          "char": "掣",
+          "pinyin": "chè",
+          "meaning": "pull / jerk / hinder / draw back",
+          "radical": "手",
+          "radicalMeaning": "hand",
+          "mnemonic": "Controlling with a blade (制) while grabbing by hand (手) — tugging someone back (掣肘, 电掣)."
+        },
+        {
+          "char": "肘",
+          "pinyin": "zhǒu",
+          "meaning": "elbow / joint",
+          "radical": "月",
+          "radicalMeaning": "flesh / arm",
+          "mnemonic": "An inch (寸) along the forearm bone (月) — the elbow, tuggable from behind (掣肘)."
+        },
+        {
+          "char": "弊",
+          "pinyin": "bì",
+          "meaning": "disadvantage / abuse / flaw / fraud",
+          "radical": "廾",
+          "radicalMeaning": "two hands",
+          "mnemonic": "Two hands (廾) wrestling with worn-out tattered rules (敝) — systemic flaws and drawbacks (利弊, 弊端)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u39-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching editorial argument.",
+          "audioText": "社论强调，推进纵深改革必须克服部门掣肘并审慎权衡各方利弊",
+          "audioPinyin": "Shèlùn qiángdiào, tuījìn zòngshēn gǎigé bìxū kèfú bùmén chèzhǒu bìng shěnshèn quánhéng gèfāng lìbì",
+          "options": [
+            {
+              "id": "a",
+              "hanzi": "社论强调，推进纵深改革必须克服部门掣肘并审慎权衡各方利弊",
+              "pinyin": "Shèlùn qiángdiào, tuījìn zòngshēn gǎigé bìxū kèfú bùmén chèzhǒu bìng shěnshèn quánhéng gèfāng lìbì",
+              "label": "The editorial stresses that advancing deep reform requires overcoming turf constraints and prudently weighing all sides' pros and cons"
+            },
+            {
+              "id": "b",
+              "hanzi": "各方未能就核心条款达成共识，导致磋商再次搁浅",
+              "pinyin": "Gèfāng wèinéng jiù héxīn tiáokuǎn dáchéng gòngshí, dǎozhì cuōshāng zàicì gēqiǎn",
+              "label": "The sides failed to reach consensus on core clauses, stalling consultations again"
+            },
+            {
+              "id": "c",
+              "hanzi": "经过充分调研后，委员会决定暂缓实施新税制",
+              "pinyin": "Jīngguò chōngfèn diàoyán hòu, wěiyuánhuì juédìng zànhuǎn shíshī xīn shuìzhì",
+              "label": "After thorough field research, the committee decided to defer the new tax system"
+            },
+            {
+              "id": "d",
+              "hanzi": "舆论呼吁外交官保持克制并避免激化既有矛盾",
+              "pinyin": "Yúlùn hūyù wàijiāoguān bǎochí kèzhì bìng bìmiǎn jīhuà jìyǒu máodùn",
+              "label": "Public opinion urges diplomats to exercise restraint and avoid aggravating existing tensions"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "推进纵深改革 = advance deep reform; 部门掣肘 = bureaucratic turf constraints; 审慎权衡利弊 = prudently weigh pros and cons."
+        },
+        {
+          "id": "u39-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 审 (examine) in 审慎.",
+          "audioText": "审",
+          "baseSyllable": "shen",
+          "options": [
+            { "id": "t1", "hanzi": "深", "pinyin": "shēn", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "神", "pinyin": "shén", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "审", "pinyin": "shěn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "慎", "pinyin": "shèn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "审 (shěn) uses a 3rd tone, contrasting directly with 慎 (shèn, 4th tone) right after it in 审慎."
+        },
+        {
+          "id": "u39-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'The editorial urges all sides to prudently weigh the pros and cons.'",
+          "englishPrompt": "The editorial urges all sides to prudently weigh the pros and cons.",
+          "tiles": [
+            { "id": "s1", "hanzi": "权衡利弊", "pinyin": "quánhéng lìbì" },
+            { "id": "s2", "hanzi": "社论呼吁", "pinyin": "shèlùn hūyù" },
+            { "id": "s3", "hanzi": "审慎地", "pinyin": "shěnshèn de" },
+            { "id": "s4", "hanzi": "各方", "pinyin": "gèfāng" },
+            { "id": "s5", "hanzi": "互相掣肘", "pinyin": "hùxiāng chèzhǒu" }
+          ],
+          "correctSequence": ["社论呼吁", "各方", "审慎地", "权衡利弊"],
+          "fullHanzi": "社论呼吁各方审慎地权衡利弊。",
+          "fullPinyin": "Shèlùn hūyù gèfāng shěnshèn de quánhéng lìbì.",
+          "explanation": "Subject + pivotal verb (社论呼吁各方) + adverbial manner (审慎地) + verb phrase (权衡利弊)."
+        },
+        {
+          "id": "u39-l2-d4",
+          "type": "matching",
+          "prompt": "Match each editorial commentary term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "社论", "pinyin": "shèlùn", "english": "newspaper editorial" },
+            { "id": "p2", "hanzi": "权衡", "pinyin": "quánhéng", "english": "weigh carefully / balance" },
+            { "id": "p3", "hanzi": "审慎", "pinyin": "shěnshèn", "english": "prudent and cautious" },
+            { "id": "p4", "hanzi": "掣肘", "pinyin": "chèzhǒu", "english": "impede / drag at one's elbow" }
+          ],
+          "explanation": "These four terms elevate policy writing and editorial commentary cleanly!"
+        },
+        {
+          "id": "u39-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the term meaning 'structural hindrance / holding someone back'.",
+          "sentenceBefore": "由于缺乏资金与制度配合，基层执行常常受到多重",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Yóuyú quēfá zījīn yǔ zhìdù pèihé, jīcéng zhíxíng chángcháng shòudào duōchóng ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "Due to lacking funds and institutional backing, grassroots implementation often faces multiple constraints.",
+          "options": [
+            { "id": "f1", "hanzi": "掣肘", "pinyin": "chèzhǒu" },
+            { "id": "f2", "hanzi": "社论", "pinyin": "shèlùn" },
+            { "id": "f3", "hanzi": "契机", "pinyin": "qìjī" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "受到多重掣肘 = suffer multiple constraints holding back action."
+        }
+      ]
+    }
+  ]
+}

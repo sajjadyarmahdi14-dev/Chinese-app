@@ -1,0 +1,424 @@
+{
+  "id": "unit-4",
+  "unitNumber": 4,
+  "hskLevel": 1,
+  "title": "Family, People & Possessives",
+  "subtitle": "Introduce family & friends and master 的, 有, and 谁",
+  "icon": "👨‍👩‍👧",
+  "accentColor": "rose",
+  "lessons": [
+    {
+      "id": "u4-l1",
+      "unitId": "unit-4",
+      "order": 1,
+      "title": "Family Members & Friends",
+      "description": "Talk about mom, dad, siblings, and friends with natural doubled syllables.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Doubled Family Words & Tone Patterns",
+        "summary": "Mandarin family nouns are affectionately doubled: 爸爸 (bàba), 妈妈 (māma), 哥哥 (gēge), 姐姐 (jiějie), 弟弟 (dìdi), 妹妹 (mèimei). Notice the second syllable always softens to a light neutral tone!",
+        "grammarPoints": [
+          {
+            "pattern": "Older vs. Younger Siblings",
+            "pinyin": "gēge / jiějie vs. dìdi / mèimei",
+            "explanation": "Chinese always distinguishes older from younger siblings: 哥哥 (older brother), 弟弟 (younger brother), 姐姐 (older sister), 妹妹 (younger sister).",
+            "example": {
+              "hanzi": "我有爸爸、妈妈和一个姐姐。",
+              "pinyin": "Wǒ yǒu bàba, māma hé yí gè jiějie.",
+              "english": "I have a dad, a mom, and an older sister."
+            }
+          }
+        ],
+        "culturalNote": "It is common and respectful in China to address friendly strangers around your family's age using kinship words like 阿姨 (auntie) or 叔叔 (uncle), or call close peers 哥 (bro) / 姐 (sis)."
+      },
+      "vocabulary": [
+        {
+          "id": "v-jia",
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "english": "home / family",
+          "literalBreakdown": "宀 (roof) over 豕 (pig) — ancient households kept livestock under a roof",
+          "radicalHint": "宀 (roof) on top",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-baba",
+          "hanzi": "爸爸",
+          "pinyin": "bàba",
+          "english": "dad / father",
+          "literalBreakdown": "父 (father) over 巴 (phonetic)",
+          "radicalHint": "父 (father) on top",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-mama",
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "english": "mom / mother",
+          "literalBreakdown": "女 (woman) + 马 (horse phonetic mā)",
+          "radicalHint": "女 (woman) on the left",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-gege-didi",
+          "hanzi": "哥哥 / 弟弟",
+          "pinyin": "gēge / dìdi",
+          "english": "older brother / younger brother",
+          "literalBreakdown": "哥 = two 可 stacked; 弟 = younger sibling",
+          "radicalHint": "口 (mouth) in 哥",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jiejie-meimei",
+          "hanzi": "姐姐 / 妹妹",
+          "pinyin": "jiějie / mèimei",
+          "english": "older sister / younger sister",
+          "literalBreakdown": "Both share the 女 (woman) radical on the left",
+          "radicalHint": "女 (woman)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-pengyou",
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "english": "friend",
+          "literalBreakdown": "朋 (two moons side-by-side = close companions) + 友 (two hands reaching together)",
+          "radicalHint": "月 (moon) in 朋; 又 (hand) in 友",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "家",
+          "pinyin": "jiā",
+          "meaning": "home / family",
+          "radical": "宀",
+          "radicalMeaning": "roof",
+          "mnemonic": "A protective roof (宀) sheltering livestock (豕) — the ancient symbol of home."
+        },
+        {
+          "char": "爸",
+          "pinyin": "bà",
+          "meaning": "dad",
+          "radical": "父",
+          "radicalMeaning": "father",
+          "mnemonic": "Father radical (父, crossed tools/hands) above phonetic 巴."
+        },
+        {
+          "char": "妈",
+          "pinyin": "mā",
+          "meaning": "mom",
+          "radical": "女",
+          "radicalMeaning": "woman",
+          "mnemonic": "Woman radical (女) gives the meaning; 马 (mǎ) hints at the 'ma' sound!"
+        },
+        {
+          "char": "朋",
+          "pinyin": "péng",
+          "meaning": "companion / friend",
+          "radical": "月",
+          "radicalMeaning": "moon / flesh",
+          "mnemonic": "Two moons (月月) walking side by side in harmony."
+        },
+        {
+          "char": "友",
+          "pinyin": "yǒu",
+          "meaning": "friend",
+          "radical": "又",
+          "radicalMeaning": "right hand",
+          "mnemonic": "Two hands reaching out to shake — friendship."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u4-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and pick who the speaker is mentioning.",
+          "audioText": "她是我妈妈",
+          "audioPinyin": "Tā shì wǒ māma",
+          "options": [
+            { "id": "a", "hanzi": "他是我爸爸", "pinyin": "Tā shì wǒ bàba", "label": "He is my dad" },
+            { "id": "b", "hanzi": "她是我妈妈", "pinyin": "Tā shì wǒ māma", "label": "She is my mom" },
+            { "id": "c", "hanzi": "她是我姐姐", "pinyin": "Tā shì wǒ jiějie", "label": "She is my older sister" },
+            { "id": "d", "hanzi": "他是我朋友", "pinyin": "Tā shì wǒ péngyou", "label": "He is my friend" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "她是我妈妈 = She is my mom."
+        },
+        {
+          "id": "u4-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 妈妈 (māma).",
+          "audioText": "妈",
+          "baseSyllable": "ma",
+          "options": [
+            { "id": "t1", "hanzi": "妈", "pinyin": "mā", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "麻", "pinyin": "má", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "马", "pinyin": "mǎ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "骂", "pinyin": "mà", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "妈 (mā, mom) starts with a high steady 1st tone (don't mix it up with 马 mǎ, horse!)."
+        },
+        {
+          "id": "u4-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'He is my friend.'",
+          "englishPrompt": "He is my friend.",
+          "tiles": [
+            { "id": "s1", "hanzi": "朋友", "pinyin": "péngyou" },
+            { "id": "s2", "hanzi": "是", "pinyin": "shì" },
+            { "id": "s3", "hanzi": "他", "pinyin": "tā" },
+            { "id": "s4", "hanzi": "我", "pinyin": "wǒ" },
+            { "id": "s5", "hanzi": "的", "pinyin": "de" }
+          ],
+          "correctSequence": ["他", "是", "我", "的", "朋友"],
+          "fullHanzi": "他是我的朋友。",
+          "fullPinyin": "Tā shì wǒ de péngyou.",
+          "explanation": "我的 (wǒ de) means 'my': 他 + 是 + 我的朋友."
+        },
+        {
+          "id": "u4-l1-d4",
+          "type": "matching",
+          "prompt": "Match each family member with its English meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "爸爸", "pinyin": "bàba", "english": "dad" },
+            { "id": "p2", "hanzi": "妈妈", "pinyin": "māma", "english": "mom" },
+            { "id": "p3", "hanzi": "家", "pinyin": "jiā", "english": "home / family" },
+            { "id": "p4", "hanzi": "朋友", "pinyin": "péngyou", "english": "friend" }
+          ],
+          "explanation": "Notice 妈妈 and 姐姐 both start with the 女 (woman) radical."
+        },
+        {
+          "id": "u4-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Pick the word for 'older sister'.",
+          "sentenceBefore": "她是我",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Tā shì wǒ ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "She is my older sister.",
+          "options": [
+            { "id": "f1", "hanzi": "姐姐", "pinyin": "jiějie" },
+            { "id": "f2", "hanzi": "哥哥", "pinyin": "gēge" },
+            { "id": "f3", "hanzi": "弟弟", "pinyin": "dìdi" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "姐姐 (jiějie) means older sister."
+        }
+      ]
+    },
+    {
+      "id": "u4-l2",
+      "unitId": "unit-4",
+      "order": 2,
+      "title": "Possessives (的), 有 & Asking 谁",
+      "description": "Use 的 for possession, 有/没有 for 'have/don't have', and 谁 for 'who'.",
+      "xpReward": 40,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "的 = 's / of, and 没 Negates 有!",
+        "summary": "的 (de) is the #1 most frequent character in Chinese: put it after a pronoun or noun to make it possessive (我的 = my, 爸爸的 = dad's). Crucial rule: NEVER say 不有 — the verb 有 ('to have') is ALWAYS negated with 没 (没有 méiyǒu)!",
+        "grammarPoints": [
+          {
+            "pattern": "Owner + 的 + Noun",
+            "pinyin": "wǒ de shū / lǎoshī de chá",
+            "explanation": "Think of 的 as English apostrophe-s ('s). Note: for close family (我妈妈), 的 is often dropped!",
+            "example": {
+              "hanzi": "这是我的茶，那是爸爸的咖啡。",
+              "pinyin": "Zhè shì wǒ de chá, nà shì bàba de kāfēi.",
+              "english": "This is my tea; that is dad's coffee."
+            }
+          },
+          {
+            "pattern": "有 vs. 没有 (Have vs. Don't have)",
+            "pinyin": "yǒu vs. méiyǒu",
+            "explanation": "Always negate 有 with 没 (méi), never 不!",
+            "example": {
+              "hanzi": "我没有弟弟，我有一个妹妹。",
+              "pinyin": "Wǒ méiyǒu dìdi, wǒ yǒu yí gè mèimei.",
+              "english": "I don't have a younger brother; I have one younger sister."
+            }
+          }
+        ],
+        "culturalNote": "的 (de) uses a light neutral tone, so never stress it heavily—let it glide smoothly into the noun that follows."
+      },
+      "vocabulary": [
+        {
+          "id": "v-de",
+          "hanzi": "的",
+          "pinyin": "de",
+          "english": "possessive particle ('s / of)",
+          "literalBreakdown": "白 (white) + 勺 (spoon) — most common structural particle",
+          "radicalHint": "白 (white)",
+          "partOfSpeech": "particle"
+        },
+        {
+          "id": "v-you",
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "english": "to have / there is",
+          "literalBreakdown": "Hand reaching over 月 (meat/moon) — holding something in possession",
+          "radicalHint": "月 (moon)",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-meiyou",
+          "hanzi": "没有",
+          "pinyin": "méiyǒu",
+          "english": "not have / there isn't",
+          "literalBreakdown": "没 (not have) + 有 (have)",
+          "radicalHint": "氵(water) in 没",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-shei",
+          "hanzi": "谁",
+          "pinyin": "shéi / shuí",
+          "english": "who / whom",
+          "literalBreakdown": "讠(speech) + 隹 (bird) — calling out 'who's there?'",
+          "radicalHint": "讠(speech)",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "id": "v-laoshi",
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "english": "teacher",
+          "literalBreakdown": "老 (respected/senior) + 师 (master)",
+          "radicalHint": "耂 (old) in 老",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-xuesheng",
+          "hanzi": "学生",
+          "pinyin": "xuésheng",
+          "english": "student",
+          "literalBreakdown": "学 (study) + 生 (person/life)",
+          "radicalHint": "子 (child) at bottom of 学",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle ('s)",
+          "radical": "白",
+          "radicalMeaning": "white",
+          "mnemonic": "White (白) + ladle (勺) — links an owner to what belongs to them."
+        },
+        {
+          "char": "有",
+          "pinyin": "yǒu",
+          "meaning": "to have",
+          "radical": "月",
+          "radicalMeaning": "moon",
+          "mnemonic": "A hand reaching over a crescent moon (月) — having it in your grasp."
+        },
+        {
+          "char": "谁",
+          "pinyin": "shéi",
+          "meaning": "who",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Speech (讠) asking about a short-tailed bird (隹) — 'Who is that?'"
+        },
+        {
+          "char": "学",
+          "pinyin": "xué",
+          "meaning": "study / learn",
+          "radical": "子",
+          "radicalMeaning": "child",
+          "mnemonic": "A child (子) seated under a school roof (冖) with three bright sparks above."
+        },
+        {
+          "char": "生",
+          "pinyin": "shēng",
+          "meaning": "life / birth / student",
+          "radical": "生",
+          "radicalMeaning": "life / grow",
+          "mnemonic": "A young plant sprouting up out of the soil — growth and life."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u4-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the matching English sentence.",
+          "audioText": "我没有哥哥",
+          "audioPinyin": "Wǒ méiyǒu gēge",
+          "options": [
+            { "id": "a", "hanzi": "我有一个哥哥", "pinyin": "Wǒ yǒu yí gè gēge", "label": "I have an older brother" },
+            { "id": "b", "hanzi": "我没有哥哥", "pinyin": "Wǒ méiyǒu gēge", "label": "I don't have an older brother" },
+            { "id": "c", "hanzi": "他是我的老师", "pinyin": "Tā shì wǒ de lǎoshī", "label": "He is my teacher" },
+            { "id": "d", "hanzi": "她是谁", "pinyin": "Tā shì shéi", "label": "Who is she?" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "没有 (méiyǒu) negates 有: 'I don't have an older brother.'"
+        },
+        {
+          "id": "u4-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 有 (to have).",
+          "audioText": "有",
+          "baseSyllable": "you",
+          "options": [
+            { "id": "t1", "hanzi": "优", "pinyin": "yōu", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "油", "pinyin": "yóu", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "有", "pinyin": "yǒu", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "又", "pinyin": "yòu", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "有 (yǒu) uses the low-dipping 3rd tone."
+        },
+        {
+          "id": "u4-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Ask: 'Who is he?'",
+          "englishPrompt": "Who is he?",
+          "tiles": [
+            { "id": "s1", "hanzi": "是", "pinyin": "shì" },
+            { "id": "s2", "hanzi": "谁", "pinyin": "shéi" },
+            { "id": "s3", "hanzi": "他", "pinyin": "tā" },
+            { "id": "s4", "hanzi": "的", "pinyin": "de" }
+          ],
+          "correctSequence": ["他", "是", "谁"],
+          "fullHanzi": "他是谁？",
+          "fullPinyin": "Tā shì shéi?",
+          "explanation": "他是谁？ literally 'He is who?' — Mandarin question words keep normal word order."
+        },
+        {
+          "id": "u4-l2-d4",
+          "type": "matching",
+          "prompt": "Match the grammar & people words.",
+          "pairs": [
+            { "id": "p1", "hanzi": "的", "pinyin": "de", "english": "possessive ('s)" },
+            { "id": "p2", "hanzi": "有", "pinyin": "yǒu", "english": "to have" },
+            { "id": "p3", "hanzi": "谁", "pinyin": "shéi", "english": "who" },
+            { "id": "p4", "hanzi": "老师", "pinyin": "lǎoshī", "english": "teacher" }
+          ],
+          "explanation": "Remember: 有 is always negated with 没 (没有), never 不!"
+        },
+        {
+          "id": "u4-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the ONLY grammatical way to negate 有.",
+          "sentenceBefore": "我",
+          "sentenceAfter": "有咖啡。",
+          "sentencePinyinBefore": "Wǒ ",
+          "sentencePinyinAfter": " yǒu kāfēi.",
+          "englishTranslation": "I don't have coffee.",
+          "options": [
+            { "id": "f1", "hanzi": "没", "pinyin": "méi" },
+            { "id": "f2", "hanzi": "不", "pinyin": "bù" },
+            { "id": "f3", "hanzi": "的", "pinyin": "de" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Always use 没 before 有 → 没有 (méiyǒu). Never say 不有!"
+        }
+      ]
+    }
+  ]
+}

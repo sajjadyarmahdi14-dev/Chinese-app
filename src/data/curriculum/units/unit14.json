@@ -1,0 +1,504 @@
+{
+  "id": "unit-14",
+  "unitNumber": 14,
+  "hskLevel": 3,
+  "title": "Media, Technology & Culture",
+  "subtitle": "Discuss news, computers, email, habits, festivals, and cultural history",
+  "icon": "💻",
+  "accentColor": "sky",
+  "lessons": [
+    {
+      "id": "u14-l1",
+      "unitId": "unit-14",
+      "order": 1,
+      "title": "News, Computers & Getting Online",
+      "description": "Use 新闻, 电脑, 电子邮件, and 上网 to talk about digital communication.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Digital Actions: 用电脑 & 上网 + Verb",
+        "summary": "Chinese builds modern tech words logically from familiar roots: 电 (electricity) + 脑 (brain) = 电脑 ('electric brain' = computer)! Use 上网 (get online) right before another verb like 看新闻 or 查资料.",
+        "grammarPoints": [
+          {
+            "pattern": "用 + Tool + Verb (用电脑发电子邮件)",
+            "pinyin": "yòng diànnǎo fā diànzǐ yóujiàn",
+            "explanation": "Place 用 (use) + device BEFORE the main verb. Notice: 'send' an email or text uses 发 (fā), and you give it to someone with 给 + Person + 发…!",
+            "example": {
+              "hanzi": "我用电脑给经理发了一封电子邮件。",
+              "pinyin": "Wǒ yòng diànnǎo gěi jīnglǐ fā le yì fēng diànzǐ yóujiàn.",
+              "english": "I used the computer to send an email to the manager."
+            }
+          },
+          {
+            "pattern": "上网 + Action (看新闻 / 查信息)",
+            "pinyin": "shàngwǎng kàn xīnwén",
+            "explanation": "上网 means 'go on the net'. You can follow it directly with what you do online!",
+            "example": {
+              "hanzi": "我每天早上上网看新闻。",
+              "pinyin": "Wǒ měitiān zǎoshang shàngwǎng kàn xīnwén.",
+              "english": "I go online to read the news every morning."
+            }
+          }
+        ],
+        "culturalNote": "Look at how 电 (electricity/lightning) powers modern vocabulary: 电脑 (computer), 电话 (phone), 电视 (TV), 电影 (movie), 电梯 (elevator), and 电子邮件 (email)!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-xinwen",
+          "hanzi": "新闻",
+          "pinyin": "xīnwén",
+          "english": "news",
+          "literalBreakdown": "新 (new) + 闻 (hear with ear 耳 inside door 门)",
+          "radicalHint": "斤 in 新; 门 + 耳 in 闻",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "你听过这个新闻吗？",
+            "pinyin": "Nǐ tīng guo zhège xīnwén ma?",
+            "english": "Have you heard this news?"
+          }
+        },
+        {
+          "id": "v-diannao",
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo",
+          "english": "computer",
+          "literalBreakdown": "电 (electric) + 脑 (brain) — 'electric brain'",
+          "radicalHint": "月 (flesh/organ) in 脑",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "我的电脑坏了。",
+            "pinyin": "Wǒ de diànnǎo huài le.",
+            "english": "My computer broke."
+          }
+        },
+        {
+          "id": "v-dianziyoujian",
+          "hanzi": "电子邮件",
+          "pinyin": "diànzǐ yóujiàn",
+          "english": "email",
+          "literalBreakdown": "电子 (electronic) + 邮 (post) + 件 (item)",
+          "radicalHint": "阝(city/post) in 邮; 亻in 件",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-shangwang",
+          "hanzi": "上网",
+          "pinyin": "shàngwǎng",
+          "english": "to go online / surf the internet",
+          "literalBreakdown": "上 (get onto) + 网 (net/web)",
+          "radicalHint": "冂 (net frame) in 网",
+          "partOfSpeech": "verb-object",
+          "exampleSentence": {
+            "hanzi": "不要上网太晚。",
+            "pinyin": "Bú yào shàngwǎng tài wǎn.",
+            "english": "Don't stay online too late."
+          }
+        },
+        {
+          "id": "v-fa",
+          "hanzi": "发",
+          "pinyin": "fā",
+          "english": "to send / emit",
+          "literalBreakdown": "Shooting out / dispatching a message",
+          "radicalHint": "又 (hand)",
+          "partOfSpeech": "verb"
+        },
+        {
+          "id": "v-cha",
+          "hanzi": "查",
+          "pinyin": "chá",
+          "english": "to look up / check / search",
+          "literalBreakdown": "木 (wood) + 旦 — inspecting logs / looking up info",
+          "radicalHint": "木 (wood)",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "你可以上网查一下。",
+            "pinyin": "Nǐ kěyǐ shàngwǎng chá yíxià.",
+            "english": "You can look it up online."
+          }
+        },
+        {
+          "id": "v-wangzhan",
+          "hanzi": "网站",
+          "pinyin": "wǎngzhàn",
+          "english": "website",
+          "literalBreakdown": "网 (web/net) + 站 (station)",
+          "radicalHint": "立 (stand) in 站",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "新",
+          "pinyin": "xīn",
+          "meaning": "new / fresh",
+          "radical": "斤",
+          "radicalMeaning": "axe",
+          "mnemonic": "Cutting fresh timber (亲 + 斤) — brand new (新闻 news)!"
+        },
+        {
+          "char": "闻",
+          "pinyin": "wén",
+          "meaning": "hear / news / smell",
+          "radical": "门",
+          "radicalMeaning": "door",
+          "mnemonic": "An ear (耳) listening at a doorway (门) to catch news (新闻)."
+        },
+        {
+          "char": "电",
+          "pinyin": "diàn",
+          "meaning": "electricity / lightning",
+          "radical": "日",
+          "radicalMeaning": "sun / field",
+          "mnemonic": "A lightning bolt flashing downward out of a storm cloud."
+        },
+        {
+          "char": "脑",
+          "pinyin": "nǎo",
+          "meaning": "brain / mind",
+          "radical": "月",
+          "radicalMeaning": "flesh / body",
+          "mnemonic": "Body organ (月) storing signals inside your head — 'electric brain' = computer (电脑)."
+        },
+        {
+          "char": "邮",
+          "pinyin": "yóu",
+          "meaning": "mail / post",
+          "radical": "阝",
+          "radicalMeaning": "city / town",
+          "mnemonic": "Delivering letters from town to town (阝) — post and email (电子邮件)."
+        },
+        {
+          "char": "网",
+          "pinyin": "wǎng",
+          "meaning": "net / web / internet",
+          "radical": "冂",
+          "radicalMeaning": "enclosure",
+          "mnemonic": "Woven mesh crisscrossing inside a fishing net — the internet (上网, 网站)!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "u14-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the speaker did.",
+          "audioText": "我用电脑发了一封电子邮件",
+          "audioPinyin": "Wǒ yòng diànnǎo fā le yì fēng diànzǐ yóujiàn",
+          "options": [
+            { "id": "a", "hanzi": "我用电脑发了一封电子邮件", "pinyin": "Wǒ yòng diànnǎo fā le yì fēng diànzǐ yóujiàn", "label": "I used a computer to send an email" },
+            { "id": "b", "hanzi": "我每天上网看新闻", "pinyin": "Wǒ měitiān shàngwǎng kàn xīnwén", "label": "I go online to read the news daily" },
+            { "id": "c", "hanzi": "这个网站很有用", "pinyin": "Zhège wǎngzhàn hěn yǒuyòng", "label": "This website is very useful" },
+            { "id": "d", "hanzi": "我在查一个词", "pinyin": "Wǒ zài chá yí gè cí", "label": "I am looking up a word" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "用电脑 = using a computer; 发电子邮件 = send an email."
+        },
+        {
+          "id": "u14-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 网 (net/web).",
+          "audioText": "网",
+          "baseSyllable": "wang",
+          "options": [
+            { "id": "t1", "hanzi": "汪", "pinyin": "wāng", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "王", "pinyin": "wáng", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "网", "pinyin": "wǎng", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "忘", "pinyin": "wàng", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "网 (wǎng, web/net) uses the dipping 3rd tone."
+        },
+        {
+          "id": "u14-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'I go online every day to watch/read news.'",
+          "englishPrompt": "I go online every day to read news.",
+          "tiles": [
+            { "id": "s1", "hanzi": "看", "pinyin": "kàn" },
+            { "id": "s2", "hanzi": "上网", "pinyin": "shàngwǎng" },
+            { "id": "s3", "hanzi": "每天", "pinyin": "měitiān" },
+            { "id": "s4", "hanzi": "我", "pinyin": "wǒ" },
+            { "id": "s5", "hanzi": "新闻", "pinyin": "xīnwén" }
+          ],
+          "correctSequence": ["我", "每天", "上网", "看", "新闻"],
+          "fullHanzi": "我每天上网看新闻。",
+          "fullPinyin": "Wǒ měitiān shàngwǎng kàn xīnwén.",
+          "explanation": "Subject (我) + Time (每天) + 上网 (go online) + 看新闻 (read news)."
+        },
+        {
+          "id": "u14-l1-d4",
+          "type": "matching",
+          "prompt": "Match each media & tech term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "新闻", "pinyin": "xīnwén", "english": "news" },
+            { "id": "p2", "hanzi": "电脑", "pinyin": "diànnǎo", "english": "computer" },
+            { "id": "p3", "hanzi": "电子邮件", "pinyin": "diànzǐ yóujiàn", "english": "email" },
+            { "id": "p4", "hanzi": "上网", "pinyin": "shàngwǎng", "english": "go online" }
+          ],
+          "explanation": "电 (electricity) anchors 电脑 and 电子邮件!"
+        },
+        {
+          "id": "u14-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the right verb for sending an email.",
+          "sentenceBefore": "请给我",
+          "sentenceAfter": "一封电子邮件。",
+          "sentencePinyinBefore": "Qǐng gěi wǒ ",
+          "sentencePinyinAfter": " yì fēng diànzǐ yóujiàn.",
+          "englishTranslation": "Please send me an email.",
+          "options": [
+            { "id": "f1", "hanzi": "发", "pinyin": "fā" },
+            { "id": "f2", "hanzi": "穿", "pinyin": "chuān" },
+            { "id": "f3", "hanzi": "搬", "pinyin": "bān" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 发 (fā) for sending emails, messages, and files."
+        }
+      ]
+    },
+    {
+      "id": "u14-l2",
+      "unitId": "unit-14",
+      "order": 2,
+      "title": "Culture, History, Habits & Festivals",
+      "description": "Talk about cultural traditions, personal habits (习惯), festivals, stories, and influences.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Habits (习惯) & Expressing Influence (对…有影响)",
+        "summary": "习惯 works as both a noun ('a habit': 好习惯) and a verb ('be used to doing': 我习惯早起). To express how something affects you, use 对 + Person/Thing + 有影响!",
+        "grammarPoints": [
+          {
+            "pattern": "习惯 + Verb / 有…的习惯",
+            "pinyin": "Wǒ xíguàn hē rè chá.",
+            "explanation": "Put 习惯 directly before an action to mean 'be accustomed to doing...', or use 习惯 as a noun ('a habit').",
+            "example": {
+              "hanzi": "我已经习惯每天复习汉字了。",
+              "pinyin": "Wǒ yǐjīng xíguàn měitiān fùxí Hànzì le.",
+              "english": "I'm already used to reviewing Hanzi every day."
+            }
+          },
+          {
+            "pattern": "A + 对 + B + 有(很大的)影响",
+            "pinyin": "Zhōngguó wénhuà duì wǒ yǒu hěn dà de yǐngxiǎng.",
+            "explanation": "影响 (yǐngxiǎng) can be used as a noun with 对…有影响 or directly as a verb: 天气影响了我们的计划.",
+            "example": {
+              "hanzi": "这个故事对他的影响很大。",
+              "pinyin": "Zhège gùshi duì tā de yǐngxiǎng hěn dà.",
+              "english": "This story had a huge impact on him."
+            }
+          }
+        ],
+        "culturalNote": "Major traditional festivals (传统节日) like Spring Festival (春节) and Mid-Autumn Festival (中秋节) follow the Chinese lunar calendar and center on family reunion dinners!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-wenhua",
+          "hanzi": "文化",
+          "pinyin": "wénhuà",
+          "english": "culture",
+          "literalBreakdown": "文 (writing/civilization) + 化 (transform/educate)",
+          "radicalHint": "文 (script/culture); 亻in 化",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "我对中国文化很感兴趣。",
+            "pinyin": "Wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.",
+            "english": "I am very interested in Chinese culture."
+          }
+        },
+        {
+          "id": "v-lishi",
+          "hanzi": "历史",
+          "pinyin": "lìshǐ",
+          "english": "history",
+          "literalBreakdown": "历 (pass through/calendar) + 史 (chronicler/history)",
+          "radicalHint": "厂 in 历; 口 in 史",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "北京有很长的历史。",
+            "pinyin": "Běijīng yǒu hěn cháng de lìshǐ.",
+            "english": "Beijing has a very long history."
+          }
+        },
+        {
+          "id": "v-xiguan",
+          "hanzi": "习惯",
+          "pinyin": "xíguàn",
+          "english": "habit / be used to",
+          "literalBreakdown": "习 (practice repeatedly) + 惯 (accustomed in the heart 忄)",
+          "radicalHint": "忄(heart) in 惯",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-jieri",
+          "hanzi": "节日",
+          "pinyin": "jiérì",
+          "english": "festival / holiday",
+          "literalBreakdown": "节 (seasonal segment) + 日 (day)",
+          "radicalHint": "艹 in 节; 日 (day)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-gushi",
+          "hanzi": "故事",
+          "pinyin": "gùshi",
+          "english": "story / tale",
+          "literalBreakdown": "故 (old/past) + 事 (event/matter) — tales from the past",
+          "radicalHint": "攵 in 故",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "爷爷给我讲了一个有趣的故事。",
+            "pinyin": "Yéye gěi wǒ jiǎng le yí gè yǒuqù de gùshi.",
+            "english": "Grandpa told me an interesting story."
+          }
+        },
+        {
+          "id": "v-yingxiang",
+          "hanzi": "影响",
+          "pinyin": "yǐngxiǎng",
+          "english": "influence / impact / to affect",
+          "literalBreakdown": "影 (shadow) + 响 (echo/sound) — like a shadow & echo",
+          "radicalHint": "彡 in 影; 口 in 响",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "id": "v-chuantong",
+          "hanzi": "传统",
+          "pinyin": "chuántǒng",
+          "english": "tradition / traditional",
+          "literalBreakdown": "传 (pass down) + 统 (system/lineage)",
+          "radicalHint": "亻in 传; 纟in 统",
+          "partOfSpeech": "noun / adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "文",
+          "pinyin": "wén",
+          "meaning": "writing / culture / language",
+          "radical": "文",
+          "radicalMeaning": "script / pattern",
+          "mnemonic": "Intersecting brushstrokes forming written script and culture (文化, 中文)."
+        },
+        {
+          "char": "化",
+          "pinyin": "huà",
+          "meaning": "change / transform (-ize)",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "An upright person (亻) next to an upside-down figure (匕) — transformation."
+        },
+        {
+          "char": "历",
+          "pinyin": "lì",
+          "meaning": "experience / calendar / history",
+          "radical": "厂",
+          "radicalMeaning": "shelter / cliff",
+          "mnemonic": "Exerting strength (力) through the ages under the sky (厂) — history (历史)."
+        },
+        {
+          "char": "史",
+          "pinyin": "shǐ",
+          "meaning": "history / historian",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "A hand holding an official record tablet — the royal scribe recording history."
+        },
+        {
+          "char": "惯",
+          "pinyin": "guàn",
+          "meaning": "accustomed / habit",
+          "radical": "忄",
+          "radicalMeaning": "heart",
+          "mnemonic": "A heart (忄) threaded steadily (贯) over time — a lasting habit (习惯)."
+        },
+        {
+          "char": "故",
+          "pinyin": "gù",
+          "meaning": "old / story / reason",
+          "radical": "攵",
+          "radicalMeaning": "tap / action",
+          "mnemonic": "Old (古) tales handed down and retold (攵) — a story (故事)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u14-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the speaker is describing.",
+          "audioText": "中国有很多传统节日和文化故事",
+          "audioPinyin": "Zhōngguó yǒu hěn duō chuántǒng jiérì hé wénhuà gùshi",
+          "options": [
+            { "id": "a", "hanzi": "中国有很多传统节日和文化故事", "pinyin": "Zhōngguó yǒu hěn duō chuántǒng jiérì hé wénhuà gùshi", "label": "China has many traditional festivals and cultural stories" },
+            { "id": "b", "hanzi": "我已经习惯这里的天气了", "pinyin": "Wǒ yǐjīng xíguàn zhèlǐ de tiānqì le", "label": "I am already used to the weather here" },
+            { "id": "c", "hanzi": "我对历史很感兴趣", "pinyin": "Wǒ duì lìshǐ hěn gǎn xìngqù", "label": "I am interested in history" },
+            { "id": "d", "hanzi": "这件事对我有影响", "pinyin": "Zhè jiàn shì duì wǒ yǒu yǐngxiǎng", "label": "This matter affects me" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "传统节日 = traditional festivals; 文化故事 = cultural stories."
+        },
+        {
+          "id": "u14-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 文 (writing/culture).",
+          "audioText": "文",
+          "baseSyllable": "wen",
+          "options": [
+            { "id": "t1", "hanzi": "温", "pinyin": "wēn", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "文", "pinyin": "wén", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "吻", "pinyin": "wěn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "问", "pinyin": "wèn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "文 (wén) uses a rising 2nd tone."
+        },
+        {
+          "id": "u14-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'This story has a big influence on me.'",
+          "englishPrompt": "This story has a big impact on me.",
+          "tiles": [
+            { "id": "s1", "hanzi": "对", "pinyin": "duì" },
+            { "id": "s2", "hanzi": "有很大影响", "pinyin": "yǒu hěn dà yǐngxiǎng" },
+            { "id": "s3", "hanzi": "这个故事", "pinyin": "zhège gùshi" },
+            { "id": "s4", "hanzi": "我", "pinyin": "wǒ" },
+            { "id": "s5", "hanzi": "习惯", "pinyin": "xíguàn" }
+          ],
+          "correctSequence": ["这个故事", "对", "我", "有很大影响"],
+          "fullHanzi": "这个故事对我有很大影响。",
+          "fullPinyin": "Zhège gùshi duì wǒ yǒu hěn dà yǐngxiǎng.",
+          "explanation": "Pattern: A + 对 + B + 有(很大)影响."
+        },
+        {
+          "id": "u14-l2-d4",
+          "type": "matching",
+          "prompt": "Match each culture & history word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "文化", "pinyin": "wénhuà", "english": "culture" },
+            { "id": "p2", "hanzi": "历史", "pinyin": "lìshǐ", "english": "history" },
+            { "id": "p3", "hanzi": "习惯", "pinyin": "xíguàn", "english": "habit / used to" },
+            { "id": "p4", "hanzi": "节日", "pinyin": "jiérì", "english": "festival / holiday" }
+          ],
+          "explanation": "文化 + 历史 + 节日 unlock rich conversations about traditions!"
+        },
+        {
+          "id": "u14-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'He has a good habit of reading before bed.'",
+          "sentenceBefore": "他有睡前看书的好",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Tā yǒu shuìqián kàn shū de hǎo ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "He has a good habit of reading before sleep.",
+          "options": [
+            { "id": "f1", "hanzi": "习惯", "pinyin": "xíguàn" },
+            { "id": "f2", "hanzi": "节日", "pinyin": "jiérì" },
+            { "id": "f3", "hanzi": "历史", "pinyin": "lìshǐ" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "好习惯 (hǎo xíguàn) means 'a good habit'."
+        }
+      ]
+    }
+  ]
+}

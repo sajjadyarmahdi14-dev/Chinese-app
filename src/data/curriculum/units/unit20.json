@@ -1,0 +1,503 @@
+{
+  "id": "unit-20",
+  "unitNumber": 20,
+  "hskLevel": 4,
+  "title": "Essential HSK 4 Grammar & Discourse Connectors",
+  "subtitle": "Master 不仅…而且, 即使…也, 既然…就, 无论…都, 只要…就, 否则, 竟然, 难道, 原来, and 干脆",
+  "icon": "🏛️",
+  "accentColor": "violet",
+  "lessons": [
+    {
+      "id": "u20-l1",
+      "unitId": "unit-20",
+      "order": 1,
+      "title": "Concessive & Conditional Pairs (不仅…而且, 即使…也, 既然…就, 无论…都, 只要…就)",
+      "description": "Link complex arguments accurately with HSK 4's core paired conjunction frameworks.",
+      "xpReward": 60,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Subject Placement Rule & HSK 4 Paired Connectors",
+        "summary": "Golden rule for paired connectors: if BOTH clauses share the same subject, put the subject BEFORE the first connector (`他不仅会说汉语，而且还会写汉字`). If the two clauses have DIFFERENT subjects, put the connector FIRST (`不仅我喜欢，连弟弟也喜欢`)!",
+        "grammarPoints": [
+          {
+            "pattern": "不仅…而且…  |  即使…也…  |  既然…就…",
+            "pinyin": "bùjǐn ... érqiě / jíshǐ ... yě / jìrán ... jiù",
+            "explanation": "不仅…而且 ('not only... but also'); 即使…也 ('even if... still' for hypotheticals); 既然…就 ('since/now that [known fact], then...' — great for drawing practical conclusions!).",
+            "example": {
+              "hanzi": "既然大家都同意，我们就开始吧！",
+              "pinyin": "Jìrán dàjiā dōu tóngyì, wǒmen jiù kāishǐ ba!",
+              "english": "Since everyone agrees, let's get started!"
+            }
+          },
+          {
+            "pattern": "无论…都… (No matter...) vs. 只要…就… (As long as...)",
+            "pinyin": "wúlùn ... dōu / zhǐyào ... jiù",
+            "explanation": "无论 pairs with a question word (什么/怎么/哪里) or A还是B + 都 ('no matter..., always...'). 只要 states a sufficient condition ('as long as..., then...').",
+            "example": {
+              "hanzi": "无论天气怎么样，只要坚持锻炼，身体就会健康。",
+              "pinyin": "Wúlùn tiānqì zěnmeyàng, zhǐyào jiānchí duànliàn, shēntǐ jiù huì jiànkāng.",
+              "english": "No matter the weather, as long as you keep exercising, your body will be healthy."
+            }
+          }
+        ],
+        "culturalNote": "Notice the difference between 虽然 (even though — real fact) and 即使 (even if — hypothetical). Swapping them accurately shows true HSK 4 mastery!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-bujin-erqie",
+          "hanzi": "不仅…而且…",
+          "pinyin": "bùjǐn ... érqiě ...",
+          "english": "not only... but also...",
+          "literalBreakdown": "不 (not) + 仅 (merely/only) … 而 (and) + 且 (moreover)",
+          "radicalHint": "亻in 仅",
+          "partOfSpeech": "conjunction pair",
+          "exampleSentence": {
+            "hanzi": "她不仅聪明，而且非常努力。",
+            "pinyin": "Tā bùjǐn cōngming, érqiě fēicháng nǔlì.",
+            "english": "She is not only smart, but also very hardworking."
+          }
+        },
+        {
+          "id": "v-jishi-ye",
+          "hanzi": "即使…也…",
+          "pinyin": "jíshǐ ... yě ...",
+          "english": "even if... still...",
+          "literalBreakdown": "即 (even/promptly) + 使 (suppose/cause) … 也 (also/still)",
+          "radicalHint": "卩 in 即; 亻in 使",
+          "partOfSpeech": "conjunction pair",
+          "exampleSentence": {
+            "hanzi": "即使下雨，我也要去参加会议。",
+            "pinyin": "Jíshǐ xià yǔ, wǒ yě yào qù cānjiā huìyì.",
+            "english": "Even if it rains, I still have to attend the meeting."
+          }
+        },
+        {
+          "id": "v-jiran-jiu",
+          "hanzi": "既然…就…",
+          "pinyin": "jìrán ... jiù ...",
+          "english": "since / now that... then...",
+          "literalBreakdown": "既 (already/since) + 然 (thus) … 就 (then)",
+          "radicalHint": "旡 in 既; 灬 in 然",
+          "partOfSpeech": "conjunction pair"
+        },
+        {
+          "id": "v-wulun-dou",
+          "hanzi": "无论…都…",
+          "pinyin": "wúlùn ... dōu ...",
+          "english": "no matter (what/who/how)... always...",
+          "literalBreakdown": "无 (without/regardless) + 论 (consider/discuss) … 都 (all)",
+          "radicalHint": "一 in 无; 讠in 论",
+          "partOfSpeech": "conjunction pair",
+          "exampleSentence": {
+            "hanzi": "无论遇到什么困难，都别放弃。",
+            "pinyin": "Wúlùn yùdào shénme kùnnan, dōu bié fàngqì.",
+            "english": "No matter what difficulties you meet, don't give up."
+          }
+        },
+        {
+          "id": "v-zhiyao-jiu",
+          "hanzi": "只要…就…",
+          "pinyin": "zhǐyào ... jiù ...",
+          "english": "as long as... then...",
+          "literalBreakdown": "只 (only) + 要 (require) … 就 (then)",
+          "radicalHint": "口 in 只",
+          "partOfSpeech": "conjunction pair"
+        },
+        {
+          "id": "v-tiaojian",
+          "hanzi": "条件",
+          "pinyin": "tiáojiàn",
+          "english": "condition / requirement / term",
+          "literalBreakdown": "条 (strip/clause) + 件 (item)",
+          "radicalHint": "木 in 条; 亻in 件",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-jieguo",
+          "hanzi": "结果",
+          "pinyin": "jiéguǒ",
+          "english": "result / outcome / as a result",
+          "literalBreakdown": "结 (tie/bear) + 果 (fruit)",
+          "radicalHint": "纟in 结; 木 in 果",
+          "partOfSpeech": "noun / adverb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "仅",
+          "pinyin": "jǐn",
+          "meaning": "only / merely",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A single person (亻) with one hand (又) — 'merely / not only' (不仅)."
+        },
+        {
+          "char": "而",
+          "pinyin": "ér",
+          "meaning": "and / yet / moreover",
+          "radical": "而",
+          "radicalMeaning": "beard / connector",
+          "mnemonic": "Flowing beard strands linking ideas smoothly — 'moreover' (而且)."
+        },
+        {
+          "char": "且",
+          "pinyin": "qiě",
+          "meaning": "moreover / and",
+          "radical": "一",
+          "radicalMeaning": "one / base",
+          "mnemonic": "Stacked shelves adding another layer on top — 'and furthermore' (而且)."
+        },
+        {
+          "char": "即",
+          "pinyin": "jí",
+          "meaning": "promptly / even if",
+          "radical": "卩",
+          "radicalMeaning": "seal / kneel",
+          "mnemonic": "Sitting right beside a meal (艮 + 卩) — right away / 'even if' (即使)."
+        },
+        {
+          "char": "既",
+          "pinyin": "jì",
+          "meaning": "already / since",
+          "radical": "旡",
+          "radicalMeaning": "choke / finish",
+          "mnemonic": "Turning away after finishing a meal — 'already / since it's the case' (既然)."
+        },
+        {
+          "char": "无",
+          "pinyin": "wú",
+          "meaning": "without / none / regardless",
+          "radical": "一",
+          "radicalMeaning": "one",
+          "mnemonic": "Cleared flat with nothing left — 'no / regardless of' (无论)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u20-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the speaker emphasizes.",
+          "audioText": "无论工作多忙，我都要坚持运动",
+          "audioPinyin": "Wúlùn gōngzuò duō máng, wǒ dōu yào jiānchí yùndòng",
+          "options": [
+            { "id": "a", "hanzi": "无论工作多忙，我都要坚持运动", "pinyin": "Wúlùn gōngzuò duō máng, wǒ dōu yào jiānchí yùndòng", "label": "No matter how busy work is, I insist on exercising" },
+            { "id": "b", "hanzi": "只要认真复习，就会有好成绩", "pinyin": "Zhǐyào rènzhēn fùxí, jiù huì yǒu hǎo chéngjì", "label": "As long as you review earnestly, you'll get good grades" },
+            { "id": "c", "hanzi": "既然你来了，就坐下喝杯茶吧", "pinyin": "Jìrán nǐ lái le, jiù zuòxià hē bēi chá ba", "label": "Since you're here, sit down and drink tea" },
+            { "id": "d", "hanzi": "他不仅会做饭，而且做得很美味", "pinyin": "Tā bùjǐn huì zuòfàn, érqiě zuò de hěn měiwèi", "label": "He not only can cook, he cooks deliciously" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "无论…都… = no matter (how busy), always..."
+        },
+        {
+          "id": "u20-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 无 (without / regardless).",
+          "audioText": "无",
+          "baseSyllable": "wu",
+          "options": [
+            { "id": "t1", "hanzi": "屋", "pinyin": "wū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "无", "pinyin": "wú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "五", "pinyin": "wǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "物", "pinyin": "wù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "无 (wú) uses a rising 2nd tone."
+        },
+        {
+          "id": "u20-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Since everyone agrees, let's start!'",
+          "englishPrompt": "Since everyone agrees, then let's start.",
+          "tiles": [
+            { "id": "s1", "hanzi": "就", "pinyin": "jiù" },
+            { "id": "s2", "hanzi": "既然", "pinyin": "jìrán" },
+            { "id": "s3", "hanzi": "我们", "pinyin": "wǒmen" },
+            { "id": "s4", "hanzi": "大家都同意", "pinyin": "dàjiā dōu tóngyì" },
+            { "id": "s5", "hanzi": "开始吧", "pinyin": "kāishǐ ba" }
+          ],
+          "correctSequence": ["既然", "大家都同意", "我们", "就", "开始吧"],
+          "fullHanzi": "既然大家都同意，我们就开始吧！",
+          "fullPinyin": "Jìrán dàjiā dōu tóngyì, wǒmen jiù kāishǐ ba!",
+          "explanation": "既然 + Known Fact, Subject (我们) + 就 + Action!"
+        },
+        {
+          "id": "u20-l1-d4",
+          "type": "matching",
+          "prompt": "Match each HSK 4 connector pair with its meaning.",
+          "pairs": [
+            { "id": "p1", "hanzi": "不仅…而且…", "pinyin": "bùjǐn ... érqiě", "english": "not only... but also" },
+            { "id": "p2", "hanzi": "即使…也…", "pinyin": "jíshǐ ... yě", "english": "even if... still" },
+            { "id": "p3", "hanzi": "既然…就…", "pinyin": "jìrán ... jiù", "english": "since... then" },
+            { "id": "p4", "hanzi": "无论…都…", "pinyin": "wúlùn ... dōu", "english": "no matter... always" }
+          ],
+          "explanation": "Each pair locks two clauses into a precise logical relationship."
+        },
+        {
+          "id": "u20-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete the hypothetical concessive: 'Even if it's expensive, I still want to buy it.'",
+          "sentenceBefore": "即使有点儿贵，我",
+          "sentenceAfter": "想买这件。",
+          "sentencePinyinBefore": "Jíshǐ yǒudiǎnr guì, wǒ ",
+          "sentencePinyinAfter": " xiǎng mǎi zhè jiàn.",
+          "englishTranslation": "Even if it's a bit expensive, I still want to buy this one.",
+          "options": [
+            { "id": "f1", "hanzi": "也", "pinyin": "yě" },
+            { "id": "f2", "hanzi": "就", "pinyin": "jiù" },
+            { "id": "f3", "hanzi": "都", "pinyin": "dōu" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "即使 (even if) always pairs with 也 (yě, still) in the second clause!"
+        }
+      ]
+    },
+    {
+      "id": "u20-l2",
+      "unitId": "unit-20",
+      "order": 2,
+      "title": "Rhetorical Nuance: 否则, 竟然, 难道, 原来 & 干脆",
+      "description": "Add native-sounding emphasis, surprise, realization, and decisiveness to your Mandarin.",
+      "xpReward": 65,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Sounding Expressive in Mandarin: Attitude Adverbs & Conjunctions",
+        "summary": "HSK 4 moves beyond basic grammar into speaker attitude! Warn of consequences with 否则 ('otherwise'), show disbelief with 竟然 ('unexpectedly/actually'), challenge assumptions with 难道 ('could it be that...?'), express sudden realization with 原来 ('so it turns out!'), and suggest bold shortcuts with 干脆 ('might as well').",
+        "grammarPoints": [
+          {
+            "pattern": "否则 (Otherwise)  |  干脆 (Might as well / Simply)",
+            "pinyin": "fǒuzé / gāncuì",
+            "explanation": "否则 links a requirement to its consequence (`快走吧，否则要迟到了`). 干脆 proposes a clean decisive shortcut (`太麻烦了，我们干脆打车吧`).",
+            "example": {
+              "hanzi": "快出门吧，否则会赶不上地铁。",
+              "pinyin": "Kuài chūmén ba, fǒuzé huì gǎnbushàng dìtiě.",
+              "english": "Hurry out the door, otherwise we'll miss the subway."
+            }
+          },
+          {
+            "pattern": "竟然 (Surprisingly)  |  难道 (Don't tell me...?)  |  原来 (So that's why!)",
+            "pinyin": "jìngrán / nándào / yuánlái",
+            "explanation": "竟然 expresses shock that something actually happened (`他竟然忘了!`). 难道 + 吗？ asks a rhetorical question (`难道你不知道吗？` = 'Don't you know?!'). 原来 expresses 'Oh, it turns out...!'",
+            "example": {
+              "hanzi": "原来你是他的哥哥，怪不得你们长得很像！",
+              "pinyin": "Yuánlái nǐ shì tā de gēge, guàibude nǐmen zhǎng de hěn xiàng!",
+              "english": "So you're his older brother—no wonder you look so alike!"
+            }
+          }
+        ],
+        "culturalNote": "Using 原来如此 ('So that's how it is!') or 难道不是吗？ ('Isn't that so?') immediately makes your spoken Chinese sound natural and idiomatic!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-fouze",
+          "hanzi": "否则",
+          "pinyin": "fǒuzé",
+          "english": "otherwise / or else",
+          "literalBreakdown": "否 (no/not) + 则 (then/consequently) — 'if not, then...'",
+          "radicalHint": "口 in 否; 刂in 则",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "id": "v-jingran",
+          "hanzi": "竟然",
+          "pinyin": "jìngrán",
+          "english": "unexpectedly / to one's surprise",
+          "literalBreakdown": "竟 (actually/end up) + 然 (thus)",
+          "radicalHint": "立 in 竟; 灬 in 然",
+          "partOfSpeech": "adverb",
+          "exampleSentence": {
+            "hanzi": "这么难的题他竟然一次就做对了！",
+            "pinyin": "Zhème nán de tí tā jìngrán yí cì jiù zuòduì le!",
+            "english": "Surprisingly, he got such a hard question right on the first try!"
+          }
+        },
+        {
+          "id": "v-nandao",
+          "hanzi": "难道",
+          "pinyin": "nándào",
+          "english": "could it be that...? (rhetorical)",
+          "literalBreakdown": "难 (hard to) + 道 (say) — 'hard to say that...? Surely not!'",
+          "radicalHint": "又 in 难; 辶 in 道",
+          "partOfSpeech": "adverb",
+          "exampleSentence": {
+            "hanzi": "难道你忘了吗？",
+            "pinyin": "Nándào nǐ wàng le ma?",
+            "english": "Don't tell me you forgot?!"
+          }
+        },
+        {
+          "id": "v-yuanlai",
+          "hanzi": "原来",
+          "pinyin": "yuánlái",
+          "english": "originally / so it turns out",
+          "literalBreakdown": "原 (origin/source) + 来 (come)",
+          "radicalHint": "厂 in 原",
+          "partOfSpeech": "adverb / adjective",
+          "exampleSentence": {
+            "hanzi": "原来是这样！",
+            "pinyin": "Yuánlái shì zhèyàng!",
+            "english": "Oh, so that's how it is!"
+          }
+        },
+        {
+          "id": "v-gancui",
+          "hanzi": "干脆",
+          "pinyin": "gāncuì",
+          "english": "might as well / straightforward / decisive",
+          "literalBreakdown": "干 (clean/dry) + 脆 (crisp/snappy)",
+          "radicalHint": "月 in 脆",
+          "partOfSpeech": "adverb / adjective",
+          "exampleSentence": {
+            "hanzi": "外面下大雨，我们干脆在家点外卖吧。",
+            "pinyin": "Wàimiàn xià dàyǔ, wǒmen gāncuì zài jiā diǎn wàimài ba.",
+            "english": "It's pouring outside—we might as well order takeout at home."
+          }
+        },
+        {
+          "id": "v-queshi",
+          "hanzi": "确实",
+          "pinyin": "quèshí",
+          "english": "indeed / truly / really",
+          "literalBreakdown": "确 (solid/firm like stone 石) + 实 (real/true)",
+          "radicalHint": "石 in 确; 宀 in 实",
+          "partOfSpeech": "adverb / adjective"
+        },
+        {
+          "id": "v-daodi",
+          "hanzi": "到底",
+          "pinyin": "dàodǐ",
+          "english": "in the end / after all / on earth (?)",
+          "literalBreakdown": "到 (reach) + 底 (bottom)",
+          "radicalHint": "刂 in 到; 广 in 底",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "否",
+          "pinyin": "fǒu",
+          "meaning": "no / deny / otherwise",
+          "radical": "口",
+          "radicalMeaning": "mouth",
+          "mnemonic": "A mouth (口) saying 'no' (不) — otherwise / whether or not (否则, 是否)."
+        },
+        {
+          "char": "则",
+          "pinyin": "zé",
+          "meaning": "rule / then / otherwise",
+          "radical": "刂",
+          "radicalMeaning": "knife",
+          "mnemonic": "Rules carved cleanly with a knife (刂) beside value (贝) — 'otherwise' (否则)."
+        },
+        {
+          "char": "竟",
+          "pinyin": "jìng",
+          "meaning": "unexpectedly / actually / end",
+          "radical": "立",
+          "radicalMeaning": "stand",
+          "mnemonic": "Music (音) reaching the end (儿) — turning out surprisingly (竟然)."
+        },
+        {
+          "char": "难",
+          "pinyin": "nán",
+          "meaning": "difficult / hard",
+          "radical": "又",
+          "radicalMeaning": "hand",
+          "mnemonic": "Trying to catch a nimble bird (隹) by hand (又) — difficult (难道, 困难)."
+        },
+        {
+          "char": "原",
+          "pinyin": "yuán",
+          "meaning": "origin / source / original",
+          "radical": "厂",
+          "radicalMeaning": "cliff / shelter",
+          "mnemonic": "A spring flowing out from beneath a cliff (厂 + 白 + 小) — origin (原来, 原因)."
+        },
+        {
+          "char": "脆",
+          "pinyin": "cuì",
+          "meaning": "crisp / decisive",
+          "radical": "月",
+          "radicalMeaning": "flesh / body",
+          "mnemonic": "Crisp and snapping cleanly (月 + 危) — decisive 'might as well' (干脆)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u20-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose the speaker's realization.",
+          "audioText": "原来你也在这里工作，我竟然不知道",
+          "audioPinyin": "Yuánlái nǐ yě zài zhèlǐ gōngzuò, wǒ jìngrán bù zhīdào",
+          "options": [
+            { "id": "a", "hanzi": "原来你也在这里工作，我竟然不知道", "pinyin": "Yuánlái nǐ yě zài zhèlǐ gōngzuò, wǒ jìngrán bù zhīdào", "label": "Oh, it turns out you also work here—I had no idea!" },
+            { "id": "b", "hanzi": "快走吧，否则要迟到了", "pinyin": "Kuài zǒu ba, fǒuzé yào chídào le", "label": "Hurry up, otherwise we'll be late" },
+            { "id": "c", "hanzi": "难道你没看到我的消息吗", "pinyin": "Nándào nǐ méi kàndào wǒ de xiāoxi ma", "label": "Don't tell me you didn't see my message?" },
+            { "id": "d", "hanzi": "我们干脆坐出租车吧", "pinyin": "Wǒmen gāncuì zuò chūzūchē ba", "label": "We might as well take a taxi" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "原来 = so it turns out; 竟然不知道 = surprisingly didn't know."
+        },
+        {
+          "id": "u20-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 原来 (originally / turns out).",
+          "audioText": "原",
+          "baseSyllable": "yuan",
+          "options": [
+            { "id": "t1", "hanzi": "冤", "pinyin": "yuān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "原", "pinyin": "yuán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "远", "pinyin": "yuǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "院", "pinyin": "yuàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "原 (yuán) uses a rising 2nd tone."
+        },
+        {
+          "id": "u20-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Hurry up, otherwise we will be late.'",
+          "englishPrompt": "Hurry up, otherwise we'll be late.",
+          "tiles": [
+            { "id": "s1", "hanzi": "否则", "pinyin": "fǒuzé" },
+            { "id": "s2", "hanzi": "快走吧", "pinyin": "kuài zǒu ba" },
+            { "id": "s3", "hanzi": "要迟到了", "pinyin": "yào chídào le" },
+            { "id": "s4", "hanzi": "干脆", "pinyin": "gāncuì" }
+          ],
+          "correctSequence": ["快走吧", "否则", "要迟到了"],
+          "fullHanzi": "快走吧，否则要迟到了。",
+          "fullPinyin": "Kuài zǒu ba, fǒuzé yào chídào le.",
+          "explanation": "Command (快走吧) + 否则 (otherwise) + Consequence (要迟到了)."
+        },
+        {
+          "id": "u20-l2-d4",
+          "type": "matching",
+          "prompt": "Match each HSK 4 discourse marker with its English nuance.",
+          "pairs": [
+            { "id": "p1", "hanzi": "否则", "pinyin": "fǒuzé", "english": "otherwise / or else" },
+            { "id": "p2", "hanzi": "竟然", "pinyin": "jìngrán", "english": "unexpectedly" },
+            { "id": "p3", "hanzi": "难道", "pinyin": "nándào", "english": "could it be that...? (!)" },
+            { "id": "p4", "hanzi": "干脆", "pinyin": "gāncuì", "english": "might as well" }
+          ],
+          "explanation": "Mastering these four markers gives your Chinese natural expressive punch!"
+        },
+        {
+          "id": "u20-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the rhetorical adverb for 'Don't tell me you forgot?!'",
+          "sentenceBefore": "",
+          "sentenceAfter": "你连我的名字都忘了吗？",
+          "sentencePinyinBefore": "",
+          "sentencePinyinAfter": " nǐ lián wǒ de míngzi dōu wàng le ma?",
+          "englishTranslation": "Could it be that you even forgot my name?!",
+          "options": [
+            { "id": "f1", "hanzi": "难道", "pinyin": "Nándào" },
+            { "id": "f2", "hanzi": "否则", "pinyin": "Fǒuzé" },
+            { "id": "f3", "hanzi": "干脆", "pinyin": "Gāncuì" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "难道…吗？ creates a surprised rhetorical question ('Surely you didn't...?!')."
+        }
+      ]
+    }
+  ]
+}

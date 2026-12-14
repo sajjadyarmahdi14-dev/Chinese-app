@@ -1,0 +1,524 @@
+{
+  "id": "unit-11",
+  "unitNumber": 11,
+  "hskLevel": 3,
+  "title": "Home, Living Space & Neighborhood",
+  "subtitle": "Describe rooms, appliances, moving house, and peaceful neighborhoods",
+  "icon": "🏡",
+  "accentColor": "emerald",
+  "lessons": [
+    {
+      "id": "u11-l1",
+      "unitId": "unit-11",
+      "order": 1,
+      "title": "Rooms, Appliances & Keeping Tidy",
+      "description": "Talk about houses, kitchens, bathrooms, fridges, AC, and cleanliness.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Measure Words for Homes & Resultative Cleanliness",
+        "summary": "Use 套 (tào) for an entire apartment/house and 间 (jiān) for individual rooms like 厨房 (kitchen) or 卫生间 (bathroom). To describe how clean a room became after cleaning, connect the verb and adjective with 得: 打扫得很干净!",
+        "grammarPoints": [
+          {
+            "pattern": "一间厨房 / 一套房子",
+            "pinyin": "yì jiān chúfáng / yí tào fángzi",
+            "explanation": "间 (jiān) counts rooms (房间, 厨房, 卫生间), while 套 (tào) counts complete apartments or sets of rooms.",
+            "example": {
+              "hanzi": "这套房子有厨房和两个卫生间。",
+              "pinyin": "Zhè tào fángzi yǒu chúfáng hé liǎng gè wèishēngjiān.",
+              "english": "This apartment has a kitchen and two bathrooms."
+            }
+          },
+          {
+            "pattern": "开 / 关 + Appliance & 打扫得很干净",
+            "pinyin": "kāi kōngtiáo / dǎsǎo de hěn gānjìng",
+            "explanation": "Use 开 (open/turn on) and 关 (close/turn off) for lights, air conditioners (空调), and TVs. Use Verb + 得 + 很干净 to state the tidy result.",
+            "example": {
+              "hanzi": "太热了，请把空调打开吧。",
+              "pinyin": "Tài rè le, qǐng bǎ kōngtiáo dǎkāi ba.",
+              "english": "It's too hot—please turn on the air conditioner."
+            }
+          }
+        ],
+        "culturalNote": "In modern Chinese apartments, 卫生间 ('hygiene room') is the polite standard term for bathroom/restroom, and 冰箱 ('ice box') is refrigerator!"
+      },
+      "vocabulary": [
+        {
+          "id": "v-fangzi",
+          "hanzi": "房子",
+          "pinyin": "fángzi",
+          "english": "house / apartment",
+          "literalBreakdown": "房 (room/house under door 户) + 子 (noun suffix)",
+          "radicalHint": "户 (door) on top of 房",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "他们租了一套新房子。",
+            "pinyin": "Tāmen zū le yí tào xīn fángzi.",
+            "english": "They rented a new apartment."
+          }
+        },
+        {
+          "id": "v-chufang",
+          "hanzi": "厨房",
+          "pinyin": "chúfáng",
+          "english": "kitchen",
+          "literalBreakdown": "厨 (kitchen under shelter 厂) + 房 (room)",
+          "radicalHint": "厂 (cliff/shelter) in 厨",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "妈妈在厨房做饭。",
+            "pinyin": "Māma zài chúfáng zuòfàn.",
+            "english": "Mom is cooking in the kitchen."
+          }
+        },
+        {
+          "id": "v-weishengjian",
+          "hanzi": "卫生间",
+          "pinyin": "wèishēngjiān",
+          "english": "bathroom / restroom",
+          "literalBreakdown": "卫生 (hygiene/sanitation) + 间 (room)",
+          "radicalHint": "门 (gate) in 间",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "请问，卫生间在哪里？",
+            "pinyin": "Qǐngwèn, wèishēngjiān zài nǎlǐ?",
+            "english": "Excuse me, where is the restroom?"
+          }
+        },
+        {
+          "id": "v-bingxiang",
+          "hanzi": "冰箱",
+          "pinyin": "bīngxiāng",
+          "english": "refrigerator",
+          "literalBreakdown": "冰 (ice: 冫+ 水) + 箱 (box made of bamboo ⺮)",
+          "radicalHint": "冫(ice) in 冰; ⺮ (bamboo) in 箱",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "冰箱里有水果和牛奶。",
+            "pinyin": "Bīngxiāng lǐ yǒu shuǐguǒ hé niúnǎi.",
+            "english": "There is fruit and milk in the fridge."
+          }
+        },
+        {
+          "id": "v-kongtiao",
+          "hanzi": "空调",
+          "pinyin": "kōngtiáo",
+          "english": "air conditioner",
+          "literalBreakdown": "空 (air/space) + 调 (adjust/regulate)",
+          "radicalHint": "穴 in 空; 讠in 调",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "屋子里很凉快，因为开了空调。",
+            "pinyin": "Wūzi lǐ hěn liángkuai, yīnwèi kāi le kōngtiáo.",
+            "english": "It's cool inside because the AC is on."
+          }
+        },
+        {
+          "id": "v-ganjing",
+          "hanzi": "干净",
+          "pinyin": "gānjìng",
+          "english": "clean / neat",
+          "literalBreakdown": "干 (dry) + 净 (pure/clean with 冫)",
+          "radicalHint": "冫(ice/pure water) in 净",
+          "partOfSpeech": "adjective",
+          "exampleSentence": {
+            "hanzi": "厨房打扫得很干净。",
+            "pinyin": "Chúfáng dǎsǎo de hěn gānjìng.",
+            "english": "The kitchen was cleaned spotlessly."
+          }
+        },
+        {
+          "id": "v-dasao",
+          "hanzi": "打扫",
+          "pinyin": "dǎsǎo",
+          "english": "to sweep / clean up",
+          "literalBreakdown": "打 (do with hand 扌) + 扫 (sweep with hand 扌)",
+          "radicalHint": "扌(hand) in both characters",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "房",
+          "pinyin": "fáng",
+          "meaning": "house / room",
+          "radical": "户",
+          "radicalMeaning": "door / household",
+          "mnemonic": "A door (户) opening onto a square room (方) — a house or room."
+        },
+        {
+          "char": "厨",
+          "pinyin": "chú",
+          "meaning": "kitchen",
+          "radical": "厂",
+          "radicalMeaning": "shelter / cliff",
+          "mnemonic": "Beans (豆) measured neatly (寸) under a roof/shelter (厂) — cooking in the kitchen!"
+        },
+        {
+          "char": "卫",
+          "pinyin": "wèi",
+          "meaning": "guard / hygiene",
+          "radical": "卩",
+          "radicalMeaning": "seal / guard",
+          "mnemonic": "A clean 3-stroke guard emblem — used in 卫生间 (restroom)."
+        },
+        {
+          "char": "冰",
+          "pinyin": "bīng",
+          "meaning": "ice",
+          "radical": "冫",
+          "radicalMeaning": "ice",
+          "mnemonic": "Frozen ice crystals (冫) clinging right next to water (水)."
+        },
+        {
+          "char": "箱",
+          "pinyin": "xiāng",
+          "meaning": "box / trunk",
+          "radical": "⺮",
+          "radicalMeaning": "bamboo",
+          "mnemonic": "A sturdy woven bamboo (⺮) storage chest (相) — fridge = 'ice box' (冰箱)."
+        },
+        {
+          "char": "净",
+          "pinyin": "jìng",
+          "meaning": "clean / pure",
+          "radical": "冫",
+          "radicalMeaning": "ice / water",
+          "mnemonic": "Clear ice-cold water (冫) washing away dust — spotless and clean."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u11-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose where the milk is kept.",
+          "audioText": "牛奶在冰箱里，厨房很干净",
+          "audioPinyin": "Niúnǎi zài bīngxiāng lǐ, chúfáng hěn gānjìng",
+          "options": [
+            { "id": "a", "hanzi": "牛奶在冰箱里，厨房很干净", "pinyin": "Niúnǎi zài bīngxiāng lǐ, chúfáng hěn gānjìng", "label": "The milk is in the fridge; the kitchen is clean" },
+            { "id": "b", "hanzi": "空调在房间里", "pinyin": "Kōngtiáo zài fángjiān lǐ", "label": "The AC is in the bedroom" },
+            { "id": "c", "hanzi": "卫生间很干净", "pinyin": "Wèishēngjiān hěn gānjìng", "label": "The bathroom is clean" },
+            { "id": "d", "hanzi": "这套房子很大", "pinyin": "Zhè tào fángzi hěn dà", "label": "This house is very big" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "冰箱里 = inside the refrigerator; 厨房很干净 = the kitchen is very clean."
+        },
+        {
+          "id": "u11-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 房 (house/room).",
+          "audioText": "房",
+          "baseSyllable": "fang",
+          "options": [
+            { "id": "t1", "hanzi": "方", "pinyin": "fāng", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "房", "pinyin": "fáng", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "访", "pinyin": "fǎng", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "放", "pinyin": "fàng", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "房 (fáng) rises in the 2nd tone, unlike its phonetic root 方 (fāng, 1st tone)."
+        },
+        {
+          "id": "u11-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Mom is cleaning the kitchen.' (In the kitchen, mom cleans.)",
+          "englishPrompt": "Mom cleans in the kitchen.",
+          "tiles": [
+            { "id": "s1", "hanzi": "打扫", "pinyin": "dǎsǎo" },
+            { "id": "s2", "hanzi": "在", "pinyin": "zài" },
+            { "id": "s3", "hanzi": "妈妈", "pinyin": "māma" },
+            { "id": "s4", "hanzi": "厨房", "pinyin": "chúfáng" },
+            { "id": "s5", "hanzi": "冰箱", "pinyin": "bīngxiāng" }
+          ],
+          "correctSequence": ["妈妈", "在", "厨房", "打扫"],
+          "fullHanzi": "妈妈在厨房打扫。",
+          "fullPinyin": "Māma zài chúfáng dǎsǎo.",
+          "explanation": "Remember location goes before the verb: 妈妈 + 在厨房 + 打扫."
+        },
+        {
+          "id": "u11-l1-d4",
+          "type": "matching",
+          "prompt": "Match each home or appliance word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "厨房", "pinyin": "chúfáng", "english": "kitchen" },
+            { "id": "p2", "hanzi": "卫生间", "pinyin": "wèishēngjiān", "english": "bathroom" },
+            { "id": "p3", "hanzi": "冰箱", "pinyin": "bīngxiāng", "english": "refrigerator" },
+            { "id": "p4", "hanzi": "空调", "pinyin": "kōngtiáo", "english": "air conditioner" }
+          ],
+          "explanation": "冰箱 literally means 'ice box' and 空调 means 'air regulator'."
+        },
+        {
+          "id": "u11-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'The room was cleaned very cleanly.'",
+          "sentenceBefore": "房间打扫得很",
+          "sentenceAfter": "。",
+          "sentencePinyinBefore": "Fángjiān dǎsǎo de hěn ",
+          "sentencePinyinAfter": ".",
+          "englishTranslation": "The room was cleaned spotlessly.",
+          "options": [
+            { "id": "f1", "hanzi": "干净", "pinyin": "gānjìng" },
+            { "id": "f2", "hanzi": "冰箱", "pinyin": "bīngxiāng" },
+            { "id": "f3", "hanzi": "房子", "pinyin": "fángzi" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "干净 (gānjìng) means clean/tidy."
+        }
+      ]
+    },
+    {
+      "id": "u11-l2",
+      "unitId": "unit-11",
+      "order": 2,
+      "title": "Moving, Neighborhood & Environment",
+      "description": "Talk about moving to a new home, nearby supermarkets, elevators, and quiet surroundings.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Moving with 搬到 & Describing Surroundings (附近 / 环境)",
+        "summary": "Use 搬 (bān, move) with 到 ('to') when relocating: 我上个月搬到了新家. Describe your neighborhood with 附近 (nearby) and 环境 (environment), or pair adjectives using 又…又… (both... and...)!",
+        "grammarPoints": [
+          {
+            "pattern": "搬到 + New Place / 搬家",
+            "pinyin": "bān dào xīn fángzi / bānjiā",
+            "explanation": "搬家 (bānjiā) means 'move house' in general; 搬到 + Place specifies where you moved to.",
+            "example": {
+              "hanzi": "我们上个月搬到了学校附近。",
+              "pinyin": "Wǒmen shàng gè yuè bān dào le xuéxiào fùjìn.",
+              "english": "We moved near the school last month."
+            }
+          },
+          {
+            "pattern": "又 + Adj 1 + 又 + Adj 2",
+            "pinyin": "yòu ānjìng yòu gānjìng",
+            "explanation": "Connect two complementary qualities seamlessly: 又安静又干净 ('both quiet and clean').",
+            "example": {
+              "hanzi": "这里环境又安静又舒服。",
+              "pinyin": "Zhèlǐ huánjìng yòu ānjìng yòu shūfu.",
+              "english": "The environment here is both quiet and comfortable."
+            }
+          }
+        ],
+        "culturalNote": "Residential neighborhoods (小区 xiǎoqū) in Chinese cities often resemble gated garden communities with elevators, convenience shops, and shady benches inside."
+      },
+      "vocabulary": [
+        {
+          "id": "v-ban",
+          "hanzi": "搬",
+          "pinyin": "bān",
+          "english": "to move (heavy things / house)",
+          "literalBreakdown": "扌(hand) + 般 — lifting and relocating by hand",
+          "radicalHint": "扌(hand) on the left",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "下星期我们要搬家。",
+            "pinyin": "Xià xīngqī wǒmen yào bānjiā.",
+            "english": "We are going to move next week."
+          }
+        },
+        {
+          "id": "v-fujin",
+          "hanzi": "附近",
+          "pinyin": "fùjìn",
+          "english": "nearby / vicinity",
+          "literalBreakdown": "附 (attach/close) + 近 (near)",
+          "radicalHint": "阝(mound) in 附; 辶 in 近",
+          "partOfSpeech": "noun / adverb",
+          "exampleSentence": {
+            "hanzi": "地铁站就在我家附近。",
+            "pinyin": "Dìtiězhàn jiù zài wǒ jiā fùjìn.",
+            "english": "The subway station is right near my home."
+          }
+        },
+        {
+          "id": "v-huanjing",
+          "hanzi": "环境",
+          "pinyin": "huánjìng",
+          "english": "environment / surroundings",
+          "literalBreakdown": "环 (ring/circle) + 境 (territory/boundary)",
+          "radicalHint": "王 (jade ring) in 环; 土 (earth) in 境",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "这里的自然环境很好。",
+            "pinyin": "Zhèlǐ de zìrán huánjìng hěn hǎo.",
+            "english": "The natural environment here is great."
+          }
+        },
+        {
+          "id": "v-anjing",
+          "hanzi": "安静",
+          "pinyin": "ānjìng",
+          "english": "quiet / peaceful",
+          "literalBreakdown": "安 (peace: woman 女 under roof 宀) + 静 (still/calm)",
+          "radicalHint": "宀 (roof) in 安; 青 in 静",
+          "partOfSpeech": "adjective",
+          "exampleSentence": {
+            "hanzi": "晚上小区里非常安静。",
+            "pinyin": "Wǎnshang xiǎoqū lǐ fēicháng ānjìng.",
+            "english": "At night the neighborhood is very quiet."
+          }
+        },
+        {
+          "id": "v-dianti",
+          "hanzi": "电梯",
+          "pinyin": "diàntī",
+          "english": "elevator",
+          "literalBreakdown": "电 (electric) + 梯 (ladder/stairs)",
+          "radicalHint": "木 (wood) in 梯",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-lou",
+          "hanzi": "楼",
+          "pinyin": "lóu",
+          "english": "building / floor / story",
+          "literalBreakdown": "木 (wood) + 米 + 女 — multi-story wooden tower",
+          "radicalHint": "木 (wood) on the left",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "我住在五楼。",
+            "pinyin": "Wǒ zhù zài wǔ lóu.",
+            "english": "I live on the 5th floor."
+          }
+        },
+        {
+          "id": "v-chaoshi",
+          "hanzi": "超市",
+          "pinyin": "chāoshì",
+          "english": "supermarket",
+          "literalBreakdown": "超 (super) + 市 (market)",
+          "radicalHint": "走 in 超; 巾 in 市",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "characters": [
+        {
+          "char": "搬",
+          "pinyin": "bān",
+          "meaning": "move / relocate",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Hands (扌) carrying household belongings onto a boat (般) to move."
+        },
+        {
+          "char": "附",
+          "pinyin": "fù",
+          "meaning": "attach / nearby",
+          "radical": "阝",
+          "radicalMeaning": "mound / hill",
+          "mnemonic": "Right beside the hill (阝) — attached and nearby (附近)."
+        },
+        {
+          "char": "环",
+          "pinyin": "huán",
+          "meaning": "ring / surroundings",
+          "radical": "王",
+          "radicalMeaning": "jade",
+          "mnemonic": "A smooth jade ring (王) encircling everything around you (环境)."
+        },
+        {
+          "char": "境",
+          "pinyin": "jìng",
+          "meaning": "border / environment",
+          "radical": "土",
+          "radicalMeaning": "earth",
+          "mnemonic": "Earth (土) stretching out to where sounds fade (竟) — surroundings."
+        },
+        {
+          "char": "安",
+          "pinyin": "ān",
+          "meaning": "peaceful / safe",
+          "radical": "宀",
+          "radicalMeaning": "roof",
+          "mnemonic": "A woman (女) resting safely beneath a roof (宀) — peace and quiet."
+        },
+        {
+          "char": "静",
+          "pinyin": "jìng",
+          "meaning": "still / quiet",
+          "radical": "青",
+          "radicalMeaning": "blue-green",
+          "mnemonic": "Serene blue-green nature (青) calming down strife (争) — quiet stillness."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u11-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose why the speaker likes their neighborhood.",
+          "audioText": "我家附近有超市，环境也很安静",
+          "audioPinyin": "Wǒ jiā fùjìn yǒu chāoshì, huánjìng yě hěn ānjìng",
+          "options": [
+            { "id": "a", "hanzi": "我家附近有超市，环境也很安静", "pinyin": "Wǒ jiā fùjìn yǒu chāoshì, huánjìng yě hěn ānjìng", "label": "There is a supermarket nearby and the environment is quiet" },
+            { "id": "b", "hanzi": "我坐电梯上五楼", "pinyin": "Wǒ zuò diàntī shàng wǔ lóu", "label": "I take the elevator to the 5th floor" },
+            { "id": "c", "hanzi": "我们搬到机场附近", "pinyin": "Wǒmen bān dào jīchǎng fùjìn", "label": "We moved near the airport" },
+            { "id": "d", "hanzi": "房子里没有空调", "pinyin": "Fángzi lǐ méiyǒu kōngtiáo", "label": "There is no AC in the house" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "附近有超市 = nearby has supermarket; 环境也很安静 = environment is also very quiet."
+        },
+        {
+          "id": "u11-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 附近 (nearby).",
+          "audioText": "附",
+          "baseSyllable": "fu",
+          "options": [
+            { "id": "t1", "hanzi": "夫", "pinyin": "fū", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "扶", "pinyin": "fú", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "府", "pinyin": "fǔ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "附", "pinyin": "fù", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t4",
+          "explanation": "附 (fù) drops firmly in the 4th tone."
+        },
+        {
+          "id": "u11-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'The environment here is very quiet.'",
+          "englishPrompt": "The environment here is very quiet.",
+          "tiles": [
+            { "id": "s1", "hanzi": "环境", "pinyin": "huánjìng" },
+            { "id": "s2", "hanzi": "这里", "pinyin": "zhèlǐ" },
+            { "id": "s3", "hanzi": "安静", "pinyin": "ānjìng" },
+            { "id": "s4", "hanzi": "很", "pinyin": "hěn" },
+            { "id": "s5", "hanzi": "搬", "pinyin": "bān" }
+          ],
+          "correctSequence": ["这里", "环境", "很", "安静"],
+          "fullHanzi": "这里环境很安静。",
+          "fullPinyin": "Zhèlǐ huánjìng hěn ānjìng.",
+          "explanation": "Topic (这里环境) + 很 + Adjective (安静)."
+        },
+        {
+          "id": "u11-l2-d4",
+          "type": "matching",
+          "prompt": "Match the neighborhood terms with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "搬家", "pinyin": "bānjiā", "english": "move house" },
+            { "id": "p2", "hanzi": "附近", "pinyin": "fùjìn", "english": "nearby" },
+            { "id": "p3", "hanzi": "环境", "pinyin": "huánjìng", "english": "environment" },
+            { "id": "p4", "hanzi": "安静", "pinyin": "ānjìng", "english": "quiet / peaceful" }
+          ],
+          "explanation": "Great! 附近 + Noun describes anything right around your area."
+        },
+        {
+          "id": "u11-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete: 'We plan to move house next month.'",
+          "sentenceBefore": "我们下个月准备",
+          "sentenceAfter": "家。",
+          "sentencePinyinBefore": "Wǒmen xià gè yuè zhǔnbèi ",
+          "sentencePinyinAfter": " jiā.",
+          "englishTranslation": "We plan to move house next month.",
+          "options": [
+            { "id": "f1", "hanzi": "搬", "pinyin": "bān" },
+            { "id": "f2", "hanzi": "坐", "pinyin": "zuò" },
+            { "id": "f3", "hanzi": "穿", "pinyin": "chuān" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "搬家 (bānjiā) means 'to move house'."
+        }
+      ]
+    }
+  ]
+}

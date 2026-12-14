@@ -1,0 +1,504 @@
+{
+  "id": "unit-8",
+  "unitNumber": 8,
+  "hskLevel": 2,
+  "title": "Shopping, Colors, Clothes & Comparisons",
+  "subtitle": "Shop for clothes, try items on, and compare prices using 比",
+  "icon": "🛍️",
+  "accentColor": "amber",
+  "lessons": [
+    {
+      "id": "u8-l1",
+      "unitId": "unit-8",
+      "order": 1,
+      "title": "Colors, Clothes & Trying Things On",
+      "description": "Describe clothing items with 件, colors, and polite requests with 试一试.",
+      "xpReward": 45,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Measure Word 件 & Verb Reduplication (试一试)",
+        "summary": "Upper-body clothes and outfits take the measure word 件 (jiàn): 一件衣服. Saying 试一试 ('try a try') softens a request to sound friendly and casual!",
+        "grammarPoints": [
+          {
+            "pattern": "Number + 件 + Color + 衣服",
+            "pinyin": "yí jiàn hóng yīfu / liǎng jiàn bái yīfu",
+            "explanation": "Use 件 (jiàn) for shirts, coats, jackets, and general clothing items. Single-syllable color words (红, 白, 黑) can modify 衣服 directly or with 的 (红色的).",
+            "example": {
+              "hanzi": "我想买一件白色的衣服。",
+              "pinyin": "Wǒ xiǎng mǎi yí jiàn báisè de yīfu.",
+              "english": "I want to buy a white shirt/outfit."
+            }
+          },
+          {
+            "pattern": "Verb + 一 + Verb (试一试 / 看一看)",
+            "pinyin": "shì yí shì / kàn yi kàn",
+            "explanation": "Doubling a verb (with or without 一 in between) means 'to do something a little / give it a try' and sounds much warmer.",
+            "example": {
+              "hanzi": "我可以试一试这件吗？",
+              "pinyin": "Wǒ kěyǐ shì yí shì zhè jiàn ma?",
+              "english": "May I try this one on?"
+            }
+          }
+        ],
+        "culturalNote": "Red (红 hóng) symbolizes good fortune, joy, and celebration in Chinese culture—worn at weddings and Lunar New Year."
+      },
+      "vocabulary": [
+        {
+          "id": "v-chuan",
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "english": "to wear / put on",
+          "literalBreakdown": "穴 (cave/opening) + 牙 — threading arms through sleeves",
+          "radicalHint": "穴 (cave/opening) on top",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "她今天穿一件红衣服。",
+            "pinyin": "Tā jīntiān chuān yí jiàn hóng yīfu.",
+            "english": "She is wearing a red outfit today."
+          }
+        },
+        {
+          "id": "v-yifu",
+          "hanzi": "衣服",
+          "pinyin": "yīfu",
+          "english": "clothes / clothing",
+          "literalBreakdown": "衣 (garment) + 服 (apparel)",
+          "radicalHint": "衣 (clothes) + 月 in 服",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-yanse",
+          "hanzi": "颜色",
+          "pinyin": "yánsè",
+          "english": "color",
+          "literalBreakdown": "颜 (face/countenance) + 色 (hue/color)",
+          "radicalHint": "页 (page/head) in 颜",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "你喜欢什么颜色？",
+            "pinyin": "Nǐ xǐhuan shénme yánsè?",
+            "english": "What color do you like?"
+          }
+        },
+        {
+          "id": "v-hong",
+          "hanzi": "红 / 红色",
+          "pinyin": "hóng / hóngsè",
+          "english": "red",
+          "literalBreakdown": "纟(silk thread) + 工 — dyed red silk",
+          "radicalHint": "纟(silk) on the left",
+          "partOfSpeech": "adjective / noun"
+        },
+        {
+          "id": "v-bai-hei",
+          "hanzi": "白 / 黑",
+          "pinyin": "bái / hēi",
+          "english": "white / black",
+          "literalBreakdown": "白 = bright ray of sun; 黑 = soot over fire dots 灬",
+          "radicalHint": "白 (white); 黑 (black)",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "id": "v-shi-try",
+          "hanzi": "试",
+          "pinyin": "shì",
+          "english": "to try / test",
+          "literalBreakdown": "讠(speech) + 式 (pattern/style)",
+          "radicalHint": "讠(speech) on the left",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "这件衣服很好看，你试一试吧。",
+            "pinyin": "Zhè jiàn yīfu hěn hǎokàn, nǐ shì yí shì ba.",
+            "english": "These clothes look great—try them on!"
+          }
+        },
+        {
+          "id": "v-jian-mw",
+          "hanzi": "件",
+          "pinyin": "jiàn",
+          "english": "measure word for clothes / matters",
+          "literalBreakdown": "亻(person) + 牛 (ox)",
+          "radicalHint": "亻(person)",
+          "partOfSpeech": "measure word"
+        }
+      ],
+      "characters": [
+        {
+          "char": "穿",
+          "pinyin": "chuān",
+          "meaning": "wear / pierce",
+          "radical": "穴",
+          "radicalMeaning": "cave / opening",
+          "mnemonic": "Slipping through an opening (穴) — putting on clothes."
+        },
+        {
+          "char": "衣",
+          "pinyin": "yī",
+          "meaning": "clothes / garment",
+          "radical": "衣",
+          "radicalMeaning": "clothes",
+          "mnemonic": "Collar at the top and flowing sleeves draped below."
+        },
+        {
+          "char": "服",
+          "pinyin": "fú",
+          "meaning": "clothes / serve",
+          "radical": "月",
+          "radicalMeaning": "moon / flesh",
+          "mnemonic": "Fits closely to the body (月) — apparel (衣服)."
+        },
+        {
+          "char": "红",
+          "pinyin": "hóng",
+          "meaning": "red",
+          "radical": "纟",
+          "radicalMeaning": "silk",
+          "mnemonic": "Fine silk threads (纟) dyed vibrant red through skilled work (工)."
+        },
+        {
+          "char": "白",
+          "pinyin": "bái",
+          "meaning": "white",
+          "radical": "白",
+          "radicalMeaning": "white",
+          "mnemonic": "Like 日 (sun) with a single gleam rising from the top — bright white."
+        },
+        {
+          "char": "试",
+          "pinyin": "shì",
+          "meaning": "try / test",
+          "radical": "讠",
+          "radicalMeaning": "speech",
+          "mnemonic": "Asking with words (讠) to test a style (式)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u8-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the shopper wants to do.",
+          "audioText": "我想试一试这件红衣服",
+          "audioPinyin": "Wǒ xiǎng shì yí shì zhè jiàn hóng yīfu",
+          "options": [
+            { "id": "a", "hanzi": "我想试一试这件红衣服", "pinyin": "Wǒ xiǎng shì yí shì zhè jiàn hóng yīfu", "label": "I want to try on this red clothing" },
+            { "id": "b", "hanzi": "我想买一件黑衣服", "pinyin": "Wǒ xiǎng mǎi yí jiàn hēi yīfu", "label": "I want to buy black clothes" },
+            { "id": "c", "hanzi": "你喜欢什么颜色", "pinyin": "Nǐ xǐhuan shénme yánsè", "label": "What color do you like?" },
+            { "id": "d", "hanzi": "她穿白衣服", "pinyin": "Tā chuān bái yīfu", "label": "She wears white clothes" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "试一试 (shì yí shì) = try on; 这件红衣服 = this piece of red clothing."
+        },
+        {
+          "id": "u8-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the tone of 穿 (to wear).",
+          "audioText": "穿",
+          "baseSyllable": "chuan",
+          "options": [
+            { "id": "t1", "hanzi": "穿", "pinyin": "chuān", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "船", "pinyin": "chuán", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "喘", "pinyin": "chuǎn", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "串", "pinyin": "chuàn", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "穿 (chuān, to wear) uses a high steady 1st tone (unlike 船 chuán, boat, 2nd tone)."
+        },
+        {
+          "id": "u8-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'What color do you like?'",
+          "englishPrompt": "What color do you like?",
+          "tiles": [
+            { "id": "s1", "hanzi": "颜色", "pinyin": "yánsè" },
+            { "id": "s2", "hanzi": "你", "pinyin": "nǐ" },
+            { "id": "s3", "hanzi": "什么", "pinyin": "shénme" },
+            { "id": "s4", "hanzi": "喜欢", "pinyin": "xǐhuan" },
+            { "id": "s5", "hanzi": "穿", "pinyin": "chuān" }
+          ],
+          "correctSequence": ["你", "喜欢", "什么", "颜色"],
+          "fullHanzi": "你喜欢什么颜色？",
+          "fullPinyin": "Nǐ xǐhuan shénme yánsè?",
+          "explanation": "你 (you) + 喜欢 (like) + 什么颜色 (what color)?"
+        },
+        {
+          "id": "u8-l1-d4",
+          "type": "matching",
+          "prompt": "Match the shopping & color words.",
+          "pairs": [
+            { "id": "p1", "hanzi": "穿", "pinyin": "chuān", "english": "to wear" },
+            { "id": "p2", "hanzi": "红", "pinyin": "hóng", "english": "red" },
+            { "id": "p3", "hanzi": "白", "pinyin": "bái", "english": "white" },
+            { "id": "p4", "hanzi": "黑", "pinyin": "hēi", "english": "black" }
+          ],
+          "explanation": "Pair these core color adjectives with 色 (sè) to form nouns like 红色, 白色, 黑色."
+        },
+        {
+          "id": "u8-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the right measure word for clothes.",
+          "sentenceBefore": "我买了两",
+          "sentenceAfter": "衣服。",
+          "sentencePinyinBefore": "Wǒ mǎi le liǎng ",
+          "sentencePinyinAfter": " yīfu.",
+          "englishTranslation": "I bought two items of clothing.",
+          "options": [
+            { "id": "f1", "hanzi": "件", "pinyin": "jiàn" },
+            { "id": "f2", "hanzi": "杯", "pinyin": "bēi" },
+            { "id": "f3", "hanzi": "本", "pinyin": "běn" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 件 (jiàn) when counting clothes like shirts, coats, and jackets."
+        }
+      ]
+    },
+    {
+      "id": "u8-l2",
+      "unitId": "unit-8",
+      "order": 2,
+      "title": "Comparisons with 比 & Bargains",
+      "description": "Compare items and prices using A 比 B + Adj, 更, 最, 便宜, and 贵.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "introCard": {
+        "title": "Making Comparisons with 比 (bǐ)",
+        "summary": "Forget adding '-er' or 'more' before adjectives! Put 比 between the two things being compared: A 比 B + Adjective. Remember: NEVER put 很 inside a 比 sentence—use 一点儿 ('a little') or 得多 ('much more') AFTER the adjective instead!",
+        "grammarPoints": [
+          {
+            "pattern": "A + 比 + B + Adjective (+ 一点儿 / 得多)",
+            "pinyin": "Zhè jiàn bǐ nà jiàn piányi yìdiǎnr.",
+            "explanation": "A is [Adj]-er than B. Say 更 + Adj for 'even more', and 最 + Adj for 'most'.",
+            "example": {
+              "hanzi": "这件衣服比那件便宜一点儿。",
+              "pinyin": "Zhè jiàn yīfu bǐ nà jiàn piányi yìdiǎnr.",
+              "english": "This piece of clothing is a little cheaper than that one."
+            }
+          },
+          {
+            "pattern": "Negative Comparison: A + 没有 + B + Adjective",
+            "pinyin": "Zhè jiàn méiyǒu nà jiàn guì.",
+            "explanation": "To say 'A is not as [Adj] as B', use 没有 (méiyǒu) instead of 比!",
+            "example": {
+              "hanzi": "坐地铁没有坐出租车贵。",
+              "pinyin": "Zuò dìtiě méiyǒu zuò chūzūchē guì.",
+              "english": "Taking the subway isn't as expensive as taking a taxi."
+            }
+          }
+        ],
+        "culturalNote": "At traditional markets (not fixed-price malls), friendly bargaining with 太贵了，便宜一点儿吧 ('Too expensive—a little cheaper please!') is part of the fun."
+      },
+      "vocabulary": [
+        {
+          "id": "v-bi",
+          "hanzi": "比",
+          "pinyin": "bǐ",
+          "english": "than (comparison marker)",
+          "literalBreakdown": "Two figures standing side-by-side to compare",
+          "radicalHint": "比 (compare)",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "id": "v-pianyi",
+          "hanzi": "便宜",
+          "pinyin": "piányi",
+          "english": "cheap / inexpensive",
+          "literalBreakdown": "便 (convenient) + 宜 (suitable)",
+          "radicalHint": "亻(person) in 便; 宀 (roof) in 宜",
+          "partOfSpeech": "adjective",
+          "exampleSentence": {
+            "hanzi": "这里的菜很便宜。",
+            "pinyin": "Zhèlǐ de cài hěn piányi.",
+            "english": "The food here is very affordable."
+          }
+        },
+        {
+          "id": "v-gui",
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "english": "expensive / precious",
+          "literalBreakdown": "Shell money (贝) prized at the bottom",
+          "radicalHint": "贝 (cowrie shell / money)",
+          "partOfSpeech": "adjective",
+          "exampleSentence": {
+            "hanzi": "太贵了，我不买了。",
+            "pinyin": "Tài guì le, wǒ bù mǎi le.",
+            "english": "Too expensive—I won't buy it."
+          }
+        },
+        {
+          "id": "v-geng",
+          "hanzi": "更",
+          "pinyin": "gèng",
+          "english": "even more",
+          "literalBreakdown": "Adverb placed directly before an adjective",
+          "radicalHint": "一 (top stroke)",
+          "partOfSpeech": "adverb",
+          "exampleSentence": {
+            "hanzi": "今天比昨天更冷。",
+            "pinyin": "Jīntiān bǐ zuótiān gèng lěng.",
+            "english": "Today is even colder than yesterday."
+          }
+        },
+        {
+          "id": "v-yidianr",
+          "hanzi": "一点儿",
+          "pinyin": "yìdiǎnr",
+          "english": "a little bit",
+          "literalBreakdown": "一 (one) + 点 (dot) + 儿",
+          "radicalHint": "灬 in 点",
+          "partOfSpeech": "adverb / quantifier"
+        },
+        {
+          "id": "v-zui",
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "english": "most / -est",
+          "literalBreakdown": "日 + 取 — seizing the top spot",
+          "radicalHint": "曰/日 on top",
+          "partOfSpeech": "adverb",
+          "exampleSentence": {
+            "hanzi": "这件最便宜。",
+            "pinyin": "Zhè jiàn zuì piányi.",
+            "english": "This one is the cheapest."
+          }
+        },
+        {
+          "id": "v-mai",
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "english": "to buy",
+          "literalBreakdown": "Hand grabbing under a cover (unlike 卖 sell, which adds 十 at the top)",
+          "radicalHint": "乙 (hook)",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "characters": [
+        {
+          "char": "比",
+          "pinyin": "bǐ",
+          "meaning": "compare / than",
+          "radical": "比",
+          "radicalMeaning": "compare",
+          "mnemonic": "Two identical figures standing side by side to compare heights."
+        },
+        {
+          "char": "便",
+          "pinyin": "pián",
+          "meaning": "cheap / convenient (biàn)",
+          "radical": "亻",
+          "radicalMeaning": "person",
+          "mnemonic": "A person (亻) adjusting things (更) so they are handy or inexpensive."
+        },
+        {
+          "char": "宜",
+          "pinyin": "yi",
+          "meaning": "suitable / affordable",
+          "radical": "宀",
+          "radicalMeaning": "roof",
+          "mnemonic": "Stacked neatly on shelves under a shop roof (宀)."
+        },
+        {
+          "char": "贵",
+          "pinyin": "guì",
+          "meaning": "expensive / noble",
+          "radical": "贝",
+          "radicalMeaning": "shell / money",
+          "mnemonic": "Precious shell money (贝) held carefully at the bottom."
+        },
+        {
+          "char": "更",
+          "pinyin": "gèng",
+          "meaning": "even more",
+          "radical": "一",
+          "radicalMeaning": "one",
+          "mnemonic": "Stepping further through an intersection — 'even more'."
+        },
+        {
+          "char": "买",
+          "pinyin": "mǎi",
+          "meaning": "to buy",
+          "radical": "乙",
+          "radicalMeaning": "turn",
+          "mnemonic": "A shopper's bag with two items inside — buying! (卖 adds + above to sell)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u8-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and pick the true comparison.",
+          "audioText": "这件比那件贵一点儿",
+          "audioPinyin": "Zhè jiàn bǐ nà jiàn guì yìdiǎnr",
+          "options": [
+            { "id": "a", "hanzi": "这件比那件便宜一点儿", "pinyin": "Zhè jiàn bǐ nà jiàn piányi yìdiǎnr", "label": "This one is a bit cheaper than that one" },
+            { "id": "b", "hanzi": "这件比那件贵一点儿", "pinyin": "Zhè jiàn bǐ nà jiàn guì yìdiǎnr", "label": "This one is a bit more expensive than that one" },
+            { "id": "c", "hanzi": "这件最便宜", "pinyin": "Zhè jiàn zuì piányi", "label": "This one is the cheapest" },
+            { "id": "d", "hanzi": "我买这件", "pinyin": "Wǒ mǎi zhè jiàn", "label": "I will buy this one" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "贵一点儿 (guì yìdiǎnr) means 'a little more expensive'."
+        },
+        {
+          "id": "u8-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the comparison marker 比.",
+          "audioText": "比",
+          "baseSyllable": "bi",
+          "options": [
+            { "id": "t1", "hanzi": "逼", "pinyin": "bī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "鼻", "pinyin": "bí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "比", "pinyin": "bǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "必", "pinyin": "bì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t3",
+          "explanation": "比 (bǐ, than) dips in the 3rd tone."
+        },
+        {
+          "id": "u8-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'Coffee is more expensive than tea.'",
+          "englishPrompt": "Coffee is more expensive than tea.",
+          "tiles": [
+            { "id": "s1", "hanzi": "茶", "pinyin": "chá" },
+            { "id": "s2", "hanzi": "比", "pinyin": "bǐ" },
+            { "id": "s3", "hanzi": "咖啡", "pinyin": "kāfēi" },
+            { "id": "s4", "hanzi": "贵", "pinyin": "guì" },
+            { "id": "s5", "hanzi": "很", "pinyin": "hěn" }
+          ],
+          "correctSequence": ["咖啡", "比", "茶", "贵"],
+          "fullHanzi": "咖啡比茶贵。",
+          "fullPinyin": "Kāfēi bǐ chá guì.",
+          "explanation": "A + 比 + B + Adj (never add 很 inside a 比 comparison!)."
+        },
+        {
+          "id": "u8-l2-d4",
+          "type": "matching",
+          "prompt": "Match each shopping & comparison word.",
+          "pairs": [
+            { "id": "p1", "hanzi": "便宜", "pinyin": "piányi", "english": "cheap" },
+            { "id": "p2", "hanzi": "贵", "pinyin": "guì", "english": "expensive" },
+            { "id": "p3", "hanzi": "最", "pinyin": "zuì", "english": "most / -est" },
+            { "id": "p4", "hanzi": "买", "pinyin": "mǎi", "english": "to buy" }
+          ],
+          "explanation": "Great! Note how 便宜 and 贵 are core shopping opposites."
+        },
+        {
+          "id": "u8-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete the comparison sentence.",
+          "sentenceBefore": "今天",
+          "sentenceAfter": "昨天热一点儿。",
+          "sentencePinyinBefore": "Jīntiān ",
+          "sentencePinyinAfter": " zuótiān rè yìdiǎnr.",
+          "englishTranslation": "Today is a little hotter than yesterday.",
+          "options": [
+            { "id": "f1", "hanzi": "比", "pinyin": "bǐ" },
+            { "id": "f2", "hanzi": "离", "pinyin": "lí" },
+            { "id": "f3", "hanzi": "在", "pinyin": "zài" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "Use 比 (bǐ) to compare two nouns or times: 今天比昨天热一点儿."
+        }
+      ]
+    }
+  ]
+}

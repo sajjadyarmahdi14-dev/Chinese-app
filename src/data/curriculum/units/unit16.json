@@ -1,0 +1,504 @@
+{
+  "id": "unit-16",
+  "unitNumber": 16,
+  "hskLevel": 4,
+  "title": "Career, Interviews & Ambitions",
+  "subtitle": "Navigate job interviews, workplace duties, salary, pressure, and perseverance",
+  "icon": "🚀",
+  "accentColor": "emerald",
+  "lessons": [
+    {
+      "id": "u16-l1",
+      "unitId": "unit-16",
+      "order": 1,
+      "title": "Careers, Hiring & Job Interviews",
+      "description": "Talk about professions, resumes, job openings, experience, and professional ability.",
+      "xpReward": 55,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Talking About Qualifications: 对…有经验 & 通过面试",
+        "summary": "In Chinese job interviews, highlight practical background with 对 + Field + 有经验 ('have experience in...') and express passing an interview or exam with 通过 (tōngguò, pass through). Pair 招聘 (hiring) with 简历 (resume) and 专业 (major/specialty).",
+        "grammarPoints": [
+          {
+            "pattern": "对 + Field + 有经验  |  符合条件",
+            "pinyin": "duì zhège zhíyè yǒu jīngyàn / fúhé tiáojiàn",
+            "explanation": "经验 (experience) is something you accumulate (积累经验) or possess (有经验). Use 符合 (fúhé, match/meet) to say you meet job requirements.",
+            "example": {
+              "hanzi": "我对这项工作有三年经验，顺利通过了面试。",
+              "pinyin": "Wǒ duì zhè xiàng gōngzuò yǒu sān nián jīngyàn, shùnlì tōngguò le miànshì.",
+              "english": "I have three years of experience in this work and smoothly passed the interview."
+            }
+          },
+          {
+            "pattern": "专业 (Major / Specialized) & 能力 (Ability)",
+            "pinyin": "zhuānyè nénglì",
+            "explanation": "专业 works both as a noun ('university major': 我的专业是中文) and an adjective ('professional': 非常专业).",
+            "example": {
+              "hanzi": "这家公司正在招聘有能力的年轻人。",
+              "pinyin": "Zhè jiā gōngsī zhèngzài zhāopìn yǒu nénglì de niánqīngrén.",
+              "english": "This company is currently recruiting capable young people."
+            }
+          }
+        ],
+        "culturalNote": "During job interviews in China, modesty balanced with readiness to learn (虚心学习) is valued just as highly as listing technical credentials."
+      },
+      "vocabulary": [
+        {
+          "id": "v-zhiye",
+          "hanzi": "职业",
+          "pinyin": "zhíyè",
+          "english": "profession / occupation / career",
+          "literalBreakdown": "职 (duty/post, with ear 耳) + 业 (trade/enterprise)",
+          "radicalHint": "耳 (ear) in 职",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "你理想中的职业是什么？",
+            "pinyin": "Nǐ lǐxiǎng zhōng de zhíyè shì shénme?",
+            "english": "What is your ideal career?"
+          }
+        },
+        {
+          "id": "v-mianshi",
+          "hanzi": "面试",
+          "pinyin": "miànshì",
+          "english": "job interview / to interview",
+          "literalBreakdown": "面 (face-to-face) + 试 (test/try)",
+          "radicalHint": "面 (face); 讠in 试",
+          "partOfSpeech": "noun / verb",
+          "exampleSentence": {
+            "hanzi": "我明天上午十点有一次面试。",
+            "pinyin": "Wǒ míngtiān shàngwǔ shí diǎn yǒu yí cì miànshì.",
+            "english": "I have an interview tomorrow at 10 AM."
+          }
+        },
+        {
+          "id": "v-jingyan",
+          "hanzi": "经验",
+          "pinyin": "jīngyàn",
+          "english": "experience",
+          "literalBreakdown": "经 (pass through) + 验 (test/verify)",
+          "radicalHint": "纟in 经; 马 (horse) in 验",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "工作经验非常重要。",
+            "pinyin": "Gōngzuò jīngyàn fēicháng zhòngyào.",
+            "english": "Work experience is very important."
+          }
+        },
+        {
+          "id": "v-nengli",
+          "hanzi": "能力",
+          "pinyin": "nénglì",
+          "english": "ability / capability",
+          "literalBreakdown": "能 (can/capable) + 力 (power/strength)",
+          "radicalHint": "月 in 能; 力 (strength)",
+          "partOfSpeech": "noun"
+        },
+        {
+          "id": "v-zhaopin",
+          "hanzi": "招聘",
+          "pinyin": "zhāopìn",
+          "english": "to recruit / hire",
+          "literalBreakdown": "招 (beckon with hand 扌) + 聘 (engage/invite with ear 耳)",
+          "radicalHint": "扌in 招; 耳 in 聘",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-jianli",
+          "hanzi": "简历",
+          "pinyin": "jiǎnlì",
+          "english": "resume / CV",
+          "literalBreakdown": "简 (concise/bamboo slip ⺮) + 历 (history/experience)",
+          "radicalHint": "⺮ (bamboo) in 简",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "请把你的简历发给我。",
+            "pinyin": "Qǐng bǎ nǐ de jiǎnlì fā gěi wǒ.",
+            "english": "Please send me your resume."
+          }
+        },
+        {
+          "id": "v-zhuanye",
+          "hanzi": "专业",
+          "pinyin": "zhuānyè",
+          "english": "major (in college) / professional",
+          "literalBreakdown": "专 (focused/specialized) + 业 (field/trade)",
+          "radicalHint": "一 in 专",
+          "partOfSpeech": "noun / adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "职",
+          "pinyin": "zhí",
+          "meaning": "duty / post / job",
+          "radical": "耳",
+          "radicalMeaning": "ear",
+          "mnemonic": "Listening carefully with your ear (耳) to perform your duty (只) — occupation (职业)."
+        },
+        {
+          "char": "业",
+          "pinyin": "yè",
+          "meaning": "business / industry / trade",
+          "radical": "一",
+          "radicalMeaning": "one / base",
+          "mnemonic": "Symmetric pillars standing on a base — building a profession or industry (职业, 专业)."
+        },
+        {
+          "char": "面",
+          "pinyin": "miàn",
+          "meaning": "face / surface / noodles",
+          "radical": "面",
+          "radicalMeaning": "face",
+          "mnemonic": "A framed face with eyes and nose inside — meeting face-to-face (面试)."
+        },
+        {
+          "char": "验",
+          "pinyin": "yàn",
+          "meaning": "test / inspect / verify",
+          "radical": "马",
+          "radicalMeaning": "horse",
+          "mnemonic": "Testing a fine horse (马) to prove its real worth — experience (经验)."
+        },
+        {
+          "char": "能",
+          "pinyin": "néng",
+          "meaning": "can / able / capability",
+          "radical": "月",
+          "radicalMeaning": "flesh / body",
+          "mnemonic": "A bear-like strong figure — strength and capability (能力)."
+        },
+        {
+          "char": "聘",
+          "pinyin": "pìn",
+          "meaning": "hire / recruit",
+          "radical": "耳",
+          "radicalMeaning": "ear",
+          "mnemonic": "Listening (耳) closely to candidates before hiring (招聘)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u16-l1-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what the candidate needs to do.",
+          "audioText": "请把简历发给我们，准备参加面试",
+          "audioPinyin": "Qǐng bǎ jiǎnlì fā gěi wǒmen, zhǔnbèi cānjiā miànshì",
+          "options": [
+            { "id": "a", "hanzi": "请把简历发给我们，准备参加面试", "pinyin": "Qǐng bǎ jiǎnlì fā gěi wǒmen, zhǔnbèi cānjiā miànshì", "label": "Send us your resume and prepare for the interview" },
+            { "id": "b", "hanzi": "这家公司正在招聘经理", "pinyin": "Zhè jiā gōngsī zhèngzài zhāopìn jīnglǐ", "label": "This company is recruiting a manager" },
+            { "id": "c", "hanzi": "他很有工作经验", "pinyin": "Tā hěn yǒu gōngzuò jīngyàn", "label": "He has a lot of work experience" },
+            { "id": "d", "hanzi": "她的专业能力很强", "pinyin": "Tā de zhuānyè nénglì hěn qiáng", "label": "Her professional ability is strong" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "把简历发给我们 = send your resume to us; 准备参加面试 = prepare to attend the interview."
+        },
+        {
+          "id": "u16-l1-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 职业 (career).",
+          "audioText": "职",
+          "baseSyllable": "zhi",
+          "options": [
+            { "id": "t1", "hanzi": "知", "pinyin": "zhī", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "职", "pinyin": "zhí", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "纸", "pinyin": "zhǐ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "志", "pinyin": "zhì", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t2",
+          "explanation": "职 (zhí, duty/post) uses a rising 2nd tone."
+        },
+        {
+          "id": "u16-l1-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'He has rich work experience.' (He has a lot of work experience.)",
+          "englishPrompt": "He has a lot of work experience.",
+          "tiles": [
+            { "id": "s1", "hanzi": "工作", "pinyin": "gōngzuò" },
+            { "id": "s2", "hanzi": "有", "pinyin": "yǒu" },
+            { "id": "s3", "hanzi": "很多", "pinyin": "hěn duō" },
+            { "id": "s4", "hanzi": "他", "pinyin": "tā" },
+            { "id": "s5", "hanzi": "经验", "pinyin": "jīngyàn" }
+          ],
+          "correctSequence": ["他", "有", "很多", "工作", "经验"],
+          "fullHanzi": "他有很多工作经验。",
+          "fullPinyin": "Tā yǒu hěn duō gōngzuò jīngyàn.",
+          "explanation": "Subject (他) + 有 + 很多 + 工作经验."
+        },
+        {
+          "id": "u16-l1-d4",
+          "type": "matching",
+          "prompt": "Match each career & interview word with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "职业", "pinyin": "zhíyè", "english": "career / profession" },
+            { "id": "p2", "hanzi": "面试", "pinyin": "miànshì", "english": "job interview" },
+            { "id": "p3", "hanzi": "能力", "pinyin": "nénglì", "english": "ability / capability" },
+            { "id": "p4", "hanzi": "招聘", "pinyin": "zhāopìn", "english": "to recruit / hire" }
+          ],
+          "explanation": "面试 literally means 'face-to-face test'!"
+        },
+        {
+          "id": "u16-l1-d5",
+          "type": "fill-blank",
+          "prompt": "Choose the right preposition for 'have experience in...'.",
+          "sentenceBefore": "我",
+          "sentenceAfter": "这个行业非常有经验。",
+          "sentencePinyinBefore": "Wǒ ",
+          "sentencePinyinAfter": " zhège hángyè fēicháng yǒu jīngyàn.",
+          "englishTranslation": "I am very experienced in this industry.",
+          "options": [
+            { "id": "f1", "hanzi": "对", "pinyin": "duì" },
+            { "id": "f2", "hanzi": "被", "pinyin": "bèi" },
+            { "id": "f3", "hanzi": "离", "pinyin": "lí" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "对 + Field + 有经验 expresses having experience toward/in a specific field."
+        }
+      ]
+    },
+    {
+      "id": "u16-l2",
+      "unitId": "unit-16",
+      "order": 2,
+      "title": "Salary, Responsibility & Perseverance",
+      "description": "Discuss wages (工资), pressure (压力), duty (负责), and sticking with goals (坚持, 成功).",
+      "xpReward": 55,
+      "estimatedMinutes": 6,
+      "introCard": {
+        "title": "Expressing Responsibility (对…负责) & Persistence (坚持)",
+        "summary": "To say you are in charge of something, use 对 + Task + 负责 (or 负责 + Object directly: 我负责这个项目). Use 坚持 (jiānchí, persist) before a verb or 坚持下去 ('keep going') to talk about achieving 成功 (success)!",
+        "grammarPoints": [
+          {
+            "pattern": "负责 + Task  |  对 + Person/Work + 负责",
+            "pinyin": "fùzé zhège xiàngmù / duì gōngzuò fùzé",
+            "explanation": "负责 means both 'in charge of' (when followed by an object) and 'responsible/conscientious' (as an adjective: 他对人很负责).",
+            "example": {
+              "hanzi": "虽然压力很大，但他对工作非常负责。",
+              "pinyin": "Suīrán yālì hěn dà, dàn tā duì gōngzuò fēicháng fùzé.",
+              "english": "Although the pressure is huge, he is very responsible toward his work."
+            }
+          },
+          {
+            "pattern": "只要坚持，就能成功",
+            "pinyin": "zhǐyào jiānchí, jiù néng chénggōng",
+            "explanation": "Pair 坚持 (persevere) with 成功 (succeed) to talk about ambition and long-term habits.",
+            "example": {
+              "hanzi": "只要你坚持练习，就一定会成功。",
+              "pinyin": "Zhǐyào nǐ jiānchí liànxí, jiù yídìng huì chénggōng.",
+              "english": "As long as you keep practicing, you will definitely succeed."
+            }
+          }
+        ],
+        "culturalNote": "Chinese often measures salary monthly rather than annually: 月薪 (monthly salary) or 工资很高 / 不错."
+      },
+      "vocabulary": [
+        {
+          "id": "v-gongzi",
+          "hanzi": "工资",
+          "pinyin": "gōngzī",
+          "english": "salary / wages",
+          "literalBreakdown": "工 (work/labor) + 资 (funds/pay)",
+          "radicalHint": "贝 (shell/money) at bottom of 资",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "这份工作的工资不错。",
+            "pinyin": "Zhè fèn gōngzuò de gōngzī búcuò.",
+            "english": "The salary for this job is pretty good."
+          }
+        },
+        {
+          "id": "v-yali",
+          "hanzi": "压力",
+          "pinyin": "yālì",
+          "english": "pressure / stress",
+          "literalBreakdown": "压 (press down) + 力 (force)",
+          "radicalHint": "土 (earth) in 压; 力 (strength)",
+          "partOfSpeech": "noun",
+          "exampleSentence": {
+            "hanzi": "最近工作压力有点儿大。",
+            "pinyin": "Zuìjìn gōngzuò yālì yǒudiǎnr dà.",
+            "english": "Work pressure has been a bit heavy lately."
+          }
+        },
+        {
+          "id": "v-fuze",
+          "hanzi": "负责",
+          "pinyin": "fùzé",
+          "english": "responsible / in charge of",
+          "literalBreakdown": "负 (carry on back) + 责 (duty/obligation)",
+          "radicalHint": "贝 (money/trust) at bottom of both 负 and 责",
+          "partOfSpeech": "verb / adjective"
+        },
+        {
+          "id": "v-jianchi",
+          "hanzi": "坚持",
+          "pinyin": "jiānchí",
+          "english": "to persist / insist on / stick to",
+          "literalBreakdown": "坚 (firm/hard) + 持 (hold tightly with hand 扌)",
+          "radicalHint": "土 in 坚; 扌(hand) in 持",
+          "partOfSpeech": "verb",
+          "exampleSentence": {
+            "hanzi": "学语言最重要的是坚持。",
+            "pinyin": "Xué yǔyán zuì zhòngyào de shì jiānchí.",
+            "english": "The most important thing in learning a language is persistence."
+          }
+        },
+        {
+          "id": "v-chenggong",
+          "hanzi": "成功",
+          "pinyin": "chénggōng",
+          "english": "success / to succeed",
+          "literalBreakdown": "成 (accomplish) + 功 (merit/achievement)",
+          "radicalHint": "力 (strength) in 功",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-jingzheng",
+          "hanzi": "竞争",
+          "pinyin": "jìngzhēng",
+          "english": "competition / to compete",
+          "literalBreakdown": "竞 (race/vie) + 争 (strive)",
+          "radicalHint": "立 in 竞",
+          "partOfSpeech": "verb / noun"
+        },
+        {
+          "id": "v-lixiang",
+          "hanzi": "理想",
+          "pinyin": "lǐxiǎng",
+          "english": "ideal / ambition / dream",
+          "literalBreakdown": "理 (reason/principle) + 想 (thought/wish)",
+          "radicalHint": "王 in 理; 心 in 想",
+          "partOfSpeech": "noun / adjective"
+        }
+      ],
+      "characters": [
+        {
+          "char": "资",
+          "pinyin": "zī",
+          "meaning": "money / resource / qualifications",
+          "radical": "贝",
+          "radicalMeaning": "shell / money",
+          "mnemonic": "Next (次) stack of cowrie shells (贝) — salary and resources (工资)."
+        },
+        {
+          "char": "压",
+          "pinyin": "yā",
+          "meaning": "press / pressure",
+          "radical": "厂",
+          "radicalMeaning": "cliff / shelter",
+          "mnemonic": "Heavy earth (土) pressing down beneath a cliff (厂) — pressure (压力)!"
+        },
+        {
+          "char": "负",
+          "pinyin": "fù",
+          "meaning": "bear / shoulder / negative",
+          "radical": "贝",
+          "radicalMeaning": "shell / duty",
+          "mnemonic": "A person (⺈) carrying trusted value (贝) on their back — bearing responsibility (负责)."
+        },
+        {
+          "char": "责",
+          "pinyin": "zé",
+          "meaning": "duty / responsibility",
+          "radical": "贝",
+          "radicalMeaning": "shell / obligation",
+          "mnemonic": "Obligations (贝) entrusted to you — duty and responsibility (负责, 责任)."
+        },
+        {
+          "char": "坚",
+          "pinyin": "jiān",
+          "meaning": "firm / steadfast / solid",
+          "radical": "土",
+          "radicalMeaning": "earth",
+          "mnemonic": "Firm as solid packed earth (土) — unyielding perseverance (坚持)."
+        },
+        {
+          "char": "持",
+          "pinyin": "chí",
+          "meaning": "hold / maintain / persist",
+          "radical": "扌",
+          "radicalMeaning": "hand",
+          "mnemonic": "Holding firmly with your hand (扌) at a temple (寺) — keeping at it (坚持)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "u16-l2-d1",
+          "type": "listening",
+          "prompt": "Listen and choose what leads to success.",
+          "audioText": "虽然工作压力很大，但是他坚持了下来，最后成功了",
+          "audioPinyin": "Suīrán gōngzuò yālì hěn dà, dànshì tā jiānchí le xiàlái, zuìhòu chénggōng le",
+          "options": [
+            { "id": "a", "hanzi": "虽然工作压力很大，但是他坚持了下来，最后成功了", "pinyin": "Suīrán gōngzuò yālì hěn dà, dànshì tā jiānchí le xiàlái, zuìhòu chénggōng le", "label": "Though work pressure was huge, he persisted and succeeded" },
+            { "id": "b", "hanzi": "这份工作工资很高", "pinyin": "Zhè fèn gōngzuò gōngzī hěn gāo", "label": "This job pays a very high salary" },
+            { "id": "c", "hanzi": "他负责招聘新员工", "pinyin": "Tā fùzé zhāopìn xīn yuángōng", "label": "He is in charge of hiring new staff" },
+            { "id": "d", "hanzi": "市场竞争越来越激烈", "pinyin": "Shìchǎng jìngzhēng yuè lái yuè jīliè", "label": "Market competition is getting fiercer" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "坚持了下来 = persisted through it; 最后成功了 = succeeded in the end."
+        },
+        {
+          "id": "u16-l2-d2",
+          "type": "tone",
+          "prompt": "Listen carefully to the first syllable of 压力 (pressure).",
+          "audioText": "压",
+          "baseSyllable": "ya",
+          "options": [
+            { "id": "t1", "hanzi": "压", "pinyin": "yā", "toneNumber": 1 },
+            { "id": "t2", "hanzi": "牙", "pinyin": "yá", "toneNumber": 2 },
+            { "id": "t3", "hanzi": "哑", "pinyin": "yǎ", "toneNumber": 3 },
+            { "id": "t4", "hanzi": "亚", "pinyin": "yà", "toneNumber": 4 }
+          ],
+          "correctOptionId": "t1",
+          "explanation": "压 (yā, press/pressure) uses a high flat 1st tone."
+        },
+        {
+          "id": "u16-l2-d3",
+          "type": "sentence-builder",
+          "prompt": "Build: 'He is very responsible toward his work.'",
+          "englishPrompt": "He is very responsible toward his work.",
+          "tiles": [
+            { "id": "s1", "hanzi": "负责", "pinyin": "fùzé" },
+            { "id": "s2", "hanzi": "对", "pinyin": "duì" },
+            { "id": "s3", "hanzi": "他", "pinyin": "tā" },
+            { "id": "s4", "hanzi": "工作", "pinyin": "gōngzuò" },
+            { "id": "s5", "hanzi": "很", "pinyin": "hěn" }
+          ],
+          "correctSequence": ["他", "对", "工作", "很", "负责"],
+          "fullHanzi": "他对工作很负责。",
+          "fullPinyin": "Tā duì gōngzuò hěn fùzé.",
+          "explanation": "Subject (他) + 对工作 + 很负责."
+        },
+        {
+          "id": "u16-l2-d4",
+          "type": "matching",
+          "prompt": "Match each ambition & workplace term with English.",
+          "pairs": [
+            { "id": "p1", "hanzi": "工资", "pinyin": "gōngzī", "english": "salary / wages" },
+            { "id": "p2", "hanzi": "压力", "pinyin": "yālì", "english": "pressure / stress" },
+            { "id": "p3", "hanzi": "坚持", "pinyin": "jiānchí", "english": "to persist" },
+            { "id": "p4", "hanzi": "成功", "pinyin": "chénggōng", "english": "to succeed / success" }
+          ],
+          "explanation": "坚持 + 努力 leads directly to 成功!"
+        },
+        {
+          "id": "u16-l2-d5",
+          "type": "fill-blank",
+          "prompt": "Complete the saying: 'Only if you persist can you succeed.'",
+          "sentenceBefore": "只要",
+          "sentenceAfter": "下去，就一定能成功。",
+          "sentencePinyinBefore": "Zhǐyào ",
+          "sentencePinyinAfter": " xiàqù, jiù yídìng néng chénggōng.",
+          "englishTranslation": "As long as you keep persisting, you're bound to succeed.",
+          "options": [
+            { "id": "f1", "hanzi": "坚持", "pinyin": "jiānchí" },
+            { "id": "f2", "hanzi": "压力", "pinyin": "yālì" },
+            { "id": "f3", "hanzi": "工资", "pinyin": "gōngzī" }
+          ],
+          "correctOptionId": "f1",
+          "explanation": "坚持下去 (jiānchí xiàqù) means 'keep going / stick with it'."
+        }
+      ]
+    }
+  ]
+}
