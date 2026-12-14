@@ -10,11 +10,16 @@ import type {
   AIProviderConfig,
   AppTab,
   LessonProgress,
+  OnboardingLevel,
+  OnboardingState,
+  PracticeSection,
   SRSCard,
+  TutorPrefillRequest,
   UnlockedCharacterRecord,
   UserSettings,
   UserStats,
 } from '../types/app';
+import type { HSKLevel } from '../types/curriculum';
 import {
   DEFAULT_STATS,
   awardXPAndUpdateStreak,
@@ -22,9 +27,11 @@ import {
   getAllLessonProgress,
   getAllUnlockedCharacters,
   loadAIConfig,
+  loadOnboardingState,
   loadSettings,
   loadStats,
   saveAIConfig,
+  saveOnboardingState,
   saveSettings,
   saveStats,
 } from '../db/storage';
@@ -37,6 +44,20 @@ interface BeforeInstallPromptEvent extends Event {
 interface AppContextValue {
   activeTab: AppTab;
   setActiveTab: (tab: AppTab) => void;
+  practiceSection: PracticeSection;
+  setPracticeSection: (section: PracticeSection) => void;
+  openPracticeSection: (section: PracticeSection) => void;
+  skillTreeLevel: 'all' | HSKLevel;
+  setSkillTreeLevel: (level: 'all' | HSKLevel) => void;
+  tutorPrefill: TutorPrefillRequest | null;
+  openAITutorWithContext: (req: TutorPrefillRequest) => void;
+  clearTutorPrefill: () => void;
+  onboardingState: OnboardingState;
+  completeOnboarding: (
+    level: OnboardingLevel,
+    targetAction?: 'pinyin' | 'hsk1' | 'hsk3' | 'stories'
+  ) => void;
+  reopenOnboarding: () => void;
   stats: UserStats;
   settings: UserSettings;
   aiConfig: AIProviderConfig;
@@ -64,7 +85,13 @@ interface AppContextValue {
 const AppContext = createContext<AppContextValue | null>(null);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [activeTab, setActiveTab] = useState<AppTab>('learn');
+  const [activeTab, setActiveTabState] = useState<AppTab>('learn');
+  const [practiceSection, setPracticeSection] = useState<PracticeSection>('phrasebook');
+  const [skillTreeLevel, setSkillTreeLevel] = useState<'all' | HSKLevel>('all');
+  const [tutorPrefill, setTutorPrefill] = useState<TutorPrefillRequest | null>(null);
+  const [onboardingState, setOnboardingState] = useState<OnboardingState>(() =>
+    loadOnboardingState()
+  );
   const [stats, setStats] = useState<UserStats>(() => loadStats());
   const [settings, setSettings] = useState<UserSettings>(() => loadSettings());
   const [aiConfig, setAiConfig] = useState<AIProviderConfig>(() => loadAIConfig());
@@ -203,6 +230,75 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     void refreshData();
   }, [refreshData]);
 
+  const setActiveTab = useCallback((tab: AppTab) => {
+    setActiveLessonId(null);
+    setShowPinyinLab(false);
+    setActiveTabState(tab);
+  }, []);
+
+  const openPracticeSection = useCallback((section: PracticeSection) => {
+    setActiveLessonId(null);
+    setShowPinyinLab(false);
+    setPracticeSection(section);
+    setActiveTabState('practice');
+  }, []);
+
+  const openAITutorWithContext = useCallback((req: TutorPrefillRequest) => {
+    setActiveLessonId(null);
+    setShowPinyinLab(false);
+    setTutorPrefill(req);
+    setActiveTabState('tutor');
+  }, []);
+
+  const clearTutorPrefill = useCallback(() => {
+    setTutorPrefill(null);
+  }, []);
+
+  const completeOnboarding = useCallback(
+    (level: OnboardingLevel, targetAction?: 'pinyin' | 'hsk1' | 'hsk3' | 'stories') => {
+      const next: OnboardingState = {
+        completed: true,
+        level,
+        completedAt: Date.now(),
+      };
+      saveOnboardingState(next);
+      setOnboardingState(next);
+
+      const route =
+        targetAction ??
+        (level === 'beginner' ? 'pinyin' : level === 'basics' ? 'hsk1' : 'hsk3');
+
+      if (route === 'pinyin') {
+        setActiveTabState('learn');
+        setSkillTreeLevel(1);
+        setActiveLessonId(null);
+        setShowPinyinLab(true);
+      } else if (route === 'hsk1') {
+        setActiveTabState('learn');
+        setSkillTreeLevel(1);
+        setActiveLessonId(null);
+        setShowPinyinLab(false);
+      } else if (route === 'hsk3') {
+        setActiveTabState('learn');
+        setSkillTreeLevel(3);
+        setActiveLessonId(null);
+        setShowPinyinLab(false);
+      } else if (route === 'stories') {
+        setPracticeSection('stories');
+        setActiveTabState('practice');
+        setActiveLessonId(null);
+        setShowPinyinLab(false);
+      }
+    },
+    []
+  );
+
+  const reopenOnboarding = useCallback(() => {
+    const next: OnboardingState = { ...onboardingState, completed: false };
+    saveOnboardingState(next);
+    setOnboardingState(next);
+  }, [onboardingState]);
+
   // Keep stats synced if reset happens
   useEffect(() => {
     if (!stats) {
@@ -214,6 +310,17 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     () => ({
       activeTab,
       setActiveTab,
+      practiceSection,
+      setPracticeSection,
+      openPracticeSection,
+      skillTreeLevel,
+      setSkillTreeLevel,
+      tutorPrefill,
+      openAITutorWithContext,
+      clearTutorPrefill,
+      onboardingState,
+      completeOnboarding,
+      reopenOnboarding,
       stats,
       settings,
       aiConfig,
@@ -239,6 +346,16 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }),
     [
       activeTab,
+      setActiveTab,
+      practiceSection,
+      openPracticeSection,
+      skillTreeLevel,
+      tutorPrefill,
+      openAITutorWithContext,
+      clearTutorPrefill,
+      onboardingState,
+      completeOnboarding,
+      reopenOnboarding,
       stats,
       settings,
       aiConfig,

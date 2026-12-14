@@ -1,9 +1,11 @@
 import React from 'react';
-import { Download, Flame, Moon, Sparkles, Sun, WifiOff } from 'lucide-react';
+import { Download, Flame, Moon, Search, Sparkles, Sun, WifiOff } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 
 export const TopHeader: React.FC = () => {
   const {
+    activeTab,
+    setActiveTab,
     stats,
     settings,
     updateSettings,
@@ -67,6 +69,22 @@ export const TopHeader: React.FC = () => {
               <span className="hidden sm:inline">Install</span>
             </button>
           )}
+
+          {/* Dictionary Search Shortcut */}
+          <button
+            type="button"
+            onClick={() => setActiveTab('dictionary')}
+            title="Open Bilingual Dictionary"
+            aria-label="Open Bilingual Dictionary"
+            className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-xs font-bold transition ${
+              activeTab === 'dictionary'
+                ? 'border-emerald-500 bg-emerald-600 text-white shadow-xs'
+                : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-emerald-400'
+            }`}
+          >
+            <Search className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">Dict</span>
+          </button>
 
           {/* Streak */}
           <div

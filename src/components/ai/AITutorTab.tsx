@@ -74,14 +74,53 @@ const SCENARIOS: RoleplayScenario[] = [
     systemGoal:
       'Ask about today’s schedule, locations using 在, motion with 去/来, and completed actions with 了.',
   },
+  {
+    id: 'cafe',
+    title: 'Street Food & Dining',
+    icon: '🍢',
+    starterHanzi: '你好！想尝尝什么小吃？要微辣还是不辣？',
+    starterPinyin: 'Nǐ hǎo! Xiǎng chángchang shénme xiǎochī? Yào wēilà háishi bú là?',
+    starterEnglish: 'Hi! What street snacks would you like to try? Mild spice or not spicy?',
+    systemGoal:
+      'Roleplay a lively Chinese night-market food vendor. Help the user order food, adjust spice levels, and pay.',
+  },
+  {
+    id: 'shopping',
+    title: 'Market Bargaining',
+    icon: '🛍️',
+    starterHanzi: '来看看，这些茶具和纪念品都很实惠！你喜欢哪一个？',
+    starterPinyin: 'Lái kànkan, zhèxiē chájù hé jìniànpǐn dōu hěn shíhuì! Nǐ xǐhuan nǎ yí gè?',
+    starterEnglish: 'Come take a look—great prices on tea sets and souvenirs! Which one do you like?',
+    systemGoal:
+      'Play a warm market shopkeeper in China who negotiates prices playfully in yuan using 便宜, 打折, and 成交.',
+  },
+  {
+    id: 'daily',
+    title: 'Clinic & Everyday Help',
+    icon: '🏥',
+    starterHanzi: '请坐，今天感觉怎么样？哪里不舒服吗？',
+    starterPinyin: 'Qǐng zuò, jīntiān gǎnjué zěnmeyàng? Nǎlǐ bù shūfu ma?',
+    starterEnglish: 'Please sit—how are you feeling today? Is anything bothering you?',
+    systemGoal:
+      'Roleplay a helpful Chinese clinic doctor or daily service assistant using clear everyday vocabulary.',
+  },
 ];
 
 export const AITutorTab: React.FC = () => {
-  const { aiConfig, settings, isOnline, setActiveTab, showToast } = useApp();
+  const {
+    aiConfig,
+    settings,
+    isOnline,
+    setActiveTab,
+    tutorPrefill,
+    clearTutorPrefill,
+    showToast,
+  } = useApp();
   const showPinyin = settings.pinyinMode === 'both';
   const configured = isAIConfigured(aiConfig);
 
   const [scenarioId, setScenarioId] = useState(SCENARIOS[0].id);
+  const [contextNote, setContextNote] = useState<string | null>(null);
   const [hskLevel, setHskLevel] = useState(1);
   const [messages, setMessages] = useState<AITutorMessage[]>([]);
   const [input, setInput] = useState('');
@@ -95,6 +134,20 @@ export const AITutorTab: React.FC = () => {
 
   const activeScenario =
     SCENARIOS.find((s) => s.id === scenarioId) ?? SCENARIOS[0];
+
+  useEffect(() => {
+    if (!tutorPrefill) return;
+    if (tutorPrefill.scenarioId && SCENARIOS.some((s) => s.id === tutorPrefill.scenarioId)) {
+      setScenarioId(tutorPrefill.scenarioId);
+    }
+    if (tutorPrefill.initialPrompt) {
+      setInput(tutorPrefill.initialPrompt);
+    }
+    if (tutorPrefill.starterNote) {
+      setContextNote(tutorPrefill.starterNote);
+    }
+    clearTutorPrefill();
+  }, [tutorPrefill, clearTutorPrefill]);
 
   useEffect(() => {
     const load = async () => {
@@ -258,6 +311,11 @@ export const AITutorTab: React.FC = () => {
             <p className="text-[11px] text-slate-500 dark:text-slate-400 font-mono truncate max-w-[240px] sm:max-w-none">
               Model: {aiConfig.selectedModel}
             </p>
+            {contextNote && (
+              <p className="mt-1 text-[11px] font-semibold text-indigo-600 dark:text-indigo-400">
+                {contextNote}
+              </p>
+            )}
           </div>
 
           <div className="flex items-center gap-2">

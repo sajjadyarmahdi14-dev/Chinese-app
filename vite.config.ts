@@ -79,6 +79,8 @@ export default defineConfig({
             { name: 'hanzi-writer', test: /hanzi-writer/ },
             { name: 'dexie', test: /dexie/ },
             { name: 'icons', test: /lucide-react/ },
+            { name: 'v11-lexicon', test: /\/data\/coreLexicon/ },
+            { name: 'v11-content', test: /\/data\/(phrasebookData|storiesData|scenariosData|arcadeData)/ },
             { name: 'curriculum-hsk7-9', test: /\/data\/curriculum\/units\/unit(3[1-9]|4\d)\.json/ },
             { name: 'curriculum-hsk4-6', test: /\/data\/curriculum\/units\/unit(1[6-9]|2\d|30)\.json/ },
             { name: 'curriculum-hsk1-3', test: /\/data\/curriculum\// },

@@ -1,4 +1,13 @@
-export type AppTab = 'learn' | 'characters' | 'review' | 'tutor' | 'profile';
+export type AppTab =
+  | 'learn'
+  | 'practice'
+  | 'dictionary'
+  | 'characters'
+  | 'review'
+  | 'tutor'
+  | 'profile';
+
+export type PracticeSection = 'phrasebook' | 'games' | 'stories' | 'hanzi';
 
 export type ThemeMode = 'light' | 'dark' | 'system';
 
@@ -6,7 +15,15 @@ export type PinyinDisplayMode = 'both' | 'hanzi-only';
 
 export type SRSRating = 1 | 2 | 3 | 4; // 1 = Again, 2 = Hard, 3 = Good, 4 = Easy
 
-export type SRSReviewMode = 'meaning' | 'listening' | 'writing';
+export type SRSReviewMode =
+  | 'meaning'
+  | 'reverse'
+  | 'listening'
+  | 'cloze'
+  | 'writing'
+  | 'shadowing';
+
+export type SRSDeckFilter = 'due' | 'all' | 'slang' | 'saved' | `hsk-${number}`;
 
 export interface SRSCard {
   id: string;
@@ -17,6 +34,12 @@ export interface SRSCard {
   literalBreakdown?: string;
   radicalHint?: string;
   lessonId: string;
+  source?: 'lesson' | 'slang' | 'dictionary' | 'story' | 'custom';
+  hskLevel?: number;
+  exampleHanzi?: string;
+  examplePinyin?: string;
+  exampleEnglish?: string;
+  usageNote?: string;
   repetitions: number;
   intervalDays: number;
   easeFactor: number;
@@ -24,6 +47,48 @@ export interface SRSCard {
   lastReviewedAt?: number;
   lapses: number;
   createdAt: number;
+}
+
+export interface DictionaryExample {
+  hanzi: string;
+  pinyin: string;
+  english: string;
+}
+
+export interface DictionaryEntry {
+  id: string;
+  hanzi: string;
+  pinyin: string;
+  pinyinNormalized: string;
+  pinyinNumbered: string;
+  english: string;
+  partOfSpeech?: string;
+  register?: 'casual' | 'neutral' | 'formal' | 'slang' | 'idiom';
+  usageNote?: string;
+  hskLevel?: number;
+  category?: string;
+  source: 'curriculum' | 'slang' | 'core' | 'ai-cached';
+  examples: DictionaryExample[];
+}
+
+export interface ArcadeHighScores {
+  toneRush: number;
+  hanziRain: number;
+  radicalMatch: number;
+}
+
+export type OnboardingLevel = 'beginner' | 'basics' | 'intermediate';
+
+export interface OnboardingState {
+  completed: boolean;
+  level?: OnboardingLevel;
+  completedAt?: number;
+}
+
+export interface TutorPrefillRequest {
+  scenarioId?: string;
+  starterNote?: string;
+  initialPrompt?: string;
 }
 
 export interface LessonProgress {
@@ -109,4 +174,5 @@ export interface AppBackupPayload {
     attempts: number;
     correct: number;
   };
+  arcadeHighScores?: ArcadeHighScores;
 }

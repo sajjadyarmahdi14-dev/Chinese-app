@@ -3,7 +3,10 @@ import type {
   AIProviderConfig,
   AITutorMessage,
   AppBackupPayload,
+  ArcadeHighScores,
+  DictionaryEntry,
   LessonProgress,
+  OnboardingState,
   SRSCard,
   UnlockedCharacterRecord,
   UserSettings,
@@ -17,12 +20,17 @@ export interface HanziStrokeCacheEntry {
   cachedAt: number;
 }
 
+export interface CachedDictionaryRecord extends DictionaryEntry {
+  createdAt: number;
+}
+
 class HanziPathDatabase extends Dexie {
   lessonProgress!: Table<LessonProgress, string>;
   srsCards!: Table<SRSCard, string>;
   unlockedCharacters!: Table<UnlockedCharacterRecord, string>;
   hanziStrokeCache!: Table<HanziStrokeCacheEntry, string>;
   aiMessages!: Table<AITutorMessage, string>;
+  customDictCache!: Table<CachedDictionaryRecord, string>;
 
   constructor() {
     super('HanziPathDB');
@@ -32,6 +40,14 @@ class HanziPathDatabase extends Dexie {
       unlockedCharacters: 'char, lessonId, mastered, unlockedAt',
       hanziStrokeCache: 'char, cachedAt',
       aiMessages: 'id, createdAt, scenarioId',
+    });
+    this.version(2).stores({
+      lessonProgress: 'lessonId, completed, lastCompletedAt',
+      srsCards: 'id, dueAt, lessonId, itemType',
+      unlockedCharacters: 'char, lessonId, mastered, unlockedAt',
+      hanziStrokeCache: 'char, cachedAt',
+      aiMessages: 'id, createdAt, scenarioId',
+      customDictCache: 'id, hanzi, pinyinNormalized, createdAt',
     });
   }
 }
@@ -43,6 +59,8 @@ const STORAGE_KEYS = {
   SETTINGS: 'hanzipath_settings_v1',
   AI_CONFIG: 'hanzipath_ai_config_v1',
   PINYIN_SCORE: 'hanzipath_pinyin_score_v1',
+  ARCADE_SCORES: 'hanzipath_arcade_scores_v1',
+  ONBOARDING: 'hanzipath_onboarding_v1',
 } as const;
 
 export function getLocalDateString(date = new Date()): string {
@@ -194,6 +212,129 @@ export function savePinyinLabScore(score: { attempts: number; correct: number })
   localStorage.setItem(STORAGE_KEYS.PINYIN_SCORE, JSON.stringify(score));
 }
 
+export const DEFAULT_ARCADE_SCORES: ArcadeHighScores = {
+  toneRush: 0,
+  hanziRain: 0,
+  radicalMatch: 0,
+};
+
+export function loadArcadeScores(): ArcadeHighScores {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.ARCADE_SCORES);
+    if (!raw) return { ...DEFAULT_ARCADE_SCORES };
+    const parsed = JSON.parse(raw) as Partial<ArcadeHighScores>;
+    return {
+      toneRush: Number(parsed.toneRush ?? 0),
+      hanziRain: Number(parsed.hanziRain ?? 0),
+      radicalMatch: Number(parsed.radicalMatch ?? 0),
+    };
+  } catch {
+    return { ...DEFAULT_ARCADE_SCORES };
+  }
+}
+
+export function saveArcadeScore(
+  game: keyof ArcadeHighScores,
+  score: number
+): ArcadeHighScores {
+  const current = loadArcadeScores();
+  const next: ArcadeHighScores = {
+    ...current,
+    [game]: Math.max(current[game], Math.max(0, Math.round(score))),
+  };
+  localStorage.setItem(STORAGE_KEYS.ARCADE_SCORES, JSON.stringify(next));
+  return next;
+}
+
+export function loadOnboardingState(): OnboardingState {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.ONBOARDING);
+    if (!raw) return { completed: false };
+    const parsed = JSON.parse(raw) as Partial<OnboardingState>;
+    return {
+      completed: Boolean(parsed.completed),
+      level: parsed.level,
+      completedAt: parsed.completedAt,
+    };
+  } catch {
+    return { completed: false };
+  }
+}
+
+export function saveOnboardingState(state: OnboardingState): void {
+  localStorage.setItem(STORAGE_KEYS.ONBOARDING, JSON.stringify(state));
+}
+
+export async function addWordToSRS(item: {
+  hanzi: string;
+  pinyin: string;
+  english: string;
+  literalBreakdown?: string;
+  radicalHint?: string;
+  lessonId?: string;
+  source?: SRSCard['source'];
+  hskLevel?: number;
+  exampleHanzi?: string;
+  examplePinyin?: string;
+  exampleEnglish?: string;
+  usageNote?: string;
+}): Promise<'added' | 'exists'> {
+  const cleanHanzi = item.hanzi.trim();
+  const id = `vocab:${cleanHanzi}`;
+  const existing = await db.srsCards.get(id);
+  const now = Date.now();
+  if (existing) {
+    // Enrich missing metadata without resetting user review progress
+    await db.srsCards.put({
+      ...existing,
+      source: existing.source ?? item.source,
+      hskLevel: existing.hskLevel ?? item.hskLevel,
+      exampleHanzi: existing.exampleHanzi ?? item.exampleHanzi,
+      examplePinyin: existing.examplePinyin ?? item.examplePinyin,
+      exampleEnglish: existing.exampleEnglish ?? item.exampleEnglish,
+      usageNote: existing.usageNote ?? item.usageNote,
+    });
+    return 'exists';
+  }
+  await db.srsCards.put({
+    id,
+    itemType: 'vocab',
+    hanzi: cleanHanzi,
+    pinyin: item.pinyin.trim(),
+    english: item.english.trim(),
+    literalBreakdown: item.literalBreakdown,
+    radicalHint: item.radicalHint,
+    lessonId: item.lessonId ?? (item.source === 'slang' ? 'slang' : 'custom'),
+    source: item.source ?? 'custom',
+    hskLevel: item.hskLevel,
+    exampleHanzi: item.exampleHanzi,
+    examplePinyin: item.examplePinyin,
+    exampleEnglish: item.exampleEnglish,
+    usageNote: item.usageNote,
+    repetitions: 0,
+    intervalDays: 0,
+    easeFactor: 2.5,
+    dueAt: now,
+    lapses: 0,
+    createdAt: now,
+  });
+  return 'added';
+}
+
+export async function saveDictionaryEntryToCache(
+  entry: DictionaryEntry
+): Promise<void> {
+  await db.customDictCache.put({
+    ...entry,
+    source: 'ai-cached',
+    createdAt: Date.now(),
+  });
+}
+
+export async function getCachedDictionaryEntries(): Promise<CachedDictionaryRecord[]> {
+  return db.customDictCache.orderBy('createdAt').reverse().toArray();
+}
+
 export async function getAllLessonProgress(): Promise<LessonProgress[]> {
   return db.lessonProgress.toArray();
 }
@@ -276,6 +417,7 @@ export async function exportAllProgress(): Promise<AppBackupPayload> {
     srsCards,
     unlockedCharacters,
     pinyinLabScore: loadPinyinLabScore(),
+    arcadeHighScores: loadArcadeScores(),
   };
 }
 
@@ -297,6 +439,9 @@ export async function importAllProgress(rawJson: string): Promise<{
   }
   if (parsed.pinyinLabScore) {
     savePinyinLabScore(parsed.pinyinLabScore);
+  }
+  if (parsed.arcadeHighScores) {
+    localStorage.setItem(STORAGE_KEYS.ARCADE_SCORES, JSON.stringify(parsed.arcadeHighScores));
   }
 
   const lessons = Array.isArray(parsed.lessonProgress) ? parsed.lessonProgress : [];
@@ -328,6 +473,7 @@ export async function importAllProgress(rawJson: string): Promise<{
 export async function resetAllProgress(): Promise<void> {
   localStorage.removeItem(STORAGE_KEYS.STATS);
   localStorage.removeItem(STORAGE_KEYS.PINYIN_SCORE);
+  localStorage.removeItem(STORAGE_KEYS.ARCADE_SCORES);
   await db.transaction(
     'rw',
     db.lessonProgress,

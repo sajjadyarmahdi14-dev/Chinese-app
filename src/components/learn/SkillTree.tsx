@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import {
   CheckCircle2,
   ChevronRight,
@@ -39,10 +39,11 @@ export const SkillTree: React.FC = () => {
     lessonProgress,
     openLesson,
     openPinyinLab,
+    skillTreeLevel: selectedLevel,
+    setSkillTreeLevel: setSelectedLevel,
   } = useApp();
 
   const availableLevels = getAvailableHSKLevels();
-  const [selectedLevel, setSelectedLevel] = useState<'all' | HSKLevel>('all');
 
   const allLessons = getAllLessons();
   const completedCount = allLessons.filter((l) => lessonProgress[l.id]?.completed).length;

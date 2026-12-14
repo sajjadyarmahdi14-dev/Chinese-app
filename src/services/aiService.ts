@@ -1,4 +1,10 @@
-import type { AIModelInfo, AIProviderConfig, AITutorMessage } from '../types/app';
+import type {
+  AIModelInfo,
+  AIProviderConfig,
+  AITutorMessage,
+  DictionaryEntry,
+} from '../types/app';
+import { stripPinyinTones, toNumberedPinyin } from '../utils/pinyinUtils';
 
 export function normalizeBaseUrl(url: string): string {
   return url.trim().replace(/\/+$/, '');
@@ -354,4 +360,96 @@ Return a JSON array of objects with exact keys:
     }
   }
   throw new Error('Could not parse generated practice quiz JSON from AI model.');
+}
+
+interface AIDictResponse {
+  hanzi: string;
+  pinyin: string;
+  english: string;
+  partOfSpeech?: string;
+  register?: 'casual' | 'neutral' | 'formal' | 'slang' | 'idiom';
+  usageNote?: string;
+  examples?: { hanzi: string; pinyin: string; english: string }[];
+}
+
+export async function lookupDictionaryWordAI(
+  config: AIProviderConfig,
+  query: string
+): Promise<DictionaryEntry> {
+  const raw = await callChatCompletion(
+    config,
+    [
+      {
+        role: 'system',
+        content:
+          'You are an accurate English-Mandarin Chinese learner dictionary. Return ONLY a valid JSON object (no markdown wrappers).',
+      },
+      {
+        role: 'user',
+        content: `Create a dictionary entry for the English, Pinyin, or Mandarin query: "${query}".
+Return valid JSON with exact keys:
+{
+  "hanzi": "Simplified Chinese word or phrase",
+  "pinyin": "tone-marked Pinyin",
+  "english": "concise clear English meaning(s)",
+  "partOfSpeech": "noun / verb / adj / phrase / idiom",
+  "register": "neutral or casual or formal or slang or idiom",
+  "usageNote": "1-2 sentences explaining usage, tone, or formal vs casual nuance",
+  "examples": [
+    { "hanzi": "Natural example sentence 1.", "pinyin": "Pinyin", "english": "English translation" },
+    { "hanzi": "Natural example sentence 2.", "pinyin": "Pinyin", "english": "English translation" }
+  ]
+}`,
+      },
+    ],
+    600
+  );
+
+  const cleaned = raw
+    .replace(/^```json\s*/i, '')
+    .replace(/^```\s*/i, '')
+    .replace(/```$/i, '')
+    .trim();
+
+  let parsed: Partial<AIDictResponse> | null = null;
+  try {
+    parsed = JSON.parse(cleaned) as Partial<AIDictResponse>;
+  } catch {
+    const match = cleaned.match(/\{[\s\S]*\}/);
+    if (match) {
+      parsed = JSON.parse(match[0]) as Partial<AIDictResponse>;
+    }
+  }
+
+  if (!parsed?.hanzi || !parsed?.english) {
+    throw new Error('AI response could not be parsed into a dictionary entry.');
+  }
+
+  const pinyin = (parsed.pinyin || '').trim();
+  const examples = Array.isArray(parsed.examples)
+    ? parsed.examples.filter((e) => e && e.hanzi && e.english).slice(0, 2)
+    : [];
+
+  return {
+    id: `ai:${parsed.hanzi.trim()}`,
+    hanzi: parsed.hanzi.trim(),
+    pinyin,
+    pinyinNormalized: stripPinyinTones(pinyin),
+    pinyinNumbered: toNumberedPinyin(pinyin),
+    english: parsed.english.trim(),
+    partOfSpeech: parsed.partOfSpeech,
+    register: parsed.register || 'neutral',
+    usageNote: parsed.usageNote,
+    source: 'ai-cached',
+    examples:
+      examples.length > 0
+        ? examples
+        : [
+            {
+              hanzi: `${parsed.hanzi.trim()}。`,
+              pinyin,
+              english: parsed.english.trim(),
+            },
+          ],
+  };
 }

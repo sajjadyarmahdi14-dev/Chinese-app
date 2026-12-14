@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, Bot, Brain, Languages, User } from 'lucide-react';
+import { BookOpen, Bot, Brain, Compass, User } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import type { AppTab } from '../../types/app';
 
@@ -15,7 +15,7 @@ export const BottomNav: React.FC = () => {
     dot?: boolean;
   }[] = [
     { id: 'learn', label: 'Learn', icon: BookOpen },
-    { id: 'characters', label: 'Hanzi', icon: Languages },
+    { id: 'practice', label: 'Practice', icon: Compass },
     { id: 'review', label: 'Review', icon: Brain, badge: dueSrsCount > 0 ? dueSrsCount : undefined },
     { id: 'tutor', label: 'AI Tutor', icon: Bot, dot: aiConfigured },
     { id: 'profile', label: 'Profile', icon: User },
@@ -29,7 +29,9 @@ export const BottomNav: React.FC = () => {
       <div className="mx-auto grid max-w-3xl grid-cols-5 px-1 pt-1.5 pb-1">
         {tabs.map((tab) => {
           const Icon = tab.icon;
-          const active = activeTab === tab.id;
+          const active =
+            activeTab === tab.id ||
+            (tab.id === 'practice' && activeTab === 'characters');
           return (
             <button
               key={tab.id}
