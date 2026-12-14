@@ -16,7 +16,8 @@ import {
   Volume2,
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
-import { diagnoseTTS, speakChinese } from '../../services/ttsService';
+import { diagnoseTTS, speakChinese, waitForVoicesReady } from '../../services/ttsService';
+import type { TTSEnginePreference } from '../../types/app';
 import {
   exportAllProgress,
   getLocalDateString,
@@ -47,16 +48,21 @@ export const ProfileTab: React.FC<{
   const [confirmReset, setConfirmReset] = useState(false);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
-  const refreshVoices = () => {
-    setTtsDiag(diagnoseTTS());
-  };
-
   useEffect(() => {
+    void waitForVoicesReady(600).then(() => {
+      setTtsDiag(diagnoseTTS());
+    });
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
     const handler = () => setTtsDiag(diagnoseTTS());
     window.speechSynthesis.addEventListener('voiceschanged', handler);
     return () => window.speechSynthesis.removeEventListener('voiceschanged', handler);
   }, []);
+
+  const refreshVoices = () => {
+    void waitForVoicesReady(600).then(() => {
+      setTtsDiag(diagnoseTTS());
+    });
+  };
 
   const totalLessons = getAllLessons().length;
   const availableLevels = getAvailableHSKLevels();
@@ -127,7 +133,7 @@ export const ProfileTab: React.FC<{
           </div>
           <div className="flex items-center gap-2">
             <span className="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-[11px] font-bold text-slate-600 dark:text-slate-300">
-              v1.1.0
+              v1.1.1
             </span>
             <span className="rounded-full bg-emerald-100 dark:bg-emerald-950/60 px-3 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300">
               {trackLabel}
@@ -271,6 +277,51 @@ export const ProfileTab: React.FC<{
               >
                 🐢 Slow (0.6x)
               </button>
+            </div>
+          </div>
+
+          {/* Audio Engine Preference (3-Layer Hybrid TTS) */}
+          <div className="sm:col-span-2">
+            <label className="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+              Mandarin Audio Engine Preference
+            </label>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+              {(
+                [
+                  {
+                    id: 'auto',
+                    label: 'Auto (Recommended)',
+                    sub: 'Native/Web TTS + Online fallback',
+                  },
+                  {
+                    id: 'online',
+                    label: 'Online Natural Voice',
+                    sub: 'Crisp web Mandarin audio stream',
+                  },
+                  {
+                    id: 'offline',
+                    label: 'Device Offline Voice',
+                    sub: 'Local system voice pack only',
+                  },
+                ] as { id: TTSEnginePreference; label: string; sub: string }[]
+              ).map((eng) => {
+                const active = (settings.ttsEngine ?? 'auto') === eng.id;
+                return (
+                  <button
+                    key={eng.id}
+                    type="button"
+                    onClick={() => updateSettings({ ttsEngine: eng.id })}
+                    className={`rounded-lg px-2.5 py-2 text-left transition ${
+                      active
+                        ? 'bg-white dark:bg-slate-700 text-emerald-600 dark:text-emerald-300 shadow-xs'
+                        : 'text-slate-600 dark:text-slate-300 hover:bg-white/40 dark:hover:bg-slate-700/40'
+                    }`}
+                  >
+                    <div className="text-xs font-extrabold">{eng.label}</div>
+                    <div className="text-[10px] opacity-75">{eng.sub}</div>
+                  </button>
+                );
+              })}
             </div>
           </div>
 
@@ -435,12 +486,12 @@ export const ProfileTab: React.FC<{
           )}
         </div>
       </div>
-      {/* About v1.1.0 & Send Feedback */}
+      {/* About v1.1.1 & Send Feedback */}
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
-              HanziPath v1.1.0
+              HanziPath v1.1.1
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               Zero-cost, offline-first English-to-Mandarin PWA & Android ecosystem.

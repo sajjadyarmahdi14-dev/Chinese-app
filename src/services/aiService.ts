@@ -1,7 +1,11 @@
 import type {
   AIModelInfo,
   AIProviderConfig,
+  AITutorCorrection,
   AITutorMessage,
+  AITutorMode,
+  AITutorQuizQuestion,
+  AITutorVocabItem,
   DictionaryEntry,
 } from '../types/app';
 import { stripPinyinTones, toNumberedPinyin } from '../utils/pinyinUtils';
@@ -189,6 +193,164 @@ export async function testAIConnection(config: AIProviderConfig): Promise<string
   );
 }
 
+/**
+ * Extracts partial progressive text while a JSON response streams in over SSE,
+ * so the user sees live typing inside the AI bubble immediately.
+ */
+export function extractStreamingPreview(raw: string): {
+  hanzi?: string;
+  pinyin?: string;
+  english?: string;
+} {
+  const matchStringField = (key: string): string | undefined => {
+    const regex = new RegExp(`"${key}"\\s*:\\s*"((?:\\\\.|[^"\\\\])*)`, 's');
+    const m = raw.match(regex);
+    if (!m) return undefined;
+    return m[1]
+      .replace(/\\n/g, '\n')
+      .replace(/\\"/g, '"')
+      .replace(/\\\\/g, '\\');
+  };
+
+  const hanzi = matchStringField('hanzi');
+  const pinyin = matchStringField('pinyin');
+  const english = matchStringField('english');
+  if (hanzi || pinyin || english) {
+    return { hanzi, pinyin, english };
+  }
+
+  const trimmed = raw.trim();
+  if (trimmed && !trimmed.startsWith('{') && !trimmed.startsWith('```')) {
+    return { hanzi: trimmed };
+  }
+  return {};
+}
+
+async function callChatCompletionStream(
+  config: AIProviderConfig,
+  messages: { role: 'system' | 'user' | 'assistant'; content: string }[],
+  maxTokens = 700,
+  onChunk?: (accumulatedRaw: string) => void
+): Promise<string> {
+  const cleanUrl = normalizeBaseUrl(config.baseUrl);
+  if (!cleanUrl) throw new Error('Base URL is not configured.');
+  if (!config.selectedModel.trim()) throw new Error('No AI model selected.');
+
+  const headers: Record<string, string> = {
+    'Content-Type': 'application/json',
+  };
+  if (config.apiKey.trim()) {
+    headers.Authorization = `Bearer ${config.apiKey.trim()}`;
+  }
+
+  let res: Response;
+  try {
+    res = await fetch(`${cleanUrl}/chat/completions`, {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({
+        model: config.selectedModel.trim(),
+        messages,
+        max_tokens: maxTokens,
+        temperature: 0.6,
+        stream: true,
+      }),
+    });
+  } catch (err) {
+    // Fallback cleanly to non-streaming call on fetch issue
+    if (err instanceof TypeError) {
+      return callChatCompletion(config, messages, maxTokens);
+    }
+    throw new Error(formatFetchException(err));
+  }
+
+  if (!res.ok) {
+    // Gracefully fallback to non-streaming if provider rejects stream=true
+    try {
+      return await callChatCompletion(config, messages, maxTokens);
+    } catch {
+      const body = await res.text().catch(() => '');
+      throw new Error(formatHttpError(res.status, body));
+    }
+  }
+
+  const contentType = (res.headers.get('content-type') || '').toLowerCase();
+  if (!contentType.includes('text/event-stream') || !res.body) {
+    // Some endpoints ignore stream=true and return standard JSON directly
+    try {
+      const data = (await res.json()) as {
+        choices?: Array<{ message?: { content?: string } }>;
+      };
+      const content = data.choices?.[0]?.message?.content?.trim();
+      if (content) {
+        onChunk?.(content);
+        return content;
+      }
+    } catch {
+      // fall through to non-streaming call
+    }
+    return callChatCompletion(config, messages, maxTokens);
+  }
+
+  const reader = res.body.getReader();
+  const decoder = new TextDecoder('utf-8');
+  let buffer = '';
+  let accumulated = '';
+
+  try {
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, { stream: true });
+
+      const lines = buffer.split('\n');
+      buffer = lines.pop() ?? '';
+
+      for (const rawLine of lines) {
+        const line = rawLine.trim();
+        if (!line.startsWith('data:')) continue;
+        const payload = line.slice(5).trim();
+        if (!payload || payload === '[DONE]') continue;
+
+        try {
+          const parsed = JSON.parse(payload) as {
+            choices?: Array<{
+              delta?: { content?: string };
+              message?: { content?: string };
+            }>;
+          };
+          const delta =
+            parsed.choices?.[0]?.delta?.content ??
+            parsed.choices?.[0]?.message?.content ??
+            '';
+          if (delta) {
+            accumulated += delta;
+            onChunk?.(accumulated);
+          }
+        } catch {
+          // Ignore malformed keepalive SSE comment chunks
+        }
+      }
+    }
+  } catch {
+    if (!accumulated.trim()) {
+      return callChatCompletion(config, messages, maxTokens);
+    }
+  } finally {
+    try {
+      reader.releaseLock();
+    } catch {
+      // ignore
+    }
+  }
+
+  const trimmed = accumulated.trim();
+  if (!trimmed) {
+    return callChatCompletion(config, messages, maxTokens);
+  }
+  return trimmed;
+}
+
 export async function explainMandarinGrammar(
   config: AIProviderConfig,
   sentence: string,
@@ -218,6 +380,9 @@ export interface TutorStructuredReply {
   pinyin: string;
   english: string;
   grammarTip?: string;
+  correction?: AITutorCorrection;
+  vocabItems?: AITutorVocabItem[];
+  quizQuestion?: AITutorQuizQuestion;
 }
 
 function parseTutorJSON(raw: string): TutorStructuredReply {
@@ -227,31 +392,67 @@ function parseTutorJSON(raw: string): TutorStructuredReply {
     .replace(/```$/i, '')
     .trim();
 
+  const normalize = (obj: Partial<TutorStructuredReply>): TutorStructuredReply => {
+    const validVocab = Array.isArray(obj.vocabItems)
+      ? obj.vocabItems.filter(
+          (v): v is AITutorVocabItem =>
+            Boolean(v && typeof v.hanzi === 'string' && v.hanzi.trim())
+        )
+      : undefined;
+
+    const validCorrection =
+      obj.correction &&
+      typeof obj.correction.correctedHanzi === 'string'
+        ? {
+            isCorrect: Boolean(obj.correction.isCorrect),
+            correctedHanzi: obj.correction.correctedHanzi,
+            correctedPinyin: obj.correction.correctedPinyin || '',
+            explanation: obj.correction.explanation || '',
+          }
+        : undefined;
+
+    const validQuiz =
+      obj.quizQuestion &&
+      typeof obj.quizQuestion.prompt === 'string' &&
+      Array.isArray(obj.quizQuestion.options) &&
+      obj.quizQuestion.options.length >= 2
+        ? {
+            prompt: obj.quizQuestion.prompt,
+            options: obj.quizQuestion.options.slice(0, 4),
+            correctIndex:
+              typeof obj.quizQuestion.correctIndex === 'number'
+                ? Math.max(0, Math.min(obj.quizQuestion.options.length - 1, obj.quizQuestion.correctIndex))
+                : 0,
+            explanation: obj.quizQuestion.explanation || '',
+          }
+        : undefined;
+
+    return {
+      hanzi: obj.hanzi || '',
+      pinyin: obj.pinyin || '',
+      english: obj.english || '',
+      grammarTip: obj.grammarTip,
+      correction: validCorrection,
+      vocabItems: validVocab && validVocab.length > 0 ? validVocab : undefined,
+      quizQuestion: validQuiz,
+    };
+  };
+
   try {
     const obj = JSON.parse(cleaned) as Partial<TutorStructuredReply>;
-    if (obj.hanzi) {
-      return {
-        hanzi: obj.hanzi,
-        pinyin: obj.pinyin || '',
-        english: obj.english || '',
-        grammarTip: obj.grammarTip,
-      };
+    if (obj.hanzi || obj.correction || obj.quizQuestion) {
+      return normalize(obj);
     }
   } catch {
     const jsonMatch = cleaned.match(/\{[\s\S]*\}/);
     if (jsonMatch) {
       try {
         const obj = JSON.parse(jsonMatch[0]) as Partial<TutorStructuredReply>;
-        if (obj.hanzi) {
-          return {
-            hanzi: obj.hanzi,
-            pinyin: obj.pinyin || '',
-            english: obj.english || '',
-            grammarTip: obj.grammarTip,
-          };
+        if (obj.hanzi || obj.correction || obj.quizQuestion) {
+          return normalize(obj);
         }
       } catch {
-        // fall through to heuristic line parser
+        // fall through to heuristic parser
       }
     }
   }
@@ -296,6 +497,143 @@ Respond ONLY as valid JSON with keys:
   );
 
   return parseTutorJSON(reply);
+}
+
+export interface AdvancedTutorTurnParams {
+  config: AIProviderConfig;
+  mode: AITutorMode;
+  scenarioPrompt: string;
+  history: AITutorMessage[];
+  userMessage: string;
+  hskLevel: number;
+  focusSrsWords?: { hanzi: string; pinyin: string; english: string }[];
+  onStreamUpdate?: (preview: {
+    hanzi?: string;
+    pinyin?: string;
+    english?: string;
+  }) => void;
+}
+
+export async function sendAdvancedTutorTurn({
+  config,
+  mode,
+  scenarioPrompt,
+  history,
+  userMessage,
+  hskLevel,
+  focusSrsWords = [],
+  onStreamUpdate,
+}: AdvancedTutorTurnParams): Promise<TutorStructuredReply> {
+  const srsContext =
+    focusSrsWords.length > 0
+      ? `\nLearner's weak/due SRS words to weave naturally into your reply when helpful: ${focusSrsWords
+          .slice(0, 5)
+          .map((w) => `${w.hanzi} (${w.pinyin}: ${w.english})`)
+          .join(', ')}.`
+      : '';
+
+  let systemInstruction = '';
+  let maxTokens = 650;
+
+  if (mode === 'grammar') {
+    systemInstruction = `You are a STRICT, caring Mandarin Grammar Coach tailoring feedback for HSK ${hskLevel}.${srsContext}
+Evaluate the learner's latest Chinese message rigorously for grammar order, particle choice (了/过/的/地/得/把/被), measure words, and native phrasing.
+Respond ONLY as valid JSON:
+{
+  "correction": {
+    "isCorrect": true or false,
+    "correctedHanzi": "Exact corrected or elevated natural Mandarin phrasing",
+    "correctedPinyin": "Full tone-marked Pinyin for correctedHanzi",
+    "explanation": "Concise grammatical diagnosis + why native speakers say it this way"
+  },
+  "hanzi": "Follow-up Mandarin reply (1-2 sentences at HSK ${hskLevel})",
+  "pinyin": "Tone-marked Pinyin for hanzi",
+  "english": "English translation for hanzi",
+  "vocabItems": [
+    { "hanzi": "key word/phrase", "pinyin": "pinyin", "english": "meaning" }
+  ]
+}`;
+  } else if (mode === 'exam') {
+    maxTokens = 750;
+    systemInstruction = `You are an official HSK ${hskLevel} Exam Simulator & Tutor.${srsContext}
+Scenario context: ${scenarioPrompt}.
+If the learner answered an earlier question, briefly grade & explain their answer first in "grammarTip", then present ONE realistic HSK ${hskLevel} multiple-choice reading/grammar/translation question.
+Respond ONLY as valid JSON:
+{
+  "hanzi": "Target Mandarin prompt or reading snippet at HSK ${hskLevel} level",
+  "pinyin": "Full tone-marked Pinyin",
+  "english": "English context/translation",
+  "grammarTip": "Brief feedback on learner's previous answer (optional)",
+  "quizQuestion": {
+    "prompt": "Clear HSK ${hskLevel} question prompt in English or Chinese",
+    "options": ["Option A", "Option B", "Option C", "Option D"],
+    "correctIndex": 0,
+    "explanation": "Concise explanation of why the correct option fits best"
+  },
+  "vocabItems": [
+    { "hanzi": "word", "pinyin": "pinyin", "english": "meaning" }
+  ]
+}`;
+  } else if (mode === 'story') {
+    maxTokens = 950;
+    systemInstruction = `You are a Graded Mandarin Story & Custom Lesson Author writing at HSK ${hskLevel} level.${srsContext}
+Write an engaging 4–6 sentence Mandarin mini-story on the learner's topic, include key vocabulary cards, and add 1 comprehension quiz question.
+Respond ONLY as valid JSON:
+{
+  "hanzi": "Complete 4-6 sentence Mandarin mini-story tailored to HSK ${hskLevel}",
+  "pinyin": "Full tone-marked Pinyin for the story",
+  "english": "Natural English translation of the story",
+  "grammarTip": "1 key grammar structure highlighted in this mini-story",
+  "vocabItems": [
+    { "hanzi": "word 1", "pinyin": "pinyin", "english": "meaning" },
+    { "hanzi": "word 2", "pinyin": "pinyin", "english": "meaning" }
+  ],
+  "quizQuestion": {
+    "prompt": "Story comprehension question",
+    "options": ["Choice A", "Choice B", "Choice C"],
+    "correctIndex": 0,
+    "explanation": "Why this choice is right based on the story"
+  }
+}`;
+  } else {
+    systemInstruction = `You are a friendly Mandarin Conversation Partner at HSK ${hskLevel} level. Scenario: ${scenarioPrompt}.${srsContext}
+Speak naturally in Chinese matched to HSK ${hskLevel}, keep replies conversational (1–3 sentences), and highlight 3–5 useful Mandarin words/phrases so the learner can tap to save them.
+Respond ONLY as valid JSON:
+{
+  "hanzi": "Natural Mandarin reply",
+  "pinyin": "Full tone-marked Pinyin",
+  "english": "Natural English translation",
+  "grammarTip": "Brief helpful nuance or feedback tip on user's message (optional)",
+  "vocabItems": [
+    { "hanzi": "useful word", "pinyin": "pinyin", "english": "meaning" }
+  ]
+}`;
+  }
+
+  const recentHistory = history.slice(-10).map((m) => ({
+    role: m.role,
+    content: m.role === 'assistant' && m.hanzi ? m.hanzi : m.rawText,
+  }));
+
+  const raw = await callChatCompletionStream(
+    config,
+    [
+      { role: 'system', content: systemInstruction },
+      ...recentHistory,
+      { role: 'user', content: userMessage },
+    ],
+    maxTokens,
+    onStreamUpdate
+      ? (accumulated) => {
+          const preview = extractStreamingPreview(accumulated);
+          if (preview.hanzi || preview.pinyin || preview.english) {
+            onStreamUpdate(preview);
+          }
+        }
+      : undefined
+  );
+
+  return parseTutorJSON(raw);
 }
 
 export interface CustomPracticeItem {

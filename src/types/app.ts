@@ -124,11 +124,14 @@ export interface UserStats {
   todayDate: string;
 }
 
+export type TTSEnginePreference = 'auto' | 'online' | 'offline';
+
 export interface UserSettings {
   theme: ThemeMode;
   pinyinMode: PinyinDisplayMode;
   ttsVoiceURI: string;
   ttsSpeed: 'normal' | 'slow';
+  ttsEngine: TTSEnginePreference;
   showStrokeHints: boolean;
 }
 
@@ -150,15 +153,52 @@ export interface AIModelInfo {
   isFree: boolean;
 }
 
+export type AITutorMode = 'chat' | 'grammar' | 'exam' | 'story';
+
+export interface AITutorCorrection {
+  isCorrect: boolean;
+  correctedHanzi: string;
+  correctedPinyin: string;
+  explanation: string;
+}
+
+export interface AITutorVocabItem {
+  hanzi: string;
+  pinyin: string;
+  english: string;
+}
+
+export interface AITutorQuizQuestion {
+  prompt: string;
+  options: string[];
+  correctIndex: number;
+  explanation: string;
+}
+
+export interface AITutorSession {
+  id: string;
+  title: string;
+  mode: AITutorMode;
+  scenarioId: string;
+  hskLevel: number;
+  createdAt: number;
+  updatedAt: number;
+}
+
 export interface AITutorMessage {
   id: string;
   role: 'user' | 'assistant';
+  sessionId?: string;
   scenarioId?: string;
+  mode?: AITutorMode;
   rawText: string;
   hanzi?: string;
   pinyin?: string;
   english?: string;
   grammarTip?: string;
+  correction?: AITutorCorrection;
+  vocabItems?: AITutorVocabItem[];
+  quizQuestion?: AITutorQuizQuestion;
   createdAt: number;
 }
 

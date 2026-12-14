@@ -1,5 +1,11 @@
+import { Capacitor } from '@capacitor/core';
+import { TextToSpeech } from '@capacitor-community/text-to-speech';
+import { loadSettings } from '../db/storage';
+import type { TTSEnginePreference } from '../types/app';
+
 export interface TTSDiagnostic {
   supported: boolean;
+  isNativeCapacitor: boolean;
   hasChineseVoice: boolean;
   hasZhCNVoice: boolean;
   chineseVoices: SpeechSynthesisVoice[];
@@ -11,28 +17,55 @@ export interface TTSDiagnostic {
 export interface SpeakOptions {
   speed?: 'normal' | 'slow';
   voiceURI?: string;
+  engine?: TTSEnginePreference;
   onStart?: () => void;
   onEnd?: () => void;
   onError?: (reason: string) => void;
 }
 
+let activePlaybackToken = 0;
+let activeAudioEl: HTMLAudioElement | null = null;
+let voicesLoadPromise: Promise<SpeechSynthesisVoice[]> | null = null;
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 export function isTTSSupported(): boolean {
-  return typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+  return (
+    Capacitor.isNativePlatform() ||
+    (typeof window !== 'undefined' &&
+      'speechSynthesis' in window &&
+      typeof SpeechSynthesisUtterance !== 'undefined') ||
+    typeof Audio !== 'undefined'
+  );
+}
+
+export function isWebSpeechSupported(): boolean {
+  return (
+    typeof window !== 'undefined' &&
+    'speechSynthesis' in window &&
+    typeof SpeechSynthesisUtterance !== 'undefined'
+  );
 }
 
 export function getAllVoices(): SpeechSynthesisVoice[] {
-  if (!isTTSSupported()) return [];
-  return window.speechSynthesis.getVoices();
+  if (!isWebSpeechSupported()) return [];
+  try {
+    return window.speechSynthesis.getVoices();
+  } catch {
+    return [];
+  }
 }
 
-export function getMandarinVoices(): SpeechSynthesisVoice[] {
-  const voices = getAllVoices();
-  const zhVoices = voices.filter((v) => /^zh([-_]|$)/i.test(v.lang));
+export function getMandarinVoices(voicesInput?: SpeechSynthesisVoice[]): SpeechSynthesisVoice[] {
+  const voices = voicesInput ?? getAllVoices();
+  const zhVoices = voices.filter((v) => /^(zh|cmn)([-_]|$)/i.test(v.lang));
   return zhVoices.sort((a, b) => {
     const score = (v: SpeechSynthesisVoice) => {
       const lang = v.lang.toLowerCase();
       if (lang === 'zh-cn' || lang === 'zh_cn') return 0;
-      if (lang.includes('hans') || lang.includes('cmn')) return 1;
+      if (lang.includes('hans') || lang.includes('cmn-hans') || lang === 'cmn') return 1;
       if (lang.startsWith('zh')) return 2;
       return 3;
     };
@@ -40,108 +73,563 @@ export function getMandarinVoices(): SpeechSynthesisVoice[] {
   });
 }
 
+/**
+ * Waits for browser voices to finish initializing (important on Chrome/Android where
+ * window.speechSynthesis.getVoices() initially returns [] until `voiceschanged`).
+ */
+export function waitForVoicesReady(timeoutMs = 500): Promise<SpeechSynthesisVoice[]> {
+  if (!isWebSpeechSupported()) return Promise.resolve([]);
+  const existing = getAllVoices();
+  if (existing.length > 0) return Promise.resolve(existing);
+
+  if (voicesLoadPromise) return voicesLoadPromise;
+
+  voicesLoadPromise = new Promise<SpeechSynthesisVoice[]>((resolve) => {
+    let settled = false;
+    const synth = window.speechSynthesis;
+
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      voicesLoadPromise = null;
+      if (typeof synth.removeEventListener === 'function') {
+        synth.removeEventListener('voiceschanged', onVoicesChanged);
+      }
+      resolve(getAllVoices());
+    };
+
+    const onVoicesChanged = () => {
+      if (getAllVoices().length > 0) {
+        finish();
+      }
+    };
+
+    if (typeof synth.addEventListener === 'function') {
+      synth.addEventListener('voiceschanged', onVoicesChanged);
+    }
+
+    setTimeout(finish, timeoutMs);
+  });
+
+  return voicesLoadPromise;
+}
+
 export function diagnoseTTS(): TTSDiagnostic {
-  if (!isTTSSupported()) {
+  const isNative = Capacitor.isNativePlatform();
+  const webSupported = isWebSpeechSupported();
+  const allVoices = getAllVoices();
+  const chineseVoices = getMandarinVoices(allVoices);
+  const hasZhCN = chineseVoices.some((v) => /^zh[-_]cn/i.test(v.lang));
+
+  if (isNative) {
     return {
-      supported: false,
+      supported: true,
+      isNativeCapacitor: true,
+      hasChineseVoice: true,
+      hasZhCNVoice: true,
+      chineseVoices,
+      allVoicesCount: allVoices.length,
+      statusMessage: 'Android Native TTS Engine Active (Capacitor) + Online Audio Fallback.',
+      recommendation:
+        'Mandarin pronunciation uses Android system TTS automatically and silently switches to online audio if a local zh-CN voice pack is missing.',
+    };
+  }
+
+  if (!webSupported) {
+    return {
+      supported: typeof Audio !== 'undefined',
+      isNativeCapacitor: false,
       hasChineseVoice: false,
       hasZhCNVoice: false,
       chineseVoices: [],
       allVoicesCount: 0,
-      statusMessage: 'Web Speech Synthesis API is not supported in this browser.',
+      statusMessage: 'Web Speech API unavailable — Online Natural Audio fallback active.',
       recommendation:
-        'Try opening HanziPath in Chrome, Edge, or Safari to enable native Mandarin audio playback.',
+        'Keep Audio Engine on "Auto (Recommended)" so Mandarin audio streams reliably.',
     };
   }
-
-  const allVoices = getAllVoices();
-  const chineseVoices = getMandarinVoices();
-  const hasZhCN = chineseVoices.some((v) => /^zh[-_]cn/i.test(v.lang));
 
   if (allVoices.length === 0) {
     return {
       supported: true,
+      isNativeCapacitor: false,
       hasChineseVoice: false,
       hasZhCNVoice: false,
       chineseVoices: [],
       allVoicesCount: 0,
-      statusMessage: 'No system TTS voices loaded yet (browser may still be initializing voices).',
+      statusMessage: 'System voices still loading (Auto mode uses Online Fallback when needed).',
       recommendation:
-        'Tap "Refresh Voices" below. If none appear, install Google Speech Services or a Chinese TTS voice in your device settings.',
+        'Tap "Refresh" or test audio directly. For 100% offline speech, install Google TTS Chinese (China) voice in Android Settings.',
     };
   }
 
   if (chineseVoices.length === 0) {
     return {
       supported: true,
+      isNativeCapacitor: false,
       hasChineseVoice: false,
       hasZhCNVoice: false,
       chineseVoices: [],
       allVoicesCount: allVoices.length,
-      statusMessage: `Found ${allVoices.length} voice(s), but none are Mandarin/Chinese (zh-CN).`,
+      statusMessage: `No offline zh-CN voice detected (${allVoices.length} other voices) — Online Fallback ready.`,
       recommendation:
-        'Install Chinese (Simplified, China) voice data in your OS/Android Text-to-Speech settings so Mandarin audio plays accurately.',
+        'In "Auto" mode, Mandarin plays seamlessly online. To unlock 100% offline TTS on Android/desktop, install Chinese (China) in Google Speech Services.',
     };
   }
 
   return {
     supported: true,
+    isNativeCapacitor: false,
     hasChineseVoice: true,
     hasZhCNVoice: hasZhCN,
     chineseVoices,
     allVoicesCount: allVoices.length,
     statusMessage: hasZhCN
-      ? `Mandarin (zh-CN) ready — ${chineseVoices.length} Chinese voice(s) available.`
-      : `Chinese voice found (${chineseVoices[0].lang}), though exact zh-CN was not listed.`,
-    recommendation: 'Audio playback works 100% offline using your selected device voice.',
+      ? `Mandarin (zh-CN) ready — ${chineseVoices.length} offline Chinese voice(s) + Auto fallback.`
+      : `Chinese voice found (${chineseVoices[0].lang}) + Auto online fallback ready.`,
+    recommendation:
+      'Works 100% offline with your selected voice, with silent online fallback if synthesis fails.',
   };
 }
 
-export function stopSpeaking(): void {
-  if (isTTSSupported()) {
-    window.speechSynthesis.cancel();
+export async function diagnoseNativeCapacitorTTS(): Promise<{
+  nativeSupported: boolean;
+  zhSupported: boolean;
+}> {
+  if (!Capacitor.isNativePlatform()) {
+    return { nativeSupported: false, zhSupported: false };
+  }
+  try {
+    const res = await TextToSpeech.isLanguageSupported({ lang: 'zh-CN' });
+    return { nativeSupported: true, zhSupported: Boolean(res.supported) };
+  } catch {
+    return { nativeSupported: true, zhSupported: false };
   }
 }
 
-export function speakChinese(text: string, options: SpeakOptions = {}): boolean {
-  if (!isTTSSupported() || !text.trim()) {
-    options.onError?.('Speech synthesis unavailable');
+export function stopSpeaking(): void {
+  activePlaybackToken += 1;
+
+  if (activeAudioEl) {
+    try {
+      activeAudioEl.onended = null;
+      activeAudioEl.onerror = null;
+      activeAudioEl.onplaying = null;
+      activeAudioEl.pause();
+      activeAudioEl.removeAttribute('src');
+      activeAudioEl.load();
+    } catch {
+      // ignore media cleanup error
+    }
+    activeAudioEl = null;
+  }
+
+  if (Capacitor.isNativePlatform()) {
+    void TextToSpeech.stop().catch(() => {});
+  }
+
+  if (isWebSpeechSupported()) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch {
+      // ignore synth cancel error
+    }
+  }
+}
+
+/**
+ * Layer 1: Native Android/iOS TTS via Capacitor plugin
+ */
+async function tryCapacitorTTS(
+  text: string,
+  rate: number,
+  token: number,
+  onStarted: () => void
+): Promise<boolean> {
+  if (!Capacitor.isNativePlatform()) return false;
+  try {
+    await TextToSpeech.stop().catch(() => {});
+    if (token !== activePlaybackToken) return true;
+
+    const support = await TextToSpeech.isLanguageSupported({ lang: 'zh-CN' }).catch(() => ({
+      supported: true,
+    }));
+    if (token !== activePlaybackToken) return true;
+    if (!support.supported) {
+      return false;
+    }
+
+    onStarted();
+    await TextToSpeech.speak({
+      text,
+      lang: 'zh-CN',
+      rate,
+      pitch: 1.0,
+      volume: 1.0,
+      category: 'ambient',
+    });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Layer 2: Fixed Web Speech API
+ * - Waits for `voiceschanged`
+ * - Skips cleanly if zero Mandarin voices exist (prevents Android synthesis-failed loops)
+ * - Cancels prior utterance and applies a 50ms debounce before calling `speak()`
+ */
+async function tryWebSpeechTTS(
+  text: string,
+  rate: number,
+  voiceURI: string | undefined,
+  token: number,
+  onStarted: () => void
+): Promise<boolean> {
+  if (!isWebSpeechSupported()) return false;
+
+  const allVoices = await waitForVoicesReady(500);
+  if (token !== activePlaybackToken) return true;
+
+  const chineseVoices = getMandarinVoices(allVoices);
+  const selectedVoice = voiceURI
+    ? allVoices.find((v) => v.voiceURI === voiceURI)
+    : undefined;
+  const targetVoice = selectedVoice ?? chineseVoices[0];
+
+  if (!targetVoice && chineseVoices.length === 0) {
     return false;
   }
 
   const synth = window.speechSynthesis;
-  synth.cancel();
-
-  const utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = 'zh-CN';
-  utterance.rate = options.speed === 'slow' ? 0.6 : 1.0;
-  utterance.pitch = 1.0;
-
-  const chineseVoices = getMandarinVoices();
-  if (options.voiceURI) {
-    const chosen = getAllVoices().find((v) => v.voiceURI === options.voiceURI);
-    if (chosen) {
-      utterance.voice = chosen;
-    } else if (chineseVoices[0]) {
-      utterance.voice = chineseVoices[0];
-    }
-  } else if (chineseVoices[0]) {
-    utterance.voice = chineseVoices[0];
+  try {
+    synth.cancel();
+  } catch {
+    // ignore cancel failure
   }
 
-  utterance.onstart = () => options.onStart?.();
-  utterance.onend = () => options.onEnd?.();
-  utterance.onerror = (e) => {
-    if (e.error !== 'interrupted' && e.error !== 'canceled') {
-      options.onError?.(e.error || 'TTS playback failed');
+  // Mandatory 50ms debounce after synth.cancel() to bypass Chrome Android synthesis race condition
+  await sleep(50);
+  if (token !== activePlaybackToken) return true;
+
+  return new Promise<boolean>((resolve) => {
+    let settled = false;
+    let started = false;
+
+    const finish = (ok: boolean) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(startWatchdog);
+      resolve(ok);
+    };
+
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'zh-CN';
+    utterance.rate = rate;
+    utterance.pitch = 1.0;
+    if (targetVoice) {
+      utterance.voice = targetVoice;
+    }
+
+    // Watchdog if Android Chromium quietly drops onstart without firing onerror
+    const startWatchdog = setTimeout(() => {
+      if (!started) {
+        try {
+          synth.cancel();
+        } catch {
+          // ignore
+        }
+        finish(false);
+      }
+    }, 1800);
+
+    utterance.onstart = () => {
+      started = true;
+      clearTimeout(startWatchdog);
+      if (token === activePlaybackToken) {
+        onStarted();
+      }
+    };
+
+    utterance.onend = () => {
+      finish(true);
+    };
+
+    utterance.onerror = (e) => {
+      if (e.error === 'interrupted' || e.error === 'canceled') {
+        finish(true);
+      } else {
+        finish(false);
+      }
+    };
+
+    try {
+      synth.speak(utterance);
+    } catch {
+      finish(false);
+    }
+  });
+}
+
+function splitSpeechChunks(text: string, maxLen = 140): string[] {
+  const clean = text.trim();
+  if (clean.length <= maxLen) return [clean];
+  const rawParts = clean
+    .split(/([。！？；.!?\n]+)/)
+    .reduce<string[]>((acc, part) => {
+      if (!part) return acc;
+      if (/^[。！？；.!?\n]+$/.test(part) && acc.length > 0) {
+        acc[acc.length - 1] += part;
+      } else {
+        acc.push(part.trim());
+      }
+      return acc;
+    }, [])
+    .filter(Boolean);
+
+  return rawParts.length > 0 ? rawParts : [clean];
+}
+
+function playSingleAudioUrl(
+  url: string,
+  playbackRate: number,
+  token: number,
+  onStarted: () => void
+): Promise<boolean> {
+  if (typeof Audio === 'undefined') return Promise.resolve(false);
+
+  return new Promise<boolean>((resolve) => {
+    if (token !== activePlaybackToken) {
+      resolve(true);
+      return;
+    }
+
+    const audio = new Audio();
+    audio.preload = 'auto';
+    activeAudioEl = audio;
+
+    let settled = false;
+    let started = false;
+
+    const cleanup = () => {
+      clearTimeout(timeoutId);
+      audio.onplaying = null;
+      audio.onended = null;
+      audio.onerror = null;
+      if (activeAudioEl === audio) {
+        activeAudioEl = null;
+      }
+    };
+
+    const finish = (ok: boolean) => {
+      if (settled) return;
+      settled = true;
+      cleanup();
+      resolve(ok);
+    };
+
+    const timeoutId = setTimeout(() => {
+      if (!started) {
+        try {
+          audio.pause();
+        } catch {
+          // ignore
+        }
+        finish(false);
+      }
+    }, 6500);
+
+    audio.onplaying = () => {
+      started = true;
+      try {
+        audio.playbackRate = playbackRate;
+      } catch {
+        // ignore unsupported playbackRate
+      }
+      if (token === activePlaybackToken) {
+        onStarted();
+      }
+    };
+
+    audio.onended = () => {
+      finish(true);
+    };
+
+    audio.onerror = () => {
+      finish(false);
+    };
+
+    try {
+      audio.src = url;
+      audio.playbackRate = playbackRate;
+      const playPromise = audio.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {
+          finish(false);
+        });
+      }
+    } catch {
+      finish(false);
+    }
+  });
+}
+
+/**
+ * Layer 3: Automatic Free Online Audio Fallback (Youdao + Google Translate TTS)
+ */
+async function tryOnlineAudioTTS(
+  text: string,
+  playbackRate: number,
+  token: number,
+  onStarted: () => void
+): Promise<boolean> {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    return false;
+  }
+
+  const chunks = splitSpeechChunks(text);
+  let signaledStart = false;
+  const triggerStartOnce = () => {
+    if (!signaledStart) {
+      signaledStart = true;
+      onStarted();
     }
   };
 
-  try {
-    synth.speak(utterance);
-    return true;
-  } catch {
-    options.onError?.('Failed to trigger speech synthesis');
+  for (const chunk of chunks) {
+    if (token !== activePlaybackToken) return true;
+
+    const encoded = encodeURIComponent(chunk);
+    const youdaoUrl = `https://dict.youdao.com/dictvoice?audio=${encoded}&le=zh`;
+    const googleUrl = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=zh-CN&q=${encoded}`;
+
+    const okPrimary = await playSingleAudioUrl(
+      youdaoUrl,
+      playbackRate,
+      token,
+      triggerStartOnce
+    );
+    if (okPrimary) continue;
+    if (token !== activePlaybackToken) return true;
+
+    const okSecondary = await playSingleAudioUrl(
+      googleUrl,
+      playbackRate,
+      token,
+      triggerStartOnce
+    );
+    if (!okSecondary) {
+      return false;
+    }
+  }
+
+  return true;
+}
+
+async function runHybridSpeech(
+  text: string,
+  options: SpeakOptions,
+  token: number
+): Promise<void> {
+  const settings = loadSettings();
+  const engine: TTSEnginePreference = options.engine ?? settings.ttsEngine ?? 'auto';
+  const isSlow = options.speed === 'slow';
+  const nativeRate = isSlow ? 0.6 : 1.0;
+  const audioRate = isSlow ? 0.65 : 1.0;
+
+  let started = false;
+  const notifyStart = () => {
+    if (!started && token === activePlaybackToken) {
+      started = true;
+      options.onStart?.();
+    }
+  };
+
+  const notifyEndIfCurrent = () => {
+    if (token === activePlaybackToken) {
+      options.onEnd?.();
+    }
+  };
+
+  let success = false;
+
+  if (engine === 'online') {
+    success = await tryOnlineAudioTTS(text, audioRate, token, notifyStart);
+    if (!success && token === activePlaybackToken) {
+      success = await tryCapacitorTTS(text, nativeRate, token, notifyStart);
+    }
+    if (!success && token === activePlaybackToken) {
+      success = await tryWebSpeechTTS(
+        text,
+        nativeRate,
+        options.voiceURI,
+        token,
+        notifyStart
+      );
+    }
+  } else if (engine === 'offline') {
+    success = await tryCapacitorTTS(text, nativeRate, token, notifyStart);
+    if (!success && token === activePlaybackToken) {
+      success = await tryWebSpeechTTS(
+        text,
+        nativeRate,
+        options.voiceURI,
+        token,
+        notifyStart
+      );
+    }
+  } else {
+    // 'auto' (Recommended): Layer 1 Native -> Layer 2 Fixed Web Speech -> Layer 3 Free Audio Fallback
+    success = await tryCapacitorTTS(text, nativeRate, token, notifyStart);
+    if (!success && token === activePlaybackToken) {
+      success = await tryWebSpeechTTS(
+        text,
+        nativeRate,
+        options.voiceURI,
+        token,
+        notifyStart
+      );
+    }
+    if (!success && token === activePlaybackToken) {
+      success = await tryOnlineAudioTTS(text, audioRate, token, notifyStart);
+    }
+  }
+
+  if (token !== activePlaybackToken) {
+    return;
+  }
+
+  if (success) {
+    notifyEndIfCurrent();
+    return;
+  }
+
+  const offline = typeof navigator !== 'undefined' && navigator.onLine === false;
+  if (offline) {
+    options.onError?.(
+      'Offline & no Chinese voice found — install Google TTS Chinese (zh-CN) voice in device Settings.'
+    );
+  } else if (engine === 'offline') {
+    options.onError?.(
+      'No offline Chinese voice installed. Switch Audio Engine to Auto (Recommended) or install Google TTS Chinese voice.'
+    );
+  } else {
+    options.onError?.(
+      'Audio playback blocked or offline. Tap speaker again or install Google TTS zh-CN voice.'
+    );
+  }
+}
+
+export function speakChinese(text: string, options: SpeakOptions = {}): boolean {
+  const clean = text.trim();
+  if (!clean) {
     return false;
   }
+
+  stopSpeaking();
+  const token = activePlaybackToken;
+
+  void runHybridSpeech(clean, options, token);
+  return true;
 }

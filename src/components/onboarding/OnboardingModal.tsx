@@ -37,7 +37,7 @@ export const OnboardingModal: React.FC = () => {
           </div>
           <div className="inline-flex items-center gap-1 rounded-full bg-emerald-100 dark:bg-emerald-950/60 px-3 py-0.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
             <Sparkles className="h-3 w-3" />
-            <span>HanziPath v1.1.0 · 100% Free & Offline</span>
+            <span>HanziPath v1.1.1 · 100% Free & Offline</span>
           </div>
           <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
             Choose Your Mandarin Starting Point

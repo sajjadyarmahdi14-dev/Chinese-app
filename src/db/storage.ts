@@ -2,6 +2,7 @@ import Dexie, { type Table } from 'dexie';
 import type {
   AIProviderConfig,
   AITutorMessage,
+  AITutorSession,
   AppBackupPayload,
   ArcadeHighScores,
   DictionaryEntry,
@@ -30,6 +31,7 @@ class HanziPathDatabase extends Dexie {
   unlockedCharacters!: Table<UnlockedCharacterRecord, string>;
   hanziStrokeCache!: Table<HanziStrokeCacheEntry, string>;
   aiMessages!: Table<AITutorMessage, string>;
+  aiSessions!: Table<AITutorSession, string>;
   customDictCache!: Table<CachedDictionaryRecord, string>;
 
   constructor() {
@@ -47,6 +49,15 @@ class HanziPathDatabase extends Dexie {
       unlockedCharacters: 'char, lessonId, mastered, unlockedAt',
       hanziStrokeCache: 'char, cachedAt',
       aiMessages: 'id, createdAt, scenarioId',
+      customDictCache: 'id, hanzi, pinyinNormalized, createdAt',
+    });
+    this.version(3).stores({
+      lessonProgress: 'lessonId, completed, lastCompletedAt',
+      srsCards: 'id, dueAt, lessonId, itemType',
+      unlockedCharacters: 'char, lessonId, mastered, unlockedAt',
+      hanziStrokeCache: 'char, cachedAt',
+      aiMessages: 'id, sessionId, createdAt, scenarioId',
+      aiSessions: 'id, updatedAt, mode',
       customDictCache: 'id, hanzi, pinyinNormalized, createdAt',
     });
   }
@@ -91,6 +102,7 @@ export const DEFAULT_SETTINGS: UserSettings = {
   pinyinMode: 'both',
   ttsVoiceURI: '',
   ttsSpeed: 'normal',
+  ttsEngine: 'auto',
   showStrokeHints: true,
 };
 
@@ -333,6 +345,38 @@ export async function saveDictionaryEntryToCache(
 
 export async function getCachedDictionaryEntries(): Promise<CachedDictionaryRecord[]> {
   return db.customDictCache.orderBy('createdAt').reverse().toArray();
+}
+
+export async function createAISession(session: AITutorSession): Promise<void> {
+  await db.aiSessions.put(session);
+}
+
+export async function listAISessions(): Promise<AITutorSession[]> {
+  return db.aiSessions.orderBy('updatedAt').reverse().toArray();
+}
+
+export async function touchAISession(
+  sessionId: string,
+  title?: string
+): Promise<void> {
+  const existing = await db.aiSessions.get(sessionId);
+  if (!existing) return;
+  await db.aiSessions.put({
+    ...existing,
+    ...(title ? { title } : {}),
+    updatedAt: Date.now(),
+  });
+}
+
+export async function deleteAISession(sessionId: string): Promise<void> {
+  await db.transaction('rw', db.aiSessions, db.aiMessages, async () => {
+    await db.aiSessions.delete(sessionId);
+    await db.aiMessages.where('sessionId').equals(sessionId).delete();
+  });
+}
+
+export async function getAISessionMessages(sessionId: string): Promise<AITutorMessage[]> {
+  return db.aiMessages.where('sessionId').equals(sessionId).sortBy('createdAt');
 }
 
 export async function getAllLessonProgress(): Promise<LessonProgress[]> {

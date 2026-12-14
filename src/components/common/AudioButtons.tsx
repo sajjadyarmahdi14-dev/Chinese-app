@@ -30,7 +30,7 @@ export const AudioButtons: React.FC<AudioButtonsProps> = ({
       onEnd: () => setSpeakingMode(null),
       onError: (err) => {
         setSpeakingMode(null);
-        showToast(`TTS notice: ${err}`);
+        showToast(err);
       },
     });
     if (!ok) {
