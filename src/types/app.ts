@@ -55,19 +55,30 @@ export interface DictionaryExample {
   english: string;
 }
 
+export type CedictCompactTuple = [
+  simplified: string,
+  traditionalIfDiff: string,
+  pinyin: string,
+  pinyinNormalized: string,
+  definitions: string[],
+  hskLevel: number,
+];
+
 export interface DictionaryEntry {
   id: string;
   hanzi: string;
+  traditional?: string;
   pinyin: string;
   pinyinNormalized: string;
   pinyinNumbered: string;
   english: string;
+  definitions?: string[];
   partOfSpeech?: string;
   register?: 'casual' | 'neutral' | 'formal' | 'slang' | 'idiom';
   usageNote?: string;
   hskLevel?: number;
   category?: string;
-  source: 'curriculum' | 'slang' | 'core' | 'ai-cached';
+  source: 'curriculum' | 'slang' | 'core' | 'cedict' | 'ai-cached';
   examples: DictionaryExample[];
 }
 

@@ -77,7 +77,8 @@ export function normalizeNumberedQuery(input: string): string {
   const trimmed = input.toLowerCase().trim();
   const hasMarks = /[\u0100-\u024f\u0300-\u036f]/.test(trimmed);
   if (hasMarks) {
-    return toNumberedPinyin(trimmed).replace(/\s+/g, '');
+    const parts = toNumberedPinyin(trimmed).split(/\s+/);
+    return parts[parts.length - 1] ?? '';
   }
   return trimmed.replace(/u:/g, 'v').replace(/[^a-z0-9]/g, '');
 }

@@ -775,6 +775,10 @@ Return valid JSON with exact keys:
     pinyinNormalized: stripPinyinTones(pinyin),
     pinyinNumbered: toNumberedPinyin(pinyin),
     english: parsed.english.trim(),
+    definitions: parsed.english
+      .split(/[;；]/)
+      .map((s) => s.trim())
+      .filter(Boolean),
     partOfSpeech: parsed.partOfSpeech,
     register: parsed.register || 'neutral',
     usageNote: parsed.usageNote,
@@ -789,5 +793,76 @@ Return valid JSON with exact keys:
               english: parsed.english.trim(),
             },
           ],
+  };
+}
+
+export async function enrichDictionaryWordAI(
+  config: AIProviderConfig,
+  entry: DictionaryEntry
+): Promise<DictionaryEntry> {
+  const raw = await callChatCompletion(
+    config,
+    [
+      {
+        role: 'system',
+        content:
+          'You are a bilingual Mandarin Chinese & English lexicographer. Explain word nuance in clear English + Mandarin and provide natural example sentences. Return ONLY valid JSON (no markdown fences).',
+      },
+      {
+        role: 'user',
+        content: `Give nuance and fresh real-life example sentences for "${entry.hanzi}" (${entry.pinyin} — ${entry.english}).
+Return valid JSON with exact keys:
+{
+  "partOfSpeech": "${entry.partOfSpeech || 'word'}",
+  "register": "neutral or casual or formal or slang or idiom",
+  "usageNote": "Clear English + brief Mandarin explanation of usage, grammar patterns, and formal vs casual nuance",
+  "examples": [
+    { "hanzi": "Natural sentence 1", "pinyin": "Tone-marked pinyin 1", "english": "English translation 1" },
+    { "hanzi": "Natural sentence 2", "pinyin": "Tone-marked pinyin 2", "english": "English translation 2" }
+  ]
+}`,
+      },
+    ],
+    650
+  );
+
+  const cleaned = raw
+    .replace(/^```json\s*/i, '')
+    .replace(/^```\s*/i, '')
+    .replace(/```$/i, '')
+    .trim();
+
+  let parsed: Partial<AIDictResponse> | null = null;
+  try {
+    parsed = JSON.parse(cleaned) as Partial<AIDictResponse>;
+  } catch {
+    const match = cleaned.match(/\{[\s\S]*\}/);
+    if (match) {
+      parsed = JSON.parse(match[0]) as Partial<AIDictResponse>;
+    }
+  }
+
+  if (!parsed || (!parsed.usageNote && (!parsed.examples || parsed.examples.length === 0))) {
+    throw new Error('Could not parse AI nuance & examples response.');
+  }
+
+  const aiExamples = Array.isArray(parsed.examples)
+    ? parsed.examples.filter((e) => e && e.hanzi && e.english).slice(0, 3)
+    : [];
+
+  const mergedExamples = [...entry.examples];
+  for (const ex of aiExamples) {
+    if (!mergedExamples.some((existing) => existing.hanzi === ex.hanzi)) {
+      mergedExamples.push(ex);
+    }
+  }
+
+  return {
+    ...entry,
+    partOfSpeech: parsed.partOfSpeech || entry.partOfSpeech,
+    register: parsed.register || entry.register,
+    usageNote: parsed.usageNote?.trim() || entry.usageNote,
+    source: 'ai-cached',
+    examples: mergedExamples.slice(0, 4),
   };
 }

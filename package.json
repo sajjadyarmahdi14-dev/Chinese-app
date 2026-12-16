@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "sync:hanzi": "node scripts/sync-hanzi-data.mjs",
+    "build:dict": "node scripts/build-dictionary.mjs",
     "dev": "vite --host 0.0.0.0 --port 5173",
     "build": "node scripts/sync-hanzi-data.mjs && tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0 --port 4173",

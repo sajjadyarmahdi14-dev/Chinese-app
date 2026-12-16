@@ -22,7 +22,7 @@ export default defineConfig({
     VitePWA({
       disable: isCapacitor,
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'pwa-192x192.png', 'pwa-512x512.png', 'hanzi-data/*.json'],
+      includeAssets: ['favicon.svg', 'pwa-192x192.png', 'pwa-512x512.png', 'hanzi-data/*.json', 'dict/*.json'],
       manifest: {
         name: 'HanziPath — Learn Mandarin Chinese',
         short_name: 'HanziPath',

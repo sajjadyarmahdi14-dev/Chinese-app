@@ -5,6 +5,7 @@ import type {
   AITutorSession,
   AppBackupPayload,
   ArcadeHighScores,
+  CedictCompactTuple,
   DictionaryEntry,
   LessonProgress,
   OnboardingState,
@@ -25,6 +26,14 @@ export interface CachedDictionaryRecord extends DictionaryEntry {
   createdAt: number;
 }
 
+export interface CedictCacheRecord {
+  key: string;
+  version: string;
+  count: number;
+  entries: CedictCompactTuple[];
+  cachedAt: number;
+}
+
 class HanziPathDatabase extends Dexie {
   lessonProgress!: Table<LessonProgress, string>;
   srsCards!: Table<SRSCard, string>;
@@ -33,6 +42,7 @@ class HanziPathDatabase extends Dexie {
   aiMessages!: Table<AITutorMessage, string>;
   aiSessions!: Table<AITutorSession, string>;
   customDictCache!: Table<CachedDictionaryRecord, string>;
+  cedictCache!: Table<CedictCacheRecord, string>;
 
   constructor() {
     super('HanziPathDB');
@@ -60,6 +70,16 @@ class HanziPathDatabase extends Dexie {
       aiSessions: 'id, updatedAt, mode',
       customDictCache: 'id, hanzi, pinyinNormalized, createdAt',
     });
+    this.version(4).stores({
+      lessonProgress: 'lessonId, completed, lastCompletedAt',
+      srsCards: 'id, dueAt, lessonId, itemType',
+      unlockedCharacters: 'char, lessonId, mastered, unlockedAt',
+      hanziStrokeCache: 'char, cachedAt',
+      aiMessages: 'id, sessionId, createdAt, scenarioId',
+      aiSessions: 'id, updatedAt, mode',
+      customDictCache: 'id, hanzi, pinyinNormalized, createdAt',
+      cedictCache: 'key, cachedAt',
+    });
   }
 }
 
@@ -73,6 +93,7 @@ const STORAGE_KEYS = {
   ARCADE_SCORES: 'hanzipath_arcade_scores_v1',
   ONBOARDING: 'hanzipath_onboarding_v1',
   CLAIMED_CHESTS: 'hanzipath_claimed_chests_v1',
+  RECENT_DICT_SEARCHES: 'hanzipath_recent_dict_v1',
 } as const;
 
 export function getLocalDateString(date = new Date()): string {
@@ -348,6 +369,57 @@ export async function saveDictionaryEntryToCache(
 
 export async function getCachedDictionaryEntries(): Promise<CachedDictionaryRecord[]> {
   return db.customDictCache.orderBy('createdAt').reverse().toArray();
+}
+
+export async function loadCedictFromIDB(): Promise<CedictCacheRecord | undefined> {
+  try {
+    return await db.cedictCache.get('cedict-compact-v2');
+  } catch {
+    return undefined;
+  }
+}
+
+export async function saveCedictToIDB(
+  entries: CedictCompactTuple[],
+  version = '2'
+): Promise<void> {
+  try {
+    await db.cedictCache.put({
+      key: 'cedict-compact-v2',
+      version,
+      count: entries.length,
+      entries,
+      cachedAt: Date.now(),
+    });
+  } catch {
+    // Ignore IDB quota / private mode issues cleanly
+  }
+}
+
+export function loadRecentDictSearches(): string[] {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.RECENT_DICT_SEARCHES);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+export function saveRecentDictSearch(term: string): string[] {
+  const clean = term.trim();
+  if (!clean) return loadRecentDictSearches();
+  const next = [
+    clean,
+    ...loadRecentDictSearches().filter((t) => t.toLowerCase() !== clean.toLowerCase()),
+  ].slice(0, 10);
+  localStorage.setItem(STORAGE_KEYS.RECENT_DICT_SEARCHES, JSON.stringify(next));
+  return next;
+}
+
+export function clearRecentDictSearches(): void {
+  localStorage.removeItem(STORAGE_KEYS.RECENT_DICT_SEARCHES);
 }
 
 export async function createAISession(session: AITutorSession): Promise<void> {
