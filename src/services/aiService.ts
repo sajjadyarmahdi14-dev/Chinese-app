@@ -11,7 +11,56 @@ import type {
 import { stripPinyinTones, toNumberedPinyin } from '../utils/pinyinUtils';
 
 export function normalizeBaseUrl(url: string): string {
-  return url.trim().replace(/\/+$/, '');
+  let clean = url.trim().replace(/\/+$/, '');
+  if (!clean) return '';
+  // Strip accidental full endpoint paths if user pasted /chat/completions or /models
+  clean = clean.replace(/\/(?:chat\/completions|models)$/i, '').replace(/\/+$/, '');
+  // Collapse accidental duplicate /v1 segments (e.g. .../v1/v1 -> .../v1)
+  clean = clean.replace(/(\/v1)(?:\/v1)+(?=\/|$)/gi, '$1');
+  return clean.replace(/\/+$/, '');
+}
+
+export function isOpenRouterUrl(url: string): boolean {
+  return /(?:^|\/\/)(?:[^/]+\.)?openrouter\.ai(?:\/|:|$)/i.test(normalizeBaseUrl(url));
+}
+
+export function isLocalhostUrl(url: string): boolean {
+  return /^https?:\/\/(?:localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])(?::\d+)?(?:\/|$)/i.test(
+    normalizeBaseUrl(url)
+  );
+}
+
+export function isReasoningModelId(modelId: string): boolean {
+  const low = modelId.trim().toLowerCase();
+  if (!low) return false;
+  return (
+    low.includes('flint') ||
+    low.includes('deepseek-r1') ||
+    low.includes('qwq') ||
+    low.includes('thinking') ||
+    low.includes('reasoner') ||
+    low.includes('reasoning') ||
+    /(?:^|\/)(?:o1|o3|o4)(?:[-:]|$)/.test(low)
+  );
+}
+
+function buildProviderHeaders(
+  cleanUrl: string,
+  apiKey: string,
+  acceptJson = false
+): Record<string, string> {
+  const headers: Record<string, string> = acceptJson
+    ? { Accept: 'application/json' }
+    : { 'Content-Type': 'application/json' };
+
+  if (apiKey.trim()) {
+    headers.Authorization = `Bearer ${apiKey.trim()}`;
+  }
+  if (isOpenRouterUrl(cleanUrl) || !isLocalhostUrl(cleanUrl)) {
+    headers['HTTP-Referer'] = 'https://sajjadyarmahdi14-dev.github.io/Chinese-app/';
+    headers['X-Title'] = 'HanziPath';
+  }
+  return headers;
 }
 
 export function isAIConfigured(config: AIProviderConfig): boolean {
@@ -49,15 +98,143 @@ export function detectIsFreeModel(raw: {
   return false;
 }
 
+const EXCLUDED_META_OR_NONCHAT_RE =
+  /^(?:openrouter\/auto|openrouter\/router)$|(?:whisper|embedding|dall-e|stable-diffusion|flux|imagen|tts-1|moderation)/i;
+
+function scoreModelForDropdown(model: AIModelInfo): number {
+  const id = model.id.toLowerCase();
+  let score = model.isFree ? 1000 : 0;
+
+  // Demote meta routers so concrete fast chat models sit at the top
+  if (id === 'openrouter/free' || id.endsWith('/free')) {
+    score -= 400;
+  }
+
+  // Reward fast, reliable mainstream instruct/chat families
+  if (/(?:meta-llama\/)?llama-3\.[123]|llama-4/.test(id)) score += 130;
+  else if (id.includes('llama')) score += 105;
+  else if (/google\/gemma-[23]/.test(id) || /google\/gemini-2/.test(id)) score += 125;
+  else if (id.includes('gemma') || id.includes('gemini')) score += 100;
+  else if (/qwen\/qwen[-_]?2\.5|qwen\/qwen3/.test(id)) score += 115;
+  else if (id.includes('qwen') && !id.includes('qwq')) score += 95;
+  else if (/mistralai\/(?:mistral|ministral)/.test(id)) score += 110;
+  else if (id.includes('mistral')) score += 90;
+
+  if (id.includes('instruct') || id.includes('chat')) score += 20;
+  if (id.includes(':free')) score += 15;
+
+  // Demote experimental or slow reasoning-only slugs below reliable general chat models
+  if (/(?:flint|deepseek-r1|qwq|thinking|reasoner|:exp|-exp\b|alpha|beta|preview)/.test(id)) {
+    score -= 60;
+  }
+  return score;
+}
+
+export function stripThinkBlocks(text: string): string {
+  if (!text) return '';
+  return text
+    .replace(/<(?:think(?:ing)?|thought)\b[^>]*>[\s\S]*?<\/(?:think(?:ing)?|thought)>/gi, '')
+    .replace(/<(?:think(?:ing)?|thought)\b[^>]*>[\s\S]*$/gi, '')
+    .replace(/<\/(?:think(?:ing)?|thought)>/gi, '')
+    .trim();
+}
+
+function extractTextFromParts(rawContent: unknown): string {
+  if (typeof rawContent === 'string') return rawContent;
+  if (!Array.isArray(rawContent)) return '';
+
+  const chunks: string[] = [];
+  for (const part of rawContent) {
+    if (typeof part === 'string') {
+      chunks.push(part);
+      continue;
+    }
+    if (!part || typeof part !== 'object') continue;
+    const obj = part as {
+      type?: unknown;
+      text?: unknown;
+      thought?: unknown;
+    };
+    const pType = typeof obj.type === 'string' ? obj.type.toLowerCase() : '';
+    if (obj.thought === true || pType === 'thinking' || pType === 'thought' || pType === 'reasoning') {
+      continue;
+    }
+    if ((pType === '' || pType === 'text' || pType === 'output_text') && typeof obj.text === 'string') {
+      chunks.push(obj.text);
+    }
+  }
+  return chunks.join('');
+}
+
+interface ChatCompletionShape {
+  error?: { message?: string; code?: number | string };
+  output_text?: unknown;
+  choices?: Array<{
+    message?: {
+      content?: unknown;
+      reasoning?: unknown;
+      reasoning_content?: unknown;
+    };
+    delta?: {
+      content?: unknown;
+      reasoning?: unknown;
+      reasoning_content?: unknown;
+    };
+  }>;
+}
+
+export function extractAssistantText(data: unknown): string {
+  if (!data || typeof data !== 'object') return '';
+  const root = data as ChatCompletionShape;
+  const firstChoice = Array.isArray(root.choices) ? root.choices[0] : undefined;
+  const msg = firstChoice?.message;
+  const delta = firstChoice?.delta;
+
+  const rawMain =
+    extractTextFromParts(msg?.content) ||
+    extractTextFromParts(delta?.content) ||
+    extractTextFromParts(root.output_text);
+
+  const cleanedMain = stripThinkBlocks(rawMain);
+  if (cleanedMain) return cleanedMain;
+
+  const rawReasoning =
+    extractTextFromParts(msg?.reasoning) ||
+    extractTextFromParts(msg?.reasoning_content) ||
+    extractTextFromParts(delta?.reasoning) ||
+    extractTextFromParts(delta?.reasoning_content);
+
+  return stripThinkBlocks(rawReasoning);
+}
+
+function extractStreamDeltas(parsed: ChatCompletionShape): {
+  contentDelta: string;
+  reasoningDelta: string;
+} {
+  const firstChoice = Array.isArray(parsed.choices) ? parsed.choices[0] : undefined;
+  const contentDelta =
+    extractTextFromParts(firstChoice?.delta?.content) ||
+    extractTextFromParts(firstChoice?.message?.content);
+  const reasoningDelta =
+    extractTextFromParts(firstChoice?.delta?.reasoning) ||
+    extractTextFromParts(firstChoice?.delta?.reasoning_content) ||
+    extractTextFromParts(firstChoice?.message?.reasoning) ||
+    extractTextFromParts(firstChoice?.message?.reasoning_content);
+  return { contentDelta, reasoningDelta };
+}
+
+const EMPTY_RESPONSE_ERROR_MSG =
+  'This specific free model returned no output (upstream issue). Pick another `:free` model from the list.';
+
 function formatHttpError(status: number, bodyText: string): string {
   if (status === 401 || status === 403) {
-    return `Authentication failed (HTTP ${status}). Check your API key.`;
+    return 'Invalid API key or unauthorized for this model.';
   }
   if (status === 404) {
-    return 'Endpoint not found (HTTP 404). Verify your Base URL ends with /v1 (e.g. https://openrouter.ai/api/v1).';
+    return 'Model or endpoint not found — verify Base URL and Model ID.';
   }
   if (status === 429) {
-    return 'Rate limit hit (HTTP 429). Wait a moment or try another free model.';
+    return 'Free model rate-limited right now — try again in a few seconds or pick another `:free` model.';
   }
   const snippet = bodyText.slice(0, 160).trim();
   return `Provider returned HTTP ${status}${snippet ? `: ${snippet}` : ''}`;
@@ -71,6 +248,21 @@ function formatFetchException(err: unknown): string {
   return 'Unknown network error contacting AI provider.';
 }
 
+function sleepMs(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function isTransientHttpStatus(status: number): boolean {
+  return status === 429 || status === 502 || status === 503 || status === 504;
+}
+
+class RetryableUpstreamError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = 'RetryableUpstreamError';
+  }
+}
+
 export async function fetchAvailableModels(
   baseUrl: string,
   apiKey: string
@@ -80,12 +272,7 @@ export async function fetchAvailableModels(
     throw new Error('Please enter a Base URL first.');
   }
 
-  const headers: Record<string, string> = {
-    Accept: 'application/json',
-  };
-  if (apiKey.trim()) {
-    headers.Authorization = `Bearer ${apiKey.trim()}`;
-  }
+  const headers = buildProviderHeaders(cleanUrl, apiKey, true);
 
   let res: Response;
   try {
@@ -102,85 +289,177 @@ export async function fetchAvailableModels(
     throw new Error(formatHttpError(res.status, body));
   }
 
-  const json = (await res.json()) as {
-    data?: Array<{
-      id: string;
-      name?: string;
-      pricing?: { prompt?: string | number; completion?: string | number };
-      context_length?: number;
-    }>;
-  } | Array<{
-    id: string;
-    name?: string;
-    pricing?: { prompt?: string | number; completion?: string | number };
-    context_length?: number;
-  }>;
+  const json = (await res.json()) as
+    | {
+        data?: Array<{
+          id: string;
+          name?: string;
+          pricing?: { prompt?: string | number; completion?: string | number };
+          context_length?: number;
+        }>;
+      }
+    | Array<{
+        id: string;
+        name?: string;
+        pricing?: { prompt?: string | number; completion?: string | number };
+        context_length?: number;
+      }>;
 
   const list = Array.isArray(json) ? json : Array.isArray(json.data) ? json.data : [];
 
-  return list
-    .filter((m) => m && typeof m.id === 'string')
+  const mapped = list
+    .filter((m) => m && typeof m.id === 'string' && !EXCLUDED_META_OR_NONCHAT_RE.test(m.id.trim()))
     .map((m) => ({
-      id: m.id,
-      name: m.name || m.id,
+      id: m.id.trim(),
+      name: m.name || m.id.trim(),
       pricing: m.pricing,
       context_length: m.context_length,
       isFree: detectIsFreeModel(m),
-    }))
-    .sort((a, b) => {
-      if (a.isFree !== b.isFree) return a.isFree ? -1 : 1;
-      return a.id.localeCompare(b.id);
-    });
+    }));
+
+  const hasConcreteFree = mapped.some(
+    (m) => m.isFree && m.id.toLowerCase() !== 'openrouter/free'
+  );
+  const filtered = hasConcreteFree
+    ? mapped.filter((m) => m.id.toLowerCase() !== 'openrouter/free')
+    : mapped;
+
+  return filtered.sort((a, b) => {
+    if (a.isFree !== b.isFree) return a.isFree ? -1 : 1;
+    const diff = scoreModelForDropdown(b) - scoreModelForDropdown(a);
+    if (diff !== 0) return diff;
+    return a.id.localeCompare(b.id);
+  });
+}
+
+export const fetchFreeModels = fetchAvailableModels;
+
+function buildChatRequestBody(
+  model: string,
+  messages: { role: 'system' | 'user' | 'assistant'; content: string }[],
+  maxTokens: number,
+  options: { stream?: boolean; includeReasoningHint?: boolean } = {}
+): Record<string, unknown> {
+  const body: Record<string, unknown> = {
+    model,
+    messages,
+    max_tokens: maxTokens,
+    temperature: 0.6,
+  };
+  if (options.stream) {
+    body.stream = true;
+  }
+  if (options.includeReasoningHint) {
+    body.reasoning = { effort: 'low' };
+    body.include_reasoning = false;
+  }
+  return body;
+}
+
+async function executeChatCompletionOnce(
+  cleanUrl: string,
+  headers: Record<string, string>,
+  model: string,
+  messages: { role: 'system' | 'user' | 'assistant'; content: string }[],
+  maxTokens: number,
+  includeReasoningHint: boolean
+): Promise<string> {
+  const sendPost = async (withHint: boolean): Promise<Response> => {
+    try {
+      return await fetch(`${cleanUrl}/chat/completions`, {
+        method: 'POST',
+        headers,
+        body: JSON.stringify(
+          buildChatRequestBody(model, messages, maxTokens, {
+            includeReasoningHint: withHint,
+          })
+        ),
+      });
+    } catch (err) {
+      throw new RetryableUpstreamError(formatFetchException(err));
+    }
+  };
+
+  let res = await sendPost(includeReasoningHint);
+
+  // If strict OpenAI-compatible endpoint rejects reasoning/include_reasoning fields with 400/422, retry immediately without them
+  if (!res.ok && includeReasoningHint && (res.status === 400 || res.status === 422)) {
+    res = await sendPost(false);
+  }
+
+  if (!res.ok) {
+    const body = await res.text().catch(() => '');
+    const msg = formatHttpError(res.status, body);
+    if (isTransientHttpStatus(res.status)) {
+      throw new RetryableUpstreamError(msg);
+    }
+    throw new Error(msg);
+  }
+
+  const data = (await res.json()) as ChatCompletionShape;
+  if (data.error) {
+    const code = Number(data.error.code || 0);
+    const errMsg = data.error.message || 'Upstream provider error';
+    if (isTransientHttpStatus(code)) {
+      throw new RetryableUpstreamError(formatHttpError(code, errMsg));
+    }
+    if (code >= 400) {
+      throw new Error(formatHttpError(code, errMsg));
+    }
+    throw new RetryableUpstreamError(errMsg);
+  }
+
+  const text = extractAssistantText(data).trim();
+  if (!text) {
+    throw new RetryableUpstreamError(EMPTY_RESPONSE_ERROR_MSG);
+  }
+  return text;
 }
 
 async function callChatCompletion(
   config: AIProviderConfig,
   messages: { role: 'system' | 'user' | 'assistant'; content: string }[],
-  maxTokens = 400
+  maxTokens = 400,
+  options: { forceReasoningHint?: boolean } = {}
 ): Promise<string> {
   const cleanUrl = normalizeBaseUrl(config.baseUrl);
   if (!cleanUrl) throw new Error('Base URL is not configured.');
-  if (!config.selectedModel.trim()) throw new Error('No AI model selected.');
+  const model = config.selectedModel.trim();
+  if (!model) throw new Error('No AI model selected.');
 
-  const headers: Record<string, string> = {
-    'Content-Type': 'application/json',
-  };
-  if (config.apiKey.trim()) {
-    headers.Authorization = `Bearer ${config.apiKey.trim()}`;
-  }
+  const headers = buildProviderHeaders(cleanUrl, config.apiKey);
+  const useReasoningHint =
+    Boolean(options.forceReasoningHint) ||
+    isOpenRouterUrl(cleanUrl) ||
+    isReasoningModelId(model);
 
-  let res: Response;
-  try {
-    res = await fetch(`${cleanUrl}/chat/completions`, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({
-        model: config.selectedModel.trim(),
+  let lastError: unknown;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      return await executeChatCompletionOnce(
+        cleanUrl,
+        headers,
+        model,
         messages,
-        max_tokens: maxTokens,
-        temperature: 0.6,
-      }),
-    });
-  } catch (err) {
-    throw new Error(formatFetchException(err));
+        maxTokens,
+        useReasoningHint
+      );
+    } catch (err) {
+      lastError = err;
+      if (err instanceof RetryableUpstreamError && attempt < 2) {
+        await sleepMs(err.message.includes('rate-limited') ? 1200 : 650);
+        continue;
+      }
+      throw err instanceof Error ? err : new Error(EMPTY_RESPONSE_ERROR_MSG);
+    }
   }
 
-  if (!res.ok) {
-    const body = await res.text().catch(() => '');
-    throw new Error(formatHttpError(res.status, body));
-  }
-
-  const data = (await res.json()) as {
-    choices?: Array<{ message?: { content?: string } }>;
-  };
-  const content = data.choices?.[0]?.message?.content?.trim();
-  if (!content) {
-    throw new Error('Model returned an empty response.');
-  }
-  return content;
+  throw lastError instanceof Error ? lastError : new Error(EMPTY_RESPONSE_ERROR_MSG);
 }
 
 export async function testAIConnection(config: AIProviderConfig): Promise<string> {
+  const cleanUrl = normalizeBaseUrl(config.baseUrl);
+  const hint = isOpenRouterUrl(cleanUrl) || isLocalhostUrl(cleanUrl) === false;
   return callChatCompletion(
     config,
     [
@@ -189,9 +468,12 @@ export async function testAIConnection(config: AIProviderConfig): Promise<string
         content: 'Reply with: OK',
       },
     ],
-    5
+    128,
+    { forceReasoningHint: hint }
   );
 }
+
+export const testConnection = testAIConnection;
 
 /**
  * Extracts partial progressive text while a JSON response streams in over SSE,
@@ -202,9 +484,12 @@ export function extractStreamingPreview(raw: string): {
   pinyin?: string;
   english?: string;
 } {
+  const cleanRaw = stripThinkBlocks(raw);
+  if (!cleanRaw) return {};
+
   const matchStringField = (key: string): string | undefined => {
     const regex = new RegExp(`"${key}"\\s*:\\s*"((?:\\\\.|[^"\\\\])*)`, 's');
-    const m = raw.match(regex);
+    const m = cleanRaw.match(regex);
     if (!m) return undefined;
     return m[1]
       .replace(/\\n/g, '\n')
@@ -219,7 +504,7 @@ export function extractStreamingPreview(raw: string): {
     return { hanzi, pinyin, english };
   }
 
-  const trimmed = raw.trim();
+  const trimmed = cleanRaw.trim();
   if (trimmed && !trimmed.startsWith('{') && !trimmed.startsWith('```')) {
     return { hanzi: trimmed };
   }
@@ -234,30 +519,32 @@ async function callChatCompletionStream(
 ): Promise<string> {
   const cleanUrl = normalizeBaseUrl(config.baseUrl);
   if (!cleanUrl) throw new Error('Base URL is not configured.');
-  if (!config.selectedModel.trim()) throw new Error('No AI model selected.');
+  const model = config.selectedModel.trim();
+  if (!model) throw new Error('No AI model selected.');
 
-  const headers: Record<string, string> = {
-    'Content-Type': 'application/json',
-  };
-  if (config.apiKey.trim()) {
-    headers.Authorization = `Bearer ${config.apiKey.trim()}`;
-  }
+  const headers = buildProviderHeaders(cleanUrl, config.apiKey);
+  const useReasoningHint = isOpenRouterUrl(cleanUrl) || isReasoningModelId(model);
+
+  const postStream = (withHint: boolean) =>
+    fetch(`${cleanUrl}/chat/completions`, {
+      method: 'POST',
+      headers,
+      body: JSON.stringify(
+        buildChatRequestBody(model, messages, maxTokens, {
+          stream: true,
+          includeReasoningHint: withHint,
+        })
+      ),
+    });
 
   let res: Response;
   try {
-    res = await fetch(`${cleanUrl}/chat/completions`, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({
-        model: config.selectedModel.trim(),
-        messages,
-        max_tokens: maxTokens,
-        temperature: 0.6,
-        stream: true,
-      }),
-    });
+    res = await postStream(useReasoningHint);
+    if (!res.ok && useReasoningHint && (res.status === 400 || res.status === 422)) {
+      res = await postStream(false);
+    }
   } catch (err) {
-    // Fallback cleanly to non-streaming call on fetch issue
+    // Fallback cleanly to non-streaming call (with retry/error handling) on network/fetch issue
     if (err instanceof TypeError) {
       return callChatCompletion(config, messages, maxTokens);
     }
@@ -265,23 +552,20 @@ async function callChatCompletionStream(
   }
 
   if (!res.ok) {
-    // Gracefully fallback to non-streaming if provider rejects stream=true
-    try {
-      return await callChatCompletion(config, messages, maxTokens);
-    } catch {
+    if (res.status === 401 || res.status === 403 || res.status === 404) {
       const body = await res.text().catch(() => '');
       throw new Error(formatHttpError(res.status, body));
     }
+    // Gracefully fall back to non-streaming call (with 429/502/503 retry + clear errors)
+    return callChatCompletion(config, messages, maxTokens);
   }
 
   const contentType = (res.headers.get('content-type') || '').toLowerCase();
   if (!contentType.includes('text/event-stream') || !res.body) {
     // Some endpoints ignore stream=true and return standard JSON directly
     try {
-      const data = (await res.json()) as {
-        choices?: Array<{ message?: { content?: string } }>;
-      };
-      const content = data.choices?.[0]?.message?.content?.trim();
+      const data = (await res.json()) as ChatCompletionShape;
+      const content = extractAssistantText(data).trim();
       if (content) {
         onChunk?.(content);
         return content;
@@ -295,7 +579,10 @@ async function callChatCompletionStream(
   const reader = res.body.getReader();
   const decoder = new TextDecoder('utf-8');
   let buffer = '';
-  let accumulated = '';
+  let mainAccumulated = '';
+  let reasoningAccumulated = '';
+  let lastPreviewSent = '';
+  let sawStreamError = false;
 
   try {
     while (true) {
@@ -313,19 +600,22 @@ async function callChatCompletionStream(
         if (!payload || payload === '[DONE]') continue;
 
         try {
-          const parsed = JSON.parse(payload) as {
-            choices?: Array<{
-              delta?: { content?: string };
-              message?: { content?: string };
-            }>;
-          };
-          const delta =
-            parsed.choices?.[0]?.delta?.content ??
-            parsed.choices?.[0]?.message?.content ??
-            '';
-          if (delta) {
-            accumulated += delta;
-            onChunk?.(accumulated);
+          const parsed = JSON.parse(payload) as ChatCompletionShape;
+          if (parsed.error) {
+            sawStreamError = true;
+            continue;
+          }
+          const { contentDelta, reasoningDelta } = extractStreamDeltas(parsed);
+          if (contentDelta) {
+            mainAccumulated += contentDelta;
+            const liveClean = stripThinkBlocks(mainAccumulated);
+            if (liveClean && liveClean !== lastPreviewSent) {
+              lastPreviewSent = liveClean;
+              onChunk?.(liveClean);
+            }
+          }
+          if (reasoningDelta) {
+            reasoningAccumulated += reasoningDelta;
           }
         } catch {
           // Ignore malformed keepalive SSE comment chunks
@@ -333,7 +623,7 @@ async function callChatCompletionStream(
       }
     }
   } catch {
-    if (!accumulated.trim()) {
+    if (!stripThinkBlocks(mainAccumulated) && !stripThinkBlocks(reasoningAccumulated)) {
       return callChatCompletion(config, messages, maxTokens);
     }
   } finally {
@@ -344,11 +634,14 @@ async function callChatCompletionStream(
     }
   }
 
-  const trimmed = accumulated.trim();
-  if (!trimmed) {
-    return callChatCompletion(config, messages, maxTokens);
-  }
-  return trimmed;
+  const finalMain = stripThinkBlocks(mainAccumulated);
+  if (finalMain) return finalMain;
+
+  const finalReasoning = stripThinkBlocks(reasoningAccumulated);
+  if (finalReasoning && !sawStreamError) return finalReasoning;
+
+  // Stream ended with zero usable content chunks -> automatically retry non-streaming
+  return callChatCompletion(config, messages, maxTokens);
 }
 
 export async function explainMandarinGrammar(
@@ -385,12 +678,16 @@ export interface TutorStructuredReply {
   quizQuestion?: AITutorQuizQuestion;
 }
 
-function parseTutorJSON(raw: string): TutorStructuredReply {
-  const cleaned = raw
+function cleanMarkdownJsonResponse(raw: string): string {
+  return stripThinkBlocks(raw)
     .replace(/^```json\s*/i, '')
     .replace(/^```\s*/i, '')
     .replace(/```$/i, '')
     .trim();
+}
+
+function parseTutorJSON(raw: string): TutorStructuredReply {
+  const cleaned = cleanMarkdownJsonResponse(raw);
 
   const normalize = (obj: Partial<TutorStructuredReply>): TutorStructuredReply => {
     const validVocab = Array.isArray(obj.vocabItems)
@@ -681,11 +978,7 @@ Return a JSON array of objects with exact keys:
     650
   );
 
-  const cleaned = raw
-    .replace(/^```json\s*/i, '')
-    .replace(/^```\s*/i, '')
-    .replace(/```$/i, '')
-    .trim();
+  const cleaned = cleanMarkdownJsonResponse(raw);
 
   try {
     const arr = JSON.parse(cleaned) as CustomPracticeItem[];
@@ -743,11 +1036,7 @@ Return valid JSON with exact keys:
     600
   );
 
-  const cleaned = raw
-    .replace(/^```json\s*/i, '')
-    .replace(/^```\s*/i, '')
-    .replace(/```$/i, '')
-    .trim();
+  const cleaned = cleanMarkdownJsonResponse(raw);
 
   let parsed: Partial<AIDictResponse> | null = null;
   try {
@@ -826,11 +1115,7 @@ Return valid JSON with exact keys:
     650
   );
 
-  const cleaned = raw
-    .replace(/^```json\s*/i, '')
-    .replace(/^```\s*/i, '')
-    .replace(/```$/i, '')
-    .trim();
+  const cleaned = cleanMarkdownJsonResponse(raw);
 
   let parsed: Partial<AIDictResponse> | null = null;
   try {
@@ -935,11 +1220,7 @@ Return ONLY valid JSON (no markdown fences):
     onStreamPreview?.(extractStreamingPreview(acc));
   });
 
-  const cleaned = raw
-    .replace(/^```json\s*/i, '')
-    .replace(/^```\s*/i, '')
-    .replace(/```$/i, '')
-    .trim();
+  const cleaned = cleanMarkdownJsonResponse(raw);
 
   let parsed: Partial<FriendAIChatTurn> | null = null;
   try {

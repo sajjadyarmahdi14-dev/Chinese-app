@@ -13,9 +13,10 @@ import {
 import { useApp } from '../../context/AppContext';
 import type { AIModelInfo } from '../../types/app';
 import {
-  fetchAvailableModels,
+  fetchFreeModels,
+  isReasoningModelId,
   normalizeBaseUrl,
-  testAIConnection,
+  testConnection,
 } from '../../services/aiService';
 
 const PROVIDER_PRESETS = [
@@ -59,21 +60,22 @@ export const AIProviderSettings: React.FC = () => {
       if (cleanUrl !== aiConfig.baseUrl) {
         updateAIConfig({ baseUrl: cleanUrl });
       }
-      const list = await fetchAvailableModels(cleanUrl, aiConfig.apiKey);
+      const list = await fetchFreeModels(cleanUrl, aiConfig.apiKey);
       setModels(list);
       const detectedFree = list.filter((m) => m.isFree);
 
       if (detectedFree.length > 0) {
-        if (!aiConfig.selectedModel) {
+        const currentModel = aiConfig.selectedModel.trim();
+        if (!currentModel || currentModel === 'openrouter/free') {
           updateAIConfig({ selectedModel: detectedFree[0].id });
         }
         setStatusFeedback({
           type: 'success',
-          text: `Found ${detectedFree.length} free model(s) out of ${list.length} total models.`,
+          text: `Found ${detectedFree.length} free model(s) out of ${list.length} total models (fast chat models prioritized first).`,
         });
       } else if (list.length > 0) {
         updateAIConfig({ showAllModels: true });
-        if (!aiConfig.selectedModel) {
+        if (!aiConfig.selectedModel.trim()) {
           updateAIConfig({ selectedModel: list[0].id });
         }
         setStatusFeedback({
@@ -100,10 +102,24 @@ export const AIProviderSettings: React.FC = () => {
     setTesting(true);
     setStatusFeedback(null);
     try {
-      const reply = await testAIConnection(aiConfig);
+      const cleanUrl = normalizeBaseUrl(aiConfig.baseUrl);
+      const cleanModel = aiConfig.selectedModel.trim();
+      const normalizedConfig = {
+        ...aiConfig,
+        baseUrl: cleanUrl,
+        apiKey: aiConfig.apiKey.trim(),
+        selectedModel: cleanModel,
+      };
+      if (
+        cleanUrl !== aiConfig.baseUrl ||
+        cleanModel !== aiConfig.selectedModel
+      ) {
+        updateAIConfig({ baseUrl: cleanUrl, selectedModel: cleanModel });
+      }
+      const reply = await testConnection(normalizedConfig);
       setStatusFeedback({
         type: 'success',
-        text: `Connected! Model "${aiConfig.selectedModel}" responded: "${reply}"`,
+        text: `Connected! Model "${cleanModel}" responded: "${reply}"`,
       });
       showToast('AI Provider verified!');
     } catch (err) {
@@ -163,6 +179,12 @@ export const AIProviderSettings: React.FC = () => {
             type="url"
             value={aiConfig.baseUrl}
             onChange={(e) => updateAIConfig({ baseUrl: e.target.value })}
+            onBlur={() => {
+              const clean = normalizeBaseUrl(aiConfig.baseUrl);
+              if (clean && clean !== aiConfig.baseUrl) {
+                updateAIConfig({ baseUrl: clean });
+              }
+            }}
             placeholder="https://openrouter.ai/api/v1"
             className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs text-slate-900 dark:text-white focus:border-emerald-500 focus:outline-none"
           />
@@ -241,12 +263,37 @@ export const AIProviderSettings: React.FC = () => {
           </label>
         </div>
 
-        {/* Manual or Selected Model Input */}
+        {/* Manual or Selected Model Input + Quick Dropdown */}
+        {visibleModels.length > 0 && (
+          <select
+            aria-label="Select detected AI model"
+            value={
+              visibleModels.some((m) => m.id === aiConfig.selectedModel)
+                ? aiConfig.selectedModel
+                : ''
+            }
+            onChange={(e) => {
+              if (e.target.value) {
+                updateAIConfig({ selectedModel: e.target.value });
+              }
+            }}
+            className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-xs font-mono text-slate-900 dark:text-white focus:border-emerald-500 focus:outline-none"
+          >
+            <option value="">-- Pick a detected model or type custom ID below --</option>
+            {visibleModels.map((m) => (
+              <option key={m.id} value={m.id}>
+                {m.id}
+                {m.isFree ? ' [FREE]' : ''}
+              </option>
+            ))}
+          </select>
+        )}
+
         <input
           type="text"
           value={aiConfig.selectedModel}
           onChange={(e) => updateAIConfig({ selectedModel: e.target.value })}
-          placeholder="e.g. meta-llama/llama-3.3-70b-instruct:free"
+          placeholder="Type/paste any model ID (e.g. meta-llama/llama-3.3-70b-instruct:free)"
           className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-xs font-mono text-slate-900 dark:text-white focus:border-emerald-500 focus:outline-none"
         />
 
@@ -271,6 +318,7 @@ export const AIProviderSettings: React.FC = () => {
               ) : (
                 visibleModels.map((m) => {
                   const selected = aiConfig.selectedModel === m.id;
+                  const reasoning = isReasoningModelId(m.id);
                   return (
                     <button
                       key={m.id}
@@ -283,11 +331,18 @@ export const AIProviderSettings: React.FC = () => {
                       }`}
                     >
                       <span className="truncate font-mono text-[11px]">{m.id}</span>
-                      {m.isFree && (
-                        <span className="shrink-0 rounded-full bg-emerald-100 dark:bg-emerald-900/70 px-1.5 py-0.5 text-[10px] font-bold text-emerald-700 dark:text-emerald-300">
-                          FREE
-                        </span>
-                      )}
+                      <span className="flex items-center gap-1 shrink-0">
+                        {reasoning && (
+                          <span className="rounded-full bg-amber-100 dark:bg-amber-900/50 px-1.5 py-0.5 text-[10px] font-bold text-amber-700 dark:text-amber-300">
+                            THINK
+                          </span>
+                        )}
+                        {m.isFree && (
+                          <span className="rounded-full bg-emerald-100 dark:bg-emerald-900/70 px-1.5 py-0.5 text-[10px] font-bold text-emerald-700 dark:text-emerald-300">
+                            FREE
+                          </span>
+                        )}
+                      </span>
                     </button>
                   );
                 })
