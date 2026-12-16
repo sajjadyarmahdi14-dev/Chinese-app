@@ -7,6 +7,7 @@ import {
   MessageCircle,
   MessageSquareHeart,
   NotebookPen,
+  Shapes,
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { playTapSound } from '../../services/soundService';
@@ -15,9 +16,10 @@ import { FriendChatHub } from './FriendChatHub';
 import { NovelsHub } from './NovelsHub';
 import { GrammarNotebook } from './GrammarNotebook';
 import { PhrasebookTab } from './PhrasebookTab';
-import { ArcadeTab } from './ArcadeTab';
+import { GamesHub } from './GamesHub';
 import { StoriesTab } from './StoriesTab';
 import { CharactersTab } from '../hanzi/CharactersTab';
+import { RadicalLab } from '../hanzi/RadicalLab';
 
 const SECTIONS: {
   id: PracticeSection;
@@ -27,8 +29,9 @@ const SECTIONS: {
   { id: 'chat', label: 'Voice Chat', icon: MessageCircle },
   { id: 'novels', label: 'Novels', icon: BookMarked },
   { id: 'grammar', label: 'Grammar', icon: NotebookPen },
-  { id: 'phrasebook', label: 'Phrasebook', icon: MessageSquareHeart },
+  { id: 'radicals', label: 'Radicals', icon: Shapes },
   { id: 'games', label: 'Arcade', icon: Gamepad2 },
+  { id: 'phrasebook', label: 'Phrasebook', icon: MessageSquareHeart },
   { id: 'stories', label: 'Stories', icon: BookOpen },
   { id: 'hanzi', label: 'Hanzi Lab', icon: Grid2x2 },
 ];
@@ -94,8 +97,9 @@ export const PracticeHub: React.FC = () => {
           onDetailActiveChange={setInGrammarDetail}
         />
       )}
+      {practiceSection === 'radicals' && <RadicalLab />}
+      {practiceSection === 'games' && <GamesHub />}
       {practiceSection === 'phrasebook' && <PhrasebookTab />}
-      {practiceSection === 'games' && <ArcadeTab />}
       {practiceSection === 'stories' && <StoriesTab />}
       {practiceSection === 'hanzi' && <CharactersTab />}
     </div>

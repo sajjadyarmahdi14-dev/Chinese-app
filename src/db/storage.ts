@@ -92,6 +92,7 @@ const STORAGE_KEYS = {
   AI_CONFIG: 'hanzipath_ai_config_v1',
   PINYIN_SCORE: 'hanzipath_pinyin_score_v1',
   ARCADE_SCORES: 'hanzipath_arcade_scores_v1',
+  ARCADE_DAILY: 'hanzipath_arcade_daily_v1',
   ONBOARDING: 'hanzipath_onboarding_v1',
   CLAIMED_CHESTS: 'hanzipath_claimed_chests_v1',
   RECENT_DICT_SEARCHES: 'hanzipath_recent_dict_v1',
@@ -256,6 +257,7 @@ export const DEFAULT_ARCADE_SCORES: ArcadeHighScores = {
   toneRush: 0,
   hanziRain: 0,
   radicalMatch: 0,
+  radicalHunt: 0,
 };
 
 export function loadArcadeScores(): ArcadeHighScores {
@@ -267,6 +269,27 @@ export function loadArcadeScores(): ArcadeHighScores {
       toneRush: Number(parsed.toneRush ?? 0),
       hanziRain: Number(parsed.hanziRain ?? 0),
       radicalMatch: Number(parsed.radicalMatch ?? 0),
+      radicalHunt: Number(parsed.radicalHunt ?? 0),
+    };
+  } catch {
+    return { ...DEFAULT_ARCADE_SCORES };
+  }
+}
+
+export function loadDailyArcadeScores(): ArcadeHighScores {
+  const today = getLocalDateString();
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.ARCADE_DAILY);
+    if (!raw) return { ...DEFAULT_ARCADE_SCORES };
+    const parsed = JSON.parse(raw) as { date?: string; scores?: Partial<ArcadeHighScores> };
+    if (parsed.date !== today || !parsed.scores) {
+      return { ...DEFAULT_ARCADE_SCORES };
+    }
+    return {
+      toneRush: Number(parsed.scores.toneRush ?? 0),
+      hanziRain: Number(parsed.scores.hanziRain ?? 0),
+      radicalMatch: Number(parsed.scores.radicalMatch ?? 0),
+      radicalHunt: Number(parsed.scores.radicalHunt ?? 0),
     };
   } catch {
     return { ...DEFAULT_ARCADE_SCORES };
@@ -277,12 +300,24 @@ export function saveArcadeScore(
   game: keyof ArcadeHighScores,
   score: number
 ): ArcadeHighScores {
+  const cleanScore = Math.max(0, Math.round(score));
   const current = loadArcadeScores();
   const next: ArcadeHighScores = {
     ...current,
-    [game]: Math.max(current[game], Math.max(0, Math.round(score))),
+    [game]: Math.max(current[game] ?? 0, cleanScore),
   };
   localStorage.setItem(STORAGE_KEYS.ARCADE_SCORES, JSON.stringify(next));
+
+  const daily = loadDailyArcadeScores();
+  const nextDaily: ArcadeHighScores = {
+    ...daily,
+    [game]: Math.max(daily[game] ?? 0, cleanScore),
+  };
+  localStorage.setItem(
+    STORAGE_KEYS.ARCADE_DAILY,
+    JSON.stringify({ date: getLocalDateString(), scores: nextDaily })
+  );
+
   return next;
 }
 
@@ -711,6 +746,7 @@ export async function resetAllProgress(): Promise<void> {
   localStorage.removeItem(STORAGE_KEYS.STATS);
   localStorage.removeItem(STORAGE_KEYS.PINYIN_SCORE);
   localStorage.removeItem(STORAGE_KEYS.ARCADE_SCORES);
+  localStorage.removeItem(STORAGE_KEYS.ARCADE_DAILY);
   localStorage.removeItem(STORAGE_KEYS.CLAIMED_CHESTS);
   localStorage.removeItem(STORAGE_KEYS.FRIEND_CHATS);
   localStorage.removeItem(STORAGE_KEYS.NOVEL_CHAPTERS);

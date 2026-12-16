@@ -5,11 +5,13 @@ import {
   CheckCircle2,
   PenTool,
   Search,
+  Shapes,
   Sparkles,
   X,
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { HanziStudio } from './HanziStudio';
+import { RadicalLab } from './RadicalLab';
 import { markCharacterPracticed } from '../../db/storage';
 import type { UnlockedCharacterRecord } from '../../types/app';
 
@@ -78,6 +80,7 @@ function stripPinyinTones(str: string): string {
 export const CharactersTab: React.FC = () => {
   const { unlockedCharacters, refreshData, addXP, showToast, setActiveTab } = useApp();
   const [query, setQuery] = useState('');
+  const [viewTab, setViewTab] = useState<'dictionary' | 'radicals'>('dictionary');
   const [filterMode, setFilterMode] = useState<'all' | 'mastered' | 'learning'>('all');
   const [selectedChar, setSelectedChar] = useState<UnlockedCharacterRecord | null>(null);
   const [customInput, setCustomInput] = useState('');
@@ -122,8 +125,47 @@ export const CharactersTab: React.FC = () => {
     showToast(`+5 XP • Practiced ${char}!`);
   };
 
+  const viewSwitcher = (
+    <div className="grid grid-cols-2 gap-1.5 rounded-2xl bg-slate-200/70 dark:bg-slate-900 p-1">
+      <button
+        type="button"
+        onClick={() => setViewTab('dictionary')}
+        className={`inline-flex items-center justify-center gap-1.5 rounded-xl py-2 px-3 text-xs font-extrabold transition ${
+          viewTab === 'dictionary'
+            ? 'bg-white dark:bg-slate-800 text-emerald-600 dark:text-emerald-400 shadow-xs'
+            : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+        }`}
+      >
+        <PenTool className="h-3.5 w-3.5" />
+        <span>Hanzi Studio & List</span>
+      </button>
+      <button
+        type="button"
+        onClick={() => setViewTab('radicals')}
+        className={`inline-flex items-center justify-center gap-1.5 rounded-xl py-2 px-3 text-xs font-extrabold transition ${
+          viewTab === 'radicals'
+            ? 'bg-white dark:bg-slate-800 text-emerald-600 dark:text-emerald-400 shadow-xs'
+            : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+        }`}
+      >
+        <Shapes className="h-3.5 w-3.5" />
+        <span>Radical Etymology Lab</span>
+      </button>
+    </div>
+  );
+
+  if (viewTab === 'radicals') {
+    return (
+      <div className="space-y-4">
+        {viewSwitcher}
+        <RadicalLab />
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-4">
+      {viewSwitcher}
       {/* Header Summary */}
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-3">

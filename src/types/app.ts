@@ -11,6 +11,7 @@ export type PracticeSection =
   | 'chat'
   | 'novels'
   | 'grammar'
+  | 'radicals'
   | 'phrasebook'
   | 'games'
   | 'stories'
@@ -103,6 +104,7 @@ export interface ArcadeHighScores {
   toneRush: number;
   hanziRain: number;
   radicalMatch: number;
+  radicalHunt?: number;
 }
 
 export type OnboardingLevel = 'beginner' | 'basics' | 'intermediate';
