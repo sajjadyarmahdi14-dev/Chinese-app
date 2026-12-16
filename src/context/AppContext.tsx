@@ -52,6 +52,9 @@ interface AppContextValue {
   tutorPrefill: TutorPrefillRequest | null;
   openAITutorWithContext: (req: TutorPrefillRequest) => void;
   clearTutorPrefill: () => void;
+  focusedGrammarId: string | null;
+  openGrammarGuide: (guideId?: string) => void;
+  clearFocusedGrammar: () => void;
   onboardingState: OnboardingState;
   completeOnboarding: (
     level: OnboardingLevel,
@@ -89,6 +92,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [practiceSection, setPracticeSection] = useState<PracticeSection>('chat');
   const [skillTreeLevel, setSkillTreeLevel] = useState<'all' | HSKLevel>('all');
   const [tutorPrefill, setTutorPrefill] = useState<TutorPrefillRequest | null>(null);
+  const [focusedGrammarId, setFocusedGrammarId] = useState<string | null>(null);
   const [onboardingState, setOnboardingState] = useState<OnboardingState>(() =>
     loadOnboardingState()
   );
@@ -254,6 +258,18 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setTutorPrefill(null);
   }, []);
 
+  const openGrammarGuide = useCallback((guideId?: string) => {
+    setActiveLessonId(null);
+    setShowPinyinLab(false);
+    setFocusedGrammarId(guideId ?? null);
+    setPracticeSection('grammar');
+    setActiveTabState('practice');
+  }, []);
+
+  const clearFocusedGrammar = useCallback(() => {
+    setFocusedGrammarId(null);
+  }, []);
+
   const completeOnboarding = useCallback(
     (level: OnboardingLevel, targetAction?: 'pinyin' | 'hsk1' | 'hsk3' | 'stories') => {
       const next: OnboardingState = {
@@ -318,6 +334,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       tutorPrefill,
       openAITutorWithContext,
       clearTutorPrefill,
+      focusedGrammarId,
+      openGrammarGuide,
+      clearFocusedGrammar,
       onboardingState,
       completeOnboarding,
       reopenOnboarding,
@@ -353,6 +372,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       tutorPrefill,
       openAITutorWithContext,
       clearTutorPrefill,
+      focusedGrammarId,
+      openGrammarGuide,
+      clearFocusedGrammar,
       onboardingState,
       completeOnboarding,
       reopenOnboarding,

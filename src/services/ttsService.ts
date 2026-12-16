@@ -633,3 +633,142 @@ export function speakChinese(text: string, options: SpeakOptions = {}): boolean 
   void runHybridSpeech(clean, options, token);
   return true;
 }
+
+async function tryEnglishSpeech(
+  text: string,
+  rate: number,
+  token: number
+): Promise<boolean> {
+  if (Capacitor.isNativePlatform()) {
+    try {
+      await TextToSpeech.stop().catch(() => {});
+      if (token !== activePlaybackToken) return true;
+      await TextToSpeech.speak({
+        text,
+        lang: 'en-US',
+        rate,
+        pitch: 1.0,
+        volume: 1.0,
+        category: 'ambient',
+      });
+      return true;
+    } catch {
+      // Fall through to Web Speech API
+    }
+  }
+
+  if (!isWebSpeechSupported()) return false;
+
+  const allVoices = await waitForVoicesReady(500);
+  if (token !== activePlaybackToken) return true;
+
+  const enVoices = allVoices.filter((v) => /^en([-_]|$)/i.test(v.lang));
+  const bestVoice =
+    enVoices.find((v) => v.lang.toLowerCase() === 'en-us') ?? enVoices[0];
+
+  const synth = window.speechSynthesis;
+  try {
+    synth.cancel();
+  } catch {
+    // ignore
+  }
+  await sleep(50);
+  if (token !== activePlaybackToken) return true;
+
+  return new Promise<boolean>((resolve) => {
+    let settled = false;
+    let started = false;
+    const finish = (ok: boolean) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(watchdog);
+      resolve(ok);
+    };
+
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'en-US';
+    utterance.rate = rate;
+    utterance.pitch = 1.0;
+    if (bestVoice) utterance.voice = bestVoice;
+
+    const watchdog = setTimeout(() => {
+      if (!started) {
+        try {
+          synth.cancel();
+        } catch {
+          // ignore
+        }
+        finish(false);
+      }
+    }, 1800);
+
+    utterance.onstart = () => {
+      started = true;
+      clearTimeout(watchdog);
+    };
+    utterance.onend = () => finish(true);
+    utterance.onerror = (e) => {
+      if (e.error === 'interrupted' || e.error === 'canceled') finish(true);
+      else finish(false);
+    };
+
+    try {
+      synth.speak(utterance);
+    } catch {
+      finish(false);
+    }
+  });
+}
+
+/**
+ * Awaits speaking either an English teacher explanation segment ('en-US') or a Mandarin example
+ * ('zh-CN') at a custom playback rate (0.75x - 1.5x) for the Grammar Podcast Player.
+ */
+export async function speakPodcastSegment(
+  text: string,
+  lang: 'en-US' | 'zh-CN',
+  rate = 1.0
+): Promise<{ cancelled: boolean; ok: boolean }> {
+  const clean = text.trim();
+  if (!clean) return { cancelled: false, ok: true };
+
+  stopSpeaking();
+  const token = activePlaybackToken;
+
+  let ok = false;
+  if (lang === 'en-US') {
+    ok = await tryEnglishSpeech(clean, rate, token);
+  } else {
+    const settings = loadSettings();
+    const engine: TTSEnginePreference = settings.ttsEngine ?? 'auto';
+    const noop = () => {};
+
+    if (engine === 'online') {
+      ok = await tryOnlineAudioTTS(clean, rate, token, noop);
+      if (!ok && token === activePlaybackToken) {
+        ok = await tryCapacitorTTS(clean, rate, token, noop);
+      }
+      if (!ok && token === activePlaybackToken) {
+        ok = await tryWebSpeechTTS(clean, rate, settings.ttsVoiceURI, token, noop);
+      }
+    } else if (engine === 'offline') {
+      ok = await tryCapacitorTTS(clean, rate, token, noop);
+      if (!ok && token === activePlaybackToken) {
+        ok = await tryWebSpeechTTS(clean, rate, settings.ttsVoiceURI, token, noop);
+      }
+    } else {
+      ok = await tryCapacitorTTS(clean, rate, token, noop);
+      if (!ok && token === activePlaybackToken) {
+        ok = await tryWebSpeechTTS(clean, rate, settings.ttsVoiceURI, token, noop);
+      }
+      if (!ok && token === activePlaybackToken) {
+        ok = await tryOnlineAudioTTS(clean, rate, token, noop);
+      }
+    }
+  }
+
+  return {
+    cancelled: token !== activePlaybackToken,
+    ok,
+  };
+}

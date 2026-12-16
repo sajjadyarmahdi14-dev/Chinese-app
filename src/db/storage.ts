@@ -96,6 +96,8 @@ const STORAGE_KEYS = {
   CLAIMED_CHESTS: 'hanzipath_claimed_chests_v1',
   RECENT_DICT_SEARCHES: 'hanzipath_recent_dict_v1',
   FRIEND_CHATS: 'hanzipath_friend_chats_v1',
+  NOVEL_CHAPTERS: 'hanzipath_novel_chapters_v1',
+  GRAMMAR_BOOKMARKS: 'hanzipath_grammar_bookmarks_v1',
 } as const;
 
 export function getLocalDateString(date = new Date()): string {
@@ -541,7 +543,48 @@ export async function exportAllProgress(): Promise<AppBackupPayload> {
     arcadeHighScores: loadArcadeScores(),
     claimedChests: loadClaimedChests(),
     friendChatProgress: loadFriendChatProgress(),
+    completedNovelChapters: loadCompletedNovelChapters(),
+    bookmarkedGrammarIds: loadBookmarkedGrammarIds(),
   };
+}
+
+export function loadCompletedNovelChapters(): string[] {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.NOVEL_CHAPTERS);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+export function markNovelChapterCompleted(chapterId: string): string[] {
+  const existing = loadCompletedNovelChapters();
+  if (existing.includes(chapterId)) return existing;
+  const next = [...existing, chapterId];
+  localStorage.setItem(STORAGE_KEYS.NOVEL_CHAPTERS, JSON.stringify(next));
+  return next;
+}
+
+export function loadBookmarkedGrammarIds(): string[] {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.GRAMMAR_BOOKMARKS);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+export function toggleBookmarkedGrammarId(guideId: string): string[] {
+  const existing = loadBookmarkedGrammarIds();
+  const next = existing.includes(guideId)
+    ? existing.filter((id) => id !== guideId)
+    : [...existing, guideId];
+  localStorage.setItem(STORAGE_KEYS.GRAMMAR_BOOKMARKS, JSON.stringify(next));
+  return next;
 }
 
 export function loadFriendChatProgress(): Record<string, FriendChatProgress> {
@@ -625,6 +668,18 @@ export async function importAllProgress(rawJson: string): Promise<{
   if (parsed.friendChatProgress && typeof parsed.friendChatProgress === 'object') {
     localStorage.setItem(STORAGE_KEYS.FRIEND_CHATS, JSON.stringify(parsed.friendChatProgress));
   }
+  if (Array.isArray(parsed.completedNovelChapters)) {
+    localStorage.setItem(
+      STORAGE_KEYS.NOVEL_CHAPTERS,
+      JSON.stringify(parsed.completedNovelChapters)
+    );
+  }
+  if (Array.isArray(parsed.bookmarkedGrammarIds)) {
+    localStorage.setItem(
+      STORAGE_KEYS.GRAMMAR_BOOKMARKS,
+      JSON.stringify(parsed.bookmarkedGrammarIds)
+    );
+  }
 
   const lessons = Array.isArray(parsed.lessonProgress) ? parsed.lessonProgress : [];
   const cards = Array.isArray(parsed.srsCards) ? parsed.srsCards : [];
@@ -658,6 +713,8 @@ export async function resetAllProgress(): Promise<void> {
   localStorage.removeItem(STORAGE_KEYS.ARCADE_SCORES);
   localStorage.removeItem(STORAGE_KEYS.CLAIMED_CHESTS);
   localStorage.removeItem(STORAGE_KEYS.FRIEND_CHATS);
+  localStorage.removeItem(STORAGE_KEYS.NOVEL_CHAPTERS);
+  localStorage.removeItem(STORAGE_KEYS.GRAMMAR_BOOKMARKS);
   await db.transaction(
     'rw',
     db.lessonProgress,

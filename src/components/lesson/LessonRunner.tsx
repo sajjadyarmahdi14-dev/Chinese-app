@@ -11,6 +11,7 @@ import {
   Lightbulb,
   Loader2,
   Mic,
+  NotebookPen,
   PenTool,
   RotateCcw,
   Sparkles,
@@ -33,6 +34,7 @@ import {
 } from '../../db/storage';
 import { pushLessonToSRS } from '../../services/srsService';
 import { explainMandarinGrammar, isAIConfigured } from '../../services/aiService';
+import { matchGrammarGuideForPattern } from '../../data/grammarGuides';
 import {
   playComboSound,
   playCorrectSound,
@@ -89,6 +91,7 @@ export const LessonRunner: React.FC<{
     refreshData,
     showToast,
     setActiveTab,
+    openGrammarGuide,
   } = useApp();
   const showPinyin = settings.pinyinMode === 'both';
 
@@ -419,7 +422,11 @@ export const LessonRunner: React.FC<{
             </p>
 
             <div className="space-y-3">
-              {lesson.introCard.grammarPoints.map((gp, i) => (
+              {lesson.introCard.grammarPoints.map((gp, i) => {
+                const matchedGuide = matchGrammarGuideForPattern(
+                  `${gp.pattern} ${gp.explanation} ${lesson.title}`
+                );
+                return (
                 <div
                   key={i}
                   className="rounded-2xl border-2 border-slate-200/80 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-800/50 p-4 space-y-2"
@@ -428,11 +435,29 @@ export const LessonRunner: React.FC<{
                     <span className="text-base font-extrabold text-slate-900 dark:text-white font-hanzi">
                       {gp.pattern}
                     </span>
-                    {showPinyin && (
-                      <span className="text-xs font-bold text-emerald-600 dark:text-emerald-400">
-                        {gp.pinyin}
-                      </span>
-                    )}
+                    <div className="flex items-center gap-2">
+                      {showPinyin && (
+                        <span className="text-xs font-bold text-emerald-600 dark:text-emerald-400">
+                          {gp.pinyin}
+                        </span>
+                      )}
+                      <button
+                        type="button"
+                        onClick={() => {
+                          playTapSound();
+                          openGrammarGuide(matchedGuide?.id);
+                        }}
+                        title={
+                          matchedGuide
+                            ? `Open visual guide: ${matchedGuide.title}`
+                            : "Browse Teacher's Grammar Notebook"
+                        }
+                        className="inline-flex items-center gap-1 rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-950/60 px-2.5 py-1 text-[11px] font-extrabold text-indigo-700 dark:text-indigo-300 hover:border-indigo-400 transition"
+                      >
+                        <NotebookPen className="h-3 w-3" />
+                        <span>Grammar Note</span>
+                      </button>
+                    </div>
                   </div>
                   <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
                     {gp.explanation}
@@ -464,7 +489,8 @@ export const LessonRunner: React.FC<{
                     </div>
                   </div>
                 </div>
-              ))}
+                );
+              })}
             </div>
 
             {lesson.introCard.culturalNote && (

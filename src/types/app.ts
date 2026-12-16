@@ -7,7 +7,14 @@ export type AppTab =
   | 'tutor'
   | 'profile';
 
-export type PracticeSection = 'chat' | 'phrasebook' | 'games' | 'stories' | 'hanzi';
+export type PracticeSection =
+  | 'chat'
+  | 'novels'
+  | 'grammar'
+  | 'phrasebook'
+  | 'games'
+  | 'stories'
+  | 'hanzi';
 
 export interface FriendChatProgress {
   scenarioId: string;
@@ -240,4 +247,6 @@ export interface AppBackupPayload {
   arcadeHighScores?: ArcadeHighScores;
   claimedChests?: string[];
   friendChatProgress?: Record<string, FriendChatProgress>;
+  completedNovelChapters?: string[];
+  bookmarkedGrammarIds?: string[];
 }

@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import {
+  BookOpen,
   Check,
   ChevronRight,
   Compass,
@@ -11,6 +12,7 @@ import {
   Lock,
   MessageCircle,
   Mic,
+  NotebookPen,
   Play,
   Sparkles,
   Star,
@@ -291,6 +293,57 @@ export const SkillTree: React.FC = () => {
           <ChevronRight className="h-5 w-5 shrink-0 text-sky-500" />
         </div>
       </button>
+
+      {/* Serialized Novels & Audio Grammar Notebook Quick Cards */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <button
+          type="button"
+          onClick={() => {
+            playTapSound();
+            openPracticeSection('novels');
+          }}
+          className="rounded-2xl border-2 border-b-[4px] border-amber-300 dark:border-amber-800/70 bg-gradient-to-r from-amber-50 to-orange-50 dark:from-amber-950/35 dark:to-slate-900 p-3 text-left shadow-xs hover:border-amber-400 active:translate-y-[1px] active:border-b-2 transition-all flex items-center justify-between gap-2"
+        >
+          <div className="flex items-center gap-2.5 min-w-0">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-amber-500 text-white shadow-xs">
+              <BookOpen className="h-4.5 w-4.5" />
+            </div>
+            <div className="min-w-0">
+              <div className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white truncate">
+                Serialized Novels
+              </div>
+              <p className="text-[11px] text-slate-500 dark:text-slate-400 truncate">
+                3 HSK mystery books · 14 chapters
+              </p>
+            </div>
+          </div>
+          <ChevronRight className="h-4 w-4 shrink-0 text-amber-500" />
+        </button>
+
+        <button
+          type="button"
+          onClick={() => {
+            playTapSound();
+            openPracticeSection('grammar');
+          }}
+          className="rounded-2xl border-2 border-b-[4px] border-violet-300 dark:border-violet-800/70 bg-gradient-to-r from-violet-50 to-indigo-50 dark:from-violet-950/35 dark:to-slate-900 p-3 text-left shadow-xs hover:border-violet-400 active:translate-y-[1px] active:border-b-2 transition-all flex items-center justify-between gap-2"
+        >
+          <div className="flex items-center gap-2.5 min-w-0">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-violet-600 text-white shadow-xs">
+              <NotebookPen className="h-4.5 w-4.5" />
+            </div>
+            <div className="min-w-0">
+              <div className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white truncate">
+                Grammar Notebook
+              </div>
+              <p className="text-[11px] text-slate-500 dark:text-slate-400 truncate">
+                28 visual guides & audio podcasts
+              </p>
+            </div>
+          </div>
+          <ChevronRight className="h-4 w-4 shrink-0 text-violet-500" />
+        </button>
+      </div>
 
       {/* HSK 1–9 Level Switcher */}
       {availableLevels.length > 1 && (
