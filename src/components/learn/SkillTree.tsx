@@ -9,6 +9,8 @@ import {
   Infinity as InfinityIcon,
   Layers,
   Lock,
+  MessageCircle,
+  Mic,
   Play,
   Sparkles,
   Star,
@@ -101,6 +103,7 @@ export const SkillTree: React.FC = () => {
     lessonProgress,
     openLesson,
     openPinyinLab,
+    openPracticeSection,
     addXP,
     showToast,
     skillTreeLevel: selectedLevel,
@@ -253,6 +256,39 @@ export const SkillTree: React.FC = () => {
           <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/20 border-b-2 border-white/30">
             <ChevronRight className="h-6 w-6" />
           </div>
+        </div>
+      </button>
+
+      {/* Voice Chat with Chinese Friends Shortcut Card */}
+      <button
+        type="button"
+        onClick={() => {
+          playTapSound();
+          openPracticeSection('chat');
+        }}
+        className="w-full rounded-2xl border-2 border-b-[4px] border-sky-300 dark:border-sky-800 bg-gradient-to-r from-sky-50 to-indigo-50 dark:from-sky-950/40 dark:to-indigo-950/30 p-3.5 text-left shadow-xs hover:border-sky-400 active:translate-y-[1px] active:border-b-2 transition-all"
+      >
+        <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center gap-3 min-w-0">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-500 text-white shadow-xs">
+              <MessageCircle className="h-5 w-5" />
+            </div>
+            <div className="min-w-0">
+              <div className="flex items-center gap-1.5">
+                <span className="text-sm font-extrabold text-slate-900 dark:text-white truncate">
+                  Voice Chat with Chinese Friends
+                </span>
+                <span className="inline-flex items-center gap-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/70 px-2 py-0.5 text-[10px] font-extrabold text-emerald-700 dark:text-emerald-300">
+                  <Mic className="h-2.5 w-2.5" />
+                  8 Chats
+                </span>
+              </div>
+              <p className="text-xs text-slate-500 dark:text-slate-400 truncate">
+                Speak Mandarin with Wang Fei, Lin Mei, Chen Bo & Su Yan
+              </p>
+            </div>
+          </div>
+          <ChevronRight className="h-5 w-5 shrink-0 text-sky-500" />
         </div>
       </button>
 

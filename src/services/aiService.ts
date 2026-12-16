@@ -866,3 +866,126 @@ Return valid JSON with exact keys:
     examples: mergedExamples.slice(0, 4),
   };
 }
+
+export interface FriendAISuggestedReply {
+  id: string;
+  hanzi: string;
+  pinyin: string;
+  english: string;
+  toneLabel: string;
+}
+
+export interface FriendAIChatTurn {
+  hanzi: string;
+  pinyin: string;
+  english: string;
+  emotionBadge?: string;
+  tipForUser?: string;
+  suggestedReplies: FriendAISuggestedReply[];
+}
+
+export async function sendFriendChatTurnAI(params: {
+  config: AIProviderConfig;
+  friendName: string;
+  friendHanziName: string;
+  personalityPrompt: string;
+  scenarioContext: string;
+  hskLevel: number;
+  history: { role: 'user' | 'assistant'; content: string }[];
+  userMessage: string;
+  onStreamPreview?: (preview: { hanzi?: string; pinyin?: string; english?: string }) => void;
+}): Promise<FriendAIChatTurn> {
+  const {
+    config,
+    friendName,
+    friendHanziName,
+    personalityPrompt,
+    scenarioContext,
+    hskLevel,
+    history,
+    userMessage,
+    onStreamPreview,
+  } = params;
+
+  const messages: { role: 'system' | 'user' | 'assistant'; content: string }[] = [
+    {
+      role: 'system',
+      content: `${personalityPrompt}
+Current chat context: ${scenarioContext}.
+Stay strictly in character as ${friendHanziName} (${friendName}) texting/sending voice messages on WeChat to a friend learning Mandarin at HSK ${hskLevel}.
+Reply concisely (1–2 natural conversational Mandarin sentences) and provide 2–3 natural suggested replies the learner could say next!
+Return ONLY valid JSON (no markdown fences):
+{
+  "hanzi": "Your natural Mandarin voice message",
+  "pinyin": "Full tone-marked Pinyin for your hanzi message",
+  "english": "Natural English translation",
+  "emotionBadge": "Short Chinese emotion + emoji, e.g. 开心 😄 or 好奇 🤔",
+  "tipForUser": "Optional brief friendly tip or encouragement on what the learner just said",
+  "suggestedReplies": [
+    { "hanzi": "Reply option 1", "pinyin": "Pinyin 1", "english": "English 1", "toneLabel": "Casual" },
+    { "hanzi": "Reply option 2", "pinyin": "Pinyin 2", "english": "English 2", "toneLabel": "Natural" }
+  ]
+}`,
+    },
+    ...history.slice(-10),
+    { role: 'user', content: userMessage },
+  ];
+
+  const raw = await callChatCompletionStream(config, messages, 650, (acc) => {
+    onStreamPreview?.(extractStreamingPreview(acc));
+  });
+
+  const cleaned = raw
+    .replace(/^```json\s*/i, '')
+    .replace(/^```\s*/i, '')
+    .replace(/```$/i, '')
+    .trim();
+
+  let parsed: Partial<FriendAIChatTurn> | null = null;
+  try {
+    parsed = JSON.parse(cleaned) as Partial<FriendAIChatTurn>;
+  } catch {
+    const match = cleaned.match(/\{[\s\S]*\}/);
+    if (match) {
+      try {
+        parsed = JSON.parse(match[0]) as Partial<FriendAIChatTurn>;
+      } catch {
+        parsed = null;
+      }
+    }
+  }
+
+  if (!parsed?.hanzi) {
+    return {
+      hanzi: cleaned || '好呀，我们继续聊聊吧！',
+      pinyin: '',
+      english: '',
+      emotionBadge: '开心 😊',
+      suggestedReplies: [],
+    };
+  }
+
+  const rawSuggestions = Array.isArray(parsed.suggestedReplies)
+    ? parsed.suggestedReplies
+    : [];
+
+  const suggestedReplies: FriendAISuggestedReply[] = rawSuggestions
+    .filter((s) => s && typeof s.hanzi === 'string' && s.hanzi.trim())
+    .slice(0, 3)
+    .map((s, idx) => ({
+      id: `ai-sug-${Date.now()}-${idx}`,
+      hanzi: s.hanzi.trim(),
+      pinyin: (s.pinyin || '').trim(),
+      english: (s.english || '').trim(),
+      toneLabel: (s.toneLabel || 'Suggested').trim(),
+    }));
+
+  return {
+    hanzi: parsed.hanzi.trim(),
+    pinyin: (parsed.pinyin || '').trim(),
+    english: (parsed.english || '').trim(),
+    emotionBadge: parsed.emotionBadge?.trim() || '开心 😊',
+    tipForUser: parsed.tipForUser?.trim(),
+    suggestedReplies,
+  };
+}

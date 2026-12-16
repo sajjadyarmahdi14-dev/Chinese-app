@@ -591,3 +591,106 @@ export function searchDictionaryEntries(
   );
   return scored.slice(0, limit).map((s) => s.entry);
 }
+
+export interface SegmentedMandarinToken {
+  text: string;
+  isChinese: boolean;
+  entry?: DictionaryEntry;
+}
+
+/**
+ * Builds a fast O(1) Hanzi -> DictionaryEntry lookup map prioritizing rich curriculum/slang/core
+ * entries first, then CC-CEDICT entries.
+ */
+export function buildHanziLookupMap(
+  entries: DictionaryEntry[]
+): Map<string, DictionaryEntry> {
+  const map = new Map<string, DictionaryEntry>();
+  for (const entry of entries) {
+    if (!map.has(entry.hanzi)) {
+      map.set(entry.hanzi, entry);
+    }
+  }
+  return map;
+}
+
+/**
+ * Segments a Chinese sentence into clickable dictionary word tokens using greedy longest-match
+ * (4 down to 1 chars) while preserving punctuation, spaces, and Latin text cleanly.
+ */
+export function tokenizeMandarinSentence(
+  text: string,
+  lookupMap: Map<string, DictionaryEntry>
+): SegmentedMandarinToken[] {
+  const tokens: SegmentedMandarinToken[] = [];
+  let i = 0;
+
+  while (i < text.length) {
+    const ch = text[i];
+    const isCjk = ch >= '\u4e00' && ch <= '\u9fff';
+
+    if (!isCjk) {
+      let j = i + 1;
+      while (j < text.length && !(text[j] >= '\u4e00' && text[j] <= '\u9fff')) {
+        j += 1;
+      }
+      tokens.push({ text: text.slice(i, j), isChinese: false });
+      i = j;
+      continue;
+    }
+
+    let matchedEntry: DictionaryEntry | undefined;
+    let matchedLen = 1;
+    const maxLen = Math.min(4, text.length - i);
+
+    for (let len = maxLen; len >= 2; len -= 1) {
+      const slice = text.slice(i, i + len);
+      const hit = lookupMap.get(slice);
+      if (hit) {
+        matchedEntry = hit;
+        matchedLen = len;
+        break;
+      }
+    }
+
+    if (!matchedEntry) {
+      matchedEntry = lookupMap.get(ch);
+    }
+
+    tokens.push({
+      text: text.slice(i, i + matchedLen),
+      isChinese: true,
+      entry: matchedEntry,
+    });
+    i += matchedLen;
+  }
+
+  return tokens;
+}
+
+/**
+ * Looks up a Chinese token in the offline map or synthesizes a helpful entry from Radical Focus data.
+ */
+export function lookupOrSynthesizeWord(
+  hanzi: string,
+  lookupMap: Map<string, DictionaryEntry>
+): DictionaryEntry {
+  const direct = lookupMap.get(hanzi);
+  if (direct) return direct;
+
+  const rad = getCharacterRadicalInfo(hanzi);
+  return {
+    id: `peek:${hanzi}`,
+    hanzi,
+    pinyin: rad?.pinyin ?? '',
+    pinyinNormalized: stripPinyinTones(rad?.pinyin ?? ''),
+    pinyinNumbered: toNumberedPinyin(rad?.pinyin ?? ''),
+    english: rad?.meaning ?? 'Mandarin word / character',
+    definitions: rad?.meaning ? [rad.meaning] : ['Mandarin word / character'],
+    usageNote: rad
+      ? `Radical: ${rad.radical} (${rad.radicalMeaning}). ${rad.mnemonic}`
+      : undefined,
+    source: 'core',
+    examples: findContextualExamplesOffline(hanzi, 2),
+  };
+}

@@ -86,7 +86,7 @@ const AppContext = createContext<AppContextValue | null>(null);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [activeTab, setActiveTabState] = useState<AppTab>('learn');
-  const [practiceSection, setPracticeSection] = useState<PracticeSection>('phrasebook');
+  const [practiceSection, setPracticeSection] = useState<PracticeSection>('chat');
   const [skillTreeLevel, setSkillTreeLevel] = useState<'all' | HSKLevel>('all');
   const [tutorPrefill, setTutorPrefill] = useState<TutorPrefillRequest | null>(null);
   const [onboardingState, setOnboardingState] = useState<OnboardingState>(() =>

@@ -7,6 +7,7 @@ import type {
   ArcadeHighScores,
   CedictCompactTuple,
   DictionaryEntry,
+  FriendChatProgress,
   LessonProgress,
   OnboardingState,
   SRSCard,
@@ -94,6 +95,7 @@ const STORAGE_KEYS = {
   ONBOARDING: 'hanzipath_onboarding_v1',
   CLAIMED_CHESTS: 'hanzipath_claimed_chests_v1',
   RECENT_DICT_SEARCHES: 'hanzipath_recent_dict_v1',
+  FRIEND_CHATS: 'hanzipath_friend_chats_v1',
 } as const;
 
 export function getLocalDateString(date = new Date()): string {
@@ -538,7 +540,42 @@ export async function exportAllProgress(): Promise<AppBackupPayload> {
     pinyinLabScore: loadPinyinLabScore(),
     arcadeHighScores: loadArcadeScores(),
     claimedChests: loadClaimedChests(),
+    friendChatProgress: loadFriendChatProgress(),
   };
+}
+
+export function loadFriendChatProgress(): Record<string, FriendChatProgress> {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.FRIEND_CHATS);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as Record<string, FriendChatProgress>;
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+export function saveFriendChatProgress(
+  scenarioId: string,
+  stars: number,
+  xpEarned: number,
+  spokenTurns: number,
+  lastMessagePreview?: string
+): Record<string, FriendChatProgress> {
+  const all = loadFriendChatProgress();
+  const prev = all[scenarioId];
+  const nextRecord: FriendChatProgress = {
+    scenarioId,
+    stars: Math.max(prev?.stars ?? 0, Math.min(3, Math.max(1, stars))),
+    bestXp: Math.max(prev?.bestXp ?? 0, xpEarned),
+    spokenTurns: Math.max(prev?.spokenTurns ?? 0, spokenTurns),
+    completions: (prev?.completions ?? 0) + 1,
+    completedAt: Date.now(),
+    lastMessagePreview: lastMessagePreview ?? prev?.lastMessagePreview,
+  };
+  const updated = { ...all, [scenarioId]: nextRecord };
+  localStorage.setItem(STORAGE_KEYS.FRIEND_CHATS, JSON.stringify(updated));
+  return updated;
 }
 
 export function loadClaimedChests(): string[] {
@@ -585,6 +622,9 @@ export async function importAllProgress(rawJson: string): Promise<{
   if (Array.isArray(parsed.claimedChests)) {
     localStorage.setItem(STORAGE_KEYS.CLAIMED_CHESTS, JSON.stringify(parsed.claimedChests));
   }
+  if (parsed.friendChatProgress && typeof parsed.friendChatProgress === 'object') {
+    localStorage.setItem(STORAGE_KEYS.FRIEND_CHATS, JSON.stringify(parsed.friendChatProgress));
+  }
 
   const lessons = Array.isArray(parsed.lessonProgress) ? parsed.lessonProgress : [];
   const cards = Array.isArray(parsed.srsCards) ? parsed.srsCards : [];
@@ -617,6 +657,7 @@ export async function resetAllProgress(): Promise<void> {
   localStorage.removeItem(STORAGE_KEYS.PINYIN_SCORE);
   localStorage.removeItem(STORAGE_KEYS.ARCADE_SCORES);
   localStorage.removeItem(STORAGE_KEYS.CLAIMED_CHESTS);
+  localStorage.removeItem(STORAGE_KEYS.FRIEND_CHATS);
   await db.transaction(
     'rw',
     db.lessonProgress,
