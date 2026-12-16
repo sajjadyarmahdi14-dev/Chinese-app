@@ -72,6 +72,7 @@ const STORAGE_KEYS = {
   PINYIN_SCORE: 'hanzipath_pinyin_score_v1',
   ARCADE_SCORES: 'hanzipath_arcade_scores_v1',
   ONBOARDING: 'hanzipath_onboarding_v1',
+  CLAIMED_CHESTS: 'hanzipath_claimed_chests_v1',
 } as const;
 
 export function getLocalDateString(date = new Date()): string {
@@ -104,6 +105,8 @@ export const DEFAULT_SETTINGS: UserSettings = {
   ttsSpeed: 'normal',
   ttsEngine: 'auto',
   showStrokeHints: true,
+  soundEffectsEnabled: true,
+  unlimitedHearts: false,
 };
 
 export const DEFAULT_AI_CONFIG: AIProviderConfig = {
@@ -462,7 +465,27 @@ export async function exportAllProgress(): Promise<AppBackupPayload> {
     unlockedCharacters,
     pinyinLabScore: loadPinyinLabScore(),
     arcadeHighScores: loadArcadeScores(),
+    claimedChests: loadClaimedChests(),
   };
+}
+
+export function loadClaimedChests(): string[] {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.CLAIMED_CHESTS);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+export function markChestClaimed(chestId: string): string[] {
+  const existing = loadClaimedChests();
+  if (existing.includes(chestId)) return existing;
+  const next = [...existing, chestId];
+  localStorage.setItem(STORAGE_KEYS.CLAIMED_CHESTS, JSON.stringify(next));
+  return next;
 }
 
 export async function importAllProgress(rawJson: string): Promise<{
@@ -486,6 +509,9 @@ export async function importAllProgress(rawJson: string): Promise<{
   }
   if (parsed.arcadeHighScores) {
     localStorage.setItem(STORAGE_KEYS.ARCADE_SCORES, JSON.stringify(parsed.arcadeHighScores));
+  }
+  if (Array.isArray(parsed.claimedChests)) {
+    localStorage.setItem(STORAGE_KEYS.CLAIMED_CHESTS, JSON.stringify(parsed.claimedChests));
   }
 
   const lessons = Array.isArray(parsed.lessonProgress) ? parsed.lessonProgress : [];
@@ -518,6 +544,7 @@ export async function resetAllProgress(): Promise<void> {
   localStorage.removeItem(STORAGE_KEYS.STATS);
   localStorage.removeItem(STORAGE_KEYS.PINYIN_SCORE);
   localStorage.removeItem(STORAGE_KEYS.ARCADE_SCORES);
+  localStorage.removeItem(STORAGE_KEYS.CLAIMED_CHESTS);
   await db.transaction(
     'rw',
     db.lessonProgress,

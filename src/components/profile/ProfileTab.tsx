@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { diagnoseTTS, speakChinese, waitForVoicesReady } from '../../services/ttsService';
+import { playCorrectSound } from '../../services/soundService';
 import type { TTSEnginePreference } from '../../types/app';
 import {
   exportAllProgress,
@@ -275,7 +276,72 @@ export const ProfileTab: React.FC<{
                     : 'text-slate-500 dark:text-slate-400'
                 }`}
               >
-                🐢 Slow (0.6x)
+                🐢 Slow (0.65x)
+              </button>
+            </div>
+          </div>
+
+          {/* Hearts & Unlimited Hearts Mode */}
+          <div>
+            <label className="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+              Lesson Hearts Mode (Free!)
+            </label>
+            <div className="grid grid-cols-2 gap-1 rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+              <button
+                type="button"
+                onClick={() => updateSettings({ unlimitedHearts: false })}
+                className={`rounded-lg py-1.5 text-xs font-bold transition ${
+                  !settings.unlimitedHearts
+                    ? 'bg-white dark:bg-slate-700 text-rose-600 dark:text-rose-300 shadow-xs'
+                    : 'text-slate-500 dark:text-slate-400'
+                }`}
+              >
+                ❤️ 5 Hearts
+              </button>
+              <button
+                type="button"
+                onClick={() => updateSettings({ unlimitedHearts: true })}
+                className={`rounded-lg py-1.5 text-xs font-bold transition ${
+                  settings.unlimitedHearts
+                    ? 'bg-white dark:bg-slate-700 text-emerald-600 dark:text-emerald-300 shadow-xs'
+                    : 'text-slate-500 dark:text-slate-400'
+                }`}
+              >
+                💖 Unlimited ∞
+              </button>
+            </div>
+          </div>
+
+          {/* Sound Effects Toggle */}
+          <div>
+            <label className="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+              UI Sound Effects
+            </label>
+            <div className="grid grid-cols-2 gap-1 rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+              <button
+                type="button"
+                onClick={() => {
+                  updateSettings({ soundEffectsEnabled: true });
+                  setTimeout(() => playCorrectSound(1), 20);
+                }}
+                className={`rounded-lg py-1.5 text-xs font-bold transition ${
+                  settings.soundEffectsEnabled !== false
+                    ? 'bg-white dark:bg-slate-700 text-emerald-600 dark:text-emerald-300 shadow-xs'
+                    : 'text-slate-500 dark:text-slate-400'
+                }`}
+              >
+                🔔 Sound On
+              </button>
+              <button
+                type="button"
+                onClick={() => updateSettings({ soundEffectsEnabled: false })}
+                className={`rounded-lg py-1.5 text-xs font-bold transition ${
+                  settings.soundEffectsEnabled === false
+                    ? 'bg-white dark:bg-slate-700 text-slate-800 dark:text-slate-200 shadow-xs'
+                    : 'text-slate-500 dark:text-slate-400'
+                }`}
+              >
+                🔇 Muted
               </button>
             </div>
           </div>

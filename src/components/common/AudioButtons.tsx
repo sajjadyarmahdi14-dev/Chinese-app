@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Mic, MicOff, Volume2 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { speakChinese } from '../../services/ttsService';
+import { playTapSound } from '../../services/soundService';
 import {
   compareMandarinTranscript,
   isSpeechRecognitionSupported,
@@ -47,12 +48,12 @@ export const AudioButtons: React.FC<AudioButtonsProps> = ({
           play('normal');
         }}
         title="Play Normal (1.0x)"
-        className={`inline-flex items-center gap-1.5 rounded-xl font-semibold transition ${
+        className={`inline-flex items-center gap-1.5 rounded-xl border-b-2 font-extrabold transition active:translate-y-[1px] active:border-b ${
           compact ? 'px-2.5 py-1.5 text-xs' : 'px-3 py-2 text-xs'
         } ${
           speakingMode === 'normal'
-            ? 'bg-emerald-600 text-white shadow-sm'
-            : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:text-emerald-300 dark:hover:bg-emerald-900/60'
+            ? 'bg-emerald-600 border-emerald-800 text-white shadow-sm'
+            : 'bg-emerald-50 border-emerald-200 text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:border-emerald-800 dark:text-emerald-300 dark:hover:bg-emerald-900/60'
         }`}
       >
         <Volume2 className="h-3.5 w-3.5" />
@@ -63,19 +64,20 @@ export const AudioButtons: React.FC<AudioButtonsProps> = ({
         type="button"
         onClick={(e) => {
           e.stopPropagation();
+          playTapSound();
           play('slow');
         }}
-        title="Play Slow (0.6x)"
-        className={`inline-flex items-center gap-1 rounded-xl font-semibold transition ${
+        title="Play Slow (0.65x)"
+        className={`inline-flex items-center gap-1 rounded-xl border-b-2 font-extrabold transition active:translate-y-[1px] active:border-b ${
           compact ? 'px-2.5 py-1.5 text-xs' : 'px-3 py-2 text-xs'
         } ${
           speakingMode === 'slow'
-            ? 'bg-amber-500 text-white shadow-sm'
-            : 'bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
+            ? 'bg-amber-500 border-amber-700 text-white shadow-sm'
+            : 'bg-amber-50/80 border-amber-200 text-amber-800 hover:bg-amber-100 dark:bg-slate-800 dark:border-slate-700 dark:text-amber-300 dark:hover:bg-slate-700'
         }`}
       >
-        <span>🐢</span>
-        <span>0.6x</span>
+        <span aria-hidden="true">🐢</span>
+        <span>0.65x</span>
       </button>
     </div>
   );

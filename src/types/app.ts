@@ -133,6 +133,8 @@ export interface UserSettings {
   ttsSpeed: 'normal' | 'slow';
   ttsEngine: TTSEnginePreference;
   showStrokeHints: boolean;
+  soundEffectsEnabled: boolean;
+  unlimitedHearts: boolean;
 }
 
 export interface AIProviderConfig {
@@ -215,4 +217,5 @@ export interface AppBackupPayload {
     correct: number;
   };
   arcadeHighScores?: ArcadeHighScores;
+  claimedChests?: string[];
 }
