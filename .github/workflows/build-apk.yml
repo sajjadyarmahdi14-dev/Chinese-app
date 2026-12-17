@@ -46,17 +46,37 @@ jobs:
           npx cap telemetry off
           npx cap sync android
 
-      - name: Build Debug APK
+      - name: Build & Verify Signed Release APK
         working-directory: android
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/hanzipath-release.jks"
+            export ANDROID_KEYSTORE_PATH="$RUNNER_TEMP/hanzipath-release.jks"
+          fi
+          ./gradlew assembleRelease --no-daemon --stacktrace
+          APK_PATH="app/build/outputs/apk/release/app-release.apk"
+          if [ ! -f "$APK_PATH" ]; then
+            echo "Signed release APK missing at $APK_PATH" >&2
+            exit 1
+          fi
+          APKSIGNER=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -n 1)
+          if [ -n "$APKSIGNER" ]; then
+            "$APKSIGNER" verify --verbose --print-certs "$APK_PATH"
+          fi
+          unzip -tqq "$APK_PATH"
+          rm -f "$RUNNER_TEMP/hanzipath-release.jks"
 
       - name: Upload HanziPath APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: HanziPath-APK
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: android/app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
 
       - name: Attach APK and publish GitHub Release
@@ -67,7 +87,7 @@ jobs:
           APP_VERSION=$(node -p "require('./package.json').version")
           TAG="v${APP_VERSION}"
           APK_NAME="HanziPath-${TAG}.apk"
-          cp android/app/build/outputs/apk/debug/app-debug.apk "$APK_NAME"
+          cp android/app/build/outputs/apk/release/app-release.apk "$APK_NAME"
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" "$APK_NAME" --clobber
             gh release edit "$TAG" --draft=false --latest --target "${GITHUB_SHA}"
