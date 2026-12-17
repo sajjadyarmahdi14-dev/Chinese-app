@@ -235,6 +235,7 @@ export const FriendChatSession: React.FC<FriendChatSessionProps> = ({
     });
     return () => {
       cancelled = true;
+      micHandleRef.current?.stop();
     };
   }, []);
 

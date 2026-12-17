@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Mic, MicOff, Volume2 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { speakChinese } from '../../services/ttsService';
@@ -7,6 +7,7 @@ import {
   compareMandarinTranscript,
   isSpeechRecognitionSupported,
   startMandarinSpeechCheck,
+  type SpeechSessionHandle,
 } from '../../services/speechService';
 
 interface AudioButtonsProps {
@@ -96,15 +97,27 @@ export const SpeakPracticeButton: React.FC<SpeakPracticeButtonProps> = ({
     matched: boolean;
   } | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const speechRef = useRef<SpeechSessionHandle | null>(null);
   const supported = isSpeechRecognitionSupported();
 
+  useEffect(() => {
+    return () => {
+      speechRef.current?.stop();
+    };
+  }, []);
+
   const handleToggle = () => {
-    if (!supported || listening) return;
+    if (listening) {
+      speechRef.current?.stop();
+      setListening(false);
+      return;
+    }
+    if (!supported) return;
     setErrorMsg(null);
     setResult(null);
     setListening(true);
 
-    startMandarinSpeechCheck({
+    speechRef.current = startMandarinSpeechCheck({
       onResult: (transcript) => {
         const matched = compareMandarinTranscript(transcript, expectedHanzi);
         setResult({ transcript, matched });
@@ -114,6 +127,7 @@ export const SpeakPracticeButton: React.FC<SpeakPracticeButtonProps> = ({
       },
       onEnd: () => {
         setListening(false);
+        speechRef.current = null;
       },
     });
   };
@@ -135,7 +149,6 @@ export const SpeakPracticeButton: React.FC<SpeakPracticeButtonProps> = ({
       <button
         type="button"
         onClick={handleToggle}
-        disabled={listening}
         className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-semibold transition ${
           listening
             ? 'bg-rose-500 text-white animate-pulse'
@@ -143,7 +156,7 @@ export const SpeakPracticeButton: React.FC<SpeakPracticeButtonProps> = ({
         }`}
       >
         <Mic className="h-3.5 w-3.5" />
-        <span>{listening ? 'Listening...' : 'Speak'}</span>
+        <span>{listening ? 'Listening... Tap to Stop' : 'Speak'}</span>
       </button>
 
       {result && (

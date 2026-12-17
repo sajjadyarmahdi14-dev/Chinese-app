@@ -116,6 +116,12 @@ export const LessonRunner: React.FC<{
   const [speakingBonusXp, setSpeakingBonusXp] = useState(0);
   const speechSessionRef = useRef<SpeechSessionHandle | null>(null);
 
+  useEffect(() => {
+    return () => {
+      speechSessionRef.current?.stop();
+    };
+  }, []);
+
   // Summary state (Stage 6)
   const [srsQueuedCount, setSrsQueuedCount] = useState(0);
   const [earnedXP, setEarnedXP] = useState(0);
@@ -829,7 +835,7 @@ export const LessonRunner: React.FC<{
 
               <div className="text-xs font-extrabold text-slate-600 dark:text-slate-300">
                 {!speechSupported
-                  ? 'Browser speech recognition unavailable on this device'
+                  ? 'Speech recognition unavailable on this device'
                   : speakingListening
                     ? 'Bao is listening closely... (zh-CN)'
                     : speakingMatched

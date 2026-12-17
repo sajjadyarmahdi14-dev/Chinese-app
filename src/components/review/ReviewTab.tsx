@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   AlertCircle,
   BookOpen,
@@ -36,6 +36,7 @@ import { PHRASEBOOK_ENTRIES } from '../../data/phrasebookData';
 import {
   isSpeechRecognitionSupported,
   startMandarinSpeechCheck,
+  type SpeechSessionHandle,
 } from '../../services/speechService';
 import { extractUniqueHanzi } from '../../utils/pinyinUtils';
 import {
@@ -148,6 +149,13 @@ export const ReviewTab: React.FC = () => {
   const [shadowEval, setShadowEval] = useState<ShadowingEvaluation | null>(null);
   const [shadowError, setShadowError] = useState<string | null>(null);
   const [manualShadowInput, setManualShadowInput] = useState('');
+  const shadowSessionRef = useRef<SpeechSessionHandle | null>(null);
+
+  useEffect(() => {
+    return () => {
+      shadowSessionRef.current?.stop();
+    };
+  }, []);
 
   // Optional AI Custom Practice state
   const [practiceLoading, setPracticeLoading] = useState(false);
@@ -376,10 +384,15 @@ export const ReviewTab: React.FC = () => {
   };
 
   const handleShadowRecord = (targetSentence: string) => {
-    if (!isSpeechRecognitionSupported() || shadowRecording) return;
+    if (shadowRecording) {
+      shadowSessionRef.current?.stop();
+      setShadowRecording(false);
+      return;
+    }
+    if (!isSpeechRecognitionSupported()) return;
     setShadowError(null);
     setShadowRecording(true);
-    startMandarinSpeechCheck({
+    shadowSessionRef.current = startMandarinSpeechCheck({
       onResult: (transcript) => {
         const result = evaluateShadowing(targetSentence, transcript);
         setShadowEval(result);
@@ -393,6 +406,7 @@ export const ReviewTab: React.FC = () => {
       },
       onEnd: () => {
         setShadowRecording(false);
+        shadowSessionRef.current = null;
       },
     });
   };
@@ -943,7 +957,6 @@ export const ReviewTab: React.FC = () => {
                 <div className="flex flex-col items-center gap-2">
                   <button
                     type="button"
-                    disabled={shadowRecording}
                     onClick={() => handleShadowRecord(targetShadowText)}
                     className={`inline-flex items-center gap-2 rounded-2xl px-6 py-3 text-sm font-extrabold text-white transition ${
                       shadowRecording
@@ -953,7 +966,7 @@ export const ReviewTab: React.FC = () => {
                   >
                     <Mic className="h-4 w-4" />
                     <span>
-                      {shadowRecording ? 'Listening (Speak Mandarin Now)...' : 'Record Shadowing'}
+                      {shadowRecording ? 'Listening (Tap to Finish)...' : 'Record Shadowing'}
                     </span>
                   </button>
                   {shadowError && (
