@@ -72,6 +72,23 @@ export function playTapSound(): void {
   playTone(460, 620, 0.045, 0, 'triangle', 0.07);
 }
 
+/** Subtle gentle pop when opening the microphone */
+export function playMicStartSound(): void {
+  playTone(440, 660, 0.075, 0, 'sine', 0.08);
+  playTone(660, 880, 0.09, 0.055, 'sine', 0.07);
+}
+
+/** Crisp, bright double-sparkle for bonus XP earned */
+export function playXpSparkleSound(): void {
+  playTone(880, 1046.5, 0.08, 0, 'sine', 0.09);
+  playTone(1318.5, 1567.98, 0.15, 0.06, 'triangle', 0.08);
+}
+
+/** Soft flip chime for flashcards or revealing hints */
+export function playFlipSound(): void {
+  playTone(380, 520, 0.06, 0, 'triangle', 0.055);
+}
+
 /** Cheerful rising two-note ding on a correct answer */
 export function playCorrectSound(combo = 1): void {
   const boost = Math.min(4, Math.max(0, combo - 1)) * 28;
@@ -103,8 +120,15 @@ export function playChestSound(): void {
 
 /** Joyful four-note major arpeggio fanfare when finishing a lesson */
 export function playLessonCompleteSound(): void {
-  const notes = [523.25, 659.25, 783.99, 1046.5];
+  const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5];
   notes.forEach((freq, idx) => {
-    playTone(freq, freq * 1.01, idx === notes.length - 1 ? 0.38 : 0.11, idx * 0.09, 'sine', 0.14);
+    playTone(
+      freq,
+      freq * 1.01,
+      idx === notes.length - 1 ? 0.42 : 0.1,
+      idx * 0.085,
+      idx % 2 === 0 ? 'sine' : 'triangle',
+      0.13
+    );
   });
 }

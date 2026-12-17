@@ -2,11 +2,12 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Mic, MicOff, Volume2 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { speakChinese } from '../../services/ttsService';
-import { playTapSound } from '../../services/soundService';
+import { playMicStartSound, playTapSound } from '../../services/soundService';
 import {
-  compareMandarinTranscript,
+  evaluateMandarinSpeech,
   isSpeechRecognitionSupported,
   startMandarinSpeechCheck,
+  type SpeechEvaluationResult,
   type SpeechSessionHandle,
 } from '../../services/speechService';
 
@@ -86,15 +87,18 @@ export const AudioButtons: React.FC<AudioButtonsProps> = ({
 
 interface SpeakPracticeButtonProps {
   expectedHanzi: string;
+  expectedPinyin?: string;
 }
 
 export const SpeakPracticeButton: React.FC<SpeakPracticeButtonProps> = ({
   expectedHanzi,
+  expectedPinyin,
 }) => {
   const [listening, setListening] = useState(false);
+  const [interimText, setInterimText] = useState<string>('');
   const [result, setResult] = useState<{
     transcript: string;
-    matched: boolean;
+    evaluation: SpeechEvaluationResult;
   } | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const speechRef = useRef<SpeechSessionHandle | null>(null);
@@ -113,16 +117,23 @@ export const SpeakPracticeButton: React.FC<SpeakPracticeButtonProps> = ({
       return;
     }
     if (!supported) return;
+    playMicStartSound();
     setErrorMsg(null);
     setResult(null);
+    setInterimText('');
     setListening(true);
 
     speechRef.current = startMandarinSpeechCheck({
+      onInterim: (partial) => {
+        setInterimText(partial);
+      },
       onResult: (transcript) => {
-        const matched = compareMandarinTranscript(transcript, expectedHanzi);
-        setResult({ transcript, matched });
+        setInterimText('');
+        const evaluation = evaluateMandarinSpeech(transcript, expectedHanzi, expectedPinyin);
+        setResult({ transcript, evaluation });
       },
       onError: (msg) => {
+        setInterimText('');
         setErrorMsg(msg);
       },
       onEnd: () => {
@@ -159,15 +170,24 @@ export const SpeakPracticeButton: React.FC<SpeakPracticeButtonProps> = ({
         <span>{listening ? 'Listening... Tap to Stop' : 'Speak'}</span>
       </button>
 
+      {listening && interimText && (
+        <span className="rounded-lg bg-sky-50 dark:bg-sky-950/60 px-2 py-1 text-xs font-medium text-sky-700 dark:text-sky-300">
+          Hearing: “{interimText}”...
+        </span>
+      )}
+
       {result && (
         <span
           className={`rounded-lg px-2 py-1 text-xs font-medium ${
-            result.matched
+            result.evaluation.matched
               ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
               : 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
           }`}
         >
-          Heard: “{result.transcript}” {result.matched ? '✓ Great!' : '— try again'}
+          Heard: “{result.transcript}”{' '}
+          {result.evaluation.matched
+            ? `✓ ${Math.round(result.evaluation.score * 100)}%`
+            : '— try again'}
         </span>
       )}
 

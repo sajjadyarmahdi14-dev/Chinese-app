@@ -56,7 +56,7 @@ function buildProviderHeaders(
   if (apiKey.trim()) {
     headers.Authorization = `Bearer ${apiKey.trim()}`;
   }
-  if (isOpenRouterUrl(cleanUrl) || !isLocalhostUrl(cleanUrl)) {
+  if (isOpenRouterUrl(cleanUrl)) {
     headers['HTTP-Referer'] = 'https://sajjadyarmahdi14-dev.github.io/Chinese-app/';
     headers['X-Title'] = 'HanziPath';
   }
@@ -84,8 +84,13 @@ export function detectIsFreeModel(raw: {
   id?: string;
   pricing?: { prompt?: string | number; completion?: string | number };
 }): boolean {
-  const id = (raw.id || '').toLowerCase();
-  if (id.endsWith(':free') || id.includes('free')) {
+  const id = (raw.id || '').trim().toLowerCase();
+  if (
+    id === 'openrouter/free' ||
+    id.endsWith(':free') ||
+    id.endsWith('/free') ||
+    /(?:^|[:/_-])free(?:$|[:/_-])/.test(id)
+  ) {
     return true;
   }
   if (
@@ -459,7 +464,7 @@ async function callChatCompletion(
 
 export async function testAIConnection(config: AIProviderConfig): Promise<string> {
   const cleanUrl = normalizeBaseUrl(config.baseUrl);
-  const hint = isOpenRouterUrl(cleanUrl) || isLocalhostUrl(cleanUrl) === false;
+  const hint = isOpenRouterUrl(cleanUrl) || isReasoningModelId(config.selectedModel);
   return callChatCompletion(
     config,
     [

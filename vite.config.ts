@@ -22,7 +22,8 @@ export default defineConfig({
     VitePWA({
       disable: isCapacitor,
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'pwa-192x192.png', 'pwa-512x512.png', 'hanzi-data/*.json', 'dict/*.json'],
+      // Only precache lightweight app-shell icons; large stroke/dict assets use runtime CacheFirst.
+      includeAssets: ['favicon.svg', 'pwa-192x192.png', 'pwa-512x512.png'],
       manifest: {
         name: 'HanziPath — Learn Mandarin Chinese',
         short_name: 'HanziPath',
@@ -39,20 +40,61 @@ export default defineConfig({
             src: `${base}pwa-192x192.png`,
             sizes: '192x192',
             type: 'image/png',
-            purpose: 'any maskable',
+            purpose: 'any',
+          },
+          {
+            src: `${base}pwa-192x192.png`,
+            sizes: '192x192',
+            type: 'image/png',
+            purpose: 'maskable',
           },
           {
             src: `${base}pwa-512x512.png`,
             sizes: '512x512',
             type: 'image/png',
-            purpose: 'any maskable',
+            purpose: 'any',
+          },
+          {
+            src: `${base}pwa-512x512.png`,
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'maskable',
           },
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        globIgnores: ['**/hanzi-data/**', '**/dict/**'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         runtimeCaching: [
+          {
+            urlPattern: /\/hanzi-data\/[^/]+\.json$/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'hanzi-data-local-cache',
+              expiration: {
+                maxEntries: 1500,
+                maxAgeSeconds: 60 * 60 * 24 * 365,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
+              },
+            },
+          },
+          {
+            urlPattern: /\/dict\/cedict-compact\.json$/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'cedict-local-cache',
+              expiration: {
+                maxEntries: 4,
+                maxAgeSeconds: 60 * 60 * 24 * 90,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
+              },
+            },
+          },
           {
             urlPattern: /^https:\/\/cdn\.jsdelivr\.net\/npm\/hanzi-writer-data/i,
             handler: 'CacheFirst',

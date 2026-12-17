@@ -1,5 +1,6 @@
 import { Capacitor, type PluginListenerHandle } from '@capacitor/core';
 import { SpeechRecognition } from '@capacitor-community/speech-recognition';
+import { stopSpeaking } from './ttsService';
 
 interface SpeechRecognitionAlternativeLike {
   transcript: string;
@@ -7,12 +8,13 @@ interface SpeechRecognitionAlternativeLike {
 }
 
 interface SpeechRecognitionResultLike {
-  0: SpeechRecognitionAlternativeLike;
+  [index: number]: SpeechRecognitionAlternativeLike;
   isFinal: boolean;
   length: number;
 }
 
 interface SpeechRecognitionEventLike extends Event {
+  resultIndex?: number;
   results: ArrayLike<SpeechRecognitionResultLike>;
 }
 
@@ -53,15 +55,70 @@ export interface SpeechSessionHandle {
 }
 
 export interface SpeechCheckCallbacks {
+  onInterim?: (transcript: string) => void;
   onResult: (transcript: string, confidence: number) => void;
   onError: (message: string) => void;
   onEnd: () => void;
+}
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 function pickBestMandarinTranscript(matches: string[]): string {
   const cleaned = matches.map((m) => m.trim()).filter(Boolean);
   if (cleaned.length === 0) return '';
   return cleaned.find((m) => /[\u4e00-\u9fff]/.test(m)) ?? cleaned[0];
+}
+
+function pickBestFromWebResults(
+  results: ArrayLike<SpeechRecognitionResultLike>
+): { transcript: string; confidence: number; isFinal: boolean } {
+  if (!results || results.length === 0) {
+    return { transcript: '', confidence: 0, isFinal: false };
+  }
+
+  let anyFinal = false;
+  const cjkSegments: string[] = [];
+  const fallbackSegments: string[] = [];
+  let confSum = 0;
+  let confCount = 0;
+
+  for (let i = 0; i < results.length; i += 1) {
+    const res = results[i];
+    if (!res || res.length === 0) continue;
+    if (res.isFinal) anyFinal = true;
+
+    let bestAlt = res[0];
+    let bestHasCjk = Boolean(bestAlt?.transcript && /[\u4e00-\u9fff]/.test(bestAlt.transcript));
+
+    for (let j = 1; j < res.length; j += 1) {
+      const alt = res[j];
+      if (!alt?.transcript) continue;
+      const altHasCjk = /[\u4e00-\u9fff]/.test(alt.transcript);
+      if (altHasCjk && !bestHasCjk) {
+        bestAlt = alt;
+        bestHasCjk = true;
+      } else if (altHasCjk === bestHasCjk && (alt.confidence ?? 0) > (bestAlt?.confidence ?? 0)) {
+        bestAlt = alt;
+      }
+    }
+
+    const txt = bestAlt?.transcript?.trim() ?? '';
+    if (!txt) continue;
+    if (bestHasCjk) {
+      cjkSegments.push(txt);
+    }
+    fallbackSegments.push(txt);
+    if (typeof bestAlt.confidence === 'number' && bestAlt.confidence > 0) {
+      confSum += bestAlt.confidence;
+      confCount += 1;
+    }
+  }
+
+  const chosen = cjkSegments.length > 0 ? cjkSegments.join('') : fallbackSegments.join(' ');
+  const avgConfidence = confCount > 0 ? confSum / confCount : 0;
+  return { transcript: chosen.trim(), confidence: avgConfidence, isFinal: anyFinal };
 }
 
 function mapNativeSpeechError(rawError: unknown): string {
@@ -71,21 +128,27 @@ function mapNativeSpeechError(rawError: unknown): string {
     return 'Microphone permission denied. Please allow Microphone access for HanziPath in Android Settings.';
   }
   if (low.includes('not available') || low.includes('unavailable')) {
-    return 'Native speech recognition is unavailable on this device. Please install or enable Google Speech Services.';
+    return 'Native speech recognition is unavailable on this device. Install or enable Google Speech Services.';
   }
   if (low.includes('network')) {
-    return 'Speech recognition requires internet connectivity or an offline Mandarin (zh-CN) voice pack.';
+    return 'Speech recognition needs internet or an offline Chinese (China) pack in Google Speech Services. You can also type Pinyin/Hanzi below.';
   }
   if (low.includes('no match') || low.includes('no speech') || low.includes("didn't understand")) {
-    return 'No Mandarin speech detected. Tap the mic and speak clearly.';
+    return 'No Mandarin speech detected. Wait a beat after tapping, speak clearly, or type Pinyin below.';
   }
   if (low.includes('busy')) {
     return 'Microphone speech service is busy. Wait a moment and try again.';
+  }
+  if (low.includes('language')) {
+    return 'Mandarin (zh-CN) speech pack is missing on this device. Add Chinese (China) in Google Speech Services settings.';
   }
   return msg ? `Speech recognition error: ${msg}` : 'Could not start microphone recognition.';
 }
 
 function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSessionHandle {
+  // Always stop active TTS first so Android audio focus does not block or echo into the mic.
+  stopSpeaking();
+
   let finished = false;
   let stoppedByUser = false;
   let speechEnded = false;
@@ -135,7 +198,9 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): Speech
     if (transcript) {
       callbacks.onResult(transcript, 0.9);
     } else if (!stoppedByUser) {
-      callbacks.onError('No Mandarin speech detected. Tap the mic and speak clearly.');
+      callbacks.onError(
+        'No Mandarin speech detected. Speak clearly after tapping, or use the Type / Self-Check fallback.'
+      );
     }
     callbacks.onEnd();
   };
@@ -164,7 +229,7 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): Speech
       const { available } = await SpeechRecognition.available();
       if (!available) {
         finishWithError(
-          'Native speech recognition is unavailable on this device. Please install or enable Google Speech Services.'
+          'Native speech recognition is unavailable on this device. Install or enable Google Speech Services.'
         );
         return;
       }
@@ -182,6 +247,10 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): Speech
         const matches = (data.matches ?? []).map((m) => m.trim()).filter(Boolean);
         if (matches.length > 0) {
           latestMatches = matches;
+          const live = pickBestMandarinTranscript(matches);
+          if (live) {
+            callbacks.onInterim?.(live);
+          }
           if (speechEnded) {
             deliverFinal();
           }
@@ -195,9 +264,20 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): Speech
           if (finalizeTimer) clearTimeout(finalizeTimer);
           finalizeTimer = setTimeout(() => {
             deliverFinal();
-          }, 650);
+          }, 700);
         }
       });
+
+      // Give Android AudioManager a brief moment after cancelling TTS
+      await sleep(120);
+      if (stoppedByUser || finished) {
+        if (!finished) {
+          finished = true;
+          cleanup();
+          callbacks.onEnd();
+        }
+        return;
+      }
 
       await SpeechRecognition.start({
         language: 'zh-CN',
@@ -209,7 +289,7 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): Speech
       const startedAt = Date.now();
       pollTimer = setInterval(() => {
         if (finished || speechEnded) return;
-        if (Date.now() - startedAt < 1200) return;
+        if (Date.now() - startedAt < 1400) return;
         void SpeechRecognition.isListening()
           .then(({ listening }) => {
             if (!listening && !finished && !speechEnded) {
@@ -217,7 +297,7 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): Speech
               if (finalizeTimer) clearTimeout(finalizeTimer);
               finalizeTimer = setTimeout(() => {
                 deliverFinal();
-              }, 350);
+              }, 450);
             }
           })
           .catch(() => {});
@@ -267,6 +347,8 @@ async function ensureWebMicrophonePermission(): Promise<'granted' | 'denied' | '
   try {
     const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     stream.getTracks().forEach((track) => track.stop());
+    // Brief pause so Android Chromium releases the microphone hardware before SpeechRecognition starts
+    await sleep(120);
     return 'granted';
   } catch (err) {
     const name = err instanceof Error ? err.name : '';
@@ -280,22 +362,157 @@ async function ensureWebMicrophonePermission(): Promise<'granted' | 'denied' | '
   }
 }
 
+function mapWebSpeechError(code: string): string {
+  switch (code) {
+    case 'not-allowed':
+    case 'service-not-allowed':
+      return 'Microphone permission denied. Allow microphone access in your browser site settings and try again.';
+    case 'audio-capture':
+      return 'No microphone could be captured. Check that no other app is using your mic.';
+    case 'no-speech':
+      return 'No speech detected. Tap the mic, speak clearly right away, or use the Type / Self-Check fallback.';
+    case 'network':
+      return 'Browser speech recognition needs internet access (Google/Apple cloud engine). You can type Pinyin/Hanzi below offline.';
+    case 'language-not-supported':
+      return 'Mandarin (zh-CN) recognition is not supported by this browser. Try Chrome or use the Type / Self-Check fallback.';
+    case 'aborted':
+      return 'Listening stopped before speech finished. Tap the mic to try again.';
+    default:
+      return `Speech recognition error (${code}). Try again or use the Type / Self-Check fallback.`;
+  }
+}
+
 function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSessionHandle | null {
   const Ctor = getSpeechRecognitionCtor();
   if (!Ctor) {
-    callbacks.onError('Speech recognition is not supported in this browser.');
+    callbacks.onError(
+      'Speech recognition is not supported in this browser. Try Chrome/Edge or use the Type / Self-Check fallback.'
+    );
     callbacks.onEnd();
     return null;
   }
 
+  if (typeof window !== 'undefined' && window.isSecureContext === false) {
+    callbacks.onError(
+      'Microphone access requires HTTPS (secure context). Open HanziPath over https:// or localhost.'
+    );
+    callbacks.onEnd();
+    return null;
+  }
+
+  // Stop any playing TTS so the mic never hears Bao instead of the learner
+  stopSpeaking();
+
   let finished = false;
   let stoppedByUser = false;
+  let deliveredResult = false;
+  let lastInterim = '';
+  let lastConfidence = 0;
+  let langFallbackUsed = false;
   let recognition: SpeechRecognitionInstanceLike | null = null;
+  let safetyTimer: ReturnType<typeof setTimeout> | null = null;
+
+  const clearSafety = () => {
+    if (safetyTimer) {
+      clearTimeout(safetyTimer);
+      safetyTimer = null;
+    }
+  };
 
   const finish = () => {
     if (!finished) {
       finished = true;
+      clearSafety();
       callbacks.onEnd();
+    }
+  };
+
+  const startSession = (lang: 'zh-CN' | 'cmn-Hans-CN') => {
+    if (stoppedByUser || finished) {
+      finish();
+      return;
+    }
+
+    const rec = new Ctor();
+    recognition = rec;
+    rec.lang = lang;
+    rec.continuous = false;
+    rec.interimResults = true;
+    rec.maxAlternatives = 5;
+
+    rec.onresult = (event) => {
+      if (finished) return;
+      const best = pickBestFromWebResults(event.results);
+      if (!best.transcript) return;
+
+      lastInterim = best.transcript;
+      if (best.confidence > 0) {
+        lastConfidence = best.confidence;
+      }
+
+      if (best.isFinal) {
+        deliveredResult = true;
+        callbacks.onResult(best.transcript, lastConfidence);
+      } else {
+        callbacks.onInterim?.(best.transcript);
+      }
+    };
+
+    rec.onerror = (event) => {
+      if (finished) return;
+      const code = event.error;
+
+      // Retry once with cmn-Hans-CN if zh-CN is rejected
+      if (code === 'language-not-supported' && !langFallbackUsed) {
+        langFallbackUsed = true;
+        try {
+          rec.abort();
+        } catch {
+          // ignore
+        }
+        startSession('cmn-Hans-CN');
+        return;
+      }
+
+      // If the user stopped manually after speaking interim text, deliver it instead of an error
+      if (stoppedByUser && code === 'aborted' && lastInterim) {
+        if (!deliveredResult) {
+          deliveredResult = true;
+          callbacks.onResult(lastInterim, lastConfidence);
+        }
+        finish();
+        return;
+      }
+
+      callbacks.onError(mapWebSpeechError(code));
+      finish();
+    };
+
+    rec.onend = () => {
+      if (finished) return;
+      // Some mobile browsers emit interim results then end without setting isFinal=true
+      if (!deliveredResult && lastInterim) {
+        deliveredResult = true;
+        callbacks.onResult(lastInterim, lastConfidence);
+      }
+      finish();
+    };
+
+    safetyTimer = setTimeout(() => {
+      if (!finished) {
+        try {
+          rec.stop();
+        } catch {
+          finish();
+        }
+      }
+    }, 15000);
+
+    try {
+      rec.start();
+    } catch {
+      callbacks.onError('Could not start microphone recognition. Tap the mic to try again.');
+      finish();
     }
   };
 
@@ -306,7 +523,9 @@ function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSes
       return;
     }
     if (perm === 'denied') {
-      callbacks.onError('Microphone permission denied.');
+      callbacks.onError(
+        'Microphone permission denied. Allow microphone access in your browser site settings and try again.'
+      );
       finish();
       return;
     }
@@ -316,51 +535,13 @@ function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSes
       return;
     }
 
-    const rec = new Ctor();
-    recognition = rec;
-    rec.lang = 'zh-CN';
-    rec.continuous = false;
-    rec.interimResults = false;
-    rec.maxAlternatives = 3;
-
-    rec.onresult = (event) => {
-      const firstResult = event.results?.[0]?.[0];
-      if (firstResult?.transcript) {
-        callbacks.onResult(firstResult.transcript.trim(), firstResult.confidence ?? 0);
-      } else {
-        callbacks.onError('No Mandarin speech detected. Try speaking closer to the microphone.');
-      }
-    };
-
-    rec.onerror = (event) => {
-      const code = event.error;
-      if (code === 'not-allowed' || code === 'service-not-allowed') {
-        callbacks.onError('Microphone permission denied.');
-      } else if (code === 'no-speech') {
-        callbacks.onError('No speech detected. Tap the mic and speak clearly.');
-      } else if (code === 'network') {
-        callbacks.onError('Browser speech recognition requires internet connectivity on this device.');
-      } else {
-        callbacks.onError(`Speech recognition error: ${code}`);
-      }
-      finish();
-    };
-
-    rec.onend = () => {
-      finish();
-    };
-
-    try {
-      rec.start();
-    } catch {
-      callbacks.onError('Could not start microphone recognition.');
-      finish();
-    }
+    startSession('zh-CN');
   })();
 
   return {
     stop: () => {
       stoppedByUser = true;
+      clearSafety();
       try {
         if (recognition) {
           recognition.stop();
@@ -381,26 +562,46 @@ export function startMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): Speec
   return startWebMandarinSpeechCheck(callbacks);
 }
 
-export function compareMandarinTranscript(transcript: string, expectedHanzi: string): boolean {
-  const normalize = (s: string) =>
-    s.replace(/[\s，。！？、,.!?；;：“”"'‘’（）()]/g, '').trim();
-  const got = normalize(transcript);
-  const exp = normalize(expectedHanzi);
-  if (!got || !exp) return false;
-  return got === exp || got.includes(exp) || exp.includes(got);
+// Common ASR homophone equivalence groups in everyday HSK Mandarin speech recognition
+const HOMOPHONE_GROUPS: string[] = [
+  '他她它',
+  '的得地',
+  '在再',
+  '那哪',
+  '做作',
+  '是事',
+  '有友',
+  '一已以',
+  '不部',
+  '么吗嘛',
+  '呢呐',
+  '和喝合',
+  '你泥拟',
+  '好号',
+  '谢泄',
+  '请清',
+  '哪呐',
+  '两俩',
+  '五午舞',
+  '九久酒',
+  '十时石',
+  '四是似',
+  '六溜',
+  '七气期',
+  '八吧爸',
+];
+
+const CHAR_TO_HOMOPHONE_GROUP = new Map<string, string>();
+for (const group of HOMOPHONE_GROUPS) {
+  for (const ch of group) {
+    CHAR_TO_HOMOPHONE_GROUP.set(ch, group);
+  }
 }
 
-export interface ReplyMatchCandidate {
-  id: string;
-  hanzi: string;
-  pinyin: string;
-  acceptedKeywords?: string[];
-}
-
-export interface ReplyMatchResult<T extends ReplyMatchCandidate> {
-  option: T;
-  score: number;
-  matchedBy: 'exact' | 'keyword' | 'fuzzy';
+function areCharsHomophoneEquivalent(a: string, b: string): boolean {
+  if (a === b) return true;
+  const gA = CHAR_TO_HOMOPHONE_GROUP.get(a);
+  return Boolean(gA && gA === CHAR_TO_HOMOPHONE_GROUP.get(b));
 }
 
 function stripPunctAndSpaces(s: string): string {
@@ -421,6 +622,145 @@ function stripToneMarksSimple(input: string): string {
 
 function extractCjkChars(s: string): string[] {
   return s.match(/[\u4e00-\u9fff]/g) ?? [];
+}
+
+export interface SpeechEvaluationResult {
+  matched: boolean;
+  score: number; // 0..1
+  matchedBy: 'exact' | 'homophone' | 'pinyin' | 'partial' | 'none';
+  normalizedHeard: string;
+  normalizedExpected: string;
+  feedback: string;
+}
+
+/**
+ * Smart, forgiving Mandarin speech & typed-reply evaluator.
+ * Handles punctuation, common ASR homophones (他/她/它, 在/再, 的/得/地),
+ * partial recognition, and Pinyin input fallback.
+ */
+export function evaluateMandarinSpeech(
+  transcript: string,
+  expectedHanzi: string,
+  expectedPinyin?: string
+): SpeechEvaluationResult {
+  const got = stripPunctAndSpaces(transcript);
+  const exp = stripPunctAndSpaces(expectedHanzi);
+  const gotPinyin = stripToneMarksSimple(transcript);
+  const expPinyin = expectedPinyin ? stripToneMarksSimple(expectedPinyin) : '';
+
+  if (!got && !gotPinyin) {
+    return {
+      matched: false,
+      score: 0,
+      matchedBy: 'none',
+      normalizedHeard: got,
+      normalizedExpected: exp,
+      feedback: 'No Mandarin speech or Pinyin detected yet.',
+    };
+  }
+
+  // 1. Exact Hanzi or direct containment
+  if (exp && got && (got === exp || got.includes(exp) || (got.length >= 2 && exp.includes(got) && got.length >= Math.ceil(exp.length * 0.7)))) {
+    return {
+      matched: true,
+      score: got === exp ? 1 : 0.92,
+      matchedBy: 'exact',
+      normalizedHeard: got,
+      normalizedExpected: exp,
+      feedback: got === exp ? 'Spot-on Mandarin! 太棒了!' : 'Great match! Clear pronunciation.',
+    };
+  }
+
+  // 2. Pinyin fallback match (for typed Pinyin or Latin ASR output)
+  if (expPinyin && gotPinyin) {
+    if (
+      gotPinyin === expPinyin ||
+      (gotPinyin.length >= 3 && (gotPinyin.includes(expPinyin) || expPinyin.includes(gotPinyin) && gotPinyin.length >= Math.ceil(expPinyin.length * 0.75)))
+    ) {
+      return {
+        matched: true,
+        score: gotPinyin === expPinyin ? 1 : 0.88,
+        matchedBy: 'pinyin',
+        normalizedHeard: gotPinyin,
+        normalizedExpected: expPinyin,
+        feedback: 'Nice Pinyin match! Keep practicing the tones aloud.',
+      };
+    }
+  }
+
+  // 3. Homophone-tolerant character-by-character match
+  const gotChars = extractCjkChars(got);
+  const expChars = extractCjkChars(exp);
+  if (gotChars.length > 0 && expChars.length > 0) {
+    let matchedCount = 0;
+    const used = new Array<boolean>(gotChars.length).fill(false);
+
+    for (const expCh of expChars) {
+      const hitIdx = gotChars.findIndex(
+        (gCh, idx) => !used[idx] && areCharsHomophoneEquivalent(gCh, expCh)
+      );
+      if (hitIdx !== -1) {
+        used[hitIdx] = true;
+        matchedCount += 1;
+      }
+    }
+
+    const score = Number((matchedCount / expChars.length).toFixed(2));
+    if (score === 1) {
+      return {
+        matched: true,
+        score: 0.95,
+        matchedBy: 'homophone',
+        normalizedHeard: got,
+        normalizedExpected: exp,
+        feedback: 'Sounded right! (Speech recognition picked a homophone character.)',
+      };
+    }
+    if (score >= 0.65) {
+      return {
+        matched: true,
+        score,
+        matchedBy: 'partial',
+        normalizedHeard: got,
+        normalizedExpected: exp,
+        feedback: `Good try (${Math.round(score * 100)}% match)! Listen once more for even clearer tones.`,
+      };
+    }
+    return {
+      matched: false,
+      score,
+      matchedBy: 'none',
+      normalizedHeard: got,
+      normalizedExpected: exp,
+      feedback: `Close (${Math.round(score * 100)}% match). Tap the 🐢 turtle to hear it slowly, then try again.`,
+    };
+  }
+
+  return {
+    matched: false,
+    score: 0,
+    matchedBy: 'none',
+    normalizedHeard: got || gotPinyin,
+    normalizedExpected: exp,
+    feedback: 'Not quite a match — tap the 🐢 turtle button and try again.',
+  };
+}
+
+export function compareMandarinTranscript(transcript: string, expectedHanzi: string): boolean {
+  return evaluateMandarinSpeech(transcript, expectedHanzi).matched;
+}
+
+export interface ReplyMatchCandidate {
+  id: string;
+  hanzi: string;
+  pinyin: string;
+  acceptedKeywords?: string[];
+}
+
+export interface ReplyMatchResult<T extends ReplyMatchCandidate> {
+  option: T;
+  score: number;
+  matchedBy: 'exact' | 'keyword' | 'fuzzy';
 }
 
 /**

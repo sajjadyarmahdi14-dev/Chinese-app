@@ -162,3 +162,85 @@
 ::-webkit-scrollbar-thumb {
   @apply bg-slate-300/70 dark:bg-slate-700/70 rounded-full;
 }
+
+@keyframes confetti-fall {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) rotate(0deg) scale(0.9);
+  }
+  12% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(155px) rotate(540deg) scale(1);
+  }
+}
+
+@keyframes xp-float {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.85);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0px) scale(1.08);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-28px) scale(1);
+  }
+}
+
+@keyframes card-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes mic-ripple {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.48);
+    opacity: 0;
+  }
+}
+
+.animate-confetti-fall {
+  animation: confetti-fall 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-xp-float {
+  animation: xp-float 1.15s ease-out forwards;
+}
+
+.animate-card-shake {
+  animation: card-shake 0.35s ease-in-out;
+}
+
+.animate-mic-ripple {
+  animation: mic-ripple 1.25s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-gentle,
+  .animate-bao-float,
+  .animate-bao-bounce,
+  .animate-bao-nudge,
+  .animate-bao-wave,
+  .animate-sheet-slide-up,
+  .animate-combo-pop,
+  .animate-voice-eq,
+  .animate-confetti-fall,
+  .animate-xp-float,
+  .animate-card-shake,
+  .animate-mic-ripple {
+    animation: none !important;
+    transition: none !important;
+  }
+}

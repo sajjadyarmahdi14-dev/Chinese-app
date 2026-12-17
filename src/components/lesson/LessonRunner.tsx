@@ -24,6 +24,7 @@ import {
 import type { DrillItem, LessonData } from '../../types/curriculum';
 import { useApp } from '../../context/AppContext';
 import { AudioButtons, SpeakPracticeButton } from '../common/AudioButtons';
+import { ConfettiBurst } from '../common/ConfettiBurst';
 import { Mascot, type MascotMood } from '../common/Mascot';
 import { HanziStudio } from '../hanzi/HanziStudio';
 import { DrillStage, type DrillAnswerResult } from './DrillStage';
@@ -39,14 +40,17 @@ import {
   playComboSound,
   playCorrectSound,
   playLessonCompleteSound,
+  playMicStartSound,
   playMistakeSound,
   playTapSound,
+  playXpSparkleSound,
 } from '../../services/soundService';
-import { speakChinese } from '../../services/ttsService';
+import { speakChinese, stopSpeaking } from '../../services/ttsService';
 import {
-  compareMandarinTranscript,
+  evaluateMandarinSpeech,
   isSpeechRecognitionSupported,
   startMandarinSpeechCheck,
+  type SpeechEvaluationResult,
   type SpeechSessionHandle,
 } from '../../services/speechService';
 
@@ -108,11 +112,18 @@ export const LessonRunner: React.FC<{
   const [comboCount, setComboCount] = useState<number>(0);
   const [bestCombo, setBestCombo] = useState<number>(0);
 
+  const [comboBonusXp, setComboBonusXp] = useState(0);
+  const [floatingXpKey, setFloatingXpKey] = useState(0);
+
   // End-of-lesson "Repeat after Bao" Speaking Stage (Stage 5)
   const [speakingListening, setSpeakingListening] = useState(false);
+  const [speakingInterim, setSpeakingInterim] = useState('');
   const [speakingTranscript, setSpeakingTranscript] = useState<string | null>(null);
   const [speakingMatched, setSpeakingMatched] = useState<boolean | null>(null);
+  const [speakingEval, setSpeakingEval] = useState<SpeechEvaluationResult | null>(null);
   const [speakingError, setSpeakingError] = useState<string | null>(null);
+  const [speakingFallbackInput, setSpeakingFallbackInput] = useState('');
+  const [showSpeakingFallback, setShowSpeakingFallback] = useState(false);
   const [speakingBonusXp, setSpeakingBonusXp] = useState(0);
   const speechSessionRef = useRef<SpeechSessionHandle | null>(null);
 
@@ -161,9 +172,13 @@ export const LessonRunner: React.FC<{
   useEffect(() => {
     if (stage === 5) {
       setSpeakingListening(false);
+      setSpeakingInterim('');
       setSpeakingTranscript(null);
       setSpeakingMatched(null);
+      setSpeakingEval(null);
       setSpeakingError(null);
+      setSpeakingFallbackInput('');
+      setShowSpeakingFallback(false);
       speakChinese(speakingTarget.hanzi, {
         speed: settings.ttsSpeed,
         voiceURI: settings.ttsVoiceURI,
@@ -218,7 +233,7 @@ export const LessonRunner: React.FC<{
     const totalDrills = Math.max(1, lesson.drills.length);
     const accuracy = Math.round((finalCorrect / totalDrills) * 100);
     const bonusAccXp = accuracy >= 80 ? 10 : 0;
-    const totalXp = lesson.xpReward + bonusAccXp + bonusSpeakXp;
+    const totalXp = lesson.xpReward + bonusAccXp + bonusSpeakXp + comboBonusXp;
 
     await saveLessonCompletion(lesson.id, accuracy, totalXp);
     await unlockCharacters(lesson.characters, lesson.id);
@@ -244,8 +259,13 @@ export const LessonRunner: React.FC<{
       setBestCombo((prev) => Math.max(prev, nextCombo));
       setCorrectCount((c) => c + 1);
       playCorrectSound(nextCombo);
+      if (nextCombo >= 3) {
+        setComboBonusXp((b) => b + 2);
+        setFloatingXpKey((k) => k + 1);
+      }
       if (nextCombo === 3 || nextCombo === 5 || (nextCombo > 5 && nextCombo % 3 === 0)) {
         playComboSound(nextCombo);
+        playXpSparkleSound();
       }
     } else {
       setComboCount(0);
@@ -281,32 +301,69 @@ export const LessonRunner: React.FC<{
       setSpeakingListening(false);
       return;
     }
-    playTapSound();
+    stopSpeaking();
+    playMicStartSound();
     setSpeakingError(null);
+    setSpeakingInterim('');
     setSpeakingTranscript(null);
     setSpeakingMatched(null);
+    setSpeakingEval(null);
     setSpeakingListening(true);
 
     speechSessionRef.current = startMandarinSpeechCheck({
+      onInterim: (partial) => {
+        setSpeakingInterim(partial);
+      },
       onResult: (transcript) => {
-        const matched = compareMandarinTranscript(transcript, speakingTarget.hanzi);
+        setSpeakingInterim('');
+        const evaluation = evaluateMandarinSpeech(
+          transcript,
+          speakingTarget.hanzi,
+          speakingTarget.pinyin
+        );
         setSpeakingTranscript(transcript);
-        setSpeakingMatched(matched);
-        if (matched) {
+        setSpeakingEval(evaluation);
+        setSpeakingMatched(evaluation.matched);
+        if (evaluation.matched) {
           setSpeakingBonusXp(5);
           playCorrectSound(3);
+          playXpSparkleSound();
         } else {
           playMistakeSound();
         }
       },
       onError: (msg) => {
+        setSpeakingInterim('');
         setSpeakingError(msg);
+        setShowSpeakingFallback(true);
       },
       onEnd: () => {
         setSpeakingListening(false);
         speechSessionRef.current = null;
       },
     });
+  };
+
+  const handleSpeakingFallbackCheck = (e: React.FormEvent) => {
+    e.preventDefault();
+    const cleaned = speakingFallbackInput.trim();
+    if (!cleaned) return;
+    const evaluation = evaluateMandarinSpeech(
+      cleaned,
+      speakingTarget.hanzi,
+      speakingTarget.pinyin
+    );
+    setSpeakingTranscript(cleaned);
+    setSpeakingEval(evaluation);
+    setSpeakingMatched(evaluation.matched);
+    setSpeakingError(null);
+    if (evaluation.matched) {
+      setSpeakingBonusXp(5);
+      playCorrectSound(3);
+      playXpSparkleSound();
+    } else {
+      playMistakeSound();
+    }
   };
 
   const preDrillPrompt = getPreDrillBaoPrompt(currentDrill);
@@ -599,7 +656,7 @@ export const LessonRunner: React.FC<{
                 )}
 
                 <div className="pt-1">
-                  <SpeakPracticeButton expectedHanzi={word.hanzi} />
+                  <SpeakPracticeButton expectedHanzi={word.hanzi} expectedPinyin={word.pinyin} />
                 </div>
               </div>
             ))}
@@ -721,6 +778,7 @@ export const LessonRunner: React.FC<{
                   setHearts(MAX_HEARTS);
                   setComboCount(0);
                   setBestCombo(0);
+                  setComboBonusXp(0);
                   setOutOfHeartsModal(false);
                   setStage(4);
                 }}
@@ -749,7 +807,17 @@ export const LessonRunner: React.FC<{
                 {comboCount >= 5 && <span className="rounded-full bg-white/25 px-2 py-0.5 text-[10px]">SUPER STREAK!</span>}
                 {comboCount === 3 && <span className="rounded-full bg-white/25 px-2 py-0.5 text-[10px]">ON FIRE!</span>}
               </div>
-              <span className="text-xs font-extrabold">{correctCount}/{lesson.drills.length}</span>
+              <div className="flex items-center gap-2">
+                {comboCount >= 3 && (
+                  <span
+                    key={`xp-${floatingXpKey}`}
+                    className="animate-xp-float rounded-full bg-white/30 px-2 py-0.5 text-[11px] font-extrabold"
+                  >
+                    +2 Bonus XP
+                  </span>
+                )}
+                <span className="text-xs font-extrabold">{correctCount}/{lesson.drills.length}</span>
+              </div>
             </div>
           )}
 
@@ -830,14 +898,22 @@ export const LessonRunner: React.FC<{
                         : 'border-sky-700 bg-sky-500 hover:bg-sky-400'
                 }`}
               >
-                <Mic className="h-10 w-10" />
+                {speakingListening && (
+                  <span
+                    aria-hidden="true"
+                    className="animate-mic-ripple pointer-events-none absolute inset-0 rounded-full border-4 border-rose-400"
+                  />
+                )}
+                <Mic className="relative z-10 h-10 w-10" />
               </button>
 
               <div className="text-xs font-extrabold text-slate-600 dark:text-slate-300">
                 {!speechSupported
-                  ? 'Speech recognition unavailable on this device'
+                  ? 'Speech recognition unavailable — use the Type / Self-Check fallback below'
                   : speakingListening
-                    ? 'Bao is listening closely... (zh-CN)'
+                    ? speakingInterim
+                      ? `Hearing: 「${speakingInterim}」...`
+                      : 'Bao is listening closely... (zh-CN)'
                     : speakingMatched
                       ? 'Awesome pronunciation! +5 Bonus XP unlocked!'
                       : 'Tap the Microphone and speak clearly'}
@@ -848,25 +924,63 @@ export const LessonRunner: React.FC<{
                   className={`w-full rounded-2xl border-2 px-4 py-3 text-center text-xs font-bold ${
                     speakingMatched
                       ? 'border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-200'
-                      : 'border-amber-300 bg-amber-50 text-amber-800 dark:border-amber-800 dark:bg-amber-950/50 dark:text-amber-200'
+                      : 'animate-card-shake border-amber-300 bg-amber-50 text-amber-800 dark:border-amber-800 dark:bg-amber-950/50 dark:text-amber-200'
                   }`}
                 >
                   <div>
                     Heard: <span className="font-hanzi text-sm">「{speakingTranscript}」</span>
+                    {speakingEval && (
+                      <span className="ml-2 rounded-full bg-white/70 dark:bg-slate-900/60 px-2 py-0.5 text-[10px]">
+                        {Math.round(speakingEval.score * 100)}%
+                      </span>
+                    )}
                   </div>
                   <div className="mt-0.5">
-                    {speakingMatched
-                      ? 'Great tones and clarity! 太棒了!'
-                      : 'Close! Tap the Turtle 🐢 button to hear Bao again, or try once more.'}
+                    {speakingEval?.feedback ??
+                      (speakingMatched
+                        ? 'Great tones and clarity! 太棒了!'
+                        : 'Close! Tap the Turtle 🐢 button to hear Bao again, or try once more.')}
                   </div>
                 </div>
               )}
 
               {speakingError && (
-                <div className="rounded-xl bg-rose-50 dark:bg-rose-950/40 px-3 py-2 text-xs font-semibold text-rose-600 dark:text-rose-300">
+                <div className="w-full rounded-xl bg-rose-50 dark:bg-rose-950/40 px-3 py-2 text-center text-xs font-semibold text-rose-600 dark:text-rose-300">
                   {speakingError}
                 </div>
               )}
+
+              {/* Offline / Fallback Type Pinyin or Hanzi input */}
+              <div className="w-full pt-1">
+                {!showSpeakingFallback && speechSupported ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playTapSound();
+                      setShowSpeakingFallback(true);
+                    }}
+                    className="mx-auto block text-[11px] font-bold text-slate-400 hover:text-emerald-600 underline underline-offset-2"
+                  >
+                    Mic not working? Type Pinyin or Hanzi instead
+                  </button>
+                ) : (
+                  <form onSubmit={handleSpeakingFallbackCheck} className="flex gap-2">
+                    <input
+                      type="text"
+                      value={speakingFallbackInput}
+                      onChange={(e) => setSpeakingFallbackInput(e.target.value)}
+                      placeholder="Type Hanzi or Pinyin (e.g. ni hao)"
+                      className="flex-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs text-slate-900 dark:text-white focus:border-emerald-500 focus:outline-none"
+                    />
+                    <button
+                      type="submit"
+                      className="rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-bold text-white hover:bg-emerald-700 transition"
+                    >
+                      Check
+                    </button>
+                  </form>
+                )}
+              </div>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-2.5 pt-2">
@@ -902,7 +1016,8 @@ export const LessonRunner: React.FC<{
 
       {/* STAGE 6: SUMMARY & SRS INTEGRATION */}
       {stage === 6 && (
-        <div className="rounded-3xl border-2 border-emerald-200 dark:border-emerald-800 bg-white dark:bg-slate-900 p-6 shadow-md text-center space-y-5">
+        <div className="relative overflow-hidden rounded-3xl border-2 border-emerald-200 dark:border-emerald-800 bg-white dark:bg-slate-900 p-6 shadow-md text-center space-y-5">
+          <ConfettiBurst active={!savingSummary} />
           {savingSummary ? (
             <div className="py-8 flex flex-col items-center gap-2 text-slate-500">
               <Loader2 className="h-7 w-7 animate-spin text-emerald-500" />

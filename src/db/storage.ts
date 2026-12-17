@@ -101,6 +101,23 @@ const STORAGE_KEYS = {
   GRAMMAR_BOOKMARKS: 'hanzipath_grammar_bookmarks_v1',
 } as const;
 
+function safeSetItem(key: string, value: string): boolean {
+  try {
+    safeSetItem(key, value);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function safeRemoveItem(key: string): void {
+  try {
+    safeRemoveItem(key);
+  } catch {
+    // ignore storage errors in restricted environments
+  }
+}
+
 export function getLocalDateString(date = new Date()): string {
   const y = date.getFullYear();
   const m = String(date.getMonth() + 1).padStart(2, '0');
@@ -168,7 +185,7 @@ export function loadStats(): UserStats {
 }
 
 export function saveStats(stats: UserStats): void {
-  localStorage.setItem(STORAGE_KEYS.STATS, JSON.stringify(stats));
+  safeSetItem(STORAGE_KEYS.STATS, JSON.stringify(stats));
 }
 
 export function awardXPAndUpdateStreak(xpDelta: number): UserStats {
@@ -218,7 +235,7 @@ export function loadSettings(): UserSettings {
 }
 
 export function saveSettings(settings: UserSettings): void {
-  localStorage.setItem(STORAGE_KEYS.SETTINGS, JSON.stringify(settings));
+  safeSetItem(STORAGE_KEYS.SETTINGS, JSON.stringify(settings));
 }
 
 export function loadAIConfig(): AIProviderConfig {
@@ -232,7 +249,7 @@ export function loadAIConfig(): AIProviderConfig {
 }
 
 export function saveAIConfig(config: AIProviderConfig): void {
-  localStorage.setItem(STORAGE_KEYS.AI_CONFIG, JSON.stringify(config));
+  safeSetItem(STORAGE_KEYS.AI_CONFIG, JSON.stringify(config));
 }
 
 export function loadPinyinLabScore(): { attempts: number; correct: number } {
@@ -250,7 +267,7 @@ export function loadPinyinLabScore(): { attempts: number; correct: number } {
 }
 
 export function savePinyinLabScore(score: { attempts: number; correct: number }): void {
-  localStorage.setItem(STORAGE_KEYS.PINYIN_SCORE, JSON.stringify(score));
+  safeSetItem(STORAGE_KEYS.PINYIN_SCORE, JSON.stringify(score));
 }
 
 export const DEFAULT_ARCADE_SCORES: ArcadeHighScores = {
@@ -306,14 +323,14 @@ export function saveArcadeScore(
     ...current,
     [game]: Math.max(current[game] ?? 0, cleanScore),
   };
-  localStorage.setItem(STORAGE_KEYS.ARCADE_SCORES, JSON.stringify(next));
+  safeSetItem(STORAGE_KEYS.ARCADE_SCORES, JSON.stringify(next));
 
   const daily = loadDailyArcadeScores();
   const nextDaily: ArcadeHighScores = {
     ...daily,
     [game]: Math.max(daily[game] ?? 0, cleanScore),
   };
-  localStorage.setItem(
+  safeSetItem(
     STORAGE_KEYS.ARCADE_DAILY,
     JSON.stringify({ date: getLocalDateString(), scores: nextDaily })
   );
@@ -337,7 +354,7 @@ export function loadOnboardingState(): OnboardingState {
 }
 
 export function saveOnboardingState(state: OnboardingState): void {
-  localStorage.setItem(STORAGE_KEYS.ONBOARDING, JSON.stringify(state));
+  safeSetItem(STORAGE_KEYS.ONBOARDING, JSON.stringify(state));
 }
 
 export async function addWordToSRS(item: {
@@ -453,12 +470,12 @@ export function saveRecentDictSearch(term: string): string[] {
     clean,
     ...loadRecentDictSearches().filter((t) => t.toLowerCase() !== clean.toLowerCase()),
   ].slice(0, 10);
-  localStorage.setItem(STORAGE_KEYS.RECENT_DICT_SEARCHES, JSON.stringify(next));
+  safeSetItem(STORAGE_KEYS.RECENT_DICT_SEARCHES, JSON.stringify(next));
   return next;
 }
 
 export function clearRecentDictSearches(): void {
-  localStorage.removeItem(STORAGE_KEYS.RECENT_DICT_SEARCHES);
+  safeRemoveItem(STORAGE_KEYS.RECENT_DICT_SEARCHES);
 }
 
 export async function createAISession(session: AITutorSession): Promise<void> {
@@ -598,7 +615,7 @@ export function markNovelChapterCompleted(chapterId: string): string[] {
   const existing = loadCompletedNovelChapters();
   if (existing.includes(chapterId)) return existing;
   const next = [...existing, chapterId];
-  localStorage.setItem(STORAGE_KEYS.NOVEL_CHAPTERS, JSON.stringify(next));
+  safeSetItem(STORAGE_KEYS.NOVEL_CHAPTERS, JSON.stringify(next));
   return next;
 }
 
@@ -618,7 +635,7 @@ export function toggleBookmarkedGrammarId(guideId: string): string[] {
   const next = existing.includes(guideId)
     ? existing.filter((id) => id !== guideId)
     : [...existing, guideId];
-  localStorage.setItem(STORAGE_KEYS.GRAMMAR_BOOKMARKS, JSON.stringify(next));
+  safeSetItem(STORAGE_KEYS.GRAMMAR_BOOKMARKS, JSON.stringify(next));
   return next;
 }
 
@@ -652,7 +669,7 @@ export function saveFriendChatProgress(
     lastMessagePreview: lastMessagePreview ?? prev?.lastMessagePreview,
   };
   const updated = { ...all, [scenarioId]: nextRecord };
-  localStorage.setItem(STORAGE_KEYS.FRIEND_CHATS, JSON.stringify(updated));
+  safeSetItem(STORAGE_KEYS.FRIEND_CHATS, JSON.stringify(updated));
   return updated;
 }
 
@@ -671,7 +688,7 @@ export function markChestClaimed(chestId: string): string[] {
   const existing = loadClaimedChests();
   if (existing.includes(chestId)) return existing;
   const next = [...existing, chestId];
-  localStorage.setItem(STORAGE_KEYS.CLAIMED_CHESTS, JSON.stringify(next));
+  safeSetItem(STORAGE_KEYS.CLAIMED_CHESTS, JSON.stringify(next));
   return next;
 }
 
@@ -695,30 +712,36 @@ export async function importAllProgress(rawJson: string): Promise<{
     savePinyinLabScore(parsed.pinyinLabScore);
   }
   if (parsed.arcadeHighScores) {
-    localStorage.setItem(STORAGE_KEYS.ARCADE_SCORES, JSON.stringify(parsed.arcadeHighScores));
+    safeSetItem(STORAGE_KEYS.ARCADE_SCORES, JSON.stringify(parsed.arcadeHighScores));
   }
   if (Array.isArray(parsed.claimedChests)) {
-    localStorage.setItem(STORAGE_KEYS.CLAIMED_CHESTS, JSON.stringify(parsed.claimedChests));
+    safeSetItem(STORAGE_KEYS.CLAIMED_CHESTS, JSON.stringify(parsed.claimedChests));
   }
   if (parsed.friendChatProgress && typeof parsed.friendChatProgress === 'object') {
-    localStorage.setItem(STORAGE_KEYS.FRIEND_CHATS, JSON.stringify(parsed.friendChatProgress));
+    safeSetItem(STORAGE_KEYS.FRIEND_CHATS, JSON.stringify(parsed.friendChatProgress));
   }
   if (Array.isArray(parsed.completedNovelChapters)) {
-    localStorage.setItem(
+    safeSetItem(
       STORAGE_KEYS.NOVEL_CHAPTERS,
       JSON.stringify(parsed.completedNovelChapters)
     );
   }
   if (Array.isArray(parsed.bookmarkedGrammarIds)) {
-    localStorage.setItem(
+    safeSetItem(
       STORAGE_KEYS.GRAMMAR_BOOKMARKS,
       JSON.stringify(parsed.bookmarkedGrammarIds)
     );
   }
 
-  const lessons = Array.isArray(parsed.lessonProgress) ? parsed.lessonProgress : [];
-  const cards = Array.isArray(parsed.srsCards) ? parsed.srsCards : [];
-  const chars = Array.isArray(parsed.unlockedCharacters) ? parsed.unlockedCharacters : [];
+  const lessons = Array.isArray(parsed.lessonProgress)
+    ? parsed.lessonProgress.filter((l): l is LessonProgress => Boolean(l && typeof l.lessonId === 'string'))
+    : [];
+  const cards = Array.isArray(parsed.srsCards)
+    ? parsed.srsCards.filter((c): c is SRSCard => Boolean(c && typeof c.id === 'string' && typeof c.hanzi === 'string'))
+    : [];
+  const chars = Array.isArray(parsed.unlockedCharacters)
+    ? parsed.unlockedCharacters.filter((ch): ch is UnlockedCharacterRecord => Boolean(ch && typeof ch.char === 'string'))
+    : [];
 
   await db.transaction(
     'rw',
@@ -743,25 +766,32 @@ export async function importAllProgress(rawJson: string): Promise<{
 }
 
 export async function resetAllProgress(): Promise<void> {
-  localStorage.removeItem(STORAGE_KEYS.STATS);
-  localStorage.removeItem(STORAGE_KEYS.PINYIN_SCORE);
-  localStorage.removeItem(STORAGE_KEYS.ARCADE_SCORES);
-  localStorage.removeItem(STORAGE_KEYS.ARCADE_DAILY);
-  localStorage.removeItem(STORAGE_KEYS.CLAIMED_CHESTS);
-  localStorage.removeItem(STORAGE_KEYS.FRIEND_CHATS);
-  localStorage.removeItem(STORAGE_KEYS.NOVEL_CHAPTERS);
-  localStorage.removeItem(STORAGE_KEYS.GRAMMAR_BOOKMARKS);
+  safeRemoveItem(STORAGE_KEYS.STATS);
+  safeRemoveItem(STORAGE_KEYS.PINYIN_SCORE);
+  safeRemoveItem(STORAGE_KEYS.ARCADE_SCORES);
+  safeRemoveItem(STORAGE_KEYS.ARCADE_DAILY);
+  safeRemoveItem(STORAGE_KEYS.CLAIMED_CHESTS);
+  safeRemoveItem(STORAGE_KEYS.FRIEND_CHATS);
+  safeRemoveItem(STORAGE_KEYS.NOVEL_CHAPTERS);
+  safeRemoveItem(STORAGE_KEYS.GRAMMAR_BOOKMARKS);
+  safeRemoveItem(STORAGE_KEYS.RECENT_DICT_SEARCHES);
   await db.transaction(
     'rw',
-    db.lessonProgress,
-    db.srsCards,
-    db.unlockedCharacters,
-    db.aiMessages,
+    [
+      db.lessonProgress,
+      db.srsCards,
+      db.unlockedCharacters,
+      db.aiMessages,
+      db.aiSessions,
+      db.customDictCache,
+    ],
     async () => {
       await db.lessonProgress.clear();
       await db.srsCards.clear();
       await db.unlockedCharacters.clear();
       await db.aiMessages.clear();
+      await db.aiSessions.clear();
+      await db.customDictCache.clear();
     }
   );
 }

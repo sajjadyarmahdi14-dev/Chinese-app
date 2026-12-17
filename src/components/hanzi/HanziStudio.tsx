@@ -43,6 +43,8 @@ export const HanziStudio: React.FC<HanziStudioProps> = ({
   onQuizCompleteRef.current = onQuizComplete;
 
   const [mode, setMode] = useState<WritingMode>(initialMode);
+  const modeRef = useRef<WritingMode>(mode);
+  modeRef.current = mode;
   const [strokeCount, setStrokeCount] = useState<number | null>(null);
   const [currentStroke, setCurrentStroke] = useState(0);
   const [mistakes, setMistakes] = useState(0);
@@ -118,8 +120,8 @@ export const HanziStudio: React.FC<HanziStudioProps> = ({
       width: size,
       height: size,
       padding: 18,
-      showOutline: mode !== 'blind',
-      showCharacter: mode === 'demo',
+      showOutline: modeRef.current !== 'blind',
+      showCharacter: modeRef.current === 'demo',
       strokeAnimationSpeed: 1.1,
       delayBetweenStrokes: 260,
       strokeColor: isDark ? '#f1f5f9' : '#0f172a',
@@ -147,7 +149,7 @@ export const HanziStudio: React.FC<HanziStudioProps> = ({
     });
 
     writerRef.current = writer;
-    startMode(writer, mode);
+    startMode(writer, modeRef.current);
 
     return () => {
       disposed = true;
@@ -159,7 +161,13 @@ export const HanziStudio: React.FC<HanziStudioProps> = ({
       el.innerHTML = '';
       writerRef.current = null;
     };
-  }, [character, size, isDark, mode, startMode]);
+  }, [character, size, isDark, startMode]);
+
+  // Reuse the existing HanziWriter instance when switching Watch / Guided / Freehand
+  useEffect(() => {
+    if (!writerRef.current) return;
+    startMode(writerRef.current, mode);
+  }, [mode, startMode]);
 
   const handleReplayOrReset = () => {
     if (!writerRef.current) return;

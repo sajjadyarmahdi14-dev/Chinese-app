@@ -97,7 +97,7 @@ export function evaluateShadowing(
   targetHanzi: string,
   spokenTranscript: string
 ): ShadowingEvaluation {
-  const exactMatched = compareMandarinTranscript(targetHanzi, spokenTranscript);
+  const exactMatched = compareMandarinTranscript(spokenTranscript, targetHanzi);
   const targetChars = Array.from(stripPunctuation(targetHanzi));
   const spokenChars = Array.from(stripPunctuation(spokenTranscript));
 
