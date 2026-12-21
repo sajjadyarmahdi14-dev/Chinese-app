@@ -93,7 +93,7 @@ export interface UIStrings {
 }
 
 const EN: UIStrings = {
-  appSubtitle: 'Gamified Multi-Language Studio',
+  appSubtitle: 'Multi-Language Studio',
   offline: 'Offline',
   dictShort: 'Dict',
   install: 'Install',

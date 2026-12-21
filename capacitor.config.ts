@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.hanzipath.app',
-  appName: 'HanziPath',
+  appName: 'jellyling',
   webDir: 'dist',
   server: {
     androidScheme: 'https',

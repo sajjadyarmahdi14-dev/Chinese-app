@@ -137,7 +137,7 @@ export const LanguageSkillPath: React.FC = () => {
               <span>{nativePack.flagEmoji}</span>
               <span>{isRTL ? '←' : '→'}</span>
               <span>{targetPack.flagEmoji}</span>
-              <span>{course.units.length} {t.unitLabel}</span>
+              <span>{course.units.length} {nativeLang === 'en' && course.units.length !== 1 ? `${t.unitLabel}s` : t.unitLabel}</span>
             </div>
             <h1 className="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
               {course.title}
@@ -230,15 +230,18 @@ export const LanguageSkillPath: React.FC = () => {
           </div>
         </div>
 
+        {/* Full-width Daily Quests Card stacked cleanly above Jump-to-Unit strip */}
+        <div className="w-full min-w-0">
+          <DailyQuestsCard compact />
+        </div>
+
         {/* Quick Jump-to-Unit Pills */}
         {course.units.length > 1 && (
-          <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
+          <div className="w-full flex items-center gap-1.5 overflow-x-auto pb-1">
             <span className="shrink-0 text-[11px] font-bold text-slate-400 px-1">
               {t.jumpToUnit}:
             </span>
-            <DailyQuestsCard compact />
-
-      {course.units.map((u, idx) => (
+            {course.units.map((u, idx) => (
               <button
                 key={u.id}
                 type="button"
