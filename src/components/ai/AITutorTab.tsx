@@ -52,6 +52,7 @@ import {
 import { extractUniqueHanzi } from '../../utils/pinyinUtils';
 import { AudioButtons } from '../common/AudioButtons';
 import { HanziWriteModal, type HanziWriteTarget } from '../common/HanziWriteModal';
+import { MultiLangAITutorView } from '../practice/MultiLangPracticeViews';
 
 interface RoleplayScenario {
   id: string;
@@ -307,6 +308,8 @@ export const AITutorTab: React.FC = () => {
     refreshData,
     addXP,
     showToast,
+    targetLang,
+    nativeLang,
   } = useApp();
 
   const [localShowPinyin, setLocalShowPinyin] = useState(
@@ -624,6 +627,18 @@ export const AITutorTab: React.FC = () => {
       setExplaining(false);
     }
   };
+
+  if (targetLang !== 'zh') {
+    return (
+      <MultiLangAITutorView
+        targetLang={targetLang}
+        nativeLang={nativeLang}
+        onAddXP={addXP}
+        aiConfig={aiConfig}
+        onOpenSettings={() => setActiveTab('profile')}
+      />
+    );
+  }
 
   if (!configured) {
     return (

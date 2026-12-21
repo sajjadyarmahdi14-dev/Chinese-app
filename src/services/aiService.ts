@@ -1275,3 +1275,88 @@ Return ONLY valid JSON (no markdown fences):
     suggestedReplies,
   };
 }
+
+
+export type MultiLangTutorMode = 'chat' | 'grammar' | 'roleplay';
+
+const TARGET_LANG_NAME: Record<string, string> = {
+  zh: 'Mandarin Chinese',
+  en: 'English',
+  de: 'German',
+  fr: 'French',
+  fa: 'Persian (Farsi)',
+};
+
+const NATIVE_LANG_NAME: Record<string, string> = {
+  fa: 'Persian (Farsi, RTL — write clear natural Persian)',
+  en: 'English',
+  zh: 'Simplified Chinese',
+};
+
+/**
+ * Dynamically builds a language-aware AI tutor system prompt for any
+ * (targetLang, nativeLang, mode) combination.
+ */
+export function buildMultiLangTutorSystemPrompt(
+  targetLang: string,
+  nativeLang: string,
+  mode: MultiLangTutorMode = 'chat',
+  scenarioGoal?: string
+): string {
+  const targetName = TARGET_LANG_NAME[targetLang] ?? targetLang;
+  const nativeName = NATIVE_LANG_NAME[nativeLang] ?? nativeLang;
+  const rtlNote =
+    nativeLang === 'fa'
+      ? ' Format explanations cleanly for Persian right-to-left (RTL) reading.'
+      : '';
+
+  const modeRules =
+    mode === 'grammar'
+      ? `Focus on clear, encouraging grammar feedback on the learner's ${targetName} message: point out mistakes, give the corrected natural ${targetName} phrasing, and explain briefly in ${nativeName}.`
+      : mode === 'roleplay'
+        ? `Stay in character for a realistic everyday ${targetName} roleplay scenario.${
+            scenarioGoal ? ` Scenario goal: ${scenarioGoal}` : ''
+          } Reply concisely in natural ${targetName} (1–3 sentences) and add a short helpful hint or translation in ${nativeName}.`
+        : `Hold a warm, natural conversation in ${targetName} (1–3 sentences), gently helping the learner improve vocabulary and fluency with brief translations/tips in ${nativeName}.`;
+
+  return [
+    `You are jellyling, a friendly, concise ${targetName} language tutor.`,
+    `Always explain meanings, corrections, and tips in ${nativeName}.${rtlNote}`,
+    modeRules,
+    `Keep your primary reply in natural ${targetName} first, followed by a short ${nativeName} translation or note.`,
+  ].join(' ');
+}
+
+export interface MultiLangTutorTurnParams {
+  config: AIProviderConfig;
+  message: string;
+  history: { role: 'user' | 'assistant'; content: string }[];
+  targetLang: string;
+  nativeLang: string;
+  mode?: MultiLangTutorMode;
+  scenarioGoal?: string;
+}
+
+/**
+ * Sends a live multi-language AI tutor turn using the user's configured
+ * OpenAI-compatible provider & API key.
+ */
+export async function sendMultiLangTutorTurn(
+  params: MultiLangTutorTurnParams
+): Promise<string> {
+  const systemPrompt = buildMultiLangTutorSystemPrompt(
+    params.targetLang,
+    params.nativeLang,
+    params.mode ?? 'chat',
+    params.scenarioGoal
+  );
+  const messages: { role: 'system' | 'user' | 'assistant'; content: string }[] = [
+    { role: 'system', content: systemPrompt },
+    ...params.history.slice(-10).map((m) => ({
+      role: m.role,
+      content: m.content,
+    })),
+    { role: 'user', content: params.message },
+  ];
+  return callChatCompletion(params.config, messages, 450);
+}

@@ -23,14 +23,14 @@ export default defineConfig({
       disable: isCapacitor,
       registerType: 'autoUpdate',
       // Only precache lightweight app-shell icons; large stroke/dict assets use runtime CacheFirst.
-      includeAssets: ['favicon.svg', 'pwa-192x192.png', 'pwa-512x512.png'],
+      includeAssets: ['favicon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'maskable-icon-512.png'],
       manifest: {
-        name: 'jellyling — Gamified Multi-Language Studio',
+        name: 'jellyling',
         short_name: 'jellyling',
         description:
-          '100% Free, Offline-First English-to-Mandarin Chinese learning PWA with Pinyin lab, stroke writing, lessons, and SRS flashcards.',
-        theme_color: '#059669',
-        background_color: '#0f172a',
+          '100% Free, Offline-First gamified multi-language learning studio for Chinese, English, Persian, German, and French.',
+        theme_color: '#58cc02',
+        background_color: '#131f24',
         display: 'standalone',
         orientation: 'portrait',
         start_url: base,
@@ -55,7 +55,7 @@ export default defineConfig({
             purpose: 'any',
           },
           {
-            src: `${base}pwa-512x512.png`,
+            src: `${base}maskable-icon-512.png`,
             sizes: '512x512',
             type: 'image/png',
             purpose: 'maskable',

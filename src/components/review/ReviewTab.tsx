@@ -46,6 +46,7 @@ import {
 } from '../../utils/studyHelpers';
 import { AudioButtons } from '../common/AudioButtons';
 import { HanziStudio } from '../hanzi/HanziStudio';
+import { MultiLangReviewView } from './MultiLangReviewView';
 
 const STARTER_WORDS: {
   hanzi: string;
@@ -127,7 +128,7 @@ function cardMatchesHskLevel(card: SRSCard, level: number): boolean {
 }
 
 export const ReviewTab: React.FC = () => {
-  const { settings, aiConfig, addXP, refreshData, setActiveTab, showToast } = useApp();
+  const { settings, aiConfig, addXP, refreshData, setActiveTab, showToast, targetLang } = useApp();
   const showPinyin = settings.pinyinMode === 'both';
 
   const [allCards, setAllCards] = useState<SRSCard[]>([]);
@@ -496,6 +497,10 @@ export const ReviewTab: React.FC = () => {
     : '';
 
   const writableChars = currentCard ? extractUniqueHanzi(currentCard.hanzi) : [];
+
+  if (targetLang !== 'zh') {
+    return <MultiLangReviewView targetLang={targetLang} />;
+  }
 
   return (
     <div className="space-y-5">

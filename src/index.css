@@ -3,7 +3,7 @@
 
 @layer base {
   :root {
-    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-sans: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     --font-hanzi: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
     --font-fa: 'Vazirmatn', 'IRANSans', 'Tahoma', system-ui, sans-serif;
   }
@@ -14,7 +14,7 @@
   }
 
   body {
-    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200;
+    @apply bg-[#f7f9fa] text-slate-900 dark:bg-[#131f24] dark:text-slate-100 transition-colors duration-200;
     padding-bottom: env(safe-area-inset-bottom);
   }
 }
@@ -292,3 +292,88 @@
 .animate-node-ring {
   animation: node-ring-pulse 2s infinite;
 }
+
+/* === jellyling v4.0 Duolingo Tactile 3D Design System === */
+.duo-card {
+  @apply rounded-3xl border-2 border-slate-200 dark:border-[#37464f] bg-white dark:bg-[#202f36] shadow-sm;
+}
+
+.duo-btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl border-b-4 font-extrabold tracking-wide transition-all duration-100 select-none active:translate-y-[3px] active:border-b-0 disabled:opacity-45 disabled:active:translate-y-0;
+}
+
+.duo-btn-green {
+  @apply bg-[#58cc02] border-[#46a302] text-white hover:bg-[#61e002];
+}
+
+.duo-btn-blue {
+  @apply bg-[#1cb0f6] border-[#1899d6] text-white hover:bg-[#2cc0ff];
+}
+
+.duo-btn-red {
+  @apply bg-[#ff4b4b] border-[#ea2b2b] text-white hover:bg-[#ff5f5f];
+}
+
+.duo-btn-orange {
+  @apply bg-[#ff9600] border-[#e08600] text-white hover:bg-[#ffa524];
+}
+
+.duo-btn-purple {
+  @apply bg-[#ce82ff] border-[#a55eea] text-white hover:bg-[#d898ff];
+}
+
+.duo-btn-ghost {
+  @apply bg-white dark:bg-[#202f36] border-2 border-b-4 border-slate-200 dark:border-[#37464f] text-slate-700 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-[#263841];
+}
+
+.duo-tile {
+  @apply rounded-2xl border-2 border-b-4 border-slate-200 dark:border-[#37464f] bg-white dark:bg-[#202f36] transition-all duration-100 active:translate-y-[2px] active:border-b-2;
+}
+
+.duo-tile-selected {
+  @apply border-[#1cb0f6] bg-[#1cb0f6]/15 text-[#1899d6] dark:text-[#66d1ff];
+}
+
+.duo-tile-correct {
+  @apply border-[#58cc02] bg-[#58cc02]/15 text-[#46a302] dark:text-[#7ee834];
+}
+
+.duo-tile-wrong {
+  @apply border-[#ff4b4b] bg-[#ff4b4b]/15 text-[#ea2b2b] dark:text-[#ff7878];
+}
+
+@keyframes jelly-float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(1.5deg); }
+}
+
+@keyframes jelly-bounce {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  35% { transform: translateY(-10px) scale(1.06, 0.96); }
+  65% { transform: translateY(2px) scale(1.04, 0.95); }
+}
+
+@keyframes jelly-cheer {
+  0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+  25% { transform: translateY(-12px) rotate(-6deg) scale(1.08); }
+  50% { transform: translateY(-4px) rotate(6deg) scale(1.04); }
+  75% { transform: translateY(-10px) rotate(-4deg) scale(1.07); }
+}
+
+@keyframes jelly-wobble {
+  0%, 100% { transform: translateX(0px) rotate(0deg); }
+  20% { transform: translateX(-5px) rotate(-5deg); }
+  45% { transform: translateX(5px) rotate(5deg); }
+  70% { transform: translateX(-3px) rotate(-3deg); }
+}
+
+@keyframes jelly-sparkle {
+  0%, 100% { opacity: 0.7; transform: scale(0.96); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+.animate-jelly-float { animation: jelly-float 2.8s ease-in-out infinite; }
+.animate-jelly-bounce { animation: jelly-bounce 0.85s ease-in-out infinite; }
+.animate-jelly-cheer { animation: jelly-cheer 0.9s ease-in-out infinite; }
+.animate-jelly-wobble { animation: jelly-wobble 0.65s ease-in-out 2; }
+.animate-jelly-sparkle { animation: jelly-sparkle 1.3s ease-in-out infinite; }

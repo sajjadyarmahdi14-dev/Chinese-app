@@ -9,9 +9,9 @@ import { SkillTree } from './components/learn/SkillTree';
 import { LessonRunner } from './components/lesson/LessonRunner';
 import { LanguageSkillPath } from './components/course/LanguageSkillPath';
 import { GamifiedLessonPlayer } from './components/course/GamifiedLessonPlayer';
+import { getCourseForPair } from './data/languages/registry';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
 import { getLessonById } from './data/curriculum';
-import { getCourseForPair } from './data/languages/registry';
 
 const PinyinLab = lazy(() =>
   import('./components/pinyin/PinyinLab').then((m) => ({ default: m.PinyinLab }))
@@ -55,6 +55,9 @@ const AppShell: React.FC = () => {
     t,
     activeCourseLessonId,
     closeCourseLesson,
+    openCourseLesson,
+    
+    
     activeLessonId,
     closeLesson,
     showPinyinLab,
@@ -69,7 +72,7 @@ const AppShell: React.FC = () => {
     : undefined;
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950">
+    <div className="min-h-screen flex flex-col bg-[#f7f9fa] dark:bg-[#131f24]">
       <TopHeader />
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 pt-4 pb-24">
         <ErrorBoundary
@@ -78,7 +81,20 @@ const AppShell: React.FC = () => {
           <Suspense fallback={<TabLoader label={t.loading} />}>
             {activeTab === 'learn' &&
               (activeCourseLesson ? (
-                <GamifiedLessonPlayer lesson={activeCourseLesson} onExit={closeCourseLesson} />
+                (() => {
+                  const allLessons = activeCourse.units.flatMap((u) => u.lessons);
+                  const curIdx = allLessons.findIndex((l) => l.id === activeCourseLesson.id);
+                  const nextLesson = curIdx >= 0 && curIdx + 1 < allLessons.length ? allLessons[curIdx + 1] : null;
+                  return (
+                    <GamifiedLessonPlayer
+                      key={activeCourseLesson.id}
+                      lesson={activeCourseLesson}
+                      onExit={closeCourseLesson}
+                      nextLessonTitle={nextLesson?.title}
+                      onNextLesson={nextLesson ? () => openCourseLesson(nextLesson.id) : undefined}
+                    />
+                  );
+                })()
               ) : activeLesson ? (
                 <LessonRunner lesson={activeLesson} onExit={closeLesson} />
               ) : showPinyinLab ? (

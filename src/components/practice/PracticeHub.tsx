@@ -12,6 +12,7 @@ import {
 import { useApp } from '../../context/AppContext';
 import { playTapSound } from '../../services/soundService';
 import type { PracticeSection } from '../../types/app';
+import { PRACTICE_PACKS } from '../../data/languages/practiceContent';
 import { FriendChatHub } from './FriendChatHub';
 import { NovelsHub } from './NovelsHub';
 import { GrammarNotebook } from './GrammarNotebook';
@@ -20,8 +21,14 @@ import { GamesHub } from './GamesHub';
 import { StoriesTab } from './StoriesTab';
 import { CharactersTab } from '../hanzi/CharactersTab';
 import { RadicalLab } from '../hanzi/RadicalLab';
+import {
+  MultiLangFriendsView,
+  MultiLangGrammarView,
+  MultiLangLabView,
+  MultiLangStoriesView,
+} from './MultiLangPracticeViews';
 
-const SECTIONS: {
+const ZH_SECTIONS: {
   id: PracticeSection;
   label: string;
   icon: React.FC<{ className?: string }>;
@@ -36,31 +43,67 @@ const SECTIONS: {
   { id: 'hanzi', label: 'Hanzi Lab', icon: Grid2x2 },
 ];
 
+const NON_ZH_TAB_LABELS: Record<'fa' | 'en' | 'zh', { chat: string; novels: string; grammar: string }> = {
+  fa: { chat: 'مکالمه صوتی', novels: 'داستان‌ها', grammar: 'گرامر' },
+  en: { chat: 'Voice Chat', novels: 'Stories', grammar: 'Grammar' },
+  zh: { chat: '语音聊天', novels: '分级阅读', grammar: '语法指南' },
+};
+
 export const PracticeHub: React.FC = () => {
   const {
     practiceSection,
     setPracticeSection,
     focusedGrammarId,
     clearFocusedGrammar,
+    targetLang,
+    nativeLang,
+    addXP,
   } = useApp();
   const [inChatSession, setInChatSession] = useState(false);
   const [inNovelReader, setInNovelReader] = useState(false);
   const [inGrammarDetail, setInGrammarDetail] = useState(false);
 
+  const isZh = targetLang === 'zh';
+  const pack = !isZh ? PRACTICE_PACKS[targetLang] : null;
+  const tabLabels = NON_ZH_TAB_LABELS[nativeLang];
+
+  const activeSections: {
+    id: PracticeSection;
+    label: string;
+    icon: React.FC<{ className?: string }>;
+  }[] = isZh
+    ? ZH_SECTIONS
+    : [
+        { id: 'chat', label: tabLabels.chat, icon: MessageCircle },
+        { id: 'novels', label: tabLabels.novels, icon: BookMarked },
+        { id: 'grammar', label: tabLabels.grammar, icon: NotebookPen },
+        {
+          id: 'radicals',
+          label: pack ? pack.labTabLabel[nativeLang] : 'Lab',
+          icon: Shapes,
+        },
+      ];
+
+  const normalizedSection: PracticeSection = isZh
+    ? practiceSection
+    : activeSections.some((s) => s.id === practiceSection)
+      ? practiceSection
+      : 'chat';
+
   const hideSubNav =
-    (practiceSection === 'chat' && inChatSession) ||
-    (practiceSection === 'novels' && inNovelReader) ||
-    (practiceSection === 'grammar' && inGrammarDetail);
+    (normalizedSection === 'chat' && inChatSession) ||
+    (normalizedSection === 'novels' && inNovelReader) ||
+    (isZh && normalizedSection === 'grammar' && inGrammarDetail);
 
   return (
     <div className="space-y-4">
-      {/* Sub-navigation Bar (hidden inside immersive Chat, Novel Reader, or Grammar Guide view) */}
+      {/* Sub-navigation Bar (hidden inside immersive Chat, Story Reader, or Grammar Guide view) */}
       {!hideSubNav && (
-        <div className="sticky top-14 z-20 -mx-4 px-4 py-2 bg-slate-50/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200/70 dark:border-slate-800/70">
-          <div className="flex items-center gap-1 overflow-x-auto rounded-2xl bg-slate-200/70 dark:bg-slate-900 p-1">
-            {SECTIONS.map((sec) => {
+        <div className="sticky top-14 z-20 -mx-4 px-4 py-2 bg-slate-50/90 dark:bg-[#131f24]/90 backdrop-blur-md border-b border-slate-200/70 dark:border-[#37464f]/70">
+          <div className="flex items-center gap-1 overflow-x-auto rounded-2xl bg-slate-200/70 dark:bg-[#202f36] p-1">
+            {activeSections.map((sec) => {
               const Icon = sec.icon;
-              const active = practiceSection === sec.id;
+              const active = normalizedSection === sec.id;
               return (
                 <button
                   key={sec.id}
@@ -71,7 +114,7 @@ export const PracticeHub: React.FC = () => {
                   }}
                   className={`shrink-0 flex items-center justify-center gap-1.5 rounded-xl py-2 px-3 text-[11px] sm:text-xs font-extrabold whitespace-nowrap transition ${
                     active
-                      ? 'bg-white dark:bg-slate-800 text-emerald-600 dark:text-emerald-400 shadow-xs'
+                      ? 'bg-white dark:bg-[#131f24] text-emerald-600 dark:text-emerald-400 shadow-xs'
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200'
                   }`}
                 >
@@ -84,24 +127,57 @@ export const PracticeHub: React.FC = () => {
         </div>
       )}
 
-      {practiceSection === 'chat' && (
-        <FriendChatHub onSessionActiveChange={setInChatSession} />
+      {isZh ? (
+        <>
+          {normalizedSection === 'chat' && (
+            <FriendChatHub onSessionActiveChange={setInChatSession} />
+          )}
+          {normalizedSection === 'novels' && (
+            <NovelsHub onReaderActiveChange={setInNovelReader} />
+          )}
+          {normalizedSection === 'grammar' && (
+            <GrammarNotebook
+              initialGuideId={focusedGrammarId}
+              onConsumeInitialGuide={clearFocusedGrammar}
+              onDetailActiveChange={setInGrammarDetail}
+            />
+          )}
+          {normalizedSection === 'radicals' && <RadicalLab />}
+          {normalizedSection === 'games' && <GamesHub />}
+          {normalizedSection === 'phrasebook' && <PhrasebookTab />}
+          {normalizedSection === 'stories' && <StoriesTab />}
+          {normalizedSection === 'hanzi' && <CharactersTab />}
+        </>
+      ) : (
+        <>
+          {normalizedSection === 'chat' && (
+            <MultiLangFriendsView
+              targetLang={targetLang}
+              nativeLang={nativeLang}
+              onAddXP={addXP}
+              onSessionActiveChange={setInChatSession}
+            />
+          )}
+          {normalizedSection === 'novels' && (
+            <MultiLangStoriesView
+              targetLang={targetLang}
+              nativeLang={nativeLang}
+              onAddXP={addXP}
+              onReaderActiveChange={setInNovelReader}
+            />
+          )}
+          {normalizedSection === 'grammar' && (
+            <MultiLangGrammarView targetLang={targetLang} nativeLang={nativeLang} />
+          )}
+          {normalizedSection === 'radicals' && (
+            <MultiLangLabView
+              targetLang={targetLang}
+              nativeLang={nativeLang}
+              onAddXP={addXP}
+            />
+          )}
+        </>
       )}
-      {practiceSection === 'novels' && (
-        <NovelsHub onReaderActiveChange={setInNovelReader} />
-      )}
-      {practiceSection === 'grammar' && (
-        <GrammarNotebook
-          initialGuideId={focusedGrammarId}
-          onConsumeInitialGuide={clearFocusedGrammar}
-          onDetailActiveChange={setInGrammarDetail}
-        />
-      )}
-      {practiceSection === 'radicals' && <RadicalLab />}
-      {practiceSection === 'games' && <GamesHub />}
-      {practiceSection === 'phrasebook' && <PhrasebookTab />}
-      {practiceSection === 'stories' && <StoriesTab />}
-      {practiceSection === 'hanzi' && <CharactersTab />}
     </div>
   );
 };

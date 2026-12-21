@@ -31,7 +31,7 @@ export const OnboardingModal: React.FC = () => {
       className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/75 p-4 backdrop-blur-sm overflow-y-auto"
       role="dialog"
       aria-modal="true"
-      aria-label="Welcome to jellyling v3.4"
+      aria-label="Welcome to jellyling v5.1"
     >
       <div className="relative my-auto w-full max-w-lg rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-2xl space-y-5">
         <button
@@ -49,7 +49,7 @@ export const OnboardingModal: React.FC = () => {
           </div>
           <div className="inline-flex items-center gap-1 rounded-full bg-emerald-100 dark:bg-emerald-950/60 px-3 py-0.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
             <Sparkles className="h-3 w-3" />
-            <span>jellyling v3.4 · 5 Active Languages</span>
+            <span>jellyling v5.1 · 5 Active Languages</span>
           </div>
           <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
             {t.welcomeTitle}

@@ -145,7 +145,7 @@ function mapNativeSpeechError(rawError: unknown): string {
   return msg ? `Speech recognition error: ${msg}` : 'Could not start microphone recognition.';
 }
 
-function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSessionHandle {
+function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks, language = 'zh-CN'): SpeechSessionHandle {
   // Always stop active TTS first so Android audio focus does not block or echo into the mic.
   stopSpeaking();
 
@@ -280,7 +280,7 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): Speech
       }
 
       await SpeechRecognition.start({
-        language: 'zh-CN',
+        language,
         maxResults: 5,
         partialResults: true,
         popup: false,
@@ -382,7 +382,7 @@ function mapWebSpeechError(code: string): string {
   }
 }
 
-function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSessionHandle | null {
+function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks, initialLang = 'zh-CN'): SpeechSessionHandle | null {
   const Ctor = getSpeechRecognitionCtor();
   if (!Ctor) {
     callbacks.onError(
@@ -427,7 +427,7 @@ function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSes
     }
   };
 
-  const startSession = (lang: 'zh-CN' | 'cmn-Hans-CN') => {
+  const startSession = (lang: string) => {
     if (stoppedByUser || finished) {
       finish();
       return;
@@ -463,7 +463,7 @@ function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSes
       const code = event.error;
 
       // Retry once with cmn-Hans-CN if zh-CN is rejected
-      if (code === 'language-not-supported' && !langFallbackUsed) {
+      if (code === 'language-not-supported' && !langFallbackUsed && /^(zh|cmn)/i.test(lang)) {
         langFallbackUsed = true;
         try {
           rec.abort();
@@ -535,7 +535,7 @@ function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSes
       return;
     }
 
-    startSession('zh-CN');
+    startSession(initialLang);
   })();
 
   return {
@@ -555,11 +555,132 @@ function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSes
   };
 }
 
-export function startMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSessionHandle | null {
+export function resolveSpeechLocale(targetLang: string): string {
+  const clean = (targetLang || '').trim().toLowerCase();
+  if (!clean) return 'en-US';
+  if (clean === 'zh' || clean.startsWith('zh-') || clean.startsWith('cmn')) return 'zh-CN';
+  if (clean === 'en' || clean.startsWith('en-')) return 'en-US';
+  if (clean === 'de' || clean.startsWith('de-')) return 'de-DE';
+  if (clean === 'fr' || clean.startsWith('fr-')) return 'fr-FR';
+  if (clean === 'fa' || clean.startsWith('fa-')) return 'fa-IR';
+  if (/^[a-z]{2}-[a-z]{2}$/i.test(clean)) return targetLang;
+  return 'en-US';
+}
+
+export interface MultiLangSpeechCheckOptions extends SpeechCheckCallbacks {
+  lang?: string;
+}
+
+/**
+ * Dynamic multi-language speech recognition starter supporting zh-CN, en-US,
+ * de-DE, fr-FR, and fa-IR on both Capacitor native and Web Speech APIs.
+ */
+export function startSpeechCheck(
+  options: MultiLangSpeechCheckOptions
+): SpeechSessionHandle | null {
+  const locale = resolveSpeechLocale(options.lang ?? 'zh-CN');
   if (Capacitor.isNativePlatform()) {
-    return startNativeMandarinSpeechCheck(callbacks);
+    return startNativeMandarinSpeechCheck(options, locale);
   }
-  return startWebMandarinSpeechCheck(callbacks);
+  return startWebMandarinSpeechCheck(options, locale);
+}
+
+/** Backwards-compatible Mandarin wrapper. */
+export function startMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSessionHandle | null {
+  return startSpeechCheck({ ...callbacks, lang: 'zh-CN' });
+}
+
+function normalizeForSpeechCompare(text: string, locale: string): string {
+  let out = (text || '').trim().toLowerCase();
+  if (!out) return '';
+
+  if (/^fa/i.test(locale)) {
+    out = out
+      .replace(/ي/g, 'ی')
+      .replace(/ك/g, 'ک')
+      .replace(/[ً-ٰٟ]/g, '') // Arabic/Persian diacritics
+      .replace(/‌/g, ' ') // ZWNJ to space
+      .replace(/[^\p{L}\p{N}\s]/gu, ' ');
+  } else if (/^de/i.test(locale)) {
+    out = out.replace(/ß/g, 'ss').replace(/[^\p{L}\p{N}\s]/gu, ' ');
+  } else if (/^fr/i.test(locale)) {
+    out = out
+      .normalize('NFD')
+      .replace(/[̀-ͯ]/g, '') // forgiving French accent matching
+      .replace(/[’']/g, ' ')
+      .replace(/[^\p{L}\p{N}\s]/gu, ' ');
+  } else {
+    // English & general Latin
+    out = out
+      .replace(/[’']/g, '') // contraction-safe (e.g. don't == dont)
+      .replace(/[^\p{L}\p{N}\s]/gu, ' ');
+  }
+
+  return out.replace(/\s+/g, ' ').trim();
+}
+
+export interface EvaluateSpeechParams {
+  spokenText: string;
+  expectedText: string;
+  lang: string;
+  expectedPinyin?: string;
+}
+
+/**
+ * Multi-language spoken/typed transcript evaluator with smart per-language
+ * normalization. Delegates Chinese ('zh'/'cmn') cleanly to evaluateMandarinSpeech.
+ */
+export function evaluateSpeech(params: EvaluateSpeechParams): SpeechEvaluationResult {
+  const locale = resolveSpeechLocale(params.lang);
+  if (/^(zh|cmn)/i.test(locale)) {
+    return evaluateMandarinSpeech(
+      params.spokenText,
+      params.expectedText,
+      params.expectedPinyin
+    );
+  }
+
+  const spokenNorm = normalizeForSpeechCompare(params.spokenText, locale);
+  const expectedNorm = normalizeForSpeechCompare(params.expectedText, locale);
+  if (!spokenNorm || !expectedNorm) {
+    return {
+      matched: false,
+      score: 0,
+      matchedBy: 'none',
+      normalizedHeard: spokenNorm,
+      normalizedExpected: expectedNorm,
+      feedback: 'No speech detected. Try again!',
+    };
+  }
+
+  if (spokenNorm === expectedNorm) {
+    return {
+      matched: true,
+      score: 1,
+      matchedBy: 'exact',
+      normalizedHeard: spokenNorm,
+      normalizedExpected: expectedNorm,
+      feedback: 'Exact match!',
+    };
+  }
+
+  const expectedTokens = expectedNorm.split(' ').filter(Boolean);
+  const spokenTokens = new Set(spokenNorm.split(' ').filter(Boolean));
+  const overlap = expectedTokens.filter((t) => spokenTokens.has(t)).length;
+  const ratio = expectedTokens.length > 0 ? overlap / expectedTokens.length : 0;
+  const matched =
+    ratio >= 0.65 ||
+    spokenNorm.includes(expectedNorm) ||
+    (expectedNorm.length >= 4 && expectedNorm.includes(spokenNorm) && spokenNorm.length >= expectedNorm.length * 0.65);
+
+  return {
+    matched,
+    score: matched ? Math.max(ratio, 0.72) : ratio,
+    matchedBy: matched ? 'partial' : 'none',
+    normalizedHeard: spokenNorm,
+    normalizedExpected: expectedNorm,
+    feedback: matched ? 'Great pronunciation!' : 'Close — try once more!',
+  };
 }
 
 // Common ASR homophone equivalence groups in everyday HSK Mandarin speech recognition

@@ -1,17 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10b981"/>
-      <stop offset="100%" stop-color="#047857"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58cc02" />
+      <stop offset="100%" stop-color="#46a302" />
     </linearGradient>
-    <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#f59e0b"/>
+    <linearGradient id="bean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff80b5" />
+      <stop offset="100%" stop-color="#ec4080" />
     </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="184" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="10" stroke-dasharray="18 14"/>
-  <text x="256" y="316" text-anchor="middle" font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="220" font-weight="700" fill="#ffffff">汉</text>
-  <circle cx="404" cy="112" r="44" fill="url(#badge)"/>
-  <path d="M388 112 L400 124 L424 98" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)" />
+  <ellipse cx="64" cy="100" rx="30" ry="6" fill="#2d6a00" opacity="0.28" />
+  <path d="M64 38 C64 26 64 22 64 19" stroke="#ffe03c" stroke-width="5" stroke-linecap="round" fill="none" />
+  <ellipse cx="53" cy="23" rx="10" ry="6" transform="rotate(-22 53 23)" fill="#ffe65a" />
+  <ellipse cx="75" cy="22" rx="10" ry="6" transform="rotate(20 75 22)" fill="#ffc800" />
+  <rect x="24" y="34" width="80" height="68" rx="34" fill="#ffffff" />
+  <rect x="28" y="38" width="72" height="60" rx="30" fill="url(#bean)" />
+  <ellipse cx="48" cy="50" rx="13" ry="6" transform="rotate(-14 48 50)" fill="#ffffff" opacity="0.6" />
+  <circle cx="64" cy="48" r="3" fill="#ffffff" opacity="0.5" />
+  <ellipse cx="40" cy="74" rx="7" ry="4" fill="#ffd0de" opacity="0.75" />
+  <ellipse cx="88" cy="74" rx="7" ry="4" fill="#ffd0de" opacity="0.75" />
+  <circle cx="49" cy="66" r="7.5" fill="#20182a" />
+  <circle cx="46.5" cy="63" r="2.8" fill="#ffffff" />
+  <circle cx="51" cy="68.5" r="1.3" fill="#ffffff" opacity="0.85" />
+  <circle cx="79" cy="66" r="7.5" fill="#20182a" />
+  <circle cx="76.5" cy="63" r="2.8" fill="#ffffff" />
+  <circle cx="81" cy="68.5" r="1.3" fill="#ffffff" opacity="0.85" />
+  <path d="M55 77 Q64 85 73 77" stroke="#20182a" stroke-width="4" stroke-linecap="round" fill="none" />
+  <path d="M104 18 L106.5 24.5 L113 27 L106.5 29.5 L104 36 L101.5 29.5 L95 27 L101.5 24.5 Z" fill="#ffee78" />
+  <path d="M24 26 L25.5 30 L29.5 31.5 L25.5 33 L24 37 L22.5 33 L18.5 31.5 L22.5 30 Z" fill="#ffffff" opacity="0.9" />
 </svg>

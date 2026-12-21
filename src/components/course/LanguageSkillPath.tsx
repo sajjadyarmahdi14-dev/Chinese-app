@@ -17,6 +17,8 @@ import { useApp } from '../../context/AppContext';
 import { getCourseForPair, getLanguagePack, getPairKey } from '../../data/languages/registry';
 import { playTapSound } from '../../services/soundService';
 import type { CourseUnit } from '../../data/languages/types';
+import { JellyMascot } from '../common/JellyMascot';
+import { DailyQuestsCard } from '../common/DailyQuestsCard';
 
 const THEME_STYLES: Record<
   CourseUnit['colorTheme'],
@@ -126,10 +128,12 @@ export const LanguageSkillPath: React.FC = () => {
   return (
     <div className="space-y-5">
       {/* Top Course Hero & Daily Goal Bar */}
-      <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-sm space-y-4">
+      <div className="duo-card p-4 sm:p-5 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="space-y-1">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
+          <div className="flex items-center gap-3.5">
+            <JellyMascot mood="happy" size={58} />
+            <div className="space-y-1">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-[#58cc02]/15 px-2.5 py-0.5 text-[11px] font-extrabold text-[#46a302] dark:text-[#7ee834]">
               <span>{nativePack.flagEmoji}</span>
               <span>{isRTL ? '←' : '→'}</span>
               <span>{targetPack.flagEmoji}</span>
@@ -138,7 +142,8 @@ export const LanguageSkillPath: React.FC = () => {
             <h1 className="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
               {course.title}
             </h1>
-            <p className="text-xs text-slate-500 dark:text-slate-400">{course.subtitle}</p>
+            <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">{course.subtitle}</p>
+            </div>
           </div>
 
           <div className="flex items-center gap-2">
@@ -231,7 +236,9 @@ export const LanguageSkillPath: React.FC = () => {
             <span className="shrink-0 text-[11px] font-bold text-slate-400 px-1">
               {t.jumpToUnit}:
             </span>
-            {course.units.map((u, idx) => (
+            <DailyQuestsCard compact />
+
+      {course.units.map((u, idx) => (
               <button
                 key={u.id}
                 type="button"
@@ -258,7 +265,7 @@ export const LanguageSkillPath: React.FC = () => {
             >
               {/* Unit Banner */}
               <div
-                className={`rounded-3xl border-b-4 bg-gradient-to-r ${style.banner} p-4 sm:p-5 text-white shadow-md flex items-center justify-between gap-3`}
+                className={`rounded-3xl border-b-[6px] bg-gradient-to-r ${style.banner} p-4 sm:p-5 text-white shadow-md flex items-center justify-between gap-3`}
               >
                 <div>
                   <div className="flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider opacity-90">

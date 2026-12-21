@@ -8,7 +8,6 @@ import {
   MicOff,
   PenTool,
   RotateCcw,
-  Sparkles,
   Turtle,
   Volume2,
   X,
@@ -19,8 +18,8 @@ import { getLanguagePack } from '../../data/languages/registry';
 import type { CourseLesson } from '../../data/languages/types';
 import { speakText, stopSpeaking } from '../../services/ttsService';
 import {
-  evaluateMandarinSpeech,
-  startMandarinSpeechCheck,
+  evaluateSpeech,
+  startSpeechCheck,
 } from '../../services/speechService';
 import {
   playComboSound,
@@ -34,10 +33,16 @@ import {
 } from '../../services/soundService';
 import { ConfettiBurst } from '../common/ConfettiBurst';
 import { ToneContourSVG } from './ToneContourSVG';
+import { JellyMascot } from '../common/JellyMascot';
+import { VocabSticker, matchVocabStickerKey } from '../common/VocabSticker';
+import { pickDistinctStickersForOptions, pickLessonSceneTheme } from '../../utils/lessonThemes';
+import { recordDailyQuestProgress } from '../../services/dailyQuestsService';
 
 interface GamifiedLessonPlayerProps {
   lesson: CourseLesson;
   onExit: () => void;
+  onNextLesson?: () => void;
+  nextLessonTitle?: string;
 }
 
 const MAX_HEARTS = 5;
@@ -54,10 +59,13 @@ function shuffle<T>(arr: T[]): T[] {
 export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
   lesson,
   onExit,
+  onNextLesson,
+  nextLessonTitle,
 }) => {
   const {
     targetLang,
     t,
+    isRTL,
     settings,
     completeCourseLesson,
     openPracticeSection,
@@ -66,6 +74,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
   } = useApp();
 
   const targetPack = getLanguagePack(targetLang);
+  const sceneTheme = useMemo(() => pickLessonSceneTheme(lesson.title, lesson.id), [lesson.title, lesson.id]);
   const exercises = lesson.exercises;
 
   const [stepIndex, setStepIndex] = useState(0);
@@ -152,6 +161,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
       if (isCorrect) {
         const nextCombo = combo + 1;
         setCombo(nextCombo);
+        recordDailyQuestProgress({ maxCombo: nextCombo });
         setCorrectCount((n) => n + 1);
         if (nextCombo >= 3 && nextCombo % 2 === 1) {
           setBonusXp((x) => x + 5);
@@ -179,6 +189,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
         answeredTotal > 0 ? Math.round((correctCount / answeredTotal) * 100) : 100;
       const totalXp = lesson.xpReward + bonusXp;
       completeCourseLesson(lesson.id, accuracy, totalXp, lesson.unitId);
+      recordDailyQuestProgress({ lessonsDelta: 1, todayXp: totalXp });
       playLessonCompleteSound();
       setCompleted(true);
       return;
@@ -222,11 +233,12 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
     playMicStartSound();
     setIsListening(true);
 
-    startMandarinSpeechCheck({
+    startSpeechCheck({
+      lang: targetPack.ttsLang,
       onInterim: (text) => setInterimText(text),
       onResult: (transcript) => {
         setIsListening(false);
-        const evalRes = evaluateMandarinSpeech(transcript, current.expectedSpeech ?? '', current.transliteration);
+        const evalRes = evaluateSpeech({ spokenText: transcript, expectedText: current.expectedSpeech ?? '', lang: targetPack.ttsLang, expectedPinyin: current.transliteration });
         recordOutcome(
           evalRes.matched,
           current.explanation ?? `${Math.round(evalRes.score * 100)}% match ("${transcript}")`,
@@ -285,48 +297,71 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
       answeredTotal > 0 ? Math.round((correctCount / answeredTotal) * 100) : 100;
     const totalXp = lesson.xpReward + bonusXp;
 
+    const nextLabel = isRTL
+      ? 'درس بعدی ←'
+      : 'Next Lesson →';
+
     return (
-      <div className="relative overflow-hidden mx-auto max-w-md rounded-3xl border border-emerald-200 dark:border-emerald-800 bg-white dark:bg-slate-900 p-7 text-center shadow-xl space-y-5">
+      <div className="duo-card relative overflow-hidden mx-auto max-w-md p-7 text-center space-y-5">
         <ConfettiBurst active />
-        <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br from-amber-400 to-orange-500 text-white shadow-lg">
-          <Sparkles className="h-10 w-10" />
+        <div className="flex justify-center pt-1">
+          <JellyMascot mood="cheering" size={120} />
         </div>
         <div className="space-y-1">
-          <h2 className="text-2xl font-extrabold text-slate-900 dark:text-white">
+          <h2 className="text-2xl font-black text-slate-900 dark:text-white tracking-tight">
             {t.lessonComplete}
           </h2>
-          <p className="text-sm text-slate-500 dark:text-slate-400">{lesson.title}</p>
+          <p className="text-sm font-bold text-slate-500 dark:text-slate-400">{lesson.title}</p>
         </div>
 
         <div className="grid grid-cols-2 gap-3">
-          <div className="rounded-2xl bg-amber-50 dark:bg-amber-950/40 p-4 border border-amber-200/70 dark:border-amber-800/50">
-            <div className="text-xs font-bold text-amber-600 dark:text-amber-400">
+          <div className="rounded-2xl border-2 border-[#ffc800] bg-[#ffc800]/10 p-4">
+            <div className="text-[11px] font-black uppercase tracking-wider text-[#e5b400] dark:text-[#ffd84d]">
               {t.xpEarnedLabel}
             </div>
-            <div className="mt-1 text-2xl font-extrabold text-slate-900 dark:text-white">
+            <div className="mt-1 text-2xl font-black text-slate-900 dark:text-white">
               +{totalXp} XP
             </div>
           </div>
-          <div className="rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 p-4 border border-emerald-200/70 dark:border-emerald-800/50">
-            <div className="text-xs font-bold text-emerald-600 dark:text-emerald-400">
+          <div className="rounded-2xl border-2 border-[#58cc02] bg-[#58cc02]/10 p-4">
+            <div className="text-[11px] font-black uppercase tracking-wider text-[#46a302] dark:text-[#7ee834]">
               {t.accuracyLabel}
             </div>
-            <div className="mt-1 text-2xl font-extrabold text-slate-900 dark:text-white">
+            <div className="mt-1 text-2xl font-black text-slate-900 dark:text-white">
               {accuracy}%
             </div>
           </div>
         </div>
 
-        <button
-          type="button"
-          onClick={() => {
-            playTapSound();
-            onExit();
-          }}
-          className="w-full rounded-2xl bg-emerald-600 py-3.5 text-sm font-extrabold text-white shadow-md hover:bg-emerald-500 transition"
-        >
-          {t.backToPath}
-        </button>
+        <div className="flex flex-col gap-2.5 pt-1">
+          {onNextLesson && (
+            <button
+              type="button"
+              onClick={() => {
+                playTapSound();
+                onNextLesson();
+              }}
+              className="duo-btn duo-btn-green w-full py-3.5 text-base"
+            >
+              <span>{nextLabel}</span>
+              {nextLessonTitle && (
+                <span className="truncate max-w-[160px] text-xs opacity-90 font-bold">
+                  ({nextLessonTitle})
+                </span>
+              )}
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={() => {
+              playTapSound();
+              onExit();
+            }}
+            className={`duo-btn w-full py-3 text-sm ${onNextLesson ? 'duo-btn-ghost' : 'duo-btn-green'}`}
+          >
+            {t.backToPath}
+          </button>
+        </div>
       </div>
     );
   }
@@ -348,9 +383,9 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
           <X className="h-5 w-5" />
         </button>
 
-        <div className="h-3 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+        <div className="h-4 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-[#37464f]">
           <div
-            className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-400 transition-all duration-300"
+            className="h-full rounded-full bg-[#58cc02] transition-all duration-300 relative"
             style={{ width: `${progressPct}%` }}
           />
         </div>
@@ -367,6 +402,58 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
           <span>{settings.unlimitedHearts ? '∞' : hearts}</span>
         </div>
       </div>
+
+      {/* Dynamic Lesson Scene Theme Banner */}
+      <div className={`rounded-2xl border ${sceneTheme.border} bg-gradient-to-r ${sceneTheme.gradient} px-3.5 py-2 flex items-center justify-between gap-2`}>
+        <div className="flex items-center gap-2 min-w-0">
+          <span className="text-lg">{sceneTheme.emoji}</span>
+          <div className="min-w-0">
+            <p className="text-[10px] font-black uppercase tracking-wider text-slate-500 dark:text-slate-300">
+              {sceneTheme.label}
+            </p>
+            <p className="text-xs font-extrabold text-slate-800 dark:text-white truncate">
+              {lesson.title}
+            </p>
+          </div>
+        </div>
+        <VocabSticker sticker={sceneTheme.sticker} size={32} />
+      </div>
+
+      {/* Cute Expressive Mascot & Sticker Strip */}
+      {(() => {
+        const mood = feedback
+          ? feedback.correct
+            ? combo >= 3
+              ? 'cheering'
+              : 'happy'
+            : 'sad'
+          : 'thinking';
+        const stickerKey = matchVocabStickerKey(
+          current.targetText || current.audioText || current.prompt
+        );
+        return (
+          <div className="flex items-center justify-between gap-3 px-1">
+            <JellyMascot
+              mood={mood}
+              size={64}
+              speechBubble={
+                feedback
+                  ? feedback.correct
+                    ? combo >= 3
+                      ? `COMBO ×${combo}!`
+                      : t.correctTitle
+                    : t.wrongTitle
+                  : undefined
+              }
+            />
+            {stickerKey && (
+              <div className="rounded-2xl border-2 border-slate-200 dark:border-[#37464f] bg-white dark:bg-[#202f36] p-2 shadow-sm">
+                <VocabSticker sticker={stickerKey} size={46} />
+              </div>
+            )}
+          </div>
+        );
+      })()}
 
       {/* Exercise Card */}
       <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm space-y-5">
@@ -536,8 +623,12 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
               </div>
             )}
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              {current.options?.map((opt, idx) => {
+            <div className="grid grid-cols-2 gap-2.5">
+              {(() => {
+                const opts = current.options ?? [];
+                const showStickers = current.type === 'multiple-choice' && opts.length === 4;
+                const optionStickers = showStickers ? pickDistinctStickersForOptions(opts) : [];
+                return opts.map((opt, idx) => {
                 const isSelected = selectedOption === idx;
                 const isRight = idx === current.correctIndex;
                 let cls =
@@ -558,12 +649,16 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
                       playTapSound();
                       setSelectedOption(idx);
                     }}
-                    className={`rounded-2xl border-2 p-3.5 text-sm font-bold text-start transition ${cls}`}
+                    className={`duo-tile p-3 text-sm font-bold transition flex ${showStickers ? 'flex-col items-center justify-center gap-2 text-center min-h-[104px]' : 'items-center text-start'} ${cls}`}
                   >
-                    {opt}
+                    {showStickers && optionStickers[idx] && (
+                      <VocabSticker sticker={optionStickers[idx]} size={40} />
+                    )}
+                    <span>{opt}</span>
                   </button>
                 );
-              })}
+              });
+              })()}
             </div>
 
             {!feedback && (
@@ -912,11 +1007,12 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
                     type="button"
                     disabled={!typedFallback.trim()}
                     onClick={() => {
-                      const res = evaluateMandarinSpeech(
-                        typedFallback,
-                        current.expectedSpeech ?? current.targetText ?? '',
-                        current.transliteration
-                      );
+                      const res = evaluateSpeech({
+                        spokenText: typedFallback,
+                        expectedText: current.expectedSpeech ?? current.targetText ?? '',
+                        lang: targetPack.ttsLang,
+                        expectedPinyin: current.transliteration,
+                      });
                       recordOutcome(res.matched, current.explanation, current.targetText);
                     }}
                     className="flex-1 rounded-xl bg-emerald-600 py-2 text-xs font-bold text-white disabled:opacity-40"
@@ -978,10 +1074,8 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
           <button
             type="button"
             onClick={handleContinue}
-            className={`w-full rounded-2xl py-3 text-sm font-extrabold text-white shadow transition ${
-              feedback.correct
-                ? 'bg-emerald-600 hover:bg-emerald-500'
-                : 'bg-rose-600 hover:bg-rose-500'
+            className={`duo-btn w-full py-3.5 text-sm uppercase tracking-wider ${
+              feedback.correct ? 'duo-btn-green' : 'duo-btn-red'
             }`}
           >
             {t.continueBtn}

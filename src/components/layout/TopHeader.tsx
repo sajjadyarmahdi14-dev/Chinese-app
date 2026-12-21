@@ -1,7 +1,9 @@
 import React from 'react';
-import { Download, Flame, Moon, Search, Sparkles, Sun, Volume2, VolumeX, WifiOff } from 'lucide-react';
+import { Download, Flame, Gem, Moon, Search, Sparkles, Sun, Volume2, VolumeX, WifiOff } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { getLanguagePack } from '../../data/languages/registry';
+import { JellyMascot } from '../common/JellyMascot';
+import { loadGems } from '../../services/dailyQuestsService';
 
 export const TopHeader: React.FC = () => {
   const {
@@ -18,6 +20,16 @@ export const TopHeader: React.FC = () => {
     canInstallPWA,
     triggerInstallPWA,
   } = useApp();
+
+  const [gems, setGems] = React.useState<number>(() => loadGems());
+  React.useEffect(() => {
+    const onGems = (e: Event) => {
+      const detail = (e as CustomEvent<number>).detail;
+      setGems(typeof detail === 'number' ? detail : loadGems());
+    };
+    window.addEventListener('jellyling-gems-updated', onGems);
+    return () => window.removeEventListener('jellyling-gems-updated', onGems);
+  }, []);
 
   const nativePack = getLanguagePack(nativeLang);
   const targetPack = getLanguagePack(targetLang);
@@ -43,11 +55,11 @@ export const TopHeader: React.FC = () => {
   };
 
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 backdrop-blur-md">
+    <header className="sticky top-0 z-30 border-b border-slate-200 dark:border-[#37464f] bg-white/90 dark:bg-[#131f24]/95 backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-3xl items-center justify-between px-4 gap-2">
         <div className="flex items-center gap-2.5 min-w-0">
-          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-emerald-700 text-lg font-bold text-white shadow-sm font-hanzi">
-            汉
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-b from-[#58cc02] to-[#46a302] border-b-2 border-[#398600] shadow-sm">
+            <JellyMascot mood="happy" size={34} />
           </div>
           <div className="min-w-0">
             <div className="flex items-center gap-1.5">
@@ -127,6 +139,15 @@ export const TopHeader: React.FC = () => {
           >
             <Sparkles className="h-3.5 w-3.5" />
             <span>{stats.xp}</span>
+          </div>
+
+          {/* Gems */}
+          <div
+            title="Gems"
+            className="hidden sm:flex items-center gap-1 rounded-full bg-sky-50 dark:bg-sky-950/50 border border-sky-200/70 dark:border-sky-800/40 px-2 py-1 text-xs font-bold text-sky-600 dark:text-sky-400"
+          >
+            <Gem className="h-3.5 w-3.5" />
+            <span>{gems}</span>
           </div>
 
           {targetLang === 'zh' && (

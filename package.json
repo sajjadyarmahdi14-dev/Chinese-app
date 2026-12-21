@@ -1,8 +1,8 @@
 {
   "name": "jellyling",
-  "version": "3.4.0",
+  "version": "5.1.0",
   "private": true,
-  "description": "jellyling — 100% Free, Offline-First Gamified Multi-Language Learning PWA",
+  "description": "jellyling \u2014 100% Free, Offline-First Gamified Multi-Language Learning PWA",
   "type": "module",
   "scripts": {
     "sync:hanzi": "node scripts/sync-hanzi-data.mjs",
