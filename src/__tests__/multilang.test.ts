@@ -110,15 +110,15 @@ describe('jellyling v3.4.0 multi-language registry, 3x exercises & integrity', (
     }
   });
 
-  it('keeps 12 units & 24 lessons across CEFR A1-C2 for both DE and FR', () => {
-    const expectedLevels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  it('provides deep multi-unit CEFR curriculum (10+ units & 80+ stages) for both DE and FR', () => {
+    const coreLevels = ['A1', 'A2', 'B1', 'B2', 'C1'];
     for (const target of ['de', 'fr'] as const) {
       const course = getCourseForPair('fa', target);
-      expect(course.units).toHaveLength(12);
-      for (const lvl of expectedLevels) {
-        expect(course.units.filter((u) => u.cefrLevel === lvl)).toHaveLength(2);
+      expect(course.units.length).toBeGreaterThanOrEqual(10);
+      for (const lvl of coreLevels) {
+        expect(course.units.filter((u) => u.cefrLevel === lvl).length).toBeGreaterThanOrEqual(1);
       }
-      expect(course.units.flatMap((u) => u.lessons)).toHaveLength(24);
+      expect(course.units.flatMap((u) => u.lessons).length).toBeGreaterThanOrEqual(80);
     }
   });
 

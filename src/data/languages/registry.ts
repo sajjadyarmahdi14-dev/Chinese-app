@@ -5,6 +5,7 @@ import { FA_TO_EN_COURSE, ZH_TO_EN_COURSE } from './courses/enCourses';
 import { EN_TO_FA_COURSE, ZH_TO_FA_COURSE } from './courses/faCourses';
 import { EN_TO_DE_COURSE, FA_TO_DE_COURSE, ZH_TO_DE_COURSE } from './courses/deCourses';
 import { EN_TO_FR_COURSE, FA_TO_FR_COURSE, ZH_TO_FR_COURSE } from './courses/frCourses';
+import { getDeepCourseForPair } from './deepCurriculum';
 
 export const LANGUAGE_PACKS: Record<AppLanguageId, LanguagePack> = {
   fa: {
@@ -16,10 +17,10 @@ export const LANGUAGE_PACKS: Record<AppLanguageId, LanguagePack> = {
     script: 'Persian (Arabic)',
     flagEmoji: '🇮🇷',
     comingSoon: false,
-    units: EN_TO_FA_COURSE.units,
-    lessons: EN_TO_FA_COURSE.units.flatMap((u) => u.lessons),
-    vocab: EN_TO_FA_COURSE.units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)),
-    exercises: EN_TO_FA_COURSE.units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)),
+    units: getDeepCourseForPair('en', 'fa').units,
+    lessons: getDeepCourseForPair('en', 'fa').units.flatMap((u) => u.lessons),
+    vocab: getDeepCourseForPair('en', 'fa').units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)),
+    exercises: getDeepCourseForPair('en', 'fa').units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)),
   },
   en: {
     id: 'en',
@@ -30,10 +31,10 @@ export const LANGUAGE_PACKS: Record<AppLanguageId, LanguagePack> = {
     script: 'Latin',
     flagEmoji: '🇬🇧',
     comingSoon: false,
-    units: FA_TO_EN_COURSE.units,
-    lessons: FA_TO_EN_COURSE.units.flatMap((u) => u.lessons),
-    vocab: FA_TO_EN_COURSE.units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)),
-    exercises: FA_TO_EN_COURSE.units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)),
+    units: getDeepCourseForPair('fa', 'en').units,
+    lessons: getDeepCourseForPair('fa', 'en').units.flatMap((u) => u.lessons),
+    vocab: getDeepCourseForPair('fa', 'en').units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)),
+    exercises: getDeepCourseForPair('fa', 'en').units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)),
   },
   zh: {
     id: 'zh',
@@ -44,10 +45,10 @@ export const LANGUAGE_PACKS: Record<AppLanguageId, LanguagePack> = {
     script: 'Hanzi + Pinyin',
     flagEmoji: '🇨🇳',
     comingSoon: false,
-    units: EN_TO_ZH_COURSE.units,
-    lessons: EN_TO_ZH_COURSE.units.flatMap((u) => u.lessons),
-    vocab: EN_TO_ZH_COURSE.units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)),
-    exercises: EN_TO_ZH_COURSE.units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)),
+    units: getDeepCourseForPair('en', 'zh').units,
+    lessons: getDeepCourseForPair('en', 'zh').units.flatMap((u) => u.lessons),
+    vocab: getDeepCourseForPair('en', 'zh').units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)),
+    exercises: getDeepCourseForPair('en', 'zh').units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)),
   },
   de: {
     id: 'de',
@@ -58,10 +59,10 @@ export const LANGUAGE_PACKS: Record<AppLanguageId, LanguagePack> = {
     script: 'Latin (CEFR A1–C2)',
     flagEmoji: '🇩🇪',
     comingSoon: false,
-    units: EN_TO_DE_COURSE.units,
-    lessons: EN_TO_DE_COURSE.units.flatMap((u) => u.lessons),
-    vocab: EN_TO_DE_COURSE.units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)),
-    exercises: EN_TO_DE_COURSE.units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)),
+    units: getDeepCourseForPair('en', 'de').units,
+    lessons: getDeepCourseForPair('en', 'de').units.flatMap((u) => u.lessons),
+    vocab: getDeepCourseForPair('en', 'de').units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)),
+    exercises: getDeepCourseForPair('en', 'de').units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)),
   },
   fr: {
     id: 'fr',
@@ -72,10 +73,10 @@ export const LANGUAGE_PACKS: Record<AppLanguageId, LanguagePack> = {
     script: 'Latin (CEFR A1–C2)',
     flagEmoji: '🇫🇷',
     comingSoon: false,
-    units: EN_TO_FR_COURSE.units,
-    lessons: EN_TO_FR_COURSE.units.flatMap((u) => u.lessons),
-    vocab: EN_TO_FR_COURSE.units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)),
-    exercises: EN_TO_FR_COURSE.units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)),
+    units: getDeepCourseForPair('en', 'fr').units,
+    lessons: getDeepCourseForPair('en', 'fr').units.flatMap((u) => u.lessons),
+    vocab: getDeepCourseForPair('en', 'fr').units.flatMap((u) => u.lessons.flatMap((l) => l.vocab)),
+    exercises: getDeepCourseForPair('en', 'fr').units.flatMap((u) => u.lessons.flatMap((l) => l.exercises)),
   },
 };
 
@@ -114,11 +115,7 @@ export function getCourseForPair(
   nativeLang: UILanguageId,
   targetLang: ActiveLanguageId
 ): LanguagePairCourse {
-  const key = getPairKey(nativeLang, targetLang);
-  if (PAIR_COURSES[key]) return PAIR_COURSES[key];
-  if (targetLang === 'de') return EN_TO_DE_COURSE;
-  if (targetLang === 'fr') return EN_TO_FR_COURSE;
-  return EN_TO_ZH_COURSE;
+  return getDeepCourseForPair(nativeLang, targetLang);
 }
 
 export function getAllRegisteredLanguagePairs(): string[] {

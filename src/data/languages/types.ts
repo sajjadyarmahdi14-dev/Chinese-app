@@ -81,6 +81,21 @@ export interface CourseLesson {
   exercises: CourseExercise[];
 }
 
+export interface UnitTeachingExample {
+  target: string;
+  translit?: string;
+  meaning: string;
+}
+
+export interface UnitTeachingGuide {
+  title: string;
+  grammarRule: string;
+  pronunciationTip: string;
+  commonMistake?: string;
+  culturalNote: string;
+  examples: UnitTeachingExample[];
+}
+
 export interface CourseUnit {
   id: string;
   title: string;
@@ -88,6 +103,7 @@ export interface CourseUnit {
   colorTheme: 'emerald' | 'sky' | 'violet' | 'amber' | 'rose';
   emoji: string;
   cefrLevel?: CEFRLevel;
+  unitGuide?: UnitTeachingGuide;
   lessons: CourseLesson[];
 }
 

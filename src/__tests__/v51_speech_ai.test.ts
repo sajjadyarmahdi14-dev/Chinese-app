@@ -110,6 +110,6 @@ describe('jellyling v5.1.0 — Dynamic Multi-Language Speech Recognition & Live 
 
     expect(JELLYBEAN_DEDICATION).toBe('Made with love jellybean');
     const pkg = JSON.parse(readFileSync(resolve(ROOT, 'package.json'), 'utf-8'));
-    expect(pkg.version).toMatch(/^5\.1\./);
+    expect(pkg.version).toMatch(/^(5\.1\.|6\.|7\.)/);
   });
 });

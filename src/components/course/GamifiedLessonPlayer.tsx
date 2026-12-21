@@ -4,6 +4,7 @@ import {
   Flame,
   Heart,
   HelpCircle,
+  Lightbulb,
   Mic,
   MicOff,
   PenTool,
@@ -14,8 +15,8 @@ import {
   XCircle,
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
-import { getLanguagePack } from '../../data/languages/registry';
-import type { CourseLesson } from '../../data/languages/types';
+import { getCourseForPair, getLanguagePack } from '../../data/languages/registry';
+import type { CourseExercise, CourseLesson, UnitTeachingGuide } from '../../data/languages/types';
 import { speakText, stopSpeaking } from '../../services/ttsService';
 import {
   evaluateSpeech,
@@ -37,12 +38,14 @@ import { JellyMascot } from '../common/JellyMascot';
 import { VocabSticker, matchVocabStickerKey } from '../common/VocabSticker';
 import { pickDistinctStickersForOptions, pickLessonSceneTheme } from '../../utils/lessonThemes';
 import { recordDailyQuestProgress } from '../../services/dailyQuestsService';
+import { UnitGuideSheet } from './UnitGuideSheet';
 
 interface GamifiedLessonPlayerProps {
   lesson: CourseLesson;
   onExit: () => void;
   onNextLesson?: () => void;
   nextLessonTitle?: string;
+  unitGuide?: UnitTeachingGuide;
 }
 
 const MAX_HEARTS = 5;
@@ -61,8 +64,10 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
   onExit,
   onNextLesson,
   nextLessonTitle,
+  unitGuide: unitGuideProp,
 }) => {
   const {
+    nativeLang,
     targetLang,
     t,
     isRTL,
@@ -74,8 +79,34 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
   } = useApp();
 
   const targetPack = getLanguagePack(targetLang);
+  const resolvedUnit = useMemo(
+    () => getCourseForPair(nativeLang, targetLang).units.find((u) => u.id === lesson.unitId),
+    [nativeLang, targetLang, lesson.unitId]
+  );
+  const unitGuide = unitGuideProp ?? resolvedUnit?.unitGuide;
   const sceneTheme = useMemo(() => pickLessonSceneTheme(lesson.title, lesson.id), [lesson.title, lesson.id]);
-  const exercises = lesson.exercises;
+
+  // Dynamic queue supports Duolingo-style "Review Your Mistakes" loop
+  const [queue, setQueue] = useState<CourseExercise[]>(lesson.exercises);
+  const [isReviewRound, setIsReviewRound] = useState(false);
+  const [missedExercises, setMissedExercises] = useState<CourseExercise[]>([]);
+  const [showPreLessonGuide, setShowPreLessonGuide] = useState<boolean>(Boolean(unitGuide));
+  const [showGuideModal, setShowGuideModal] = useState(false);
+
+  useEffect(() => {
+    setQueue(lesson.exercises);
+    setIsReviewRound(false);
+    setMissedExercises([]);
+    setStepIndex(0);
+    setCombo(0);
+    setBonusXp(0);
+    setCorrectCount(0);
+    setAnsweredTotal(0);
+    setCompleted(false);
+    setShowPreLessonGuide(Boolean(unitGuideProp ?? resolvedUnit?.unitGuide));
+  }, [lesson.id]);
+
+  const exercises = queue;
 
   const [stepIndex, setStepIndex] = useState(0);
   const [combo, setCombo] = useState(0);
@@ -176,15 +207,28 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
         if (!settings.unlimitedHearts) {
           setHearts((h) => Math.max(0, h - 1));
         }
+        if (current) {
+          setMissedExercises((prev) =>
+            prev.some((item) => item.id === current.id) ? prev : [...prev, current]
+          );
+        }
         setFeedback({ correct: false, message, correctAnswer });
       }
     },
-    [combo, settings.unlimitedHearts]
+    [combo, settings.unlimitedHearts, current]
   );
 
   const handleContinue = () => {
     playTapSound();
     if (stepIndex + 1 >= exercises.length) {
+      // If any exercises were answered incorrectly in this round, re-queue them
+      if (missedExercises.length > 0) {
+        setQueue(missedExercises);
+        setMissedExercises([]);
+        setIsReviewRound(true);
+        setStepIndex(0);
+        return;
+      }
       const accuracy =
         answeredTotal > 0 ? Math.round((correctCount / answeredTotal) * 100) : 100;
       const totalXp = lesson.xpReward + bonusXp;
@@ -366,6 +410,45 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
     );
   }
 
+  if (showPreLessonGuide && unitGuide && !completed) {
+    return (
+      <div className="mx-auto max-w-xl space-y-3 pb-10">
+        <div className="flex items-center justify-between px-1">
+          <button
+            type="button"
+            onClick={onExit}
+            aria-label={t.exitLesson}
+            className="rounded-xl p-2 text-slate-400 hover:bg-slate-200/60 dark:hover:bg-slate-800 transition"
+          >
+            <X className="h-5 w-5" />
+          </button>
+          <span className="text-xs font-extrabold text-slate-500 dark:text-slate-400 truncate max-w-[70%]">
+            {lesson.title}
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              playTapSound();
+              setShowPreLessonGuide(false);
+            }}
+            className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 hover:underline px-2 py-1"
+          >
+            {nativeLang === 'fa' ? 'رد شدن' : nativeLang === 'zh' ? '跳过' : 'Skip'}
+          </button>
+        </div>
+        <UnitGuideSheet
+          guide={unitGuide}
+          vocab={lesson.vocab}
+          ttsLang={targetPack.ttsLang}
+          nativeLang={nativeLang}
+          unitTitle={resolvedUnit ? `${resolvedUnit.emoji} ${resolvedUnit.title}` : lesson.title}
+          mode="pre-lesson"
+          onContinue={() => setShowPreLessonGuide(false)}
+        />
+      </div>
+    );
+  }
+
   if (!current) return null;
 
   const progressPct = Math.round(((stepIndex + (feedback ? 1 : 0)) / Math.max(1, exercises.length)) * 100);
@@ -397,11 +480,53 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
           </span>
         )}
 
+        {unitGuide && (
+          <button
+            type="button"
+            onClick={() => {
+              playTapSound();
+              setShowGuideModal(true);
+            }}
+            aria-label="Unit Guide"
+            className="inline-flex items-center gap-1 rounded-full border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-950/60 px-2.5 py-1 text-[11px] font-extrabold text-amber-700 dark:text-amber-300 hover:bg-amber-100 transition shrink-0"
+          >
+            <Lightbulb className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">{nativeLang === 'fa' ? 'راهنما' : nativeLang === 'zh' ? '指南' : 'Guide'}</span>
+          </button>
+        )}
+
         <div className="flex items-center gap-1 text-rose-500 font-extrabold text-sm">
           <Heart className="h-4 w-4 fill-current" />
           <span>{settings.unlimitedHearts ? '∞' : hearts}</span>
         </div>
       </div>
+
+      {/* Duolingo "Review Your Mistakes" Round Banner */}
+      {isReviewRound && (
+        <div className="rounded-2xl border-2 border-amber-400 bg-amber-50 dark:bg-amber-950/40 px-4 py-2.5 flex items-center gap-2.5 text-amber-800 dark:text-amber-200">
+          <RotateCcw className="h-4 w-4 shrink-0 text-amber-500" />
+          <p className="text-xs sm:text-sm font-extrabold">
+            {nativeLang === 'fa'
+              ? 'بیا اشتباهاتت رو دوباره مرور کنیم!'
+              : nativeLang === 'zh'
+                ? '一起来复习错题吧！'
+                : "Let's review the ones you missed!"}
+          </p>
+        </div>
+      )}
+
+      {showGuideModal && unitGuide && (
+        <UnitGuideSheet
+          guide={unitGuide}
+          vocab={lesson.vocab}
+          ttsLang={targetPack.ttsLang}
+          nativeLang={nativeLang}
+          unitTitle={resolvedUnit ? `${resolvedUnit.emoji} ${resolvedUnit.title}` : lesson.title}
+          mode="modal"
+          onContinue={() => setShowGuideModal(false)}
+          onClose={() => setShowGuideModal(false)}
+        />
+      )}
 
       {/* Dynamic Lesson Scene Theme Banner */}
       <div className={`rounded-2xl border ${sceneTheme.border} bg-gradient-to-r ${sceneTheme.gradient} px-3.5 py-2 flex items-center justify-between gap-2`}>

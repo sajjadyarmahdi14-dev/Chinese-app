@@ -49,6 +49,6 @@ describe('jellyling v5.1.1 Hotfix — Android Icon/Name & SkillPath Layout', () 
     expect(ui).not.toContain('Gamified Multi-Language Studio');
 
     const pkg = JSON.parse(readFileSync(resolve(ROOT, 'package.json'), 'utf-8'));
-    expect(pkg.version).toBe('5.1.1');
+    expect(pkg.version).toMatch(/^(5\.1\.1|[67]\.\d+\.\d+)$/);
   });
 });

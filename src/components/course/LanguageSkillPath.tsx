@@ -1,10 +1,11 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   Check,
   Clock,
   Crown,
   Flame,
   Layers,
+  Lightbulb,
   Lock,
   Play,
   Sparkles,
@@ -19,6 +20,7 @@ import { playTapSound } from '../../services/soundService';
 import type { CourseUnit } from '../../data/languages/types';
 import { JellyMascot } from '../common/JellyMascot';
 import { DailyQuestsCard } from '../common/DailyQuestsCard';
+import { UnitGuideSheet } from './UnitGuideSheet';
 
 const THEME_STYLES: Record<
   CourseUnit['colorTheme'],
@@ -88,6 +90,7 @@ export const LanguageSkillPath: React.FC = () => {
   const nativePack = getLanguagePack(nativeLang);
   const targetPack = getLanguagePack(targetLang);
   const pairKey = getPairKey(nativeLang, targetLang);
+  const [guideModalUnit, setGuideModalUnit] = useState<CourseUnit | null>(null);
 
   const flatLessons = course.units.flatMap((u) => u.lessons);
   const completedSet = new Set(
@@ -285,8 +288,23 @@ export const LanguageSkillPath: React.FC = () => {
                   </h2>
                   <p className="text-xs opacity-90 mt-0.5">{unit.description}</p>
                 </div>
-                <div className="hidden sm:flex h-12 w-12 items-center justify-center rounded-2xl bg-white/20 text-2xl">
-                  {unit.emoji}
+                <div className="flex items-center gap-2 shrink-0">
+                  {unit.unitGuide && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        playTapSound();
+                        setGuideModalUnit(unit);
+                      }}
+                      className="inline-flex items-center gap-1.5 rounded-2xl border-2 border-white/40 bg-white/20 hover:bg-white/30 px-3 py-2 text-xs font-extrabold text-white transition active:scale-95"
+                    >
+                      <Lightbulb className="h-4 w-4" />
+                      <span>{nativeLang === 'fa' ? 'راهنما' : nativeLang === 'zh' ? '指南' : 'Guide'}</span>
+                    </button>
+                  )}
+                  <div className="hidden sm:flex h-12 w-12 items-center justify-center rounded-2xl bg-white/20 text-2xl">
+                    {unit.emoji}
+                  </div>
                 </div>
               </div>
 
@@ -380,6 +398,19 @@ export const LanguageSkillPath: React.FC = () => {
           );
         })}
       </div>
+
+      {guideModalUnit && guideModalUnit.unitGuide && (
+        <UnitGuideSheet
+          guide={guideModalUnit.unitGuide}
+          vocab={guideModalUnit.lessons[0]?.vocab ?? []}
+          ttsLang={targetPack.ttsLang}
+          nativeLang={nativeLang}
+          unitTitle={`${guideModalUnit.emoji} ${guideModalUnit.title}`}
+          mode="modal"
+          onContinue={() => setGuideModalUnit(null)}
+          onClose={() => setGuideModalUnit(null)}
+        />
+      )}
     </div>
   );
 };

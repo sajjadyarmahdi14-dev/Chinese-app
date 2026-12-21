@@ -141,7 +141,7 @@ export const ProfileTab: React.FC<{
           </div>
           <div className="flex items-center gap-2">
             <span className="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-[11px] font-bold text-slate-600 dark:text-slate-300">
-              v5.1.1
+              v7.0.0
             </span>
             <span className="rounded-full bg-emerald-100 dark:bg-emerald-950/60 px-3 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300">
               {trackLabel}
@@ -639,12 +639,12 @@ export const ProfileTab: React.FC<{
           )}
         </div>
       </div>
-      {/* About v5.1.1 & Send Feedback */}
+      {/* About v7.0.0 & Send Feedback */}
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
-              jellyling v5.1.1
+              jellyling v7.0.0
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               Zero-cost, offline-first English-to-Mandarin PWA & Android ecosystem.
