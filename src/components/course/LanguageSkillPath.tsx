@@ -15,6 +15,7 @@ import {
   VolumeX,
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
+import { LanguageFlag } from '../common/LanguageFlag';
 import { getCourseForPair, getLanguagePack, getPairKey } from '../../data/languages/registry';
 import { playTapSound } from '../../services/soundService';
 import type { CourseUnit } from '../../data/languages/types';
@@ -137,9 +138,9 @@ export const LanguageSkillPath: React.FC = () => {
             <JellyMascot mood="happy" size={58} />
             <div className="space-y-1">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-[#58cc02]/15 px-2.5 py-0.5 text-[11px] font-extrabold text-[#46a302] dark:text-[#7ee834]">
-              <span>{nativePack.flagEmoji}</span>
+              <LanguageFlag code={nativePack.id} size="xs" />
               <span>{isRTL ? '←' : '→'}</span>
-              <span>{targetPack.flagEmoji}</span>
+              <LanguageFlag code={targetPack.id} size="xs" />
               <span>{course.units.length} {nativeLang === 'en' && course.units.length !== 1 ? `${t.unitLabel}s` : t.unitLabel}</span>
             </div>
             <h1 className="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">

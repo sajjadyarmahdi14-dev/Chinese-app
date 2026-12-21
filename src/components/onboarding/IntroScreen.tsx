@@ -33,7 +33,7 @@ export const IntroScreen: React.FC = () => {
     {
       icon: Sparkles,
       accent: 'from-emerald-500 to-teal-500',
-      badge: 'jellyling v5.1',
+      badge: 'jellyling v1.0.0',
       title: t.introSlide1Title,
       desc: t.introSlide1Desc,
       emoji: '🎮',
@@ -49,7 +49,7 @@ export const IntroScreen: React.FC = () => {
     {
       icon: Trophy,
       accent: 'from-amber-500 to-orange-500',
-      badge: '🇨🇳 🇩🇪 🇫🇷 🇬🇧 🇮🇷',
+      badge: 'ZH · DE · FR · EN · FA',
       title: t.introSlide3Title,
       desc: t.introSlide3Desc,
       emoji: '🏆',

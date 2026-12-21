@@ -12,6 +12,7 @@ import {
   ChevronUp,
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
+import { LanguageFlag } from '../common/LanguageFlag';
 import { getAllVoices, speakText, stopSpeaking, waitForVoicesReady } from '../../services/ttsService';
 import {
   VOICE_PERSONAS,
@@ -284,7 +285,7 @@ export const VoiceStudioCard: React.FC<VoiceStudioCardProps> = ({ initialLang, c
               }`}
             >
               <div className="flex items-center gap-1.5 text-xs font-extrabold">
-                <span>{item.flag}</span>
+                <LanguageFlag code={item.code} size="xs" />
                 <span>{item.code.toUpperCase()}</span>
                 <span
                   className={`rounded-full px-1.5 py-0.5 text-[10px] ${
@@ -306,7 +307,7 @@ export const VoiceStudioCard: React.FC<VoiceStudioCardProps> = ({ initialLang, c
       {/* Active Language Status Bar */}
       <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-slate-50 dark:bg-slate-800/70 px-3.5 py-2.5 border border-slate-200/80 dark:border-slate-700/70">
         <div className="flex items-center gap-2 text-xs font-bold text-slate-700 dark:text-slate-200">
-          <span className="text-base">{activeLangMeta.flag}</span>
+          <LanguageFlag code={activeLangMeta.code} size="sm" />
           <span>{activeLangMeta.name}</span>
           <span className="text-slate-400">({activeLangMeta.locale})</span>
         </div>

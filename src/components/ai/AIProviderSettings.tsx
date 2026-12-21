@@ -147,7 +147,7 @@ export const AIProviderSettings: React.FC = () => {
       </div>
 
       <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-        Core lessons, Pinyin Lab, Hanzi Writer, and SRS work 100% offline with zero API keys. Optionally connect any OpenAI-compatible endpoint (stored strictly in your browser&apos;s <code className="font-mono">localStorage</code>) to unlock AI roleplay, grammar explanations, and custom practice.
+        Core lessons, Practice Hub, Voice Studio, and SRS work 100% offline with zero API keys. Optionally connect any OpenAI-compatible endpoint (stored strictly in your browser&apos;s <code className="font-mono">localStorage</code>) to unlock AI roleplay, grammar explanations, and custom practice.
       </p>
 
       {/* Quick Presets */}

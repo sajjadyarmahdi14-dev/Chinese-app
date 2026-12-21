@@ -1,6 +1,7 @@
 import React from 'react';
 import { Download, Flame, Gem, Moon, Search, Sparkles, Sun, Volume2, VolumeX, WifiOff } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
+import { LanguageFlag } from '../common/LanguageFlag';
 import { getLanguagePack } from '../../data/languages/registry';
 import { JellyMascot } from '../common/JellyMascot';
 import { loadGems } from '../../services/dailyQuestsService';
@@ -90,9 +91,9 @@ export const TopHeader: React.FC = () => {
             title={t.languageSettingsTitle}
             className="hidden sm:inline-flex items-center gap-1 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-2 py-1 text-[11px] font-extrabold text-slate-700 dark:text-slate-200 hover:border-emerald-400 transition"
           >
-            <span>{nativePack.flagEmoji}</span>
+            <LanguageFlag code={nativePack.id} size="xs" />
             <span>{isRTL ? '←' : '→'}</span>
-            <span>{targetPack.flagEmoji}</span>
+            <LanguageFlag code={targetPack.id} size="xs" />
           </button>
 
           {canInstallPWA && (

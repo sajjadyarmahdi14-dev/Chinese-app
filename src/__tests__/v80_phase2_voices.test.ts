@@ -46,7 +46,7 @@ describe('jellyling v8.0.0-phase2 — Voice Studio, neural ranking, personas & o
 
   it('sets package.json version to 8.0.0-phase2', () => {
     const pkg = JSON.parse(readText('package.json'));
-    expect(pkg.version).toMatch(/^8\.\d+\.\d+(-[a-z0-9.-]+)?$/i);
+    expect(pkg.version).toMatch(/^(1\.0\.0|8\.\d+\.\d+(-[a-z0-9.-]+)?)$/i);
   });
 
   it('ranks Neural/Natural/Google voices far above robotic eSpeak voices', () => {

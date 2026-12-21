@@ -15,7 +15,7 @@ export const LANGUAGE_PACKS: Record<AppLanguageId, LanguagePack> = {
     dir: 'rtl',
     ttsLang: 'fa-IR',
     script: 'Persian (Arabic)',
-    flagEmoji: '🇮🇷',
+    flagEmoji: 'FA',
     comingSoon: false,
     units: getDeepCourseForPair('en', 'fa').units,
     lessons: getDeepCourseForPair('en', 'fa').units.flatMap((u) => u.lessons),

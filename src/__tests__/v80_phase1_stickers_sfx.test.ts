@@ -14,7 +14,7 @@ const readText = (rel: string) => readFileSync(resolve(root, rel), 'utf8');
 describe('jellyling v8.0.0-phase1 — semantic stickers, header clearance & micro-SFX', () => {
   it('sets package.json version to 8.0.0-phase1', () => {
     const pkg = JSON.parse(readText('package.json'));
-    expect(pkg.version).toMatch(/^8\.0\.0-phase[123]$|^8\.\d+\.\d+/);
+    expect(pkg.version).toMatch(/^(1\.0\.0|8\.0\.0-phase[123]|8\.\d+\.\d+)/);
   });
 
   it('expands VocabSticker library to 60+ distinct semantic stickers', () => {

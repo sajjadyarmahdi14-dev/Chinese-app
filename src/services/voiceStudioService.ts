@@ -84,7 +84,7 @@ export const VOICE_STUDIO_LANGS: {
   {
     code: 'fa',
     locale: 'fa-IR',
-    flag: '🇮🇷',
+    flag: 'FA',
     name: 'فارسی · Persian',
     sampleText: 'سلام! به جلی‌لینگ خوش آمدی. بیا امروز با هم فارسی را روان و طبیعی تمرین کنیم!',
   },

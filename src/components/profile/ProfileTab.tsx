@@ -17,9 +17,10 @@ import {
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { DailyQuestsCard } from '../common/DailyQuestsCard';
-import { ACTIVE_TARGET_LANGUAGE_IDS, UI_LANGUAGE_IDS, getLanguagePack } from '../../data/languages/registry';
+import { ACTIVE_TARGET_LANGUAGE_IDS, UI_LANGUAGE_IDS, getCourseForPair, getLanguagePack } from '../../data/languages/registry';
 import { diagnoseTTS, speakChinese, waitForVoicesReady } from '../../services/ttsService';
 import { VoiceStudioCard } from './VoiceStudioCard';
+import { LanguageFlag } from '../common/LanguageFlag';
 import { playCorrectSound } from '../../services/soundService';
 import type { TTSEnginePreference } from '../../types/app';
 import {
@@ -72,13 +73,27 @@ export const ProfileTab: React.FC<{
     });
   };
 
-  const totalLessons = getAllLessons().length;
+  const activeCourse = getCourseForPair(nativeLang, targetLang);
+  const activeLessonIds = new Set(
+    activeCourse.units.flatMap((u) => u.lessons.map((l) => l.id))
+  );
+  const totalLessons =
+    targetLang === 'zh' && activeLessonIds.size === 0
+      ? getAllLessons().length
+      : activeLessonIds.size || 240;
   const availableLevels = getAvailableHSKLevels();
   const trackLabel =
-    availableLevels.length > 1
-      ? `HSK ${availableLevels[0]}–${availableLevels[availableLevels.length - 1]} Track`
-      : `HSK ${availableLevels[0] ?? 1} Track`;
-  const completedLessons = Object.values(lessonProgress).filter((l) => l.completed).length;
+    targetLang === 'zh'
+      ? availableLevels.length > 1
+        ? `HSK ${availableLevels[0]}–${availableLevels[availableLevels.length - 1]} Track`
+        : `HSK ${availableLevels[0] ?? 1} Track`
+      : 'CEFR A1–C2';
+  const completedLessons =
+    targetLang === 'zh'
+      ? Object.values(lessonProgress).filter((l) => l.completed).length
+      : Object.entries(lessonProgress).filter(
+          ([id, l]) => l.completed && activeLessonIds.has(id)
+        ).length;
   const masteredChars = unlockedCharacters.filter((c) => c.mastered).length;
 
   const handleDailyGoalChange = (goal: number) => {
@@ -110,7 +125,7 @@ export const ProfileTab: React.FC<{
       const result = await importAllProgress(text);
       await refreshData();
       showToast(
-        `Restored ${result.lessons} lessons, ${result.srsCards} SRS cards, ${result.characters} Hanzi!`
+        `Restored ${result.lessons} lessons, ${result.srsCards} SRS cards, ${result.characters} vocab entries!`
       );
     } catch (err) {
       showToast(err instanceof Error ? err.message : 'Failed to import JSON backup');
@@ -142,7 +157,7 @@ export const ProfileTab: React.FC<{
           </div>
           <div className="flex items-center gap-2">
             <span className="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-[11px] font-bold text-slate-600 dark:text-slate-300">
-              v7.0.0
+              v1.0.0
             </span>
             <span className="rounded-full bg-emerald-100 dark:bg-emerald-950/60 px-3 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300">
               {trackLabel}
@@ -184,7 +199,7 @@ export const ProfileTab: React.FC<{
           <div className="rounded-xl bg-sky-50 dark:bg-sky-950/40 p-3">
             <div className="flex items-center gap-1 text-sky-600 dark:text-sky-400 text-xs font-bold">
               <Award className="h-3.5 w-3.5" />
-              <span>Hanzi / SRS</span>
+              <span>{targetLang === 'zh' ? 'Hanzi / SRS' : 'Vocab / SRS'}</span>
             </div>
             <div className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
               {unlockedCharacters.length}{' '}
@@ -232,7 +247,7 @@ export const ProfileTab: React.FC<{
                         : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-emerald-300'
                     }`}
                   >
-                    <div className="text-base">{pack.flagEmoji}</div>
+                    <div className="flex justify-center"><LanguageFlag code={pack.id} size="sm" /></div>
                     <div>{pack.nativeName}</div>
                   </button>
                 );
@@ -263,7 +278,7 @@ export const ProfileTab: React.FC<{
                           : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-sky-300'
                     }`}
                   >
-                    <div className="text-base">{pack.flagEmoji}</div>
+                    <div className="flex justify-center"><LanguageFlag code={pack.id} size="sm" /></div>
                     <div>{pack.nativeName}</div>
                   </button>
                 );
@@ -307,10 +322,10 @@ export const ProfileTab: React.FC<{
             </div>
           </div>
 
-          {/* Pinyin Visibility */}
+          {/* Script / Pronunciation Hints Visibility */}
           <div>
             <label className="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">
-              Pinyin Display
+              {targetLang === 'zh' ? 'Pinyin Display' : 'Pronunciation Hints'}
             </label>
             <div className="grid grid-cols-2 gap-1 rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
               <button
@@ -322,7 +337,7 @@ export const ProfileTab: React.FC<{
                     : 'text-slate-500 dark:text-slate-400'
                 }`}
               >
-                Pinyin + Hanzi
+                {targetLang === 'zh' ? 'Pinyin + Hanzi' : 'Show Hints'}
               </button>
               <button
                 type="button"
@@ -333,7 +348,7 @@ export const ProfileTab: React.FC<{
                     : 'text-slate-500 dark:text-slate-400'
                 }`}
               >
-                Hanzi Only
+                {targetLang === 'zh' ? 'Hanzi Only' : 'Target Only'}
               </button>
             </div>
           </div>
@@ -437,7 +452,7 @@ export const ProfileTab: React.FC<{
           {/* Audio Engine Preference (3-Layer Hybrid TTS) */}
           <div className="sm:col-span-2">
             <label className="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">
-              Mandarin Audio Engine Preference
+              Audio Engine Preference
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
               {(
@@ -450,7 +465,7 @@ export const ProfileTab: React.FC<{
                   {
                     id: 'online',
                     label: 'Online Natural Voice',
-                    sub: 'Crisp web Mandarin audio stream',
+                    sub: 'Crisp natural audio stream for active language',
                   },
                   {
                     id: 'offline',
@@ -507,7 +522,8 @@ export const ProfileTab: React.FC<{
       {/* Multi-Language Voice Studio & Offline Packs */}
       <VoiceStudioCard />
 
-      {/* TTS Voice Picker & Diagnostic Check */}
+      {/* Mandarin-Specific TTS Diagnostics (shown only for Chinese; Voice Studio handles all 5 languages above) */}
+      {targetLang === 'zh' && (
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-3.5">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
@@ -574,6 +590,7 @@ export const ProfileTab: React.FC<{
           </button>
         </div>
       </div>
+      )}
 
       {/* Optional AI Provider Configuration (Phase 6) */}
       {aiSettingsSection}
@@ -584,7 +601,7 @@ export const ProfileTab: React.FC<{
           Offline Backup & Data Management
         </h2>
         <p className="text-xs text-slate-500 dark:text-slate-400">
-          Export your XP, streaks, completed lessons, unlocked Hanzi, and SM-2 flashcard history as JSON, or restore on any device.
+          Export your XP, streaks, completed lessons, vocab & course progress, and SM-2 flashcard history as JSON, or restore on any device.
         </p>
 
         <div className="flex flex-wrap gap-2">
@@ -643,15 +660,15 @@ export const ProfileTab: React.FC<{
           )}
         </div>
       </div>
-      {/* About v7.0.0 & Send Feedback */}
+      {/* About v1.0.0 & Send Feedback */}
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
-              jellyling v7.0.0
+              jellyling v1.0.0
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Zero-cost, offline-first English-to-Mandarin PWA & Android ecosystem.
+              Offline-first multi-language learning studio for Chinese, English, Persian, German & French.
             </p>
           </div>
           <span className="rounded-full bg-emerald-100 dark:bg-emerald-950/60 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">

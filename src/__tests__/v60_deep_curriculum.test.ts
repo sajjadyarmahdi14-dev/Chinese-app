@@ -90,7 +90,7 @@ describe('jellyling v6.0.0 Deep Curriculum, Unit Guides & Mastery Loop', () => {
     );
     const pkg = JSON.parse(fs.readFileSync(path.resolve('package.json'), 'utf8'));
 
-    expect(pkg.version).toMatch(/^[678]\.\d+\.\d+(-[a-z0-9.-]+)?$/i);
+    expect(pkg.version).toMatch(/^(1\.0\.0|[678]\.\d+\.\d+(-[a-z0-9.-]+)?)$/i);
     expect(playerSrc).toContain('UnitGuideSheet');
     expect(playerSrc).toContain('showPreLessonGuide');
     expect(playerSrc).toContain('missedExercises');
