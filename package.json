@@ -1,8 +1,8 @@
 {
-  "name": "hanzipath",
-  "version": "2.0.1",
+  "name": "jellyling",
+  "version": "3.4.0",
   "private": true,
-  "description": "HanziPath — 100% Free, Offline-First English-to-Chinese Learning PWA",
+  "description": "jellyling — 100% Free, Offline-First Gamified Multi-Language Learning PWA",
   "type": "module",
   "scripts": {
     "sync:hanzi": "node scripts/sync-hanzi-data.mjs",

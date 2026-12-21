@@ -1,13 +1,17 @@
 import React, { Suspense, lazy } from 'react';
-import { Loader2 } from 'lucide-react';
+import { Layers, Loader2 } from 'lucide-react';
 import { AppProvider, useApp } from './context/AppContext';
 import { TopHeader } from './components/layout/TopHeader';
 import { BottomNav } from './components/layout/BottomNav';
+import { IntroScreen } from './components/onboarding/IntroScreen';
 import { OnboardingModal } from './components/onboarding/OnboardingModal';
 import { SkillTree } from './components/learn/SkillTree';
 import { LessonRunner } from './components/lesson/LessonRunner';
+import { LanguageSkillPath } from './components/course/LanguageSkillPath';
+import { GamifiedLessonPlayer } from './components/course/GamifiedLessonPlayer';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
 import { getLessonById } from './data/curriculum';
+import { getCourseForPair } from './data/languages/registry';
 
 const PinyinLab = lazy(() =>
   import('./components/pinyin/PinyinLab').then((m) => ({ default: m.PinyinLab }))
@@ -34,16 +38,23 @@ const AIProviderSettings = lazy(() =>
   import('./components/ai/AIProviderSettings').then((m) => ({ default: m.AIProviderSettings }))
 );
 
-const TabLoader: React.FC = () => (
+const TabLoader: React.FC<{ label?: string }> = ({ label = 'Loading...' }) => (
   <div className="flex flex-col items-center justify-center gap-2 py-16 text-slate-400 dark:text-slate-500">
     <Loader2 className="h-6 w-6 animate-spin text-emerald-500" />
-    <span className="text-xs font-semibold">Loading...</span>
+    <span className="text-xs font-semibold">{label}</span>
   </div>
 );
 
 const AppShell: React.FC = () => {
   const {
     activeTab,
+    learnView,
+    setLearnView,
+    nativeLang,
+    targetLang,
+    t,
+    activeCourseLessonId,
+    closeCourseLesson,
     activeLessonId,
     closeLesson,
     showPinyinLab,
@@ -52,20 +63,40 @@ const AppShell: React.FC = () => {
   } = useApp();
 
   const activeLesson = activeLessonId ? getLessonById(activeLessonId) : undefined;
+  const activeCourse = getCourseForPair(nativeLang, targetLang);
+  const activeCourseLesson = activeCourseLessonId
+    ? activeCourse.units.flatMap((u) => u.lessons).find((l) => l.id === activeCourseLessonId)
+    : undefined;
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950">
       <TopHeader />
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 pt-4 pb-24">
-        <ErrorBoundary resetKey={`${activeTab}-${activeLessonId ?? ''}-${showPinyinLab}`}>
-          <Suspense fallback={<TabLoader />}>
+        <ErrorBoundary
+          resetKey={`${activeTab}-${learnView}-${activeCourseLessonId ?? ''}-${activeLessonId ?? ''}-${showPinyinLab}`}
+        >
+          <Suspense fallback={<TabLoader label={t.loading} />}>
             {activeTab === 'learn' &&
-              (activeLesson ? (
+              (activeCourseLesson ? (
+                <GamifiedLessonPlayer lesson={activeCourseLesson} onExit={closeCourseLesson} />
+              ) : activeLesson ? (
                 <LessonRunner lesson={activeLesson} onExit={closeLesson} />
               ) : showPinyinLab ? (
                 <PinyinLab onClose={closePinyinLab} />
+              ) : learnView === 'hsk' && targetLang === 'zh' ? (
+                <div className="space-y-3">
+                  <button
+                    type="button"
+                    onClick={() => setLearnView('path')}
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/50 px-3 py-1.5 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 transition"
+                  >
+                    <Layers className="h-3.5 w-3.5" />
+                    <span>← {t.switchToGamified}</span>
+                  </button>
+                  <SkillTree />
+                </div>
               ) : (
-                <SkillTree />
+                <LanguageSkillPath />
               ))}
 
             {activeTab === 'practice' && <PracticeHub />}
@@ -81,7 +112,7 @@ const AppShell: React.FC = () => {
             {activeTab === 'profile' && (
               <ProfileTab
                 aiSettingsSection={
-                  <Suspense fallback={<TabLoader />}>
+                  <Suspense fallback={<TabLoader label={t.loading} />}>
                     <AIProviderSettings />
                   </Suspense>
                 }
@@ -91,6 +122,7 @@ const AppShell: React.FC = () => {
         </ErrorBoundary>
       </main>
       <BottomNav />
+      <IntroScreen />
       <OnboardingModal />
 
       {toastMessage && (

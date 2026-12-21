@@ -26,7 +26,7 @@ const SIZE_MAP: Record<NonNullable<MascotProps['size']>, string> = {
 };
 
 /**
- * "Bao" (包包) — HanziPath's friendly red panda & dumpling-cat companion mascot.
+ * "Bao" (包包) — jellyling's friendly red panda & dumpling-cat companion mascot.
  */
 export const Mascot: React.FC<MascotProps> = ({
   mood = 'idle',
@@ -59,7 +59,7 @@ export const Mascot: React.FC<MascotProps> = ({
             }
           : undefined
       }
-      aria-label="Bao the HanziPath mascot"
+      aria-label="Bao the jellyling mascot"
       className={`relative shrink-0 select-none ${SIZE_MAP[size]} ${animClass} ${
         onClick ? 'cursor-pointer active:scale-95 transition-transform' : ''
       }`}

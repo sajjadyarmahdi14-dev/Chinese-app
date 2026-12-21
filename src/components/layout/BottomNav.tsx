@@ -4,7 +4,7 @@ import { useApp } from '../../context/AppContext';
 import type { AppTab } from '../../types/app';
 
 export const BottomNav: React.FC = () => {
-  const { activeTab, setActiveTab, dueSrsCount, aiConfig } = useApp();
+  const { activeTab, setActiveTab, dueSrsCount, aiConfig, t } = useApp();
   const aiConfigured = Boolean(aiConfig.apiKey.trim() && aiConfig.selectedModel.trim());
 
   const tabs: {
@@ -14,11 +14,11 @@ export const BottomNav: React.FC = () => {
     badge?: number;
     dot?: boolean;
   }[] = [
-    { id: 'learn', label: 'Learn', icon: BookOpen },
-    { id: 'practice', label: 'Practice', icon: Compass },
-    { id: 'review', label: 'Review', icon: Brain, badge: dueSrsCount > 0 ? dueSrsCount : undefined },
-    { id: 'tutor', label: 'AI Tutor', icon: Bot, dot: aiConfigured },
-    { id: 'profile', label: 'Profile', icon: User },
+    { id: 'learn', label: t.navLearn, icon: BookOpen },
+    { id: 'practice', label: t.navPractice, icon: Compass },
+    { id: 'review', label: t.navReview, icon: Brain, badge: dueSrsCount > 0 ? dueSrsCount : undefined },
+    { id: 'tutor', label: t.navTutor, icon: Bot, dot: aiConfigured },
+    { id: 'profile', label: t.navProfile, icon: User },
   ];
 
   return (
@@ -46,14 +46,14 @@ export const BottomNav: React.FC = () => {
               <div className="relative">
                 <Icon className={`h-5 w-5 ${active ? 'stroke-[2.4]' : 'stroke-[1.9]'}`} />
                 {tab.badge !== undefined && (
-                  <span className="absolute -right-2.5 -top-1.5 flex h-4 min-w-[16px] items-center justify-center rounded-full bg-rose-500 px-1 text-[10px] font-bold text-white shadow">
+                  <span className="absolute -end-2.5 -top-1.5 flex h-4 min-w-[16px] items-center justify-center rounded-full bg-rose-500 px-1 text-[10px] font-bold text-white shadow">
                     {tab.badge > 99 ? '99+' : tab.badge}
                   </span>
                 )}
                 {tab.dot && (
                   <span
                     title="AI Provider Configured"
-                    className="absolute -right-1 -top-0.5 h-2 w-2 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-950"
+                    className="absolute -end-1 -top-0.5 h-2 w-2 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-950"
                   />
                 )}
               </div>

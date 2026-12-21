@@ -16,6 +16,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
+import { ACTIVE_TARGET_LANGUAGE_IDS, UI_LANGUAGE_IDS, getLanguagePack } from '../../data/languages/registry';
 import { diagnoseTTS, speakChinese, waitForVoicesReady } from '../../services/ttsService';
 import { playCorrectSound } from '../../services/soundService';
 import type { TTSEnginePreference } from '../../types/app';
@@ -43,6 +44,10 @@ export const ProfileTab: React.FC<{
     refreshData,
     reopenOnboarding,
     showToast,
+    nativeLang,
+    targetLang,
+    setLanguagePair,
+    t,
   } = useApp();
 
   const [ttsDiag, setTtsDiag] = useState(() => diagnoseTTS());
@@ -134,7 +139,7 @@ export const ProfileTab: React.FC<{
           </div>
           <div className="flex items-center gap-2">
             <span className="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-[11px] font-bold text-slate-600 dark:text-slate-300">
-              v2.0.0
+              v3.4.0
             </span>
             <span className="rounded-full bg-emerald-100 dark:bg-emerald-950/60 px-3 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300">
               {trackLabel}
@@ -189,6 +194,86 @@ export const ProfileTab: React.FC<{
       </div>
 
       {/* Display & Learning Preferences */}
+      {/* Language Pair Switcher (v3.0) */}
+      <div className="rounded-2xl border border-emerald-200/80 dark:border-emerald-900/60 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-4">
+        <div className="space-y-1">
+          <h2 className="text-sm font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
+            <Compass className="h-4 w-4 text-emerald-500" />
+            <span>{t.languageSettingsTitle}</span>
+          </h2>
+          <p className="text-xs text-slate-500 dark:text-slate-400">
+            {t.languageSettingsDesc}
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div className="space-y-1.5">
+            <div className="text-[11px] font-bold text-slate-500 dark:text-slate-400">
+              {t.nativeLangLabel}
+            </div>
+            <div className="grid grid-cols-3 gap-1.5">
+              {UI_LANGUAGE_IDS.map((id) => {
+                const pack = getLanguagePack(id);
+                const active = nativeLang === id;
+                return (
+                  <button
+                    key={`p-nat-${id}`}
+                    type="button"
+                    onClick={() => {
+                      const nextTarget = targetLang === id ? (id === 'zh' ? 'en' : 'zh') : targetLang;
+                      setLanguagePair(id, nextTarget);
+                    }}
+                    className={`rounded-xl border-2 py-2 px-1 text-center text-[11px] font-bold transition ${
+                      active
+                        ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300'
+                        : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-emerald-300'
+                    }`}
+                  >
+                    <div className="text-base">{pack.flagEmoji}</div>
+                    <div>{pack.nativeName}</div>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="space-y-1.5">
+            <div className="text-[11px] font-bold text-slate-500 dark:text-slate-400">
+              {t.targetLangLabel}
+            </div>
+            <div className="grid grid-cols-3 sm:grid-cols-5 gap-1.5">
+              {ACTIVE_TARGET_LANGUAGE_IDS.map((id) => {
+                const pack = getLanguagePack(id);
+                const active = targetLang === id;
+                const disabled = id === nativeLang;
+                return (
+                  <button
+                    key={`p-tgt-${id}`}
+                    type="button"
+                    disabled={disabled}
+                    onClick={() => setLanguagePair(nativeLang, id)}
+                    className={`rounded-xl border-2 py-2 px-1 text-center text-[11px] font-bold transition ${
+                      disabled
+                        ? 'border-slate-200 dark:border-slate-800 opacity-35 cursor-not-allowed'
+                        : active
+                          ? 'border-sky-500 bg-sky-50 dark:bg-sky-950/50 text-sky-700 dark:text-sky-300'
+                          : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-sky-300'
+                    }`}
+                  >
+                    <div className="text-base">{pack.flagEmoji}</div>
+                    <div>{pack.nativeName}</div>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
+        <p className="pt-2 border-t border-slate-100 dark:border-slate-800 text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">
+          ✓ {t.futureLanguagesDesc}
+        </p>
+      </div>
+
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-4">
         <div className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
           <Settings className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
@@ -552,12 +637,12 @@ export const ProfileTab: React.FC<{
           )}
         </div>
       </div>
-      {/* About v2.0.0 & Send Feedback */}
+      {/* About v3.4.0 & Send Feedback */}
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
-              HanziPath v2.0.0
+              jellyling v3.4.0
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               Zero-cost, offline-first English-to-Mandarin PWA & Android ecosystem.

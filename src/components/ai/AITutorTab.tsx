@@ -636,7 +636,7 @@ export const AITutorTab: React.FC = () => {
             Optional Advanced AI Mandarin Coach
           </h1>
           <p className="mt-1 text-xs text-slate-500 dark:text-slate-400 max-w-md mx-auto leading-relaxed">
-            HanziPath works 100% offline without AI. Connect a free OpenAI-compatible provider (like OpenRouter <code className="font-mono">:free</code> models or Groq) in Settings to unlock streaming roleplay, Strict Grammar Coaching, HSK Exam Drills, and Custom Story Generation.
+            jellyling works 100% offline without AI. Connect a free OpenAI-compatible provider (like OpenRouter <code className="font-mono">:free</code> models or Groq) in Settings to unlock streaming roleplay, Strict Grammar Coaching, HSK Exam Drills, and Custom Story Generation.
           </p>
         </div>
         <button

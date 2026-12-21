@@ -1,3 +1,29 @@
+export type AppLanguageId = 'fa' | 'en' | 'zh' | 'fr' | 'de';
+/** Languages with full localized UI strings (RTL for fa, LTR for en/zh) */
+export type UILanguageId = 'fa' | 'en' | 'zh';
+/** All active target languages users can learn in v3.1.0 */
+export type ActiveLanguageId = 'fa' | 'en' | 'zh' | 'de' | 'fr';
+
+export interface CourseNodeProgress {
+  lessonId: string;
+  pairKey: string; // e.g. 'fa->de', 'en->fr', 'fa->zh'
+  completed: boolean;
+  stars: number; // 1 to 3
+  bestAccuracy: number;
+  completions: number;
+  xpEarned: number;
+  lastCompletedAt: number;
+}
+
+export interface ResumeState {
+  hearts: number;
+  lastActiveUnitByPair: Record<string, string>;
+  lastActiveLessonByPair: Record<string, string>;
+  lastTab?: AppTab;
+  learnView?: 'path' | 'hsk';
+  updatedAt: number;
+}
+
 export type AppTab =
   | 'learn'
   | 'practice'
@@ -111,7 +137,11 @@ export type OnboardingLevel = 'beginner' | 'basics' | 'intermediate';
 
 export interface OnboardingState {
   completed: boolean;
+  hasSeenIntro?: boolean;
+  hasCompletedOnboarding?: boolean;
   level?: OnboardingLevel;
+  nativeLang?: UILanguageId;
+  targetLang?: ActiveLanguageId;
   completedAt?: number;
 }
 
@@ -165,6 +195,8 @@ export interface UserSettings {
   showStrokeHints: boolean;
   soundEffectsEnabled: boolean;
   unlimitedHearts: boolean;
+  nativeLang?: UILanguageId;
+  targetLang?: ActiveLanguageId;
 }
 
 export interface AIProviderConfig {

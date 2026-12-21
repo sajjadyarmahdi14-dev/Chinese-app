@@ -25,8 +25,8 @@ export default defineConfig({
       // Only precache lightweight app-shell icons; large stroke/dict assets use runtime CacheFirst.
       includeAssets: ['favicon.svg', 'pwa-192x192.png', 'pwa-512x512.png'],
       manifest: {
-        name: 'HanziPath — Learn Mandarin Chinese',
-        short_name: 'HanziPath',
+        name: 'jellyling — Gamified Multi-Language Studio',
+        short_name: 'jellyling',
         description:
           '100% Free, Offline-First English-to-Mandarin Chinese learning PWA with Pinyin lab, stroke writing, lessons, and SRS flashcards.',
         theme_color: '#059669',

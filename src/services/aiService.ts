@@ -58,7 +58,7 @@ function buildProviderHeaders(
   }
   if (isOpenRouterUrl(cleanUrl)) {
     headers['HTTP-Referer'] = 'https://sajjadyarmahdi14-dev.github.io/Chinese-app/';
-    headers['X-Title'] = 'HanziPath';
+    headers['X-Title'] = 'jellyling';
   }
   return headers;
 }

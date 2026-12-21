@@ -1189,7 +1189,7 @@ export const LessonRunner: React.FC<{
                 mood="encouraging"
                 size="md"
                 bubblePosition="top"
-                speechBubble="Out of hearts! Don't worry — HanziPath refills are always 100% free!"
+                speechBubble="Out of hearts! Don't worry — jellyling refills are always 100% free!"
               />
             </div>
 

@@ -132,3 +132,17 @@ export function playLessonCompleteSound(): void {
     );
   });
 }
+
+
+/** Crisp rising pop when matching a pair in Tap-the-Pair */
+export function playPairMatchSound(combo = 1): void {
+  const boost = Math.min(5, Math.max(0, combo - 1)) * 35;
+  playTone(580 + boost, 820 + boost, 0.085, 0, 'sine', 0.11);
+  playTone(880 + boost, 1046.5 + boost, 0.11, 0.05, 'triangle', 0.08);
+}
+
+/** Soft low buzz for an incorrect match or wrong answer */
+export function playWrongBuzzSound(): void {
+  playTone(195, 145, 0.16, 0, 'sawtooth', 0.06);
+  playTone(160, 125, 0.14, 0.07, 'triangle', 0.06);
+}

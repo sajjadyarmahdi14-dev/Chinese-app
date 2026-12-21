@@ -6,6 +6,8 @@ import type {
   AppBackupPayload,
   ArcadeHighScores,
   CedictCompactTuple,
+  CourseNodeProgress,
+  ResumeState,
   DictionaryEntry,
   FriendChatProgress,
   LessonProgress,
@@ -99,11 +101,13 @@ const STORAGE_KEYS = {
   FRIEND_CHATS: 'hanzipath_friend_chats_v1',
   NOVEL_CHAPTERS: 'hanzipath_novel_chapters_v1',
   GRAMMAR_BOOKMARKS: 'hanzipath_grammar_bookmarks_v1',
+  COURSE_PROGRESS: 'hanzipath_course_progress_v3',
+  RESUME_STATE: 'hanzipath_resume_state_v3',
 } as const;
 
 function safeSetItem(key: string, value: string): boolean {
   try {
-    safeSetItem(key, value);
+    localStorage.setItem(key, value);
     return true;
   } catch {
     return false;
@@ -112,7 +116,7 @@ function safeSetItem(key: string, value: string): boolean {
 
 function safeRemoveItem(key: string): void {
   try {
-    safeRemoveItem(key);
+    localStorage.removeItem(key);
   } catch {
     // ignore storage errors in restricted environments
   }
@@ -150,6 +154,8 @@ export const DEFAULT_SETTINGS: UserSettings = {
   showStrokeHints: true,
   soundEffectsEnabled: true,
   unlimitedHearts: false,
+  nativeLang: 'en',
+  targetLang: 'zh',
 };
 
 export const DEFAULT_AI_CONFIG: AIProviderConfig = {
@@ -341,15 +347,20 @@ export function saveArcadeScore(
 export function loadOnboardingState(): OnboardingState {
   try {
     const raw = localStorage.getItem(STORAGE_KEYS.ONBOARDING);
-    if (!raw) return { completed: false };
+    if (!raw) return { completed: false, hasSeenIntro: false, hasCompletedOnboarding: false };
     const parsed = JSON.parse(raw) as Partial<OnboardingState>;
+    const done = Boolean(parsed.completed || parsed.hasCompletedOnboarding);
     return {
-      completed: Boolean(parsed.completed),
+      completed: done,
+      hasCompletedOnboarding: done,
+      hasSeenIntro: Boolean(parsed.hasSeenIntro || done),
       level: parsed.level,
+      nativeLang: parsed.nativeLang,
+      targetLang: parsed.targetLang,
       completedAt: parsed.completedAt,
     };
   } catch {
-    return { completed: false };
+    return { completed: false, hasSeenIntro: false, hasCompletedOnboarding: false };
   }
 }
 
@@ -699,7 +710,7 @@ export async function importAllProgress(rawJson: string): Promise<{
 }> {
   const parsed = JSON.parse(rawJson) as Partial<AppBackupPayload>;
   if (!parsed || typeof parsed !== 'object' || parsed.schemaVersion !== 1) {
-    throw new Error('Invalid HanziPath backup file (unsupported or missing schemaVersion).');
+    throw new Error('Invalid jellyling backup file (unsupported or missing schemaVersion).');
   }
 
   if (parsed.stats) {
@@ -794,4 +805,80 @@ export async function resetAllProgress(): Promise<void> {
       await db.customDictCache.clear();
     }
   );
+}
+
+
+export function loadCourseProgress(): Record<string, CourseNodeProgress> {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.COURSE_PROGRESS);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as Record<string, CourseNodeProgress>;
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+export function saveCourseNodeProgress(record: CourseNodeProgress): Record<string, CourseNodeProgress> {
+  const current = loadCourseProgress();
+  const compositeKey = `${record.pairKey}::${record.lessonId}`;
+  const prev = current[compositeKey];
+  const nextRecord: CourseNodeProgress = prev
+    ? {
+        ...record,
+        completed: true,
+        stars: Math.max(prev.stars, record.stars),
+        bestAccuracy: Math.max(prev.bestAccuracy, record.bestAccuracy),
+        completions: prev.completions + 1,
+        xpEarned: prev.xpEarned + record.xpEarned,
+      }
+    : record;
+  const updated = { ...current, [compositeKey]: nextRecord };
+  safeSetItem(STORAGE_KEYS.COURSE_PROGRESS, JSON.stringify(updated));
+  return updated;
+}
+
+
+export const DEFAULT_RESUME_STATE: ResumeState = {
+  hearts: 5,
+  lastActiveUnitByPair: {},
+  lastActiveLessonByPair: {},
+  lastTab: 'learn',
+  learnView: 'path',
+  updatedAt: 0,
+};
+
+export function loadResumeState(): ResumeState {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.RESUME_STATE);
+    if (!raw) return { ...DEFAULT_RESUME_STATE, lastActiveUnitByPair: {}, lastActiveLessonByPair: {} };
+    const parsed = JSON.parse(raw) as Partial<ResumeState>;
+    return {
+      hearts: typeof parsed.hearts === 'number' && parsed.hearts >= 0 && parsed.hearts <= 5 ? parsed.hearts : 5,
+      lastActiveUnitByPair: parsed.lastActiveUnitByPair && typeof parsed.lastActiveUnitByPair === 'object' ? parsed.lastActiveUnitByPair : {},
+      lastActiveLessonByPair: parsed.lastActiveLessonByPair && typeof parsed.lastActiveLessonByPair === 'object' ? parsed.lastActiveLessonByPair : {},
+      lastTab: parsed.lastTab ?? 'learn',
+      learnView: parsed.learnView ?? 'path',
+      updatedAt: Number(parsed.updatedAt ?? 0),
+    };
+  } catch {
+    return { ...DEFAULT_RESUME_STATE, lastActiveUnitByPair: {}, lastActiveLessonByPair: {} };
+  }
+}
+
+export function saveResumeState(patch: Partial<ResumeState>): ResumeState {
+  const current = loadResumeState();
+  const next: ResumeState = {
+    ...current,
+    ...patch,
+    lastActiveUnitByPair: patch.lastActiveUnitByPair
+      ? { ...current.lastActiveUnitByPair, ...patch.lastActiveUnitByPair }
+      : current.lastActiveUnitByPair,
+    lastActiveLessonByPair: patch.lastActiveLessonByPair
+      ? { ...current.lastActiveLessonByPair, ...patch.lastActiveLessonByPair }
+      : current.lastActiveLessonByPair,
+    updatedAt: Date.now(),
+  };
+  safeSetItem(STORAGE_KEYS.RESUME_STATE, JSON.stringify(next));
+  return next;
 }

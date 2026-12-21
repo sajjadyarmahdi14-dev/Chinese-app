@@ -125,7 +125,7 @@ function mapNativeSpeechError(rawError: unknown): string {
   const msg = rawError instanceof Error ? rawError.message : String(rawError ?? '');
   const low = msg.toLowerCase();
   if (low.includes('permission')) {
-    return 'Microphone permission denied. Please allow Microphone access for HanziPath in Android Settings.';
+    return 'Microphone permission denied. Please allow Microphone access for jellyling in Android Settings.';
   }
   if (low.includes('not available') || low.includes('unavailable')) {
     return 'Native speech recognition is unavailable on this device. Install or enable Google Speech Services.';
@@ -221,7 +221,7 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): Speech
       }
       if (permStatus.speechRecognition !== 'granted') {
         finishWithError(
-          'Microphone permission denied. Please allow Microphone access for HanziPath in Android Settings.'
+          'Microphone permission denied. Please allow Microphone access for jellyling in Android Settings.'
         );
         return;
       }
@@ -394,7 +394,7 @@ function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks): SpeechSes
 
   if (typeof window !== 'undefined' && window.isSecureContext === false) {
     callbacks.onError(
-      'Microphone access requires HTTPS (secure context). Open HanziPath over https:// or localhost.'
+      'Microphone access requires HTTPS (secure context). Open jellyling over https:// or localhost.'
     );
     callbacks.onEnd();
     return null;

@@ -123,7 +123,7 @@ export const GRAMMAR_GUIDES: GrammarGuide[] = [
     podcastSummary: 'Master the #1 beginner rule distinguishing 是 for nouns and 很 for adjectives.',
     audioScript: makePodcast(
       'gram-shi-vs-hen',
-      'Welcome to HanziPath Grammar Notes! Many English speakers translate "I am tired" directly with shì. In Mandarin, shì only connects nouns! To link an adjective, use hěn instead. Listen closely.',
+      'Welcome to jellyling Grammar Notes! Many English speakers translate "I am tired" directly with shì. In Mandarin, shì only connects nouns! To link an adjective, use hěn instead. Listen closely.',
       [
         { hanzi: '我是学生。', pinyin: 'Wǒ shì xuésheng.', english: 'I am a student' },
         { hanzi: '我今天很忙。', pinyin: 'Wǒ jīntiān hěn máng.', english: 'I am busy today' },

@@ -772,3 +772,75 @@ export async function speakPodcastSegment(
     ok,
   };
 }
+
+
+/**
+ * Multi-language speech helper supporting Chinese (zh-CN), English (en-US),
+ * Persian (fa-IR), and future packs (fr-FR, de-DE). Delegates Chinese to speakChinese().
+ */
+export async function speakText(
+  text: string,
+  lang: string = 'zh-CN',
+  options: SpeakOptions = {}
+): Promise<boolean> {
+  const clean = text.trim();
+  if (!clean) return false;
+  if (/^(zh|cmn)/i.test(lang)) {
+    return speakChinese(clean, options);
+  }
+
+  stopSpeaking();
+  const speed = options.speed ?? 'normal';
+  const rate = speed === 'slow' ? 0.7 : 0.96;
+
+  if (Capacitor.isNativePlatform()) {
+    try {
+      options.onStart?.();
+      await TextToSpeech.speak({
+        text: clean,
+        lang,
+        rate,
+        pitch: 1.0,
+        volume: 1.0,
+        category: 'ambient',
+      });
+      options.onEnd?.();
+      return true;
+    } catch {
+      // Fallback to browser Web Speech below
+    }
+  }
+
+  if (!isWebSpeechSupported()) {
+    options.onError?.('Speech synthesis not supported on this device');
+    return false;
+  }
+
+  return new Promise<boolean>((resolve) => {
+    try {
+      const voices = getAllVoices();
+      const prefix = lang.split('-')[0].toLowerCase();
+      const matched =
+        voices.find((v) => v.lang.toLowerCase() === lang.toLowerCase()) ??
+        voices.find((v) => v.lang.toLowerCase().startsWith(prefix));
+      const utter = new SpeechSynthesisUtterance(clean);
+      utter.lang = matched?.lang ?? lang;
+      if (matched) utter.voice = matched;
+      utter.rate = rate;
+      utter.onstart = () => options.onStart?.();
+      utter.onend = () => {
+        options.onEnd?.();
+        resolve(true);
+      };
+      utter.onerror = () => {
+        options.onEnd?.();
+        options.onError?.('Could not play audio for this language');
+        resolve(false);
+      };
+      window.speechSynthesis.speak(utter);
+    } catch {
+      options.onError?.('Audio playback failed');
+      resolve(false);
+    }
+  });
+}
