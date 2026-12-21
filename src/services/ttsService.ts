@@ -2,6 +2,12 @@ import { Capacitor } from '@capacitor/core';
 import { TextToSpeech } from '@capacitor-community/text-to-speech';
 import { loadSettings } from '../db/storage';
 import type { TTSEnginePreference } from '../types/app';
+import {
+  buildCustomProxyAudioUrl,
+  getRankedVoicesForLang,
+  resolveEffectiveSpeechParams,
+  type VoicePersonaId,
+} from './voiceStudioService';
 
 export interface TTSDiagnostic {
   supported: boolean;
@@ -17,6 +23,9 @@ export interface TTSDiagnostic {
 export interface SpeakOptions {
   speed?: 'normal' | 'slow';
   voiceURI?: string;
+  persona?: VoicePersonaId;
+  pitch?: number;
+  speedMultiplier?: number;
   engine?: TTSEnginePreference;
   onStart?: () => void;
   onEnd?: () => void;
@@ -60,17 +69,7 @@ export function getAllVoices(): SpeechSynthesisVoice[] {
 
 export function getMandarinVoices(voicesInput?: SpeechSynthesisVoice[]): SpeechSynthesisVoice[] {
   const voices = voicesInput ?? getAllVoices();
-  const zhVoices = voices.filter((v) => /^(zh|cmn)([-_]|$)/i.test(v.lang));
-  return zhVoices.sort((a, b) => {
-    const score = (v: SpeechSynthesisVoice) => {
-      const lang = v.lang.toLowerCase();
-      if (lang === 'zh-cn' || lang === 'zh_cn') return 0;
-      if (lang.includes('hans') || lang.includes('cmn-hans') || lang === 'cmn') return 1;
-      if (lang.startsWith('zh')) return 2;
-      return 3;
-    };
-    return score(a) - score(b);
-  });
+  return getRankedVoicesForLang('zh', voices).map((entry) => entry.voice);
 }
 
 /**
@@ -285,7 +284,8 @@ async function tryWebSpeechTTS(
   rate: number,
   voiceURI: string | undefined,
   token: number,
-  onStarted: () => void
+  onStarted: () => void,
+  pitch = 1.0
 ): Promise<boolean> {
   if (!isWebSpeechSupported()) return false;
 
@@ -325,9 +325,9 @@ async function tryWebSpeechTTS(
     };
 
     const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = 'zh-CN';
+    utterance.lang = targetVoice?.lang || 'zh-CN';
     utterance.rate = rate;
-    utterance.pitch = 1.0;
+    utterance.pitch = pitch;
     if (targetVoice) {
       utterance.voice = targetVoice;
     }
@@ -538,6 +538,15 @@ async function runHybridSpeech(
   const nativeRate = isSlow ? 0.6 : 1.0;
   const audioRate = isSlow ? 0.65 : 1.0;
 
+  const zhStudio = resolveEffectiveSpeechParams('zh', options.speed ?? 'normal', {
+    voiceURI: options.voiceURI,
+    persona: options.persona,
+    speedMultiplier: options.speedMultiplier,
+  });
+  const effectiveZhPitch = options.pitch ?? zhStudio.pitch;
+  const effectiveZhVoiceURI = zhStudio.voiceURI || options.voiceURI;
+  const effectiveZhRate = options.speed === 'slow' ? Math.min(nativeRate, zhStudio.rate) : zhStudio.rate;
+
   let started = false;
   const notifyStart = () => {
     if (!started && token === activePlaybackToken) {
@@ -562,10 +571,11 @@ async function runHybridSpeech(
     if (!success && token === activePlaybackToken) {
       success = await tryWebSpeechTTS(
         text,
-        nativeRate,
-        options.voiceURI,
+        effectiveZhRate,
+        effectiveZhVoiceURI,
         token,
-        notifyStart
+        notifyStart,
+        effectiveZhPitch
       );
     }
   } else if (engine === 'offline') {
@@ -573,10 +583,11 @@ async function runHybridSpeech(
     if (!success && token === activePlaybackToken) {
       success = await tryWebSpeechTTS(
         text,
-        nativeRate,
-        options.voiceURI,
+        effectiveZhRate,
+        effectiveZhVoiceURI,
         token,
-        notifyStart
+        notifyStart,
+        effectiveZhPitch
       );
     }
   } else {
@@ -585,10 +596,11 @@ async function runHybridSpeech(
     if (!success && token === activePlaybackToken) {
       success = await tryWebSpeechTTS(
         text,
-        nativeRate,
-        options.voiceURI,
+        effectiveZhRate,
+        effectiveZhVoiceURI,
         token,
-        notifyStart
+        notifyStart,
+        effectiveZhPitch
       );
     }
     if (!success && token === activePlaybackToken) {
@@ -785,13 +797,59 @@ export async function speakText(
 ): Promise<boolean> {
   const clean = text.trim();
   if (!clean) return false;
+
+  const studio = resolveEffectiveSpeechParams(lang, options.speed ?? 'normal', {
+    voiceURI: options.voiceURI,
+    persona: options.persona,
+    speedMultiplier: options.speedMultiplier,
+  });
+  const effectivePitch = options.pitch ?? studio.pitch;
+  const effectiveRate = studio.rate;
+
   if (/^(zh|cmn)/i.test(lang)) {
-    return speakChinese(clean, options);
+    return speakChinese(clean, {
+      ...options,
+      voiceURI: studio.voiceURI || options.voiceURI,
+      pitch: effectivePitch,
+      persona: studio.persona,
+      speedMultiplier: options.speedMultiplier,
+    });
   }
 
   stopSpeaking();
-  const speed = options.speed ?? 'normal';
-  const rate = speed === 'slow' ? 0.7 : 0.96;
+  const token = activePlaybackToken;
+
+  // Optional custom neural audio proxy (blank by default — 100% local when unset)
+  if (studio.customProxyUrl && typeof Audio !== 'undefined') {
+    const proxyUrl = buildCustomProxyAudioUrl(studio.customProxyUrl, clean, lang, effectiveRate);
+    if (proxyUrl) {
+      const proxyOk = await new Promise<boolean>((resolve) => {
+        try {
+          const audio = new Audio(proxyUrl);
+          activeAudioEl = audio;
+          let done = false;
+          const finish = (ok: boolean) => {
+            if (done) return;
+            done = true;
+            if (activeAudioEl === audio) activeAudioEl = null;
+            resolve(ok);
+          };
+          audio.onplaying = () => {
+            if (token === activePlaybackToken) options.onStart?.();
+          };
+          audio.onended = () => {
+            if (token === activePlaybackToken) options.onEnd?.();
+            finish(true);
+          };
+          audio.onerror = () => finish(false);
+          void audio.play().catch(() => finish(false));
+        } catch {
+          resolve(false);
+        }
+      });
+      if (proxyOk || token !== activePlaybackToken) return proxyOk;
+    }
+  }
 
   if (Capacitor.isNativePlatform()) {
     try {
@@ -799,8 +857,8 @@ export async function speakText(
       await TextToSpeech.speak({
         text: clean,
         lang,
-        rate,
-        pitch: 1.0,
+        rate: effectiveRate,
+        pitch: effectivePitch,
         volume: 1.0,
         category: 'ambient',
       });
@@ -816,17 +874,27 @@ export async function speakText(
     return false;
   }
 
+  const allVoices = await waitForVoicesReady(500);
+  if (token !== activePlaybackToken) return true;
+
+  const ranked = getRankedVoicesForLang(lang, allVoices);
+  const selected = studio.voiceURI
+    ? allVoices.find((v) => v.voiceURI === studio.voiceURI)
+    : undefined;
+  const matched = selected ?? ranked[0]?.voice;
+
   return new Promise<boolean>((resolve) => {
     try {
-      const voices = getAllVoices();
-      const prefix = lang.split('-')[0].toLowerCase();
-      const matched =
-        voices.find((v) => v.lang.toLowerCase() === lang.toLowerCase()) ??
-        voices.find((v) => v.lang.toLowerCase().startsWith(prefix));
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // ignore cancel race
+      }
       const utter = new SpeechSynthesisUtterance(clean);
       utter.lang = matched?.lang ?? lang;
       if (matched) utter.voice = matched;
-      utter.rate = rate;
+      utter.rate = effectiveRate;
+      utter.pitch = effectivePitch;
       utter.onstart = () => options.onStart?.();
       utter.onend = () => {
         options.onEnd?.();

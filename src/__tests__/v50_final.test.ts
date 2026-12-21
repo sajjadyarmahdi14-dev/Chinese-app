@@ -116,7 +116,7 @@ describe('jellyling v5.0.0 Final All-In-One Release', () => {
 
     expect(JELLYBEAN_DEDICATION).toBe('Made with love jellybean');
     const pkg = JSON.parse(readFileSync(resolve(ROOT, 'package.json'), 'utf-8'));
-    expect(pkg.version).toMatch(/^[567]\./);
+    expect(pkg.version).toMatch(/^[5678]\./);
 
     // Verify HanziPathDB preserved for zero data loss
     const storage = readFileSync(resolve(ROOT, 'src/db/storage.ts'), 'utf-8');

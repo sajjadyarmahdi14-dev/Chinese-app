@@ -91,6 +91,6 @@ describe('jellyling v4.1.0 Phase 2 — Multi-Language Practice Tab & AI Tutor', 
   it('keeps JELLYBEAN_DEDICATION verbatim and bumps package.json to 4.1.0', () => {
     expect(JELLYBEAN_DEDICATION).toBe('Made with love jellybean');
     const pkg = JSON.parse(readFileSync(resolve(ROOT, 'package.json'), 'utf-8'));
-    expect(pkg.version).toMatch(/^[4567]\./);
+    expect(pkg.version).toMatch(/^[45678]\./);
   });
 });

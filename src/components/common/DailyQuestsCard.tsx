@@ -9,7 +9,7 @@ import {
   type DailyQuestsState,
   type QuestId,
 } from '../../services/dailyQuestsService';
-import { playChestSound, playCorrectSound, playLessonCompleteSound } from '../../services/soundService';
+import { playChestOpenSound, playCorrectSound, playLessonCompleteSound } from '../../services/soundService';
 import { ConfettiBurst } from './ConfettiBurst';
 import type { UILanguageId } from '../../types/app';
 
@@ -113,7 +113,7 @@ export const DailyQuestsCard: React.FC<{ compact?: boolean }> = ({ compact = fal
   const handleClaimChest = () => {
     const res = claimDailyChest();
     if (res.awardedXp > 0 || res.awardedGems > 0) {
-      playChestSound();
+      playChestOpenSound();
       playLessonCompleteSound();
       addXP(res.awardedXp);
       setState(res.state);

@@ -377,3 +377,57 @@
 .animate-jelly-cheer { animation: jelly-cheer 0.9s ease-in-out infinite; }
 .animate-jelly-wobble { animation: jelly-wobble 0.65s ease-in-out 2; }
 .animate-jelly-sparkle { animation: jelly-sparkle 1.3s ease-in-out infinite; }
+
+/* === jellyling v8.0 Phase 1: Bouncy Duolingo Spring Animations === */
+@keyframes duoSlideIn {
+  0% { opacity: 0; transform: translateY(14px) scale(0.985); }
+  65% { opacity: 1; transform: translateY(-3px) scale(1.008); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes duoPopIn {
+  0% { opacity: 0; transform: scale(0.82); }
+  60% { opacity: 1; transform: scale(1.06); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes duoShakeWrong {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-7px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(3px); }
+}
+@keyframes duoBounceCorrect {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.045); }
+  65% { transform: scale(0.985); }
+  100% { transform: scale(1); }
+}
+@keyframes duoFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.animate-duo-slide-in {
+  animation: duoSlideIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.animate-duo-pop-in {
+  animation: duoPopIn 0.28s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.animate-duo-shake-wrong {
+  animation: duoShakeWrong 0.36s ease-in-out;
+}
+.animate-duo-bounce-correct {
+  animation: duoBounceCorrect 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.animate-duo-float {
+  animation: duoFloat 2.8s ease-in-out infinite;
+}
+.duo-press-bounce {
+  transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.12s ease;
+}
+.duo-press-bounce:active {
+  transform: translateY(2px) scale(0.975);
+}
+.duo-card-flip-3d {
+  perspective: 1100px;
+}

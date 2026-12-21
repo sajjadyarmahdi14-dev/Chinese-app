@@ -73,7 +73,6 @@ function playNote(
     osc.start(now);
     osc.stop(now + durationSec + 0.03);
 
-    // Optional bright bell overtone (2x frequency)
     if (harmonicGain > 0) {
       const over = ctx.createOscillator();
       const overGain = ctx.createGain();
@@ -105,6 +104,43 @@ export function playTapSound(): void {
   playPopSound();
 }
 
+/** Soft cute bubble tick on bottom nav / tab switches */
+export function playTabTickSound(): void {
+  playNote(460, 740, 0.048, 0, 'sine', 0.075, 0.02);
+}
+
+/** Light airy whoosh for flashcard/intro swipes */
+export function playSwipeSound(): void {
+  playNote(260, 540, 0.09, 0, 'sine', 0.055, 0.01);
+  playNote(540, 320, 0.07, 0.05, 'triangle', 0.04);
+}
+
+/** Crisp tactile snap for 3D flashcard flips */
+export function playCardFlipSound(): void {
+  playNote(320, 660, 0.055, 0, 'triangle', 0.085, 0.02);
+  playNote(660, 880, 0.06, 0.03, 'sine', 0.05);
+}
+
+/** Backwards-compatible alias for playCardFlipSound */
+export function playFlipSound(): void {
+  playCardFlipSound();
+}
+
+/** Warm twinkle when opening UnitGuideSheet */
+export function playGuideOpenSound(): void {
+  playNote(523.25, 659.25, 0.09, 0, 'sine', 0.085, 0.03);
+  playNote(659.25, 783.99, 0.12, 0.055, 'triangle', 0.08, 0.03);
+  playNote(1046.5, 1174.66, 0.18, 0.11, 'sine', 0.065, 0.025);
+}
+
+/** Gentle fairy shimmer on hints / audio lesson start */
+export function playHintSparkleSound(): void {
+  const freqs = [880, 1174.66, 1396.91, 1760];
+  freqs.forEach((f, idx) => {
+    playNote(f, f * 1.03, 0.12, idx * 0.045, 'sine', 0.06, 0.025);
+  });
+}
+
 /** Subtle gentle pop when opening the microphone */
 export function playMicStartSound(): void {
   playNote(523.25, 659.25, 0.075, 0, 'sine', 0.08, 0.02);
@@ -117,16 +153,10 @@ export function playXpSparkleSound(): void {
   playNote(1318.5, 1567.98, 0.18, 0.06, 'triangle', 0.08, 0.035);
 }
 
-/** Soft flip chime for flashcards or revealing hints */
-export function playFlipSound(): void {
-  playNote(420, 620, 0.065, 0, 'triangle', 0.06, 0.015);
-}
-
 /** Iconic Duolingo-style crisp bright two-note major bell da-DING! */
 export function playCorrectSound(combo = 1): void {
   const semitoneBoost = Math.min(6, Math.max(0, combo - 1));
   const mult = Math.pow(2, semitoneBoost / 12);
-  // Crisp C6 -> E6/G6 bright bell chime
   playNote(659.25 * mult, 659.25 * mult, 0.12, 0, 'triangle', 0.14, 0.055);
   playNote(987.77 * mult, 1046.5 * mult, 0.28, 0.075, 'sine', 0.16, 0.07);
 }
@@ -137,9 +167,20 @@ export function playWrongBuzzSound(): void {
   playNote(130.81, 110.0, 0.2, 0.085, 'triangle', 0.11);
 }
 
-/** Alias for gentle mistake feedback */
+/** Aliases for clean mistake feedback */
+export function playWrongSound(): void {
+  playWrongBuzzSound();
+}
+
 export function playMistakeSound(): void {
   playWrongBuzzSound();
+}
+
+/** Uplifting quick rising whoosh on combos/streaks */
+export function playStreakFireSound(): void {
+  playNote(392.0, 587.33, 0.1, 0, 'triangle', 0.11, 0.03);
+  playNote(587.33, 880.0, 0.14, 0.065, 'triangle', 0.12, 0.045);
+  playNote(880.0, 1174.66, 0.22, 0.13, 'sine', 0.13, 0.055);
 }
 
 /** Exciting 3-note rising triad sparkle when reaching COMBO x2 / x3 / x5 */
@@ -157,12 +198,18 @@ export function playPairMatchSound(combo = 1): void {
   playNote(880 * boost, 1174.66 * boost, 0.14, 0.045, 'triangle', 0.10, 0.045);
 }
 
-/** Shimmering reward sparkle on opening a Milestone Treasure Chest */
-export function playChestSound(): void {
+/** Wooden pop + sparkling coin chime on quest chest claim */
+export function playChestOpenSound(): void {
+  playNote(220, 440, 0.07, 0, 'triangle', 0.13);
   const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5];
   notes.forEach((freq, idx) => {
-    playNote(freq, freq, idx === notes.length - 1 ? 0.34 : 0.1, idx * 0.065, 'triangle', 0.13, 0.05);
+    playNote(freq, freq, idx === notes.length - 1 ? 0.34 : 0.1, 0.05 + idx * 0.06, 'triangle', 0.13, 0.05);
   });
+}
+
+/** Alias for chest claim SFX */
+export function playChestSound(): void {
+  playChestOpenSound();
 }
 
 /** Joyful triumphant 5-note major fanfare chord arpeggio on Lesson Complete! */
@@ -180,7 +227,6 @@ export function playLessonCompleteSound(): void {
       isLast ? 0.08 : 0.045
     );
   });
-  // Warm supporting chord swell on final hit
   playNote(783.99, 783.99, 0.48, 0.32, 'sine', 0.09);
   playNote(1046.5, 1046.5, 0.52, 0.32, 'sine', 0.1);
 }

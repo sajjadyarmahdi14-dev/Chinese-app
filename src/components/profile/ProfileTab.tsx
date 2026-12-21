@@ -19,6 +19,7 @@ import { useApp } from '../../context/AppContext';
 import { DailyQuestsCard } from '../common/DailyQuestsCard';
 import { ACTIVE_TARGET_LANGUAGE_IDS, UI_LANGUAGE_IDS, getLanguagePack } from '../../data/languages/registry';
 import { diagnoseTTS, speakChinese, waitForVoicesReady } from '../../services/ttsService';
+import { VoiceStudioCard } from './VoiceStudioCard';
 import { playCorrectSound } from '../../services/soundService';
 import type { TTSEnginePreference } from '../../types/app';
 import {
@@ -502,6 +503,9 @@ export const ProfileTab: React.FC<{
           </div>
         </div>
       </div>
+
+      {/* Multi-Language Voice Studio & Offline Packs */}
+      <VoiceStudioCard />
 
       {/* TTS Voice Picker & Diagnostic Check */}
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-3.5">

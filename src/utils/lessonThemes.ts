@@ -1,4 +1,4 @@
-import { ALL_STICKER_KEYS, matchVocabStickerKey, type VocabStickerKey } from '../components/common/VocabSticker';
+import { matchVocabStickerKey, type VocabStickerKey } from '../components/common/VocabSticker';
 
 export interface LessonSceneTheme {
   id: 'cafe' | 'food' | 'travel' | 'work' | 'everyday' | 'culture' | 'grammar';
@@ -80,29 +80,18 @@ export function pickLessonSceneTheme(title: string, id = ''): LessonSceneTheme {
 }
 
 /**
- * Picks 4 distinct illustrated VocabSticker keys for a 2x2 option drill.
- * Prefers semantic keyword matches first, then fills any remaining slots with distinct stickers.
+ * STRICT SEMANTIC RULE (v8.0 Phase 1):
+ * Returns a semantically accurate VocabStickerKey for each option or NULL if no true match exists.
+ * ZERO random/modulo fallback cycling!
  */
-export function pickDistinctStickersForOptions(options: string[]): VocabStickerKey[] {
+export function pickDistinctStickersForOptions(options: string[]): Array<VocabStickerKey | null> {
   const used = new Set<VocabStickerKey>();
-  const result: VocabStickerKey[] = [];
-
-  for (let i = 0; i < options.length; i++) {
-    const matched = matchVocabStickerKey(options[i]);
+  return options.map((opt) => {
+    const matched = matchVocabStickerKey(opt);
     if (matched && !used.has(matched)) {
       used.add(matched);
-      result.push(matched);
-      continue;
+      return matched;
     }
-    const seed = options[i].split('').reduce((acc, ch) => acc + ch.charCodeAt(0), i * 17);
-    let candidate = ALL_STICKER_KEYS[Math.abs(seed) % ALL_STICKER_KEYS.length];
-    let step = 0;
-    while (used.has(candidate) && step < ALL_STICKER_KEYS.length) {
-      step += 1;
-      candidate = ALL_STICKER_KEYS[(Math.abs(seed) + step) % ALL_STICKER_KEYS.length];
-    }
-    used.add(candidate);
-    result.push(candidate);
-  }
-  return result;
+    return null;
+  });
 }

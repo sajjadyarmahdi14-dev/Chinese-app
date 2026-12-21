@@ -13,8 +13,10 @@ import {
 import type { CourseVocab, UnitTeachingGuide } from '../../data/languages/types';
 import type { UILanguageId } from '../../types/app';
 import { speakText, stopSpeaking } from '../../services/ttsService';
-import { playTapSound } from '../../services/soundService';
+import { playGuideOpenSound, playHintSparkleSound, playTapSound } from '../../services/soundService';
 import { JellyMascot } from '../common/JellyMascot';
+import { VoiceStudioCard } from '../profile/VoiceStudioCard';
+import { normalizeVoiceLang } from '../../services/voiceStudioService';
 import {
   buildAudioLessonScript,
   type AudioLessonSection,
@@ -115,6 +117,7 @@ export const UnitGuideSheet: React.FC<UnitGuideSheetProps> = ({
   const [activeSection, setActiveSection] = useState<AudioLessonSection | null>(null);
   const [audioStepIdx, setAudioStepIdx] = useState(0);
   const [slowMode, setSlowMode] = useState(false);
+  const [showVoiceStudio, setShowVoiceStudio] = useState(false);
   const abortRef = useRef(false);
 
   const script = useMemo(
@@ -137,6 +140,7 @@ export const UnitGuideSheet: React.FC<UnitGuideSheetProps> = ({
   };
 
   useEffect(() => {
+    playGuideOpenSound();
     return () => {
       abortRef.current = true;
       stopSpeaking();
@@ -150,6 +154,7 @@ export const UnitGuideSheet: React.FC<UnitGuideSheetProps> = ({
       return;
     }
 
+    playHintSparkleSound();
     abortRef.current = false;
     stopSpeaking();
     setIsPlayingWalkthrough(true);
@@ -267,6 +272,21 @@ export const UnitGuideSheet: React.FC<UnitGuideSheetProps> = ({
           {slowMode ? copy.slowSpeed : copy.normalSpeed}
         </button>
 
+        <button
+          type="button"
+          onClick={() => {
+            playGuideOpenSound();
+            setShowVoiceStudio((v) => !v);
+          }}
+          className={`rounded-xl border-2 px-3 py-2 text-xs font-extrabold transition shrink-0 ${
+            showVoiceStudio
+              ? 'border-fuchsia-400 bg-fuchsia-100 text-fuchsia-800 dark:bg-fuchsia-950/60 dark:text-fuchsia-200'
+              : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200'
+          }`}
+        >
+          {nativeLang === 'fa' ? '🎙 صداها' : nativeLang === 'zh' ? '🎙 语音' : '🎙 Voices'}
+        </button>
+
         {isPlayingWalkthrough && (
           <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-1 text-[10px] font-black text-emerald-600 dark:text-emerald-400 animate-pulse">
             <Volume2 className="h-3 w-3" />
@@ -274,6 +294,10 @@ export const UnitGuideSheet: React.FC<UnitGuideSheetProps> = ({
           </span>
         )}
       </div>
+
+      {showVoiceStudio && (
+        <VoiceStudioCard initialLang={normalizeVoiceLang(ttsLang)} compact />
+      )}
 
       <div className="space-y-2.5">
         <div className={`rounded-2xl border border-purple-400/30 bg-purple-500/10 p-3.5 space-y-1 ${highlightCls('grammar')}`}>

@@ -1,4 +1,5 @@
 import React from 'react';
+import { playTabTickSound } from '../../services/soundService';
 import { BookOpen, Bot, Brain, Compass, User } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import type { AppTab } from '../../types/app';
@@ -36,7 +37,7 @@ export const BottomNav: React.FC = () => {
             <button
               key={tab.id}
               type="button"
-              onClick={() => setActiveTab(tab.id)}
+              onClick={() => { playTabTickSound(); setActiveTab(tab.id); }}
               className={`relative flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 text-[11px] font-semibold transition ${
                 active
                   ? 'text-emerald-600 dark:text-emerald-400 bg-emerald-50/80 dark:bg-emerald-950/40'

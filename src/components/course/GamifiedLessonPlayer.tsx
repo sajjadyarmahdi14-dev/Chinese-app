@@ -25,7 +25,9 @@ import {
 import {
   playComboSound,
   playCorrectSound,
-  playFlipSound,
+  playCardFlipSound,
+  playGuideOpenSound,
+  playStreakFireSound,
   playLessonCompleteSound,
   playMicStartSound,
   playPairMatchSound,
@@ -77,6 +79,12 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
     hearts,
     setHearts,
   } = useApp();
+
+  useEffect(() => {
+    if (typeof window !== 'undefined' && typeof window.scrollTo === 'function') {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+  }, [lesson.id]);
 
   const targetPack = getLanguagePack(targetLang);
   const resolvedUnit = useMemo(
@@ -196,7 +204,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
         setCorrectCount((n) => n + 1);
         if (nextCombo >= 3 && nextCombo % 2 === 1) {
           setBonusXp((x) => x + 5);
-          playComboSound(nextCombo);
+          playStreakFireSound(); playComboSound(nextCombo);
         } else {
           playCorrectSound(nextCombo);
         }
@@ -454,7 +462,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
   const progressPct = Math.round(((stepIndex + (feedback ? 1 : 0)) / Math.max(1, exercises.length)) * 100);
 
   return (
-    <div className="mx-auto max-w-xl space-y-5 pb-10">
+    <div className="mx-auto max-w-xl space-y-5 pt-2 pb-10 scroll-mt-24">
       {/* Top Lesson HUD */}
       <div className="flex items-center gap-3">
         <button
@@ -484,7 +492,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
           <button
             type="button"
             onClick={() => {
-              playTapSound();
+              playGuideOpenSound();
               setShowGuideModal(true);
             }}
             aria-label="Unit Guide"
@@ -581,7 +589,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
       })()}
 
       {/* Exercise Card */}
-      <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm space-y-5">
+      <div key={current.id} className="animate-duo-slide-in rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm space-y-5">
         <div className="space-y-1">
           <span className="inline-block rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">
             {current.type.replace('-', ' ')} · {stepIndex + 1}/{exercises.length}
@@ -618,7 +626,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
           <div className="space-y-4">
             <div
               onClick={() => {
-                playFlipSound();
+                playCardFlipSound();
                 setIsFlipped((f) => !f);
               }}
               className="flip-card cursor-pointer select-none"
@@ -748,43 +756,58 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
               </div>
             )}
 
-            <div className="grid grid-cols-2 gap-2.5">
-              {(() => {
-                const opts = current.options ?? [];
-                const showStickers = current.type === 'multiple-choice' && opts.length === 4;
-                const optionStickers = showStickers ? pickDistinctStickersForOptions(opts) : [];
-                return opts.map((opt, idx) => {
-                const isSelected = selectedOption === idx;
-                const isRight = idx === current.correctIndex;
-                let cls =
-                  'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:border-emerald-400';
-                if (feedback) {
-                  if (isRight) cls = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300';
-                  else if (isSelected) cls = 'border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-700 dark:text-rose-300';
-                } else if (isSelected) {
-                  cls = 'border-sky-500 bg-sky-50 dark:bg-sky-950/50 text-sky-700 dark:text-sky-300';
-                }
+            {(() => {
+              const opts = current.options ?? [];
+              const optionStickers = current.type === 'multiple-choice' && opts.length === 4
+                ? pickDistinctStickersForOptions(opts)
+                : [];
+              const matchedCount = optionStickers.filter(Boolean).length;
+              // Strict v8.0 rule: only show 2x2 illustrated sticker grid when >= 3 options have TRUE matches!
+              const useStickerGrid = current.type === 'multiple-choice' && opts.length === 4 && matchedCount >= 3;
+              return (
+                <div className={useStickerGrid ? 'grid grid-cols-2 gap-2.5' : 'flex flex-col gap-2.5'}>
+                  {opts.map((opt, idx) => {
+                    const isSelected = selectedOption === idx;
+                    const isRight = idx === current.correctIndex;
+                    const stickerKey = useStickerGrid ? optionStickers[idx] : null;
+                    let cls =
+                      'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:border-emerald-400';
+                    let anim = '';
+                    if (feedback) {
+                      if (isRight) {
+                        cls = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300';
+                        anim = 'animate-duo-bounce-correct';
+                      } else if (isSelected) {
+                        cls = 'border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-700 dark:text-rose-300';
+                        anim = 'animate-duo-shake-wrong';
+                      }
+                    } else if (isSelected) {
+                      cls = 'border-sky-500 bg-sky-50 dark:bg-sky-950/50 text-sky-700 dark:text-sky-300';
+                    }
 
-                return (
-                  <button
-                    key={opt}
-                    type="button"
-                    disabled={Boolean(feedback)}
-                    onClick={() => {
-                      playTapSound();
-                      setSelectedOption(idx);
-                    }}
-                    className={`duo-tile p-3 text-sm font-bold transition flex ${showStickers ? 'flex-col items-center justify-center gap-2 text-center min-h-[104px]' : 'items-center text-start'} ${cls}`}
-                  >
-                    {showStickers && optionStickers[idx] && (
-                      <VocabSticker sticker={optionStickers[idx]} size={40} />
-                    )}
-                    <span>{opt}</span>
-                  </button>
-                );
-              });
-              })()}
-            </div>
+                    return (
+                      <button
+                        key={opt}
+                        type="button"
+                        disabled={Boolean(feedback)}
+                        onClick={() => {
+                          playTapSound();
+                          setSelectedOption(idx);
+                        }}
+                        className={`duo-tile duo-press-bounce p-3 text-sm font-bold transition flex ${
+                          useStickerGrid
+                            ? 'flex-col items-center justify-center gap-2 text-center min-h-[108px]'
+                            : 'items-center justify-between gap-3 text-start px-4 py-3.5'
+                        } ${cls} ${anim}`}
+                      >
+                        {stickerKey && <VocabSticker sticker={stickerKey} size={42} />}
+                        <span>{opt}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              );
+            })()}
 
             {!feedback && (
               <button

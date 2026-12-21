@@ -9,6 +9,7 @@ import type {
   UnitTeachingGuide,
 } from './types';
 import { ZH_EXTRA_UNITS } from './courses/deepUnits/zhExtra';
+import { expandStageExercises4x } from './courses/v8ExerciseExpander';
 import { EN_EXTRA_UNITS } from './courses/deepUnits/enExtra';
 import { FA_EXTRA_UNITS } from './courses/deepUnits/faExtra';
 import { DE_EXTRA_UNITS } from './courses/deepUnits/deExtra';
@@ -1184,17 +1185,27 @@ export function getDeepCourseForPair(
       })),
     };
 
-    const lessons: CourseLesson[] = STAGE_TITLES.map((stage, stageIdx) => ({
-      id: `${u.id}-stage-${stageIdx + 1}`,
-      unitId: u.id,
-      title: `${stage[nativeLang]}`,
-      subtitle: `${u.title[nativeLang]} · ${stageIdx + 1}/12`,
-      xpReward: stageIdx === 11 ? 50 : 25 + stageIdx * 2,
-      estimatedMinutes: stageIdx === 11 ? 5 : 3,
-      icon: stage.icon,
-      vocab: unitVocab,
-      exercises: buildStageExercises(u, stageIdx, targetLang, nativeLang),
-    }));
+    const lessons: CourseLesson[] = STAGE_TITLES.map((stage, stageIdx) => {
+      let cachedExercises: CourseExercise[] | null = null;
+      const lesson: CourseLesson = {
+        id: `${u.id}-stage-${stageIdx + 1}`,
+        unitId: u.id,
+        title: `${stage[nativeLang]}`,
+        subtitle: `${u.title[nativeLang]} · ${stageIdx + 1}/12`,
+        xpReward: stageIdx === 11 ? 50 : 25 + stageIdx * 2,
+        estimatedMinutes: stageIdx === 11 ? 5 : 3,
+        icon: stage.icon,
+        vocab: unitVocab,
+        get exercises(): CourseExercise[] {
+          if (!cachedExercises) {
+            const base = buildStageExercises(u, stageIdx, targetLang, nativeLang);
+            cachedExercises = expandStageExercises4x(u, stageIdx, targetLang, nativeLang, base);
+          }
+          return cachedExercises;
+        },
+      };
+      return lesson;
+    });
 
     return {
       id: u.id,

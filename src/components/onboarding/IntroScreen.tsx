@@ -4,7 +4,7 @@ import { useApp } from '../../context/AppContext';
 import { UI_LANGUAGE_IDS, getLanguagePack } from '../../data/languages/registry';
 import { getUIStrings } from '../../i18n/uiStrings';
 import type { UILanguageId } from '../../types/app';
-import { playTapSound } from '../../services/soundService';
+import { playSwipeSound } from '../../services/soundService';
 
 export const JELLYBEAN_DEDICATION = 'Made with love jellybean';
 
@@ -75,7 +75,7 @@ export const IntroScreen: React.FC = () => {
   const isLast = slide === slides.length - 1;
 
   const handleFinish = () => {
-    playTapSound();
+    playSwipeSound();
     updateSettings({ nativeLang: previewLang });
     markIntroSeen(previewLang);
   };
@@ -100,7 +100,7 @@ export const IntroScreen: React.FC = () => {
                   key={id}
                   type="button"
                   onClick={() => {
-                    playTapSound();
+                    playSwipeSound();
                     setPreviewLang(id);
                   }}
                   className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold transition ${
@@ -177,7 +177,7 @@ export const IntroScreen: React.FC = () => {
               type="button"
               aria-label={`Slide ${idx + 1}`}
               onClick={() => {
-                playTapSound();
+                playSwipeSound();
                 setSlide(idx);
               }}
               className={`h-2 rounded-full transition-all ${
@@ -197,7 +197,7 @@ export const IntroScreen: React.FC = () => {
             <button
               type="button"
               onClick={() => {
-                playTapSound();
+                playSwipeSound();
                 setSlide((s) => Math.max(0, s - 1));
               }}
               className="rounded-2xl border border-slate-200 dark:border-slate-700 p-3 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
@@ -212,7 +212,7 @@ export const IntroScreen: React.FC = () => {
               if (isLast) {
                 handleFinish();
               } else {
-                playTapSound();
+                playSwipeSound();
                 setSlide((s) => s + 1);
               }
             }}

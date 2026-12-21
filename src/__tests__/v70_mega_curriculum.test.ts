@@ -140,7 +140,7 @@ describe('jellyling v7.0.0 MEGA Multi-CEFR Curriculum & Audio Walkthrough', () =
 
     const sheetSrc = fs.readFileSync(path.resolve('src/components/course/UnitGuideSheet.tsx'), 'utf8');
     const pkg = JSON.parse(fs.readFileSync(path.resolve('package.json'), 'utf8'));
-    expect(pkg.version).toBe('7.0.0');
+    expect(pkg.version).toMatch(/^(7\.0\.0|8\.\d+\.\d+(-[a-z0-9.-]+)?)$/i);
     expect(sheetSrc).toContain('buildAudioLessonScript');
     expect(sheetSrc).toContain('Play Audio Lesson');
     expect(sheetSrc).toContain('توضیح صوتی درس');
