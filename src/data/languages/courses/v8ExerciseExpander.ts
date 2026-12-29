@@ -25,15 +25,17 @@ function makeExplanation(
   nativeLang: UILanguageId,
   target: string,
   meaning: string,
-  note: string
+  note: string,
+  translit?: string
 ): string {
+  const display = translit ? `${target} (${translit})` : target;
   if (nativeLang === 'fa') {
-    return `«${target}» یعنی «${meaning}». ${note}`;
+    return `«${display}» یعنی «${meaning}». ${note}`;
   }
   if (nativeLang === 'zh') {
-    return `“${target}” 的意思是“${meaning}”。${note}`;
+    return `“${display}” 的意思是“${meaning}”。${note}`;
   }
-  return `"${target}" means "${meaning}". ${note}`;
+  return `"${display}" means "${meaning}". ${note}`;
 }
 
 function rotateOptions<T>(items: T[], shift: number): T[] {
@@ -174,7 +176,7 @@ export function expandStageExercises4x(
       audioText: v.target,
       options: rotated.map((item) => item.target),
       correctIndex: rotated.findIndex((item) => item.target === v.target),
-      explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], waveNote),
+      explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], waveNote, v.translit),
     };
   };
 
@@ -191,7 +193,7 @@ export function expandStageExercises4x(
       audioText: v.target,
       options: rotated.map((item) => item.meaning[nativeLang]),
       correctIndex: rotated.findIndex((item) => item.target === v.target),
-      explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], waveNote),
+      explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], waveNote, v.translit),
     };
   };
 
@@ -216,7 +218,7 @@ export function expandStageExercises4x(
           audioText: v.target,
           options: rotated.map((item) => item.meaning[nativeLang]),
           correctIndex: rotated.findIndex((item) => item.target === v.target),
-          explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], pronTip),
+          explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], pronTip, v.translit),
         });
         break;
       }
@@ -233,7 +235,7 @@ export function expandStageExercises4x(
           audioText: v.exampleTarget,
           options: rotated.map((item) => item.target),
           correctIndex: rotated.findIndex((item) => item.target === v.target),
-          explanation: makeExplanation(nativeLang, v.exampleTarget, v.exampleNative[nativeLang], rule),
+          explanation: makeExplanation(nativeLang, v.exampleTarget, v.exampleNative[nativeLang], rule, v.exampleTranslit),
         });
         break;
       }
@@ -251,7 +253,7 @@ export function expandStageExercises4x(
           wordBank: bank,
           answerTokens: tokens,
           hint: v.exampleNative[nativeLang],
-          explanation: makeExplanation(nativeLang, v.exampleTarget, v.exampleNative[nativeLang], rule),
+          explanation: makeExplanation(nativeLang, v.exampleTarget, v.exampleNative[nativeLang], rule, v.exampleTranslit),
         });
         break;
       }
@@ -282,7 +284,7 @@ export function expandStageExercises4x(
           audioText: v.target,
           options: rotated.map((item) => item.meaning[nativeLang]),
           correctIndex: rotated.findIndex((item) => item.target === v.target),
-          explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], pronTip),
+          explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], pronTip, v.translit),
         });
         break;
       }
@@ -313,7 +315,7 @@ export function expandStageExercises4x(
             syllable: v.syllable,
             audioText: v.target,
             correctTone: v.tone,
-            explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], pronTip),
+            explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], pronTip, v.translit),
           });
         } else if ((targetLang === 'de' || targetLang === 'fr') && v.article) {
           const bare = v.target.replace(/^(der|die|das|le|la|les|l’|l'|un|une)\s*/i, '');
@@ -325,7 +327,7 @@ export function expandStageExercises4x(
             audioText: v.target,
             articleOptions: targetLang === 'de' ? ['der', 'die', 'das'] : ['le', 'la', 'les'],
             correctArticle: v.article,
-            explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], rule),
+            explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], rule, v.translit),
           });
         } else {
           out.push(makeMeaningMc(`${idBase}-ctx`, vIdx, t.contrastMc, rule));
@@ -343,7 +345,7 @@ export function expandStageExercises4x(
           exampleTranslit: v.exampleTranslit,
           exampleNative: v.exampleNative[nativeLang],
           article: v.article,
-          explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], rule),
+          explanation: makeExplanation(nativeLang, v.target, v.meaning[nativeLang], rule, v.translit),
         });
         break;
       default: // Mastery Meaning MC

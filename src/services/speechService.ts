@@ -65,15 +65,75 @@ function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-function pickBestMandarinTranscript(matches: string[]): string {
+interface SpeechLanguageMeta {
+  locale: string;
+  label: string;
+  isZh: boolean;
+  packHint: string;
+  typeFallback: string;
+}
+
+function getSpeechLanguageMeta(lang?: string): SpeechLanguageMeta {
+  const clean = (lang || 'zh-CN').toLowerCase();
+  if (clean.startsWith('fr')) {
+    return {
+      locale: 'fr-FR',
+      label: 'French',
+      isZh: false,
+      packHint: 'French (France)',
+      typeFallback: 'type your French reply below',
+    };
+  }
+  if (clean.startsWith('de')) {
+    return {
+      locale: 'de-DE',
+      label: 'German',
+      isZh: false,
+      packHint: 'German (Germany)',
+      typeFallback: 'type your German reply below',
+    };
+  }
+  if (clean.startsWith('fa') || clean.startsWith('prs')) {
+    return {
+      locale: 'fa-IR',
+      label: 'Persian',
+      isZh: false,
+      packHint: 'Persian (Iran)',
+      typeFallback: 'type your Persian reply below',
+    };
+  }
+  if (clean.startsWith('en')) {
+    return {
+      locale: 'en-US',
+      label: 'English',
+      isZh: false,
+      packHint: 'English (US)',
+      typeFallback: 'type your English reply below',
+    };
+  }
+  return {
+    locale: 'zh-CN',
+    label: 'Mandarin',
+    isZh: true,
+    packHint: 'Chinese (China)',
+    typeFallback: 'type Pinyin/Hanzi below',
+  };
+}
+
+function pickBestTranscriptForLang(matches: string[], language = 'zh-CN'): string {
   const cleaned = matches.map((m) => m.trim()).filter(Boolean);
   if (cleaned.length === 0) return '';
-  return cleaned.find((m) => /[\u4e00-\u9fff]/.test(m)) ?? cleaned[0];
+  if (getSpeechLanguageMeta(language).isZh) {
+    return cleaned.find((m) => /[\u4e00-\u9fff]/.test(m)) ?? cleaned[0];
+  }
+  return cleaned[0];
 }
 
 function pickBestFromWebResults(
-  results: ArrayLike<SpeechRecognitionResultLike>
+  results: ArrayLike<SpeechRecognitionResultLike>,
+  language = 'zh-CN'
 ): { transcript: string; confidence: number; isFinal: boolean } {
+  const isZh = getSpeechLanguageMeta(language).isZh;
   if (!results || results.length === 0) {
     return { transcript: '', confidence: 0, isFinal: false };
   }
@@ -95,8 +155,8 @@ function pickBestFromWebResults(
     for (let j = 1; j < res.length; j += 1) {
       const alt = res[j];
       if (!alt?.transcript) continue;
-      const altHasCjk = /[\u4e00-\u9fff]/.test(alt.transcript);
-      if (altHasCjk && !bestHasCjk) {
+      const altHasCjk = isZh && /[\u4e00-\u9fff]/.test(alt.transcript);
+      if (isZh && altHasCjk && !bestHasCjk) {
         bestAlt = alt;
         bestHasCjk = true;
       } else if (altHasCjk === bestHasCjk && (alt.confidence ?? 0) > (bestAlt?.confidence ?? 0)) {
@@ -116,12 +176,13 @@ function pickBestFromWebResults(
     }
   }
 
-  const chosen = cjkSegments.length > 0 ? cjkSegments.join('') : fallbackSegments.join(' ');
+  const chosen = isZh && cjkSegments.length > 0 ? cjkSegments.join('') : fallbackSegments.join(' ');
   const avgConfidence = confCount > 0 ? confSum / confCount : 0;
   return { transcript: chosen.trim(), confidence: avgConfidence, isFinal: anyFinal };
 }
 
-function mapNativeSpeechError(rawError: unknown): string {
+function mapNativeSpeechError(rawError: unknown, language = 'zh-CN'): string {
+  const meta = getSpeechLanguageMeta(language);
   const msg = rawError instanceof Error ? rawError.message : String(rawError ?? '');
   const low = msg.toLowerCase();
   if (low.includes('permission')) {
@@ -131,16 +192,16 @@ function mapNativeSpeechError(rawError: unknown): string {
     return 'Native speech recognition is unavailable on this device. Install or enable Google Speech Services.';
   }
   if (low.includes('network')) {
-    return 'Speech recognition needs internet or an offline Chinese (China) pack in Google Speech Services. You can also type Pinyin/Hanzi below.';
+    return `Speech recognition needs internet or an offline ${meta.packHint} pack in Google Speech Services. You can also ${meta.typeFallback}.`;
   }
   if (low.includes('no match') || low.includes('no speech') || low.includes("didn't understand")) {
-    return 'No Mandarin speech detected. Wait a beat after tapping, speak clearly, or type Pinyin below.';
+    return `No ${meta.label} speech detected. Wait a beat after tapping, speak clearly, or ${meta.typeFallback}.`;
   }
   if (low.includes('busy')) {
     return 'Microphone speech service is busy. Wait a moment and try again.';
   }
   if (low.includes('language')) {
-    return 'Mandarin (zh-CN) speech pack is missing on this device. Add Chinese (China) in Google Speech Services settings.';
+    return `${meta.label} (${meta.locale}) speech pack is missing on this device. Add ${meta.packHint} in Google Speech Services settings.`;
   }
   return msg ? `Speech recognition error: ${msg}` : 'Could not start microphone recognition.';
 }
@@ -194,12 +255,12 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks, languag
     if (finished) return;
     finished = true;
     cleanup();
-    const transcript = pickBestMandarinTranscript(latestMatches);
+    const transcript = pickBestTranscriptForLang(latestMatches, language);
     if (transcript) {
       callbacks.onResult(transcript, 0.9);
     } else if (!stoppedByUser) {
       callbacks.onError(
-        'No Mandarin speech detected. Speak clearly after tapping, or use the Type / Self-Check fallback.'
+        `No ${getSpeechLanguageMeta(language).label} speech detected. Speak clearly after tapping, or use the Type / Self-Check fallback.`
       );
     }
     callbacks.onEnd();
@@ -247,7 +308,7 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks, languag
         const matches = (data.matches ?? []).map((m) => m.trim()).filter(Boolean);
         if (matches.length > 0) {
           latestMatches = matches;
-          const live = pickBestMandarinTranscript(matches);
+          const live = pickBestTranscriptForLang(matches, language);
           if (live) {
             callbacks.onInterim?.(live);
           }
@@ -311,7 +372,7 @@ function startNativeMandarinSpeechCheck(callbacks: SpeechCheckCallbacks, languag
         }
       }, 15000);
     } catch (err) {
-      finishWithError(mapNativeSpeechError(err));
+      finishWithError(mapNativeSpeechError(err, language));
     }
   })();
 
@@ -362,7 +423,8 @@ async function ensureWebMicrophonePermission(): Promise<'granted' | 'denied' | '
   }
 }
 
-function mapWebSpeechError(code: string): string {
+function mapWebSpeechError(code: string, language = 'zh-CN'): string {
+  const meta = getSpeechLanguageMeta(language);
   switch (code) {
     case 'not-allowed':
     case 'service-not-allowed':
@@ -370,11 +432,11 @@ function mapWebSpeechError(code: string): string {
     case 'audio-capture':
       return 'No microphone could be captured. Check that no other app is using your mic.';
     case 'no-speech':
-      return 'No speech detected. Tap the mic, speak clearly right away, or use the Type / Self-Check fallback.';
+      return `No ${meta.label} speech detected. Tap the mic, speak clearly right away, or use the Type / Self-Check fallback.`;
     case 'network':
-      return 'Browser speech recognition needs internet access (Google/Apple cloud engine). You can type Pinyin/Hanzi below offline.';
+      return `Browser speech recognition needs internet access (Google/Apple cloud engine). You can ${meta.typeFallback} offline.`;
     case 'language-not-supported':
-      return 'Mandarin (zh-CN) recognition is not supported by this browser. Try Chrome or use the Type / Self-Check fallback.';
+      return `${meta.label} (${meta.locale}) recognition is not supported by this browser. Try Chrome or use the Type / Self-Check fallback.`;
     case 'aborted':
       return 'Listening stopped before speech finished. Tap the mic to try again.';
     default:
@@ -442,7 +504,7 @@ function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks, initialLan
 
     rec.onresult = (event) => {
       if (finished) return;
-      const best = pickBestFromWebResults(event.results);
+      const best = pickBestFromWebResults(event.results, lang);
       if (!best.transcript) return;
 
       lastInterim = best.transcript;
@@ -484,7 +546,7 @@ function startWebMandarinSpeechCheck(callbacks: SpeechCheckCallbacks, initialLan
         return;
       }
 
-      callbacks.onError(mapWebSpeechError(code));
+      callbacks.onError(mapWebSpeechError(code, lang));
       finish();
     };
 

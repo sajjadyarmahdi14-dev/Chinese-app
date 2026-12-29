@@ -41,6 +41,7 @@ import { VocabSticker, matchVocabStickerKey } from '../common/VocabSticker';
 import { pickDistinctStickersForOptions, pickLessonSceneTheme } from '../../utils/lessonThemes';
 import { recordDailyQuestProgress } from '../../services/dailyQuestsService';
 import { UnitGuideSheet } from './UnitGuideSheet';
+import { HanziWriteModal, type HanziWriteTarget } from '../common/HanziWriteModal';
 
 interface GamifiedLessonPlayerProps {
   lesson: CourseLesson;
@@ -100,6 +101,40 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
   const [missedExercises, setMissedExercises] = useState<CourseExercise[]>([]);
   const [showPreLessonGuide, setShowPreLessonGuide] = useState<boolean>(Boolean(unitGuide));
   const [showGuideModal, setShowGuideModal] = useState(false);
+  const [writeTarget, setWriteTarget] = useState<HanziWriteTarget | null>(null);
+
+  const gotItNextLabel =
+    nativeLang === 'fa'
+      ? 'یاد گرفتم، بریم بعدی'
+      : nativeLang === 'zh'
+        ? '懂了，下一课'
+        : 'Got it — Next';
+
+  const vocabByTarget = useMemo(() => {
+    const map = new Map<string, { transliteration?: string; native?: string }>();
+    for (const v of lesson.vocab ?? []) {
+      map.set(v.target.trim(), { transliteration: v.transliteration, native: v.native });
+    }
+    return map;
+  }, [lesson.vocab]);
+
+  const getOptionPinyin = (opt: string): string | undefined => {
+    if (targetLang !== 'zh') return undefined;
+    const hit = vocabByTarget.get(opt.trim());
+    return hit?.transliteration;
+  };
+
+  const openStrokePractice = (text?: string, translit?: string, meaning?: string) => {
+    if (!text) return;
+    const firstHanzi = Array.from(text).find((ch) => /[\u4e00-\u9fff]/.test(ch));
+    if (!firstHanzi) return;
+    playTapSound();
+    setWriteTarget({
+      hanzi: firstHanzi,
+      pinyin: translit ?? vocabByTarget.get(text.trim())?.transliteration ?? '',
+      english: meaning ?? vocabByTarget.get(text.trim())?.native ?? '',
+    });
+  };
 
   useEffect(() => {
     setQueue(lesson.exercises);
@@ -226,6 +261,16 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
     [combo, settings.unlimitedHearts, current]
   );
 
+  const finishLessonNow = useCallback(() => {
+    const accuracy =
+      answeredTotal > 0 ? Math.round((correctCount / answeredTotal) * 100) : 100;
+    const totalXp = lesson.xpReward + bonusXp;
+    completeCourseLesson(lesson.id, accuracy, totalXp, lesson.unitId);
+    recordDailyQuestProgress({ lessonsDelta: 1, todayXp: totalXp });
+    playLessonCompleteSound();
+    setCompleted(true);
+  }, [answeredTotal, correctCount, lesson.xpReward, lesson.id, lesson.unitId, bonusXp, completeCourseLesson]);
+
   const handleContinue = () => {
     playTapSound();
     if (stepIndex + 1 >= exercises.length) {
@@ -237,13 +282,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
         setStepIndex(0);
         return;
       }
-      const accuracy =
-        answeredTotal > 0 ? Math.round((correctCount / answeredTotal) * 100) : 100;
-      const totalXp = lesson.xpReward + bonusXp;
-      completeCourseLesson(lesson.id, accuracy, totalXp, lesson.unitId);
-      recordDailyQuestProgress({ lessonsDelta: 1, todayXp: totalXp });
-      playLessonCompleteSound();
-      setCompleted(true);
+      finishLessonNow();
       return;
     }
     setStepIndex((i) => i + 1);
@@ -511,15 +550,27 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
 
       {/* Duolingo "Review Your Mistakes" Round Banner */}
       {isReviewRound && (
-        <div className="rounded-2xl border-2 border-amber-400 bg-amber-50 dark:bg-amber-950/40 px-4 py-2.5 flex items-center gap-2.5 text-amber-800 dark:text-amber-200">
-          <RotateCcw className="h-4 w-4 shrink-0 text-amber-500" />
-          <p className="text-xs sm:text-sm font-extrabold">
-            {nativeLang === 'fa'
-              ? 'بیا اشتباهاتت رو دوباره مرور کنیم!'
-              : nativeLang === 'zh'
-                ? '一起来复习错题吧！'
-                : "Let's review the ones you missed!"}
-          </p>
+        <div className="rounded-2xl border-2 border-amber-400 bg-amber-50 dark:bg-amber-950/40 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-amber-800 dark:text-amber-200">
+          <div className="flex items-center gap-2">
+            <RotateCcw className="h-4 w-4 shrink-0 text-amber-500" />
+            <p className="text-xs sm:text-sm font-extrabold">
+              {nativeLang === 'fa'
+                ? 'بیا اشتباهاتت رو دوباره مرور کنیم!'
+                : nativeLang === 'zh'
+                  ? '一起来复习错题吧！'
+                  : "Let's review the ones you missed!"}
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => {
+              playTapSound();
+              finishLessonNow();
+            }}
+            className="rounded-xl bg-amber-500 hover:bg-amber-400 px-3 py-1.5 text-xs font-extrabold text-white shadow-sm transition shrink-0"
+          >
+            {gotItNextLabel} →
+          </button>
         </div>
       )}
 
@@ -665,6 +716,19 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
                   >
                     <Volume2 className="h-3.5 w-3.5" /> {t.listenNormal}
                   </button>
+                  {targetLang === 'zh' && /[\u4e00-\u9fff]/.test(current.targetText ?? '') && (
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        openStrokePractice(current.targetText, current.transliteration);
+                      }}
+                      className="mt-1 inline-flex items-center gap-1 rounded-full border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-950/50 px-3 py-1 text-[11px] font-extrabold text-amber-700 dark:text-amber-300"
+                    >
+                      <PenTool className="h-3 w-3" />
+                      {nativeLang === 'fa' ? 'تمرین نوشتن' : nativeLang === 'zh' ? '笔顺练习' : 'Stroke Order'}
+                    </button>
+                  )}
                   <p className="text-[11px] text-slate-400 pt-2">{t.tapToFlip}</p>
                 </div>
 
@@ -748,10 +812,20 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
                 <div className="text-3xl font-extrabold text-slate-900 dark:text-white font-hanzi">
                   {current.targetText}
                 </div>
-                {current.transliteration && (
+                {(current.transliteration || vocabByTarget.get(current.targetText.trim())?.transliteration) && (
                   <div className="mt-1 text-sm font-semibold text-emerald-600 dark:text-emerald-400">
-                    {current.transliteration}
+                    {current.transliteration || vocabByTarget.get(current.targetText.trim())?.transliteration}
                   </div>
+                )}
+                {targetLang === 'zh' && /[\u4e00-\u9fff]/.test(current.targetText) && (
+                  <button
+                    type="button"
+                    onClick={() => openStrokePractice(current.targetText, current.transliteration)}
+                    className="mt-2 inline-flex items-center gap-1 rounded-full border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-950/50 px-2.5 py-1 text-[11px] font-bold text-amber-700 dark:text-amber-300"
+                  >
+                    <PenTool className="h-3 w-3" />
+                    {nativeLang === 'fa' ? 'تمرین نوشتن' : nativeLang === 'zh' ? '笔顺练习' : 'Stroke Order'}
+                  </button>
                 )}
               </div>
             )}
@@ -801,7 +875,14 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
                         } ${cls} ${anim}`}
                       >
                         {stickerKey && <VocabSticker sticker={stickerKey} size={42} />}
-                        <span>{opt}</span>
+                        <span className="flex flex-col items-start">
+                          <span className={targetLang === 'zh' && /[\u4e00-\u9fff]/.test(opt) ? 'font-hanzi text-base' : ''}>{opt}</span>
+                          {getOptionPinyin(opt) && (
+                            <span className="text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">
+                              {getOptionPinyin(opt)}
+                            </span>
+                          )}
+                        </span>
                       </button>
                     );
                   })}
@@ -1219,17 +1300,36 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
             </div>
           </div>
 
-          <button
-            type="button"
-            onClick={handleContinue}
-            className={`duo-btn w-full py-3.5 text-sm uppercase tracking-wider ${
-              feedback.correct ? 'duo-btn-green' : 'duo-btn-red'
-            }`}
-          >
-            {t.continueBtn}
-          </button>
+          <div className="flex flex-col sm:flex-row gap-2">
+            <button
+              type="button"
+              onClick={handleContinue}
+              className={`duo-btn flex-1 py-3.5 text-sm uppercase tracking-wider ${
+                feedback.correct ? 'duo-btn-green' : 'duo-btn-red'
+              }`}
+            >
+              {t.continueBtn}
+            </button>
+            {(isReviewRound || missedExercises.length > 0) && (
+              <button
+                type="button"
+                onClick={() => {
+                  playTapSound();
+                  finishLessonNow();
+                }}
+                className="duo-btn duo-btn-ghost py-3.5 px-4 text-xs sm:text-sm font-extrabold shrink-0"
+              >
+                {gotItNextLabel}
+              </button>
+            )}
+          </div>
         </div>
       )}
+
+      <HanziWriteModal
+        target={writeTarget}
+        onClose={() => setWriteTarget(null)}
+      />
     </div>
   );
 };

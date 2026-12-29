@@ -83,6 +83,7 @@ export const LanguageSkillPath: React.FC = () => {
     openCourseLesson,
     setLearnView,
     openPinyinLab,
+    setActiveTab,
     resumeState,
     recordActiveUnit,
   } = useApp();
@@ -179,6 +180,16 @@ export const LanguageSkillPath: React.FC = () => {
                   className="rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/40 px-3 py-2 text-xs font-bold text-amber-700 dark:text-amber-300 hover:border-amber-400 transition"
                 >
                   Pinyin Lab
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    playTapSound();
+                    setActiveTab('characters');
+                  }}
+                  className="rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/40 px-3 py-2 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:border-emerald-400 transition"
+                >
+                  {nativeLang === 'fa' ? '✍️ نوشتن هانزی' : nativeLang === 'zh' ? '✍️ 汉字书写' : '✍️ Write Hanzi'}
                 </button>
                 <button
                   type="button"
