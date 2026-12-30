@@ -42,6 +42,12 @@ import { pickDistinctStickersForOptions, pickLessonSceneTheme } from '../../util
 import { recordDailyQuestProgress } from '../../services/dailyQuestsService';
 import { UnitGuideSheet } from './UnitGuideSheet';
 import { HanziWriteModal, type HanziWriteTarget } from '../common/HanziWriteModal';
+import { getTargetTextDir, splitBidiSegments } from '../../utils/bidiUtils';
+import {
+  clearLessonCheckpoint,
+  loadLessonCheckpoint,
+  saveLessonCheckpoint,
+} from '../../services/lessonCheckpointService';
 
 interface GamifiedLessonPlayerProps {
   lesson: CourseLesson;
@@ -88,6 +94,34 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
   }, [lesson.id]);
 
   const targetPack = getLanguagePack(targetLang);
+  const targetDir = getTargetTextDir(targetLang);
+
+  const renderBidi = (text?: string): React.ReactNode => {
+    if (!text) return null;
+    const segs = splitBidiSegments(text, targetLang);
+    return segs.map((seg, i) =>
+      seg.dir ? (
+        <bdi key={i} dir={seg.dir} style={{ unicodeBidi: 'isolate' }}>
+          {seg.text}
+        </bdi>
+      ) : (
+        <React.Fragment key={i}>{seg.text}</React.Fragment>
+      )
+    );
+  };
+
+  const skipStageLabel =
+    nativeLang === 'fa'
+      ? 'یاد گرفتم، رد کردن مرحله'
+      : nativeLang === 'zh'
+        ? '已掌握，跳过'
+        : 'Learned — Skip Stage';
+  const restartStageLabel =
+    nativeLang === 'fa'
+      ? 'شروع از اول'
+      : nativeLang === 'zh'
+        ? '重新开始'
+        : 'Restart Stage';
   const resolvedUnit = useMemo(
     () => getCourseForPair(nativeLang, targetLang).units.find((u) => u.id === lesson.unitId),
     [nativeLang, targetLang, lesson.unitId]
@@ -136,7 +170,31 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
     });
   };
 
+  const [resumedFromStep, setResumedFromStep] = useState<number | null>(null);
+
   useEffect(() => {
+    const saved = loadLessonCheckpoint(targetLang, lesson.id);
+    if (saved) {
+      const byId = new Map(lesson.exercises.map((ex) => [ex.id, ex]));
+      const restoredMissed = saved.missedExerciseIds
+        .map((id) => byId.get(id))
+        .filter((ex): ex is CourseExercise => Boolean(ex));
+      const restoredQueue =
+        saved.isReviewRound && restoredMissed.length > 0 ? restoredMissed : lesson.exercises;
+      const safeIndex = Math.min(Math.max(0, saved.stepIndex), Math.max(0, restoredQueue.length - 1));
+      setQueue(restoredQueue);
+      setIsReviewRound(saved.isReviewRound && restoredMissed.length > 0);
+      setMissedExercises(saved.isReviewRound ? [] : restoredMissed);
+      setStepIndex(safeIndex);
+      setCombo(saved.combo ?? 0);
+      setBonusXp(saved.bonusXp ?? 0);
+      setCorrectCount(saved.correctCount ?? 0);
+      setAnsweredTotal(saved.answeredTotal ?? 0);
+      setCompleted(false);
+      setShowPreLessonGuide(false);
+      setResumedFromStep(safeIndex + 1);
+      return;
+    }
     setQueue(lesson.exercises);
     setIsReviewRound(false);
     setMissedExercises([]);
@@ -146,8 +204,9 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
     setCorrectCount(0);
     setAnsweredTotal(0);
     setCompleted(false);
+    setResumedFromStep(null);
     setShowPreLessonGuide(Boolean(unitGuideProp ?? resolvedUnit?.unitGuide));
-  }, [lesson.id]);
+  }, [lesson.id, targetLang]);
 
   const exercises = queue;
 
@@ -229,6 +288,38 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
 
   useEffect(() => () => stopSpeaking(), []);
 
+  useEffect(() => {
+    if (completed || showPreLessonGuide) return;
+    if (stepIndex > 0 || isReviewRound || missedExercises.length > 0) {
+      saveLessonCheckpoint({
+        targetLang,
+        lessonId: lesson.id,
+        stepIndex,
+        isReviewRound,
+        missedExerciseIds: missedExercises.map((m) => m.id),
+        correctCount,
+        answeredTotal,
+        bonusXp,
+        combo,
+        totalSteps: exercises.length,
+        updatedAt: Date.now(),
+      });
+    }
+  }, [
+    targetLang,
+    lesson.id,
+    stepIndex,
+    isReviewRound,
+    missedExercises,
+    correctCount,
+    answeredTotal,
+    bonusXp,
+    combo,
+    exercises.length,
+    completed,
+    showPreLessonGuide,
+  ]);
+
   const recordOutcome = useCallback(
     (isCorrect: boolean, message?: string, correctAnswer?: string) => {
       setAnsweredTotal((n) => n + 1);
@@ -262,6 +353,8 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
   );
 
   const finishLessonNow = useCallback(() => {
+    clearLessonCheckpoint(targetLang, lesson.id);
+    setResumedFromStep(null);
     const accuracy =
       answeredTotal > 0 ? Math.round((correctCount / answeredTotal) * 100) : 100;
     const totalXp = lesson.xpReward + bonusXp;
@@ -269,7 +362,26 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
     recordDailyQuestProgress({ lessonsDelta: 1, todayXp: totalXp });
     playLessonCompleteSound();
     setCompleted(true);
-  }, [answeredTotal, correctCount, lesson.xpReward, lesson.id, lesson.unitId, bonusXp, completeCourseLesson]);
+  }, [targetLang, answeredTotal, correctCount, lesson.xpReward, lesson.id, lesson.unitId, bonusXp, completeCourseLesson]);
+
+  const restartStage = useCallback(() => {
+    playTapSound();
+    clearLessonCheckpoint(targetLang, lesson.id);
+    setResumedFromStep(null);
+    setQueue(lesson.exercises);
+    setIsReviewRound(false);
+    setMissedExercises([]);
+    setStepIndex(0);
+    setCombo(0);
+    setBonusXp(0);
+    setCorrectCount(0);
+    setAnsweredTotal(0);
+    setFeedback(null);
+    setSelectedOption(null);
+    setChosenTokens([]);
+    setCompleted(false);
+    setShowPreLessonGuide(false);
+  }, [targetLang, lesson.id, lesson.exercises]);
 
   const handleContinue = () => {
     playTapSound();
@@ -548,6 +660,46 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
         </div>
       </div>
 
+      {/* Persistent Resume Indicator + Two Clear Stage Actions */}
+      <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-slate-200 dark:border-slate-700/80 bg-slate-50/90 dark:bg-slate-800/50 px-3 py-2">
+        <div className="flex items-center gap-2 text-[11px] font-bold text-slate-600 dark:text-slate-300">
+          {resumedFromStep !== null ? (
+            <span className="inline-flex items-center gap-1 rounded-full bg-sky-100 dark:bg-sky-900/50 px-2 py-0.5 text-sky-700 dark:text-sky-300">
+              {nativeLang === 'fa'
+                ? `ادامه از ${resumedFromStep}/${exercises.length}`
+                : nativeLang === 'zh'
+                  ? `已从 ${resumedFromStep}/${exercises.length} 继续`
+                  : `Resumed from ${resumedFromStep}/${exercises.length}`}
+            </span>
+          ) : (
+            <span>
+              {stepIndex + 1}/{exercises.length}
+            </span>
+          )}
+        </div>
+        <div className="flex items-center gap-1.5">
+          <button
+            type="button"
+            onClick={restartStage}
+            className="inline-flex items-center gap-1 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-2.5 py-1 text-[11px] font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition"
+          >
+            <RotateCcw className="h-3 w-3" />
+            <span>{restartStageLabel}</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              playTapSound();
+              finishLessonNow();
+            }}
+            className="inline-flex items-center gap-1 rounded-xl bg-emerald-600 hover:bg-emerald-500 px-2.5 py-1 text-[11px] font-extrabold text-white transition"
+          >
+            <CheckCircle2 className="h-3 w-3" />
+            <span>{skipStageLabel}</span>
+          </button>
+        </div>
+      </div>
+
       {/* Duolingo "Review Your Mistakes" Round Banner */}
       {isReviewRound && (
         <div className="rounded-2xl border-2 border-amber-400 bg-amber-50 dark:bg-amber-950/40 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-amber-800 dark:text-amber-200">
@@ -698,7 +850,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
                       {current.article}
                     </span>
                   )}
-                  <div className="text-4xl font-extrabold text-slate-900 dark:text-white font-hanzi">
+                  <div dir={targetDir} className="text-4xl font-extrabold text-slate-900 dark:text-white font-hanzi">
                     {current.targetText}
                   </div>
                   {current.transliteration && (
@@ -808,7 +960,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
         {(current.type === 'multiple-choice' || current.type === 'listening') && (
           <div className="space-y-4">
             {current.type === 'multiple-choice' && current.targetText && (
-              <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/70 p-4 text-center">
+              <div dir={targetDir} className="rounded-2xl bg-slate-50 dark:bg-slate-800/70 p-4 text-center">
                 <div className="text-3xl font-extrabold text-slate-900 dark:text-white font-hanzi">
                   {current.targetText}
                 </div>
@@ -876,7 +1028,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
                       >
                         {stickerKey && <VocabSticker sticker={stickerKey} size={42} />}
                         <span className="flex flex-col items-start">
-                          <span className={targetLang === 'zh' && /[\u4e00-\u9fff]/.test(opt) ? 'font-hanzi text-base' : ''}>{opt}</span>
+                          <span dir={targetDir} style={{ unicodeBidi: 'isolate' }} className={targetLang === 'zh' && /[\u4e00-\u9fff]/.test(opt) ? 'font-hanzi text-base' : ''}>{renderBidi(opt)}</span>
                           {getOptionPinyin(opt) && (
                             <span className="text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">
                               {getOptionPinyin(opt)}
@@ -1047,7 +1199,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
                               : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:border-emerald-400'
                       }`}
                     >
-                      <div className="text-base font-extrabold text-slate-900 dark:text-white font-hanzi">
+                      <div dir={targetDir} className="text-base font-extrabold text-slate-900 dark:text-white font-hanzi">
                         {p.target}
                       </div>
                       {p.translit && (
@@ -1121,7 +1273,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
             )}
 
             {/* Answer Tray */}
-            <div className="min-h-[64px] flex flex-wrap items-center gap-2 rounded-2xl border-2 border-dashed border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 p-3">
+            <div dir={targetDir} className="min-h-[64px] flex flex-wrap items-center justify-start gap-2 rounded-2xl border-2 border-dashed border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 p-3">
               {chosenTokens.map((item, idx) => (
                 <button
                   key={`${item.bankIdx}-${idx}`}
@@ -1139,7 +1291,7 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
             </div>
 
             {/* Word Bank Pool */}
-            <div className="flex flex-wrap gap-2">
+            <div dir={targetDir} className="flex flex-wrap justify-start gap-2">
               {shuffledBank.map((token, bankIdx) => {
                 const used = chosenTokens.some((c) => c.bankIdx === bankIdx);
                 return (
@@ -1289,12 +1441,12 @@ export const GamifiedLessonPlayer: React.FC<GamifiedLessonPlayerProps> = ({
               </div>
               {!feedback.correct && feedback.correctAnswer && (
                 <div className="text-xs font-bold text-rose-700 dark:text-rose-300">
-                  {t.correctAnswerLabel}: {feedback.correctAnswer}
+                  {t.correctAnswerLabel}: <bdi dir={targetDir} style={{ unicodeBidi: 'isolate' }}>{feedback.correctAnswer}</bdi>
                 </div>
               )}
               {feedback.message && (
                 <p className="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
-                  {feedback.message}
+                  {renderBidi(feedback.message)}
                 </p>
               )}
             </div>
